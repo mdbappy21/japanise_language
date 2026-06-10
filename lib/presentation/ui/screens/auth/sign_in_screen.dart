@@ -4,7 +4,7 @@ import 'package:flutter/gestures.dart';
 import 'package:get/get.dart';
 import 'package:japanise_language/presentation/ui/screens/auth/forgot_password.dart';
 import 'package:japanise_language/presentation/ui/screens/auth/sign_up.dart';
-import 'package:japanise_language/presentation/ui/screens/auth/wrapper.dart';
+import 'package:japanise_language/presentation/ui/screens/home_screen.dart';
 import 'package:japanise_language/presentation/ui/screens/profile_screen.dart';
 import 'package:japanise_language/presentation/ui/utils/app_constant.dart';
 import 'package:japanise_language/presentation/ui/widgets/centered_circular_progress_indicator.dart';
@@ -37,14 +37,42 @@ class _SignInScreenState extends State<SignInScreen> {
             child: SingleChildScrollView(
               padding: const EdgeInsets.symmetric(
                 horizontal: 16,
-                vertical: 54,
+                vertical: 16,
               ),
               child: Form(
                 key: _formKey,
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   children: [
-                    Image.asset('assets/images/logo.png', height: 150),
+                    Align(
+                      alignment: Alignment.centerLeft,
+                      child: IconButton(
+                        onPressed: () {
+                          Get.offAll(() => HomeScreen());
+                        },
+                        icon: const Icon(Icons.arrow_back_ios_new),
+                      ),
+                    ),
+
+                    const SizedBox(height: 10),
+
+                    const CircleAvatar(
+                      radius: 55,
+                      backgroundImage: AssetImage(
+                        'assets/images/logo.png',
+                      ),
+                    ),
+
+                    const SizedBox(height: 16),
+
+                    const Text(
+                      'Welcome Back',
+                      style: TextStyle(
+                        fontSize: 24,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                    const SizedBox(height: 32),
                     const SizedBox(height: 16),
                     _buildTextInputField(),
                     _buildSignInAndForgotButton(),
@@ -193,7 +221,7 @@ class _SignInScreenState extends State<SignInScreen> {
 
       await sharedPreferences.setBool('isLoggedIn', true);
 
-      Get.offAll(() => const ProfileScreen(),id: 1);
+      Get.offAll(() => const ProfileScreen());
     } on FirebaseAuthException catch (e) {
       Get.snackbar('Login Failed', e.message ?? e.code);
     } catch (e) {

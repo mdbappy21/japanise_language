@@ -1,0 +1,63 @@
+{
+  "level": "N4",
+  "color": "#1565C0",
+  "lessons": [
+    {
+      "order": 1,
+      "id": "vocabulary",
+      "title": "শব্দভাণ্ডার",
+      "subtitle": "N4 ভোকাবুলারি",
+      "icon": "menu_book",
+      "isPremium": true
+    },
+    {
+      "order": 2,
+      "id": "grammar",
+      "title": "ব্যাকরণ",
+      "subtitle": "N4 গ্রামার",
+      "icon": "school",
+      "isPremium": true
+    },
+    {
+      "order": 3,
+      "id": "kanji",
+      "title": "কাঞ্জি",
+      "subtitle": "N4 কাঞ্জি",
+      "icon": "translate",
+      "isPremium": true
+    },
+    {
+      "order": 4,
+      "id": "lesson_mock_test",
+      "title": "লেসন মকটেস্ট",
+      "subtitle": "অধ্যায় ভিত্তিক পরীক্ষা",
+      "icon": "quiz",
+      "isPremium": true
+    },
+    {
+      "order": 5,
+      "id": "reading",
+      "title": "Reading",
+      "subtitle": "N4 রিডিং প্র্যাকটিস",
+      "icon": "article",
+      "isPremium": true
+    },
+    {
+      "order": 6,
+      "id": "listening_test",
+      "title": "Listening Test",
+      "subtitle": "N4 লিসেনিং পরীক্ষা",
+      "icon": "hearing",
+      "isPremium": true
+    },
+    {
+      "order": 7,
+      "id": "full_mock_test",
+      "title": "পূর্ণাঙ্গ মকটেস্ট",
+      "subtitle": "JLPT/NAT স্ট্যান্ডার্ড পরীক্ষা",
+      "icon": "fact_check",
+      "isPremium": true,
+      "comingSoon": true
+    }
+  ]
+}

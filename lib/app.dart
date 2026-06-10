@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:japanise_language/presentation/ui/widgets/main_bottom_nav_bar.dart';
+import 'package:japanise_language/controller_binder.dart';
+import 'package:japanise_language/presentation/state_holders/theme/theme_controller.dart';
+import 'package:japanise_language/presentation/ui/screens/splash_screen.dart';
+import 'package:japanise_language/presentation/ui/utils/app_theme.dart';
 
 class JapaniseLanguage extends StatelessWidget {
   const JapaniseLanguage({super.key});
@@ -9,38 +12,15 @@ class JapaniseLanguage extends StatelessWidget {
   Widget build(BuildContext context) {
     return GetMaterialApp(
       debugShowCheckedModeBanner: false,
-      theme:_lightThemeData(),
-      home: MainBottomNavBar(),
-    );
-  }
 
+      initialBinding: ControllerBinder(),
 
-  ThemeData _lightThemeData() => ThemeData(
-    brightness: Brightness.light,
+      theme: AppTheme.lightTheme,
+      darkTheme: AppTheme.darkTheme,
 
-    elevatedButtonTheme: ElevatedButtonThemeData(
-      style: ElevatedButton.styleFrom(
-        backgroundColor: Colors.red.shade900,
-        foregroundColor: Colors.black,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
-        fixedSize: const Size(double.maxFinite, 40),
-      ),
-    ),
-    inputDecorationTheme: InputDecorationTheme(
-      border: _outlineInputBorder(),
-      enabledBorder: _outlineInputBorder(Colors.blue),
-      focusedBorder: _outlineInputBorder(Colors.teal),
-      errorBorder: _outlineInputBorder(Colors.red),
-      hintStyle: const TextStyle(fontWeight: FontWeight.w400),
-    ),
+      themeMode: Get.find<ThemeController>().themeMode,
 
-
-  );
-
-  OutlineInputBorder _outlineInputBorder([Color? color]) {
-    return OutlineInputBorder(
-      borderSide: BorderSide(color: color ?? Colors.blue, width: 1.2),
-      borderRadius: BorderRadius.circular(8),
+      home: const SplashScreen(),
     );
   }
 }

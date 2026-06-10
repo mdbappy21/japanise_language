@@ -1,0 +1,79 @@
+{
+  "level": "N5",
+  "color": "#2E7D32",
+  "lessons": [
+    {
+      "order": 1,
+      "id": "vocabulary",
+      "title": "শব্দভাণ্ডার",
+      "subtitle": "N5 ভোকাবুলারি এবং ফ্ল্যাশকার্ড",
+      "icon": "menu_book",
+      "isPremium": false
+    },
+    {
+      "order": 2,
+      "id": "grammar",
+      "title": "ব্যাকরণ",
+      "subtitle": "সহজ ভাষায় N5 গ্রামার",
+      "icon": "school",
+      "isPremium": false
+    },
+    {
+      "order": 3,
+      "id": "kanji",
+      "title": "কাঞ্জি",
+      "subtitle": "স্ট্রোক সহ অ্যানিমেটেড কাঞ্জি",
+      "icon": "translate",
+      "isPremium": false
+    },
+    {
+      "order": 4,
+      "id": "group_verb",
+      "title": "গ্রুপ ভার্ব",
+      "subtitle": "Verb Group ও Conjugation",
+      "icon": "category",
+      "isPremium": false
+    },
+    {
+      "order": 5,
+      "id": "lesson_mock_test",
+      "title": "লেসন মকটেস্ট",
+      "subtitle": "অধ্যায় ভিত্তিক পরীক্ষা",
+      "icon": "quiz",
+      "isPremium": false
+    },
+    {
+      "order": 6,
+      "id": "reading",
+      "title": "Reading",
+      "subtitle": "N5 রিডিং প্র্যাকটিস",
+      "icon": "article",
+      "isPremium": false
+    },
+    {
+      "order": 7,
+      "id": "listening",
+      "title": "Listening",
+      "subtitle": "N5 লিসেনিং প্র্যাকটিস",
+      "icon": "headphones",
+      "isPremium": false
+    },
+    {
+      "order": 8,
+      "id": "listening_test",
+      "title": "Listening Test",
+      "subtitle": "N5 লিসেনিং পরীক্ষা",
+      "icon": "hearing",
+      "isPremium": false
+    },
+    {
+      "order": 9,
+      "id": "full_mock_test",
+      "title": "পূর্ণাঙ্গ মকটেস্ট",
+      "subtitle": "JLPT/NAT স্ট্যান্ডার্ড পরীক্ষা",
+      "icon": "fact_check",
+      "isPremium": true,
+      "comingSoon": true
+    }
+  ]
+}

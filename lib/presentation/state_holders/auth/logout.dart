@@ -8,6 +8,6 @@ class Logout {
     FirebaseAuth.instance.signOut();
     final SharedPreferences sharedPreferences=await SharedPreferences.getInstance();
     sharedPreferences.remove('isLoggedIn');
-    Get.offAll(()=>const SignInScreen(),id: 1);
+    Get.offAll(()=>const SignInScreen());
   }
 }

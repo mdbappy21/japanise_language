@@ -1,0 +1,23 @@
+{
+  "level": "Alphabet",
+  "title": "বর্ণমালা",
+  "color": "#1a798f",
+  "lessons": [
+    {
+      "order": 1,
+      "id": "hiragana",
+      "title": "হিরাগানা",
+      "subtitle": "উচ্চারণ ও লেখার অনুশীলন",
+      "icon": "edit",
+      "isPremium": false
+    },
+    {
+      "order": 2,
+      "id": "katakana",
+      "title": "কাতাকানা",
+      "subtitle": "উচ্চারণ ও লেখার অনুশীলন",
+      "icon": "edit_note",
+      "isPremium": false
+    }
+  ]
+}

@@ -14,10 +14,12 @@ dependencies:
 
   cupertino_icons: ^1.0.8
   get: ^4.7.3
+  get_storage: ^2.1.1
   firebase_auth: ^6.5.1
   shared_preferences: ^2.5.5
   google_sign_in: ^7.2.0
   firebase_core: ^4.9.0
+  image_picker: ^1.2.2
 
 dev_dependencies:
   flutter_test:
@@ -31,6 +33,12 @@ flutter:
 
   assets:
     - assets/images/
+    - assets/json/n1/
+    - assets/json/n2/
+    - assets/json/n3/
+    - assets/json/n4/
+    - assets/json/n5/
+    - assets/json/alphabet/
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

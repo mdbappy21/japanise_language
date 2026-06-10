@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 import 'package:japanise_language/presentation/ui/screens/auth/sign_in_screen.dart';
 import 'package:japanise_language/presentation/ui/screens/auth/verify_email.dart';
 import 'package:japanise_language/presentation/ui/screens/profile_screen.dart';
-import 'package:japanise_language/presentation/ui/widgets/main_bottom_nav_bar.dart';
 
 class Wrapper extends StatefulWidget {
   const Wrapper({super.key});

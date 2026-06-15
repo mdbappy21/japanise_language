@@ -1,0 +1,117 @@
+{
+  "level": "N5",
+  "totalKanji": 120,
+  "totalLessons": 12,
+  "kanjiPerLesson": 10,
+  "defaultUnlockedLessons": 5,
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Lesson 01",
+      "startKanji": 1,
+      "endKanji": 10,
+      "kanjiCount": 10,
+      "locked": false,
+      "file": "lesson_01.json"
+    },
+    {
+      "id": 2,
+      "title": "Lesson 02",
+      "startKanji": 11,
+      "endKanji": 20,
+      "kanjiCount": 10,
+      "locked": false,
+      "file": "lesson_02.json"
+    },
+    {
+      "id": 3,
+      "title": "Lesson 03",
+      "startKanji": 21,
+      "endKanji": 30,
+      "kanjiCount": 10,
+      "locked": false,
+      "file": "lesson_03.json"
+    },
+    {
+      "id": 4,
+      "title": "Lesson 04",
+      "startKanji": 31,
+      "endKanji": 40,
+      "kanjiCount": 10,
+      "locked": false,
+      "file": "lesson_04.json"
+    },
+    {
+      "id": 5,
+      "title": "Lesson 05",
+      "startKanji": 41,
+      "endKanji": 50,
+      "kanjiCount": 10,
+      "locked": false,
+      "file": "lesson_05.json"
+    },
+    {
+      "id": 6,
+      "title": "Lesson 06",
+      "startKanji": 51,
+      "endKanji": 60,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_06.json"
+    },
+    {
+      "id": 7,
+      "title": "Lesson 07",
+      "startKanji": 61,
+      "endKanji": 70,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_07.json"
+    },
+    {
+      "id": 8,
+      "title": "Lesson 08",
+      "startKanji": 71,
+      "endKanji": 80,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_08.json"
+    },
+    {
+      "id": 9,
+      "title": "Lesson 09",
+      "startKanji": 81,
+      "endKanji": 90,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_09.json"
+    },
+    {
+      "id": 10,
+      "title": "Lesson 10",
+      "startKanji": 91,
+      "endKanji": 100,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_10.json"
+    },
+    {
+      "id": 11,
+      "title": "Lesson 11",
+      "startKanji": 101,
+      "endKanji": 110,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_11.json"
+    },
+    {
+      "id": 12,
+      "title": "Lesson 12",
+      "startKanji": 111,
+      "endKanji": 120,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_12.json"
+    }
+  ]
+}

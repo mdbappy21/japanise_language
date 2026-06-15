@@ -1,0 +1,189 @@
+{
+  "level": "N4",
+  "totalKanji": 200,
+  "totalLessons": 20,
+  "kanjiPerLesson": 10,
+  "defaultUnlockedLessons": 5,
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Lesson 01",
+      "startKanji": 121,
+      "endKanji": 130,
+      "kanjiCount": 10,
+      "locked": false,
+      "file": "lesson_01.json"
+    },
+    {
+      "id": 2,
+      "title": "Lesson 02",
+      "startKanji": 131,
+      "endKanji": 140,
+      "kanjiCount": 10,
+      "locked": false,
+      "file": "lesson_02.json"
+    },
+    {
+      "id": 3,
+      "title": "Lesson 03",
+      "startKanji": 141,
+      "endKanji": 150,
+      "kanjiCount": 10,
+      "locked": false,
+      "file": "lesson_03.json"
+    },
+    {
+      "id": 4,
+      "title": "Lesson 04",
+      "startKanji": 151,
+      "endKanji": 160,
+      "kanjiCount": 10,
+      "locked": false,
+      "file": "lesson_04.json"
+    },
+    {
+      "id": 5,
+      "title": "Lesson 05",
+      "startKanji": 161,
+      "endKanji": 170,
+      "kanjiCount": 10,
+      "locked": false,
+      "file": "lesson_05.json"
+    },
+    {
+      "id": 6,
+      "title": "Lesson 06",
+      "startKanji": 171,
+      "endKanji": 180,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_06.json"
+    },
+    {
+      "id": 7,
+      "title": "Lesson 07",
+      "startKanji": 181,
+      "endKanji": 190,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_07.json"
+    },
+    {
+      "id": 8,
+      "title": "Lesson 08",
+      "startKanji": 191,
+      "endKanji": 200,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_08.json"
+    },
+    {
+      "id": 9,
+      "title": "Lesson 09",
+      "startKanji": 201,
+      "endKanji": 210,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_09.json"
+    },
+    {
+      "id": 10,
+      "title": "Lesson 10",
+      "startKanji": 211,
+      "endKanji": 220,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_10.json"
+    },
+    {
+      "id": 11,
+      "title": "Lesson 11",
+      "startKanji": 221,
+      "endKanji": 230,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_11.json"
+    },
+    {
+      "id": 12,
+      "title": "Lesson 12",
+      "startKanji": 231,
+      "endKanji": 240,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_12.json"
+    },
+    {
+      "id": 13,
+      "title": "Lesson 13",
+      "startKanji": 241,
+      "endKanji": 250,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_13.json"
+    },
+    {
+      "id": 14,
+      "title": "Lesson 14",
+      "startKanji": 251,
+      "endKanji": 260,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_14.json"
+    },
+    {
+      "id": 15,
+      "title": "Lesson 15",
+      "startKanji": 261,
+      "endKanji": 270,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_15.json"
+    },
+    {
+      "id": 16,
+      "title": "Lesson 16",
+      "startKanji": 271,
+      "endKanji": 280,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_16.json"
+    },
+    {
+      "id": 17,
+      "title": "Lesson 17",
+      "startKanji": 281,
+      "endKanji": 290,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_17.json"
+    },
+    {
+      "id": 18,
+      "title": "Lesson 18",
+      "startKanji": 291,
+      "endKanji": 300,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_18.json"
+    },
+    {
+      "id": 19,
+      "title": "Lesson 19",
+      "startKanji": 301,
+      "endKanji": 310,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_19.json"
+    },
+    {
+      "id": 20,
+      "title": "Lesson 20",
+      "startKanji": 311,
+      "endKanji": 320,
+      "kanjiCount": 10,
+      "locked": true,
+      "file": "lesson_20.json"
+    }
+  ]
+}

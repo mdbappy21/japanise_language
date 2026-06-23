@@ -3,6 +3,8 @@ import 'package:get/get.dart';
 import 'package:japanise_language/data/model/lesson_type_model.dart';
 import 'package:japanise_language/data/model/level_model.dart';
 import 'package:japanise_language/presentation/state_holders/home/home_controller.dart';
+import 'package:japanise_language/presentation/ui/screens/kanji/kanji_lesson_screen.dart';
+import 'package:japanise_language/presentation/ui/utils/lesson_navigator.dart';
 import 'package:japanise_language/presentation/ui/widgets/app_drawer.dart';
 import 'package:japanise_language/presentation/ui/widgets/app_floating_action_button.dart';
 import 'package:japanise_language/presentation/ui/widgets/custom_app_bar.dart';
@@ -135,7 +137,8 @@ class HomeScreen extends StatelessWidget {
       itemBuilder: (context, index) {
         final lesson = level.lessons[index];
 
-        return _buildLessonCard(lesson, _hexToColor(level.color));
+        return _buildLessonCard(level, lesson, _hexToColor(level.color),
+        );
       },
     );
   }
@@ -150,13 +153,21 @@ class HomeScreen extends StatelessWidget {
     return Color(int.parse(hexColor, radix: 16));
   }
 
-  Widget _buildLessonCard(LessonTypeModel lesson, Color levelColor) {
+  Widget _buildLessonCard(LevelModel level, LessonTypeModel lesson, Color levelColor) {
     final Color cardColor = lesson.comingSoon ? Colors.grey.shade300 : levelColor;
 
     final Color iconColor = lesson.comingSoon ? Colors.grey.shade300 : levelColor;
 
     return GestureDetector(
-      onTap: lesson.comingSoon ? null : () {debugPrint(lesson.id);},
+      onTap: lesson.comingSoon ? null : () {
+        LessonNavigator.open(
+
+          level: level,
+
+          lesson: lesson,
+
+        );
+      },
 
       child: Stack(
         clipBehavior: Clip.none,

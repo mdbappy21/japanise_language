@@ -37,7 +37,9 @@ flutter:
     - assets/json/n2/
     - assets/json/n3/
     - assets/json/n4/
+    - assets/json/n4/kanji/
     - assets/json/n5/
+    - assets/json/n5/kanji/
     - assets/json/alphabet/
 
   # An image asset can refer to one or more resolution-specific "variants", see

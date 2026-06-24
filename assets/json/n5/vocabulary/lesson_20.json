@@ -1,0 +1,367 @@
+{
+  "id": 20,
+  "lesson": 20,
+  "title": "Lesson 20",
+  "words": [
+    {
+      "id": 1,
+      "jp": "いふく",
+      "kanji": "衣服",
+      "romaji": "ifuku",
+      "english": "Clothing",
+      "bangla": "পোশাক"
+    },
+    {
+      "id": 2,
+      "jp": "ようふく",
+      "kanji": "洋服",
+      "romaji": "youfuku",
+      "english": "Western clothes",
+      "bangla": "পাশ্চাত্য পোশাক"
+    },
+    {
+      "id": 3,
+      "jp": "わふく",
+      "kanji": "和服",
+      "romaji": "wafuku",
+      "english": "Japanese clothes",
+      "bangla": "জাপানি পোশাক"
+    },
+    {
+      "id": 4,
+      "jp": "きもの",
+      "kanji": "着物",
+      "romaji": "kimono",
+      "english": "Kimono",
+      "bangla": "কিমোনো"
+    },
+    {
+      "id": 5,
+      "jp": "ゆかた",
+      "kanji": "浴衣",
+      "romaji": "yukata",
+      "english": "Yukata",
+      "bangla": "ইউকাতা"
+    },
+    {
+      "id": 6,
+      "jp": "スーツ",
+      "kanji": "",
+      "romaji": "suutsu",
+      "english": "Suit",
+      "bangla": "স্যুট"
+    },
+    {
+      "id": 7,
+      "jp": "ジャケット",
+      "kanji": "",
+      "romaji": "jaketto",
+      "english": "Jacket",
+      "bangla": "জ্যাকেট"
+    },
+    {
+      "id": 8,
+      "jp": "ワンピース",
+      "kanji": "",
+      "romaji": "wanpiisu",
+      "english": "Dress",
+      "bangla": "গাউন"
+    },
+    {
+      "id": 9,
+      "jp": "スカート",
+      "kanji": "",
+      "romaji": "sukaato",
+      "english": "Skirt",
+      "bangla": "স্কার্ট"
+    },
+    {
+      "id": 10,
+      "jp": "ジーンズ",
+      "kanji": "",
+      "romaji": "jiinzu",
+      "english": "Jeans",
+      "bangla": "জিন্স"
+    },
+    {
+      "id": 11,
+      "jp": "くつした",
+      "kanji": "靴下",
+      "romaji": "kutsushita",
+      "english": "Socks",
+      "bangla": "মোজা"
+    },
+    {
+      "id": 12,
+      "jp": "てぶくろ",
+      "kanji": "手袋",
+      "romaji": "tebukuro",
+      "english": "Gloves",
+      "bangla": "দস্তানা"
+    },
+    {
+      "id": 13,
+      "jp": "ネクタイ",
+      "kanji": "",
+      "romaji": "nekutai",
+      "english": "Necktie",
+      "bangla": "টাই"
+    },
+    {
+      "id": 14,
+      "jp": "ベルト",
+      "kanji": "",
+      "romaji": "beruto",
+      "english": "Belt",
+      "bangla": "বেল্ট"
+    },
+    {
+      "id": 15,
+      "jp": "ポケット",
+      "kanji": "",
+      "romaji": "poketto",
+      "english": "Pocket",
+      "bangla": "পকেট"
+    },
+    {
+      "id": 16,
+      "jp": "ボタン",
+      "kanji": "",
+      "romaji": "botan",
+      "english": "Button",
+      "bangla": "বোতাম"
+    },
+    {
+      "id": 17,
+      "jp": "チャック",
+      "kanji": "",
+      "romaji": "chakku",
+      "english": "Zipper",
+      "bangla": "চেইন"
+    },
+    {
+      "id": 18,
+      "jp": "ぬぎます",
+      "kanji": "脱ぎます",
+      "romaji": "nugimasu",
+      "english": "Take off clothes",
+      "bangla": "পোশাক খোলা"
+    },
+    {
+      "id": 19,
+      "jp": "きます",
+      "kanji": "着ます",
+      "romaji": "kimasu",
+      "english": "Wear clothes",
+      "bangla": "পোশাক পরা"
+    },
+    {
+      "id": 20,
+      "jp": "はきます",
+      "kanji": "履きます",
+      "romaji": "hakimasu",
+      "english": "Wear shoes/trousers",
+      "bangla": "জুতা বা প্যান্ট পরা"
+    },
+    {
+      "id": 21,
+      "jp": "イヤリング",
+      "kanji": "",
+      "romaji": "iyaringu",
+      "english": "Earrings",
+      "bangla": "কানের দুল"
+    },
+    {
+      "id": 22,
+      "jp": "ネックレス",
+      "kanji": "",
+      "romaji": "nekkuresu",
+      "english": "Necklace",
+      "bangla": "হার"
+    },
+    {
+      "id": 23,
+      "jp": "ブレスレット",
+      "kanji": "",
+      "romaji": "buresuretto",
+      "english": "Bracelet",
+      "bangla": "ব্রেসলেট"
+    },
+    {
+      "id": 24,
+      "jp": "サングラス",
+      "kanji": "",
+      "romaji": "sangurasu",
+      "english": "Sunglasses",
+      "bangla": "সানগ্লাস"
+    },
+    {
+      "id": 25,
+      "jp": "めがね",
+      "kanji": "眼鏡",
+      "romaji": "megane",
+      "english": "Glasses",
+      "bangla": "চশমা"
+    },
+    {
+      "id": 26,
+      "jp": "おしゃれ",
+      "kanji": "",
+      "romaji": "oshare",
+      "english": "Fashionable",
+      "bangla": "ফ্যাশনেবল"
+    },
+    {
+      "id": 27,
+      "jp": "りゅうこう",
+      "kanji": "流行",
+      "romaji": "ryuukou",
+      "english": "Trend, fashion",
+      "bangla": "ফ্যাশন প্রবণতা"
+    },
+    {
+      "id": 28,
+      "jp": "デザイン",
+      "kanji": "",
+      "romaji": "dezain",
+      "english": "Design",
+      "bangla": "নকশা"
+    },
+    {
+      "id": 29,
+      "jp": "もよう",
+      "kanji": "模様",
+      "romaji": "moyou",
+      "english": "Pattern",
+      "bangla": "নকশা"
+    },
+    {
+      "id": 30,
+      "jp": "しまもよう",
+      "kanji": "縞模様",
+      "romaji": "shimamoyou",
+      "english": "Striped pattern",
+      "bangla": "ডোরাকাটা নকশা"
+    },
+    {
+      "id": 31,
+      "jp": "みずたまもよう",
+      "kanji": "水玉模様",
+      "romaji": "mizutamamoyou",
+      "english": "Polka dot pattern",
+      "bangla": "ফোঁটাযুক্ত নকশা"
+    },
+    {
+      "id": 32,
+      "jp": "むじ",
+      "kanji": "無地",
+      "romaji": "muji",
+      "english": "Plain pattern",
+      "bangla": "এক রঙা"
+    },
+    {
+      "id": 33,
+      "jp": "わた",
+      "kanji": "綿",
+      "romaji": "wata",
+      "english": "Cotton",
+      "bangla": "তুলা"
+    },
+    {
+      "id": 34,
+      "jp": "け",
+      "kanji": "毛",
+      "romaji": "ke",
+      "english": "Wool",
+      "bangla": "উল"
+    },
+    {
+      "id": 35,
+      "jp": "かわ",
+      "kanji": "革",
+      "romaji": "kawa",
+      "english": "Leather",
+      "bangla": "চামড়া"
+    },
+    {
+      "id": 36,
+      "jp": "シルク",
+      "kanji": "",
+      "romaji": "shiruku",
+      "english": "Silk",
+      "bangla": "রেশম"
+    },
+    {
+      "id": 37,
+      "jp": "サイズがあいます",
+      "kanji": "サイズが合います",
+      "romaji": "saizu ga aimasu",
+      "english": "Fit in size",
+      "bangla": "সাইজ মিলে যাওয়া"
+    },
+    {
+      "id": 38,
+      "jp": "きがえます",
+      "kanji": "着替えます",
+      "romaji": "kigaemasu",
+      "english": "Change clothes",
+      "bangla": "কাপড় পরিবর্তন করা"
+    },
+    {
+      "id": 39,
+      "jp": "せんたくします",
+      "kanji": "洗濯します",
+      "romaji": "sentaku shimasu",
+      "english": "Do laundry",
+      "bangla": "কাপড় ধোয়া"
+    },
+    {
+      "id": 40,
+      "jp": "アイロンをかけます",
+      "kanji": "",
+      "romaji": "airon o kakemasu",
+      "english": "Iron clothes",
+      "bangla": "ইস্ত্রি করা"
+    },
+    {
+      "id": 41,
+      "jp": "たたみます",
+      "kanji": "畳みます",
+      "romaji": "tatamimasu",
+      "english": "Fold clothes",
+      "bangla": "কাপড় ভাঁজ করা"
+    },
+    {
+      "id": 42,
+      "jp": "よごれ",
+      "kanji": "汚れ",
+      "romaji": "yogore",
+      "english": "Stain, dirt",
+      "bangla": "দাগ"
+    },
+    {
+      "id": 43,
+      "jp": "きれいにします",
+      "kanji": "",
+      "romaji": "kirei ni shimasu",
+      "english": "Make clean",
+      "bangla": "পরিষ্কার করা"
+    },
+    {
+      "id": 44,
+      "jp": "みにつけます",
+      "kanji": "身に付けます",
+      "romaji": "mi ni tsukemasu",
+      "english": "Wear, put on",
+      "bangla": "পরিধান করা"
+    },
+    {
+      "id": 45,
+      "jp": "ファッション",
+      "kanji": "",
+      "romaji": "fasshon",
+      "english": "Fashion",
+      "bangla": "ফ্যাশন"
+    }
+  ]
+}

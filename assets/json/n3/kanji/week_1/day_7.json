@@ -1,0 +1,26 @@
+{
+  "week": 1,
+  "day": 7,
+  "title": "Weekly Review",
+  "titleJp": "実践問題",
+  "theme": "Going Out (でかける①)",
+  "type": "practice",
+  "description": "Review all kanji learned in Week 1.",
+
+  "coveredKanjiIds": [
+    321, 322, 323, 324, 325, 326, 327, 328,
+    329, 330, 331, 332, 333, 334, 335, 336,
+    337, 338, 339, 340, 341, 342, 343, 344,
+    345, 346, 347, 348, 349, 350, 351, 352,
+    353, 354, 355, 356, 357, 358, 359, 360,
+    361, 362, 363, 364, 365, 366, 367, 368
+  ],
+
+  "practice": {
+    "mcq": [],
+    "matching": [],
+    "reading": [],
+    "writing": [],
+    "sentence": []
+  }
+}

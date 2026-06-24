@@ -1,0 +1,367 @@
+{
+  "id": 15,
+  "lesson": 15,
+  "title": "Lesson 15",
+  "words": [
+    {
+      "id": 1,
+      "jp": "あたらしい",
+      "kanji": "新しい",
+      "romaji": "atarashii",
+      "english": "New",
+      "bangla": "নতুন"
+    },
+    {
+      "id": 2,
+      "jp": "ふるい",
+      "kanji": "古い",
+      "romaji": "furui",
+      "english": "Old",
+      "bangla": "পুরোনো"
+    },
+    {
+      "id": 3,
+      "jp": "いい",
+      "kanji": "",
+      "romaji": "ii",
+      "english": "Good",
+      "bangla": "ভাল"
+    },
+    {
+      "id": 4,
+      "jp": "わるい",
+      "kanji": "悪い",
+      "romaji": "warui",
+      "english": "Bad",
+      "bangla": "খারাপ"
+    },
+    {
+      "id": 5,
+      "jp": "むずかしい",
+      "kanji": "難しい",
+      "romaji": "muzukashii",
+      "english": "Difficult",
+      "bangla": "কঠিন"
+    },
+    {
+      "id": 6,
+      "jp": "やさしい",
+      "kanji": "易しい",
+      "romaji": "yasashii",
+      "english": "Easy",
+      "bangla": "সহজ"
+    },
+    {
+      "id": 7,
+      "jp": "おおい",
+      "kanji": "多い",
+      "romaji": "ooi",
+      "english": "Many",
+      "bangla": "অনেক"
+    },
+    {
+      "id": 8,
+      "jp": "すくない",
+      "kanji": "少ない",
+      "romaji": "sukunai",
+      "english": "Few",
+      "bangla": "কম"
+    },
+    {
+      "id": 9,
+      "jp": "はやい",
+      "kanji": "速い",
+      "romaji": "hayai",
+      "english": "Fast",
+      "bangla": "দ্রুত"
+    },
+    {
+      "id": 10,
+      "jp": "おそい",
+      "kanji": "遅い",
+      "romaji": "osoi",
+      "english": "Slow",
+      "bangla": "ধীর"
+    },
+    {
+      "id": 11,
+      "jp": "おもしろい",
+      "kanji": "面白い",
+      "romaji": "omoshiroi",
+      "english": "Interesting",
+      "bangla": "মজার"
+    },
+    {
+      "id": 12,
+      "jp": "やさしい",
+      "kanji": "優しい",
+      "romaji": "yasashii",
+      "english": "Kind",
+      "bangla": "দয়ালু"
+    },
+    {
+      "id": 13,
+      "jp": "うれしい",
+      "kanji": "嬉しい",
+      "romaji": "ureshii",
+      "english": "Happy",
+      "bangla": "খুশি"
+    },
+    {
+      "id": 14,
+      "jp": "かなしい",
+      "kanji": "悲しい",
+      "romaji": "kanashii",
+      "english": "Sad",
+      "bangla": "দুঃখিত"
+    },
+    {
+      "id": 15,
+      "jp": "たのしい",
+      "kanji": "楽しい",
+      "romaji": "tanoshii",
+      "english": "Enjoyable",
+      "bangla": "আনন্দদায়ক"
+    },
+    {
+      "id": 16,
+      "jp": "こわい",
+      "kanji": "怖い",
+      "romaji": "kowai",
+      "english": "Scary",
+      "bangla": "ভয়ঙ্কর"
+    },
+    {
+      "id": 17,
+      "jp": "あかるい",
+      "kanji": "明るい",
+      "romaji": "akarui",
+      "english": "Bright",
+      "bangla": "উজ্জ্বল"
+    },
+    {
+      "id": 18,
+      "jp": "くらい",
+      "kanji": "暗い",
+      "romaji": "kurai",
+      "english": "Dark",
+      "bangla": "অন্ধকার"
+    },
+    {
+      "id": 19,
+      "jp": "きれい",
+      "kanji": "",
+      "romaji": "kirei",
+      "english": "Beautiful, clean",
+      "bangla": "সুন্দর, পরিষ্কার"
+    },
+    {
+      "id": 20,
+      "jp": "ゆうめいな",
+      "kanji": "有名な",
+      "romaji": "yuumei na",
+      "english": "Famous",
+      "bangla": "বিখ্যাত"
+    },
+    {
+      "id": 21,
+      "jp": "しずか",
+      "kanji": "静か",
+      "romaji": "shizuka",
+      "english": "Quiet",
+      "bangla": "শান্ত"
+    },
+    {
+      "id": 22,
+      "jp": "にぎやか",
+      "kanji": "",
+      "romaji": "nigiyaka",
+      "english": "Lively",
+      "bangla": "জমজমাট"
+    },
+    {
+      "id": 23,
+      "jp": "べんり",
+      "kanji": "便利",
+      "romaji": "benri",
+      "english": "Convenient",
+      "bangla": "সুবিধাজনক"
+    },
+    {
+      "id": 24,
+      "jp": "ふべん",
+      "kanji": "不便",
+      "romaji": "fuben",
+      "english": "Inconvenient",
+      "bangla": "অসুবিধাজনক"
+    },
+    {
+      "id": 25,
+      "jp": "げんきな",
+      "kanji": "元気な",
+      "romaji": "genki na",
+      "english": "Healthy, energetic",
+      "bangla": "সুস্থ, প্রাণবন্ত"
+    },
+    {
+      "id": 26,
+      "jp": "しんせつ",
+      "kanji": "親切",
+      "romaji": "shinsetsu",
+      "english": "Kind",
+      "bangla": "দয়ালু"
+    },
+    {
+      "id": 27,
+      "jp": "たいせつ",
+      "kanji": "大切",
+      "romaji": "taisetsu",
+      "english": "Important",
+      "bangla": "গুরুত্বপূর্ণ"
+    },
+    {
+      "id": 28,
+      "jp": "ひま",
+      "kanji": "",
+      "romaji": "hima",
+      "english": "Free, not busy",
+      "bangla": "অবসর"
+    },
+    {
+      "id": 29,
+      "jp": "とくべつ",
+      "kanji": "特別",
+      "romaji": "tokubetsu",
+      "english": "Special",
+      "bangla": "বিশেষ"
+    },
+    {
+      "id": 30,
+      "jp": "りっぱ",
+      "kanji": "",
+      "romaji": "rippa",
+      "english": "Splendid",
+      "bangla": "চমৎকার"
+    },
+    {
+      "id": 31,
+      "jp": "じょうず",
+      "kanji": "上手",
+      "romaji": "jouzu",
+      "english": "Skillful",
+      "bangla": "দক্ষ"
+    },
+    {
+      "id": 32,
+      "jp": "へた",
+      "kanji": "下手",
+      "romaji": "heta",
+      "english": "Unskillful",
+      "bangla": "অদক্ষ"
+    },
+    {
+      "id": 33,
+      "jp": "あんぜん",
+      "kanji": "安全",
+      "romaji": "anzen",
+      "english": "Safe",
+      "bangla": "নিরাপদ"
+    },
+    {
+      "id": 34,
+      "jp": "きけん",
+      "kanji": "危険",
+      "romaji": "kiken",
+      "english": "Dangerous",
+      "bangla": "বিপজ্জনক"
+    },
+    {
+      "id": 35,
+      "jp": "まじめ",
+      "kanji": "",
+      "romaji": "majime",
+      "english": "Serious",
+      "bangla": "গম্ভীর"
+    },
+    {
+      "id": 36,
+      "jp": "ねっしん",
+      "kanji": "熱心",
+      "romaji": "nesshin",
+      "english": "Enthusiastic",
+      "bangla": "উৎসাহী"
+    },
+    {
+      "id": 37,
+      "jp": "おとなしい",
+      "kanji": "",
+      "romaji": "otonashii",
+      "english": "Quiet, gentle",
+      "bangla": "নম্র"
+    },
+    {
+      "id": 38,
+      "jp": "にがて",
+      "kanji": "",
+      "romaji": "nigate",
+      "english": "Poor at, weak at",
+      "bangla": "দুর্বল"
+    },
+    {
+      "id": 39,
+      "jp": "すてき",
+      "kanji": "",
+      "romaji": "suteki",
+      "english": "Lovely",
+      "bangla": "চমৎকার"
+    },
+    {
+      "id": 40,
+      "jp": "まっすぐ",
+      "kanji": "",
+      "romaji": "massugu",
+      "english": "Straight",
+      "bangla": "সোজা"
+    },
+    {
+      "id": 41,
+      "jp": "まるい",
+      "kanji": "丸い",
+      "romaji": "marui",
+      "english": "Round",
+      "bangla": "গোল"
+    },
+    {
+      "id": 42,
+      "jp": "しかくい",
+      "kanji": "四角い",
+      "romaji": "shikakui",
+      "english": "Square",
+      "bangla": "চৌকো"
+    },
+    {
+      "id": 43,
+      "jp": "うすい",
+      "kanji": "薄い",
+      "romaji": "usui",
+      "english": "Thin, light",
+      "bangla": "পাতলা"
+    },
+    {
+      "id": 44,
+      "jp": "こい",
+      "kanji": "濃い",
+      "romaji": "koi",
+      "english": "Thick, strong",
+      "bangla": "ঘন"
+    },
+    {
+      "id": 45,
+      "jp": "すばらしい",
+      "kanji": "素晴らしい",
+      "romaji": "subarashii",
+      "english": "Wonderful",
+      "bangla": "অসাধারণ"
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "id": 16,
+  "lesson": 16,
+  "title": "Lesson 16",
+  "words": [
+    {
+      "id": 1,
+      "jp": "がっこう",
+      "kanji": "学校",
+      "romaji": "gakkou",
+      "english": "School",
+      "bangla": "বিদ্যালয়"
+    },
+    {
+      "id": 2,
+      "jp": "きょうしつ",
+      "kanji": "教室",
+      "romaji": "kyoushitsu",
+      "english": "Classroom",
+      "bangla": "শ্রেণিকক্ষ"
+    },
+    {
+      "id": 3,
+      "jp": "せんせい",
+      "kanji": "先生",
+      "romaji": "sensei",
+      "english": "Teacher",
+      "bangla": "শিক্ষক"
+    },
+    {
+      "id": 4,
+      "jp": "がくせい",
+      "kanji": "学生",
+      "romaji": "gakusei",
+      "english": "Student",
+      "bangla": "শিক্ষার্থী"
+    },
+    {
+      "id": 5,
+      "jp": "りゅうがくせい",
+      "kanji": "留学生",
+      "romaji": "ryuugakusei",
+      "english": "International student",
+      "bangla": "বিদেশি শিক্ষার্থী"
+    },
+    {
+      "id": 6,
+      "jp": "だいがく",
+      "kanji": "大学",
+      "romaji": "daigaku",
+      "english": "University",
+      "bangla": "বিশ্ববিদ্যালয়"
+    },
+    {
+      "id": 7,
+      "jp": "としょかん",
+      "kanji": "図書館",
+      "romaji": "toshokan",
+      "english": "Library",
+      "bangla": "গ্রন্থাগার"
+    },
+    {
+      "id": 8,
+      "jp": "じしょ",
+      "kanji": "辞書",
+      "romaji": "jisho",
+      "english": "Dictionary",
+      "bangla": "অভিধান"
+    },
+    {
+      "id": 9,
+      "jp": "きょうかしょ",
+      "kanji": "教科書",
+      "romaji": "kyoukasho",
+      "english": "Textbook",
+      "bangla": "পাঠ্যবই"
+    },
+    {
+      "id": 10,
+      "jp": "ノート",
+      "kanji": "",
+      "romaji": "nooto",
+      "english": "Notebook",
+      "bangla": "খাতা"
+    },
+    {
+      "id": 11,
+      "jp": "えんぴつ",
+      "kanji": "鉛筆",
+      "romaji": "enpitsu",
+      "english": "Pencil",
+      "bangla": "পেন্সিল"
+    },
+    {
+      "id": 12,
+      "jp": "ボールペン",
+      "kanji": "",
+      "romaji": "boorupen",
+      "english": "Ballpoint pen",
+      "bangla": "বলপেন"
+    },
+    {
+      "id": 13,
+      "jp": "けしゴム",
+      "kanji": "消しゴム",
+      "romaji": "keshigomu",
+      "english": "Eraser",
+      "bangla": "রাবার"
+    },
+    {
+      "id": 14,
+      "jp": "しゅくだい",
+      "kanji": "宿題",
+      "romaji": "shukudai",
+      "english": "Homework",
+      "bangla": "বাড়ির কাজ"
+    },
+    {
+      "id": 15,
+      "jp": "しけん",
+      "kanji": "試験",
+      "romaji": "shiken",
+      "english": "Examination",
+      "bangla": "পরীক্ষা"
+    },
+    {
+      "id": 16,
+      "jp": "せいせき",
+      "kanji": "成績",
+      "romaji": "seiseki",
+      "english": "Grade, result",
+      "bangla": "ফলাফল"
+    },
+    {
+      "id": 17,
+      "jp": "もんだい",
+      "kanji": "問題",
+      "romaji": "mondai",
+      "english": "Question, problem",
+      "bangla": "প্রশ্ন, সমস্যা"
+    },
+    {
+      "id": 18,
+      "jp": "こたえ",
+      "kanji": "答え",
+      "romaji": "kotae",
+      "english": "Answer",
+      "bangla": "উত্তর"
+    },
+    {
+      "id": 19,
+      "jp": "ぶん",
+      "kanji": "文",
+      "romaji": "bun",
+      "english": "Sentence",
+      "bangla": "বাক্য"
+    },
+    {
+      "id": 20,
+      "jp": "ことば",
+      "kanji": "言葉",
+      "romaji": "kotoba",
+      "english": "Word, language",
+      "bangla": "শব্দ, ভাষা"
+    },
+    {
+      "id": 21,
+      "jp": "にほんご",
+      "kanji": "日本語",
+      "romaji": "nihongo",
+      "english": "Japanese language",
+      "bangla": "জাপানি ভাষা"
+    },
+    {
+      "id": 22,
+      "jp": "えいご",
+      "kanji": "英語",
+      "romaji": "eigo",
+      "english": "English language",
+      "bangla": "ইংরেজি ভাষা"
+    },
+    {
+      "id": 23,
+      "jp": "すうがく",
+      "kanji": "数学",
+      "romaji": "suugaku",
+      "english": "Mathematics",
+      "bangla": "গণিত"
+    },
+    {
+      "id": 24,
+      "jp": "れきし",
+      "kanji": "歴史",
+      "romaji": "rekishi",
+      "english": "History",
+      "bangla": "ইতিহাস"
+    },
+    {
+      "id": 25,
+      "jp": "かがく",
+      "kanji": "科学",
+      "romaji": "kagaku",
+      "english": "Science",
+      "bangla": "বিজ্ঞান"
+    },
+    {
+      "id": 26,
+      "jp": "じゅぎょう",
+      "kanji": "授業",
+      "romaji": "jugyou",
+      "english": "Class, lesson",
+      "bangla": "ক্লাস"
+    },
+    {
+      "id": 27,
+      "jp": "ふくしゅう",
+      "kanji": "復習",
+      "romaji": "fukushuu",
+      "english": "Review",
+      "bangla": "পুনরাবৃত্তি"
+    },
+    {
+      "id": 28,
+      "jp": "よしゅう",
+      "kanji": "予習",
+      "romaji": "yoshuu",
+      "english": "Preparation study",
+      "bangla": "আগাম অধ্যয়ন"
+    },
+    {
+      "id": 29,
+      "jp": "かんじ",
+      "kanji": "漢字",
+      "romaji": "kanji",
+      "english": "Kanji",
+      "bangla": "কাঞ্জি"
+    },
+    {
+      "id": 30,
+      "jp": "ひらがな",
+      "kanji": "",
+      "romaji": "hiragana",
+      "english": "Hiragana",
+      "bangla": "হিরাগানা"
+    },
+    {
+      "id": 31,
+      "jp": "カタカナ",
+      "kanji": "",
+      "romaji": "katakana",
+      "english": "Katakana",
+      "bangla": "কাতাকানা"
+    },
+    {
+      "id": 32,
+      "jp": "ばんしょ",
+      "kanji": "板書",
+      "romaji": "bansho",
+      "english": "Writing on the board",
+      "bangla": "বোর্ডে লেখা"
+    },
+    {
+      "id": 33,
+      "jp": "こくばん",
+      "kanji": "黒板",
+      "romaji": "kokuban",
+      "english": "Blackboard",
+      "bangla": "কালো বোর্ড"
+    },
+    {
+      "id": 34,
+      "jp": "きょうし",
+      "kanji": "教師",
+      "romaji": "kyoushi",
+      "english": "Instructor",
+      "bangla": "শিক্ষক"
+    },
+    {
+      "id": 35,
+      "jp": "クラスメート",
+      "kanji": "",
+      "romaji": "kurasumeeto",
+      "english": "Classmate",
+      "bangla": "সহপাঠী"
+    },
+    {
+      "id": 36,
+      "jp": "しゅっせき",
+      "kanji": "出席",
+      "romaji": "shusseki",
+      "english": "Attendance",
+      "bangla": "উপস্থিতি"
+    },
+    {
+      "id": 37,
+      "jp": "けっせき",
+      "kanji": "欠席",
+      "romaji": "kesseki",
+      "english": "Absence",
+      "bangla": "অনুপস্থিতি"
+    },
+    {
+      "id": 38,
+      "jp": "そつぎょう",
+      "kanji": "卒業",
+      "romaji": "sotsugyou",
+      "english": "Graduation",
+      "bangla": "স্নাতক সম্পন্ন"
+    },
+    {
+      "id": 39,
+      "jp": "にゅうがく",
+      "kanji": "入学",
+      "romaji": "nyuugaku",
+      "english": "School admission",
+      "bangla": "ভর্তি"
+    },
+    {
+      "id": 40,
+      "jp": "がくぶ",
+      "kanji": "学部",
+      "romaji": "gakubu",
+      "english": "Faculty, department",
+      "bangla": "অনুষদ"
+    },
+    {
+      "id": 41,
+      "jp": "せんもん",
+      "kanji": "専門",
+      "romaji": "senmon",
+      "english": "Specialty",
+      "bangla": "বিশেষায়ন"
+    },
+    {
+      "id": 42,
+      "jp": "はっぴょう",
+      "kanji": "発表",
+      "romaji": "happyou",
+      "english": "Presentation",
+      "bangla": "উপস্থাপনা"
+    },
+    {
+      "id": 43,
+      "jp": "レポート",
+      "kanji": "",
+      "romaji": "repooto",
+      "english": "Report",
+      "bangla": "রিপোর্ট"
+    },
+    {
+      "id": 44,
+      "jp": "けんきゅう",
+      "kanji": "研究",
+      "romaji": "kenkyuu",
+      "english": "Research",
+      "bangla": "গবেষণা"
+    },
+    {
+      "id": 45,
+      "jp": "がくしゅう",
+      "kanji": "学習",
+      "romaji": "gakushuu",
+      "english": "Learning",
+      "bangla": "শিক্ষাগ্রহণ"
+    }
+  ]
+}

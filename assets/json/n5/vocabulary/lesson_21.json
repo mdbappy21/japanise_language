@@ -1,0 +1,367 @@
+{
+  "id": 21,
+  "lesson": 21,
+  "title": "Lesson 21",
+  "words": [
+    {
+      "id": 1,
+      "jp": "ゆうびんきょく",
+      "kanji": "郵便局",
+      "romaji": "yuubinkyoku",
+      "english": "Post office",
+      "bangla": "ডাকঘর"
+    },
+    {
+      "id": 2,
+      "jp": "ぎんこう",
+      "kanji": "銀行",
+      "romaji": "ginkou",
+      "english": "Bank",
+      "bangla": "ব্যাংক"
+    },
+    {
+      "id": 3,
+      "jp": "びょういん",
+      "kanji": "病院",
+      "romaji": "byouin",
+      "english": "Hospital",
+      "bangla": "হাসপাতাল"
+    },
+    {
+      "id": 4,
+      "jp": "くすりや",
+      "kanji": "薬屋",
+      "romaji": "kusuriya",
+      "english": "Pharmacy",
+      "bangla": "ঔষধের দোকান"
+    },
+    {
+      "id": 5,
+      "jp": "こうばん",
+      "kanji": "交番",
+      "romaji": "kouban",
+      "english": "Police box",
+      "bangla": "পুলিশ বক্স"
+    },
+    {
+      "id": 6,
+      "jp": "しやくしょ",
+      "kanji": "市役所",
+      "romaji": "shiyakusho",
+      "english": "City hall",
+      "bangla": "সিটি কর্পোরেশন অফিস"
+    },
+    {
+      "id": 7,
+      "jp": "しょうぼうしょ",
+      "kanji": "消防署",
+      "romaji": "shoubousho",
+      "english": "Fire station",
+      "bangla": "ফায়ার স্টেশন"
+    },
+    {
+      "id": 8,
+      "jp": "ホテル",
+      "kanji": "",
+      "romaji": "hoteru",
+      "english": "Hotel",
+      "bangla": "হোটেল"
+    },
+    {
+      "id": 9,
+      "jp": "レストラン",
+      "kanji": "",
+      "romaji": "resutoran",
+      "english": "Restaurant",
+      "bangla": "রেস্টুরেন্ট"
+    },
+    {
+      "id": 10,
+      "jp": "きっさてん",
+      "kanji": "喫茶店",
+      "romaji": "kissaten",
+      "english": "Coffee shop",
+      "bangla": "কফি শপ"
+    },
+    {
+      "id": 11,
+      "jp": "スーパー",
+      "kanji": "",
+      "romaji": "suupaa",
+      "english": "Supermarket",
+      "bangla": "সুপারমার্কেট"
+    },
+    {
+      "id": 12,
+      "jp": "コンビニ",
+      "kanji": "",
+      "romaji": "konbini",
+      "english": "Convenience store",
+      "bangla": "কনভিনিয়েন্স স্টোর"
+    },
+    {
+      "id": 13,
+      "jp": "デパート",
+      "kanji": "",
+      "romaji": "depaato",
+      "english": "Department store",
+      "bangla": "ডিপার্টমেন্ট স্টোর"
+    },
+    {
+      "id": 14,
+      "jp": "ほんや",
+      "kanji": "本屋",
+      "romaji": "honya",
+      "english": "Bookstore",
+      "bangla": "বইয়ের দোকান"
+    },
+    {
+      "id": 15,
+      "jp": "パンや",
+      "kanji": "パン屋",
+      "romaji": "panya",
+      "english": "Bakery",
+      "bangla": "বেকারি"
+    },
+    {
+      "id": 16,
+      "jp": "びよういん",
+      "kanji": "美容院",
+      "romaji": "biyouin",
+      "english": "Beauty salon",
+      "bangla": "বিউটি পার্লার"
+    },
+    {
+      "id": 17,
+      "jp": "りようしつ",
+      "kanji": "理容室",
+      "romaji": "riyoushitsu",
+      "english": "Barbershop",
+      "bangla": "নাপিতের দোকান"
+    },
+    {
+      "id": 18,
+      "jp": "プール",
+      "kanji": "",
+      "romaji": "puuru",
+      "english": "Swimming pool",
+      "bangla": "সুইমিং পুল"
+    },
+    {
+      "id": 19,
+      "jp": "こうえん",
+      "kanji": "公園",
+      "romaji": "kouen",
+      "english": "Park",
+      "bangla": "পার্ক"
+    },
+    {
+      "id": 20,
+      "jp": "たいいくかん",
+      "kanji": "体育館",
+      "romaji": "taiikukan",
+      "english": "Gymnasium",
+      "bangla": "জিমনেশিয়াম"
+    },
+    {
+      "id": 21,
+      "jp": "ATM",
+      "kanji": "",
+      "romaji": "eetiemu",
+      "english": "ATM",
+      "bangla": "এটিএম"
+    },
+    {
+      "id": 22,
+      "jp": "まどぐち",
+      "kanji": "窓口",
+      "romaji": "madoguchi",
+      "english": "Service counter",
+      "bangla": "সেবা কাউন্টার"
+    },
+    {
+      "id": 23,
+      "jp": "あんないじょ",
+      "kanji": "案内所",
+      "romaji": "annaijo",
+      "english": "Information desk",
+      "bangla": "তথ্যকেন্দ্র"
+    },
+    {
+      "id": 24,
+      "jp": "まちあいしつ",
+      "kanji": "待合室",
+      "romaji": "machiaishitsu",
+      "english": "Waiting room",
+      "bangla": "অপেক্ষা কক্ষ"
+    },
+    {
+      "id": 25,
+      "jp": "いりぐち",
+      "kanji": "入口",
+      "romaji": "iriguchi",
+      "english": "Entrance",
+      "bangla": "প্রবেশপথ"
+    },
+    {
+      "id": 26,
+      "jp": "でぐち",
+      "kanji": "出口",
+      "romaji": "deguchi",
+      "english": "Exit",
+      "bangla": "বাহির পথ"
+    },
+    {
+      "id": 27,
+      "jp": "かいだん",
+      "kanji": "階段",
+      "romaji": "kaidan",
+      "english": "Stairs",
+      "bangla": "সিঁড়ি"
+    },
+    {
+      "id": 28,
+      "jp": "エレベーター",
+      "kanji": "",
+      "romaji": "erebeetaa",
+      "english": "Elevator",
+      "bangla": "লিফট"
+    },
+    {
+      "id": 29,
+      "jp": "エスカレーター",
+      "kanji": "",
+      "romaji": "esukareetaa",
+      "english": "Escalator",
+      "bangla": "এস্কেলেটর"
+    },
+    {
+      "id": 30,
+      "jp": "じどうドア",
+      "kanji": "自動ドア",
+      "romaji": "jidou doa",
+      "english": "Automatic door",
+      "bangla": "স্বয়ংক্রিয় দরজা"
+    },
+    {
+      "id": 31,
+      "jp": "よやくします",
+      "kanji": "予約します",
+      "romaji": "yoyaku shimasu",
+      "english": "Make a reservation",
+      "bangla": "সংরক্ষণ করা"
+    },
+    {
+      "id": 32,
+      "jp": "うけつけします",
+      "kanji": "受付します",
+      "romaji": "uketsuke shimasu",
+      "english": "Register",
+      "bangla": "নিবন্ধন করা"
+    },
+    {
+      "id": 33,
+      "jp": "もうしこみます",
+      "kanji": "申し込みます",
+      "romaji": "moushikomimasu",
+      "english": "Apply",
+      "bangla": "আবেদন করা"
+    },
+    {
+      "id": 34,
+      "jp": "しはらいます",
+      "kanji": "支払います",
+      "romaji": "shiharaimasu",
+      "english": "Pay",
+      "bangla": "পরিশোধ করা"
+    },
+    {
+      "id": 35,
+      "jp": "りょうしゅうしょ",
+      "kanji": "領収書",
+      "romaji": "ryoushuusho",
+      "english": "Receipt",
+      "bangla": "রসিদ"
+    },
+    {
+      "id": 36,
+      "jp": "サービス",
+      "kanji": "",
+      "romaji": "saabisu",
+      "english": "Service",
+      "bangla": "সেবা"
+    },
+    {
+      "id": 37,
+      "jp": "おきゃくさん",
+      "kanji": "お客様",
+      "romaji": "okyakusama",
+      "english": "Customer",
+      "bangla": "গ্রাহক"
+    },
+    {
+      "id": 38,
+      "jp": "せつび",
+      "kanji": "設備",
+      "romaji": "setsubi",
+      "english": "Facility, equipment",
+      "bangla": "সুবিধা, সরঞ্জাম"
+    },
+    {
+      "id": 39,
+      "jp": "りようします",
+      "kanji": "利用します",
+      "romaji": "riyou shimasu",
+      "english": "Use a service",
+      "bangla": "সেবা ব্যবহার করা"
+    },
+    {
+      "id": 40,
+      "jp": "あいています",
+      "kanji": "開いています",
+      "romaji": "aiteimasu",
+      "english": "Open (business)",
+      "bangla": "খোলা আছে"
+    },
+    {
+      "id": 41,
+      "jp": "しまっています",
+      "kanji": "閉まっています",
+      "romaji": "shimatteimasu",
+      "english": "Closed (business)",
+      "bangla": "বন্ধ আছে"
+    },
+    {
+      "id": 42,
+      "jp": "えいぎょうじかん",
+      "kanji": "営業時間",
+      "romaji": "eigyou jikan",
+      "english": "Business hours",
+      "bangla": "কার্য সময়"
+    },
+    {
+      "id": 43,
+      "jp": "きゅうぎょうび",
+      "kanji": "休業日",
+      "romaji": "kyuugyoubi",
+      "english": "Closed day",
+      "bangla": "বন্ধের দিন"
+    },
+    {
+      "id": 44,
+      "jp": "ちゅうしゃけん",
+      "kanji": "駐車券",
+      "romaji": "chuushaken",
+      "english": "Parking ticket",
+      "bangla": "পার্কিং টিকিট"
+    },
+    {
+      "id": 45,
+      "jp": "こうきょうしせつ",
+      "kanji": "公共施設",
+      "romaji": "koukyou shisetsu",
+      "english": "Public facility",
+      "bangla": "জনসাধারণের সুবিধা কেন্দ্র"
+    }
+  ]
+}

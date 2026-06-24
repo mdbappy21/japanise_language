@@ -1,0 +1,367 @@
+{
+  "id": 5,
+  "lesson": 5,
+  "title": "Lesson 05",
+  "words": [
+    {
+      "id": 1,
+      "jp": "いちがつ",
+      "kanji": "一月",
+      "romaji": "ichigatsu",
+      "english": "January",
+      "bangla": "জানুয়ারি"
+    },
+    {
+      "id": 2,
+      "jp": "にがつ",
+      "kanji": "二月",
+      "romaji": "nigatsu",
+      "english": "February",
+      "bangla": "ফেব্রুয়ারি"
+    },
+    {
+      "id": 3,
+      "jp": "さんがつ",
+      "kanji": "三月",
+      "romaji": "sangatsu",
+      "english": "March",
+      "bangla": "মার্চ"
+    },
+    {
+      "id": 4,
+      "jp": "しがつ",
+      "kanji": "四月",
+      "romaji": "shigatsu",
+      "english": "April",
+      "bangla": "এপ্রিল"
+    },
+    {
+      "id": 5,
+      "jp": "ごがつ",
+      "kanji": "五月",
+      "romaji": "gogatsu",
+      "english": "May",
+      "bangla": "মে"
+    },
+    {
+      "id": 6,
+      "jp": "ろくがつ",
+      "kanji": "六月",
+      "romaji": "rokugatsu",
+      "english": "June",
+      "bangla": "জুন"
+    },
+    {
+      "id": 7,
+      "jp": "しちがつ",
+      "kanji": "七月",
+      "romaji": "shichigatsu",
+      "english": "July",
+      "bangla": "জুলাই"
+    },
+    {
+      "id": 8,
+      "jp": "はちがつ",
+      "kanji": "八月",
+      "romaji": "hachigatsu",
+      "english": "August",
+      "bangla": "আগস্ট"
+    },
+    {
+      "id": 9,
+      "jp": "くがつ",
+      "kanji": "九月",
+      "romaji": "kugatsu",
+      "english": "September",
+      "bangla": "সেপ্টেম্বর"
+    },
+    {
+      "id": 10,
+      "jp": "じゅうがつ",
+      "kanji": "十月",
+      "romaji": "juugatsu",
+      "english": "October",
+      "bangla": "অক্টোবর"
+    },
+    {
+      "id": 11,
+      "jp": "じゅういちがつ",
+      "kanji": "十一月",
+      "romaji": "juuichigatsu",
+      "english": "November",
+      "bangla": "নভেম্বর"
+    },
+    {
+      "id": 12,
+      "jp": "じゅうにがつ",
+      "kanji": "十二月",
+      "romaji": "juunigatsu",
+      "english": "December",
+      "bangla": "ডিসেম্বর"
+    },
+    {
+      "id": 13,
+      "jp": "こんげつ",
+      "kanji": "今月",
+      "romaji": "kongetsu",
+      "english": "This month",
+      "bangla": "এই মাস"
+    },
+    {
+      "id": 14,
+      "jp": "せんげつ",
+      "kanji": "先月",
+      "romaji": "sengetsu",
+      "english": "Last month",
+      "bangla": "গত মাস"
+    },
+    {
+      "id": 15,
+      "jp": "らいげつ",
+      "kanji": "来月",
+      "romaji": "raigetsu",
+      "english": "Next month",
+      "bangla": "আগামী মাস"
+    },
+    {
+      "id": 16,
+      "jp": "こんしゅう",
+      "kanji": "今週",
+      "romaji": "konshuu",
+      "english": "This week",
+      "bangla": "এই সপ্তাহ"
+    },
+    {
+      "id": 17,
+      "jp": "せんしゅう",
+      "kanji": "先週",
+      "romaji": "senshuu",
+      "english": "Last week",
+      "bangla": "গত সপ্তাহ"
+    },
+    {
+      "id": 18,
+      "jp": "らいしゅう",
+      "kanji": "来週",
+      "romaji": "raishuu",
+      "english": "Next week",
+      "bangla": "আগামী সপ্তাহ"
+    },
+    {
+      "id": 19,
+      "jp": "ことし",
+      "kanji": "今年",
+      "romaji": "kotoshi",
+      "english": "This year",
+      "bangla": "এই বছর"
+    },
+    {
+      "id": 20,
+      "jp": "きょねん",
+      "kanji": "去年",
+      "romaji": "kyonen",
+      "english": "Last year",
+      "bangla": "গত বছর"
+    },
+    {
+      "id": 21,
+      "jp": "らいねん",
+      "kanji": "来年",
+      "romaji": "rainen",
+      "english": "Next year",
+      "bangla": "আগামী বছর"
+    },
+    {
+      "id": 22,
+      "jp": "まいしゅう",
+      "kanji": "毎週",
+      "romaji": "maishuu",
+      "english": "Every week",
+      "bangla": "প্রতি সপ্তাহ"
+    },
+    {
+      "id": 23,
+      "jp": "まいつき",
+      "kanji": "毎月",
+      "romaji": "maitsuki",
+      "english": "Every month",
+      "bangla": "প্রতি মাস"
+    },
+    {
+      "id": 24,
+      "jp": "まいとし",
+      "kanji": "毎年",
+      "romaji": "maitoshi",
+      "english": "Every year",
+      "bangla": "প্রতি বছর"
+    },
+    {
+      "id": 25,
+      "jp": "はる",
+      "kanji": "春",
+      "romaji": "haru",
+      "english": "Spring",
+      "bangla": "বসন্ত"
+    },
+    {
+      "id": 26,
+      "jp": "なつ",
+      "kanji": "夏",
+      "romaji": "natsu",
+      "english": "Summer",
+      "bangla": "গ্রীষ্ম"
+    },
+    {
+      "id": 27,
+      "jp": "あき",
+      "kanji": "秋",
+      "romaji": "aki",
+      "english": "Autumn",
+      "bangla": "শরৎ"
+    },
+    {
+      "id": 28,
+      "jp": "ふゆ",
+      "kanji": "冬",
+      "romaji": "fuyu",
+      "english": "Winter",
+      "bangla": "শীত"
+    },
+    {
+      "id": 29,
+      "jp": "たんじょうび",
+      "kanji": "誕生日",
+      "romaji": "tanjoubi",
+      "english": "Birthday",
+      "bangla": "জন্মদিন"
+    },
+    {
+      "id": 30,
+      "jp": "きゅうじつ",
+      "kanji": "休日",
+      "romaji": "kyuujitsu",
+      "english": "Holiday",
+      "bangla": "ছুটির দিন"
+    },
+    {
+      "id": 31,
+      "jp": "やすみ",
+      "kanji": "休み",
+      "romaji": "yasumi",
+      "english": "Vacation, rest",
+      "bangla": "ছুটি, বিশ্রাম"
+    },
+    {
+      "id": 32,
+      "jp": "とき",
+      "kanji": "時",
+      "romaji": "toki",
+      "english": "Time, moment",
+      "bangla": "সময়, মুহূর্ত"
+    },
+    {
+      "id": 33,
+      "jp": "ごろ",
+      "kanji": "",
+      "romaji": "goro",
+      "english": "About, around (time)",
+      "bangla": "প্রায়, নাগাদ"
+    },
+    {
+      "id": 34,
+      "jp": "まえ",
+      "kanji": "前",
+      "romaji": "mae",
+      "english": "Before",
+      "bangla": "আগে"
+    },
+    {
+      "id": 35,
+      "jp": "あと",
+      "kanji": "後",
+      "romaji": "ato",
+      "english": "After, later",
+      "bangla": "পরে"
+    },
+    {
+      "id": 36,
+      "jp": "はやい",
+      "kanji": "早い",
+      "romaji": "hayai",
+      "english": "Early",
+      "bangla": "আগে, তাড়াতাড়ি"
+    },
+    {
+      "id": 37,
+      "jp": "おそい",
+      "kanji": "遅い",
+      "romaji": "osoi",
+      "english": "Late, slow",
+      "bangla": "দেরি, ধীর"
+    },
+    {
+      "id": 38,
+      "jp": "いつ",
+      "kanji": "",
+      "romaji": "itsu",
+      "english": "When",
+      "bangla": "কখন"
+    },
+    {
+      "id": 39,
+      "jp": "いつも",
+      "kanji": "",
+      "romaji": "itsumo",
+      "english": "Always",
+      "bangla": "সবসময়"
+    },
+    {
+      "id": 40,
+      "jp": "よく",
+      "kanji": "",
+      "romaji": "yoku",
+      "english": "Often",
+      "bangla": "প্রায়ই"
+    },
+    {
+      "id": 41,
+      "jp": "ときどき",
+      "kanji": "時々",
+      "romaji": "tokidoki",
+      "english": "Sometimes",
+      "bangla": "মাঝে মাঝে"
+    },
+    {
+      "id": 42,
+      "jp": "たまに",
+      "kanji": "",
+      "romaji": "tamani",
+      "english": "Occasionally",
+      "bangla": "কদাচিৎ"
+    },
+    {
+      "id": 43,
+      "jp": "あまり",
+      "kanji": "",
+      "romaji": "amari",
+      "english": "Not much",
+      "bangla": "খুব বেশি নয়"
+    },
+    {
+      "id": 44,
+      "jp": "ぜんぜん",
+      "kanji": "",
+      "romaji": "zenzen",
+      "english": "Not at all",
+      "bangla": "একদম না"
+    },
+    {
+      "id": 45,
+      "jp": "さいきん",
+      "kanji": "最近",
+      "romaji": "saikin",
+      "english": "Recently",
+      "bangla": "সম্প্রতি"
+    }
+  ]
+}

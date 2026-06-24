@@ -1,9 +1,13 @@
 import 'package:get/get.dart';
+import 'package:japanise_language/presentation/state_holders/grammar_controller.dart';
 import 'package:japanise_language/presentation/state_holders/home/splash_controller.dart';
 import 'package:japanise_language/presentation/state_holders/kanji_detail_controller.dart';
 import 'package:japanise_language/presentation/state_holders/kanji_lesson_controller.dart';
 import 'package:japanise_language/presentation/state_holders/profile/profile_controller.dart';
-import 'package:japanise_language/repository/kanji_repository.dart';
+import 'package:japanise_language/presentation/state_holders/vocabulary_controller.dart';
+import 'package:japanise_language/data/utils/grammar_repository.dart';
+import 'package:japanise_language/data/utils/kanji_repository.dart';
+import 'package:japanise_language/data/utils/vocabulary_repository.dart';
 
 import 'data/services/asset_service.dart';
 
@@ -22,6 +26,14 @@ class ControllerBinder extends Bindings {
     Get.lazyPut(() => KanjiLessonController(Get.find()),fenix: true);
 
     Get.lazyPut(() => KanjiDetailController(Get.find()),fenix: true);
+
+    Get.lazyPut<VocabularyRepository>(() => VocabularyRepository((Get.find())),fenix: true);
+
+    Get.lazyPut<VocabularyController>(() => VocabularyController(Get.find<VocabularyRepository>()),fenix: true);
+
+    Get.lazyPut(() => GrammarRepository(Get.find<AssetService>()),fenix: true);
+
+    Get.lazyPut(() => GrammarController(Get.find<GrammarRepository>()),fenix: true);
 
   }
 }

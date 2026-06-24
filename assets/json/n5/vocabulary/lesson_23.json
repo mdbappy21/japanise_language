@@ -1,0 +1,367 @@
+{
+  "id": 23,
+  "lesson": 23,
+  "title": "Lesson 23",
+  "words": [
+    {
+      "id": 1,
+      "jp": "りょこう",
+      "kanji": "旅行",
+      "romaji": "ryokou",
+      "english": "Travel",
+      "bangla": "ভ্রমণ"
+    },
+    {
+      "id": 2,
+      "jp": "かんこう",
+      "kanji": "観光",
+      "romaji": "kankou",
+      "english": "Sightseeing",
+      "bangla": "দর্শনীয় স্থান ভ্রমণ"
+    },
+    {
+      "id": 3,
+      "jp": "りょこうしゃ",
+      "kanji": "旅行者",
+      "romaji": "ryokousha",
+      "english": "Traveler",
+      "bangla": "ভ্রমণকারী"
+    },
+    {
+      "id": 4,
+      "jp": "ホテル",
+      "kanji": "",
+      "romaji": "hoteru",
+      "english": "Hotel",
+      "bangla": "হোটেল"
+    },
+    {
+      "id": 5,
+      "jp": "りょかん",
+      "kanji": "旅館",
+      "romaji": "ryokan",
+      "english": "Japanese inn",
+      "bangla": "জাপানি সরাইখানা"
+    },
+    {
+      "id": 6,
+      "jp": "へや",
+      "kanji": "部屋",
+      "romaji": "heya",
+      "english": "Room",
+      "bangla": "কক্ষ"
+    },
+    {
+      "id": 7,
+      "jp": "よやく",
+      "kanji": "予約",
+      "romaji": "yoyaku",
+      "english": "Reservation",
+      "bangla": "সংরক্ষণ"
+    },
+    {
+      "id": 8,
+      "jp": "チェックイン",
+      "kanji": "",
+      "romaji": "chekku in",
+      "english": "Check-in",
+      "bangla": "চেক-ইন"
+    },
+    {
+      "id": 9,
+      "jp": "チェックアウト",
+      "kanji": "",
+      "romaji": "chekku auto",
+      "english": "Check-out",
+      "bangla": "চেক-আউট"
+    },
+    {
+      "id": 10,
+      "jp": "にもつ",
+      "kanji": "荷物",
+      "romaji": "nimotsu",
+      "english": "Luggage",
+      "bangla": "লাগেজ"
+    },
+    {
+      "id": 11,
+      "jp": "スーツケース",
+      "kanji": "",
+      "romaji": "suutsukeesu",
+      "english": "Suitcase",
+      "bangla": "স্যুটকেস"
+    },
+    {
+      "id": 12,
+      "jp": "ちず",
+      "kanji": "地図",
+      "romaji": "chizu",
+      "english": "Map",
+      "bangla": "মানচিত্র"
+    },
+    {
+      "id": 13,
+      "jp": "みち",
+      "kanji": "道",
+      "romaji": "michi",
+      "english": "Road, way",
+      "bangla": "রাস্তা"
+    },
+    {
+      "id": 14,
+      "jp": "みちにまよいます",
+      "kanji": "道に迷います",
+      "romaji": "michi ni mayoimasu",
+      "english": "Get lost",
+      "bangla": "পথ হারানো"
+    },
+    {
+      "id": 15,
+      "jp": "あんない",
+      "kanji": "案内",
+      "romaji": "annai",
+      "english": "Guide, information",
+      "bangla": "নির্দেশনা"
+    },
+    {
+      "id": 16,
+      "jp": "ガイド",
+      "kanji": "",
+      "romaji": "gaido",
+      "english": "Tour guide",
+      "bangla": "ট্যুর গাইড"
+    },
+    {
+      "id": 17,
+      "jp": "しゃしん",
+      "kanji": "写真",
+      "romaji": "shashin",
+      "english": "Photograph",
+      "bangla": "ছবি"
+    },
+    {
+      "id": 18,
+      "jp": "けしき",
+      "kanji": "景色",
+      "romaji": "keshiki",
+      "english": "Scenery",
+      "bangla": "দৃশ্য"
+    },
+    {
+      "id": 19,
+      "jp": "めいしょ",
+      "kanji": "名所",
+      "romaji": "meisho",
+      "english": "Famous place",
+      "bangla": "বিখ্যাত স্থান"
+    },
+    {
+      "id": 20,
+      "jp": "たてもの",
+      "kanji": "建物",
+      "romaji": "tatemono",
+      "english": "Building",
+      "bangla": "ভবন"
+    },
+    {
+      "id": 21,
+      "jp": "くうこう",
+      "kanji": "空港",
+      "romaji": "kuukou",
+      "english": "Airport",
+      "bangla": "বিমানবন্দর"
+    },
+    {
+      "id": 22,
+      "jp": "こくさいせん",
+      "kanji": "国際線",
+      "romaji": "kokusaisen",
+      "english": "International flight",
+      "bangla": "আন্তর্জাতিক ফ্লাইট"
+    },
+    {
+      "id": 23,
+      "jp": "こくないせん",
+      "kanji": "国内線",
+      "romaji": "kokunaisen",
+      "english": "Domestic flight",
+      "bangla": "অভ্যন্তরীণ ফ্লাইট"
+    },
+    {
+      "id": 24,
+      "jp": "とうじょうけん",
+      "kanji": "搭乗券",
+      "romaji": "toujouken",
+      "english": "Boarding pass",
+      "bangla": "বোর্ডিং পাস"
+    },
+    {
+      "id": 25,
+      "jp": "しゅっぱつ",
+      "kanji": "出発",
+      "romaji": "shuppatsu",
+      "english": "Departure",
+      "bangla": "যাত্রা শুরু"
+    },
+    {
+      "id": 26,
+      "jp": "とうちゃく",
+      "kanji": "到着",
+      "romaji": "touchaku",
+      "english": "Arrival",
+      "bangla": "আগমন"
+    },
+    {
+      "id": 27,
+      "jp": "えき",
+      "kanji": "駅",
+      "romaji": "eki",
+      "english": "Station",
+      "bangla": "স্টেশন"
+    },
+    {
+      "id": 28,
+      "jp": "きっぷ",
+      "kanji": "切符",
+      "romaji": "kippu",
+      "english": "Ticket",
+      "bangla": "টিকিট"
+    },
+    {
+      "id": 29,
+      "jp": "かたみち",
+      "kanji": "片道",
+      "romaji": "katamichi",
+      "english": "One-way ticket",
+      "bangla": "একমুখী টিকিট"
+    },
+    {
+      "id": 30,
+      "jp": "おうふく",
+      "kanji": "往復",
+      "romaji": "oufuku",
+      "english": "Round trip",
+      "bangla": "আসা-যাওয়া টিকিট"
+    },
+    {
+      "id": 31,
+      "jp": "のりば",
+      "kanji": "乗り場",
+      "romaji": "noriba",
+      "english": "Platform, boarding area",
+      "bangla": "প্ল্যাটফর্ম"
+    },
+    {
+      "id": 32,
+      "jp": "じこくひょう",
+      "kanji": "時刻表",
+      "romaji": "jikokuhyou",
+      "english": "Timetable",
+      "bangla": "সময়সূচী"
+    },
+    {
+      "id": 33,
+      "jp": "かんこうち",
+      "kanji": "観光地",
+      "romaji": "kankouchi",
+      "english": "Tourist spot",
+      "bangla": "পর্যটন স্থান"
+    },
+    {
+      "id": 34,
+      "jp": "けんぶつ",
+      "kanji": "見物",
+      "romaji": "kenbutsu",
+      "english": "Sightseeing visit",
+      "bangla": "দর্শন"
+    },
+    {
+      "id": 35,
+      "jp": "さんぽ",
+      "kanji": "散歩",
+      "romaji": "sanpo",
+      "english": "Walk, stroll",
+      "bangla": "হাঁটাহাঁটি"
+    },
+    {
+      "id": 36,
+      "jp": "きねんひん",
+      "kanji": "記念品",
+      "romaji": "kinenhin",
+      "english": "Souvenir item",
+      "bangla": "স্মারক সামগ্রী"
+    },
+    {
+      "id": 37,
+      "jp": "やど",
+      "kanji": "宿",
+      "romaji": "yado",
+      "english": "Lodging",
+      "bangla": "আবাসন"
+    },
+    {
+      "id": 38,
+      "jp": "フロント",
+      "kanji": "",
+      "romaji": "furonto",
+      "english": "Front desk",
+      "bangla": "রিসেপশন ডেস্ক"
+    },
+    {
+      "id": 39,
+      "jp": "かぎ",
+      "kanji": "鍵",
+      "romaji": "kagi",
+      "english": "Key",
+      "bangla": "চাবি"
+    },
+    {
+      "id": 40,
+      "jp": "りょこうかばん",
+      "kanji": "旅行鞄",
+      "romaji": "ryokou kaban",
+      "english": "Travel bag",
+      "bangla": "ভ্রমণের ব্যাগ"
+    },
+    {
+      "id": 41,
+      "jp": "ガイドブック",
+      "kanji": "",
+      "romaji": "gaidobukku",
+      "english": "Guidebook",
+      "bangla": "ভ্রমণ নির্দেশিকা"
+    },
+    {
+      "id": 42,
+      "jp": "よていひょう",
+      "kanji": "予定表",
+      "romaji": "yoteihyou",
+      "english": "Itinerary",
+      "bangla": "ভ্রমণ পরিকল্পনা"
+    },
+    {
+      "id": 43,
+      "jp": "しゅうごう",
+      "kanji": "集合",
+      "romaji": "shuugou",
+      "english": "Gathering, meeting point",
+      "bangla": "সমবেত হওয়া"
+    },
+    {
+      "id": 44,
+      "jp": "かいさん",
+      "kanji": "解散",
+      "romaji": "kaisan",
+      "english": "Dismissal, disperse",
+      "bangla": "সমাপ্তি"
+    },
+    {
+      "id": 45,
+      "jp": "たび",
+      "kanji": "旅",
+      "romaji": "tabi",
+      "english": "Journey",
+      "bangla": "যাত্রা"
+    }
+  ]
+}

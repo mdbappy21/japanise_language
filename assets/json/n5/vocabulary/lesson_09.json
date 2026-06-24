@@ -1,0 +1,367 @@
+{
+  "id": 9,
+  "lesson": 9,
+  "title": "Lesson 09",
+  "words": [
+    {
+      "id": 1,
+      "jp": "しゅみ",
+      "kanji": "趣味",
+      "romaji": "shumi",
+      "english": "Hobby",
+      "bangla": "শখ"
+    },
+    {
+      "id": 2,
+      "jp": "スポーツ",
+      "kanji": "",
+      "romaji": "supootsu",
+      "english": "Sports",
+      "bangla": "খেলাধুলা"
+    },
+    {
+      "id": 3,
+      "jp": "サッカー",
+      "kanji": "",
+      "romaji": "sakkaa",
+      "english": "Soccer",
+      "bangla": "ফুটবল"
+    },
+    {
+      "id": 4,
+      "jp": "やきゅう",
+      "kanji": "野球",
+      "romaji": "yakyuu",
+      "english": "Baseball",
+      "bangla": "বেসবল"
+    },
+    {
+      "id": 5,
+      "jp": "テニス",
+      "kanji": "",
+      "romaji": "tenisu",
+      "english": "Tennis",
+      "bangla": "টেনিস"
+    },
+    {
+      "id": 6,
+      "jp": "バスケットボール",
+      "kanji": "",
+      "romaji": "basukettobooru",
+      "english": "Basketball",
+      "bangla": "বাস্কেটবল"
+    },
+    {
+      "id": 7,
+      "jp": "おんがく",
+      "kanji": "音楽",
+      "romaji": "ongaku",
+      "english": "Music",
+      "bangla": "সঙ্গীত"
+    },
+    {
+      "id": 8,
+      "jp": "うた",
+      "kanji": "歌",
+      "romaji": "uta",
+      "english": "Song",
+      "bangla": "গান"
+    },
+    {
+      "id": 9,
+      "jp": "ピアノ",
+      "kanji": "",
+      "romaji": "piano",
+      "english": "Piano",
+      "bangla": "পিয়ানো"
+    },
+    {
+      "id": 10,
+      "jp": "ギター",
+      "kanji": "",
+      "romaji": "gitaa",
+      "english": "Guitar",
+      "bangla": "গিটার"
+    },
+    {
+      "id": 11,
+      "jp": "えいが",
+      "kanji": "映画",
+      "romaji": "eiga",
+      "english": "Movie",
+      "bangla": "সিনেমা"
+    },
+    {
+      "id": 12,
+      "jp": "アニメ",
+      "kanji": "",
+      "romaji": "anime",
+      "english": "Anime",
+      "bangla": "অ্যানিমে"
+    },
+    {
+      "id": 13,
+      "jp": "ドラマ",
+      "kanji": "",
+      "romaji": "dorama",
+      "english": "Drama",
+      "bangla": "নাটক"
+    },
+    {
+      "id": 14,
+      "jp": "しゃしん",
+      "kanji": "写真",
+      "romaji": "shashin",
+      "english": "Photograph",
+      "bangla": "ছবি"
+    },
+    {
+      "id": 15,
+      "jp": "カメラ",
+      "kanji": "",
+      "romaji": "kamera",
+      "english": "Camera",
+      "bangla": "ক্যামেরা"
+    },
+    {
+      "id": 16,
+      "jp": "どくしょ",
+      "kanji": "読書",
+      "romaji": "dokusho",
+      "english": "Reading",
+      "bangla": "পাঠ করা"
+    },
+    {
+      "id": 17,
+      "jp": "マンガ",
+      "kanji": "",
+      "romaji": "manga",
+      "english": "Manga",
+      "bangla": "মাঙ্গা"
+    },
+    {
+      "id": 18,
+      "jp": "ゲーム",
+      "kanji": "",
+      "romaji": "geemu",
+      "english": "Game",
+      "bangla": "খেলা"
+    },
+    {
+      "id": 19,
+      "jp": "りょこう",
+      "kanji": "旅行",
+      "romaji": "ryokou",
+      "english": "Travel",
+      "bangla": "ভ্রমণ"
+    },
+    {
+      "id": 20,
+      "jp": "つり",
+      "kanji": "釣り",
+      "romaji": "tsuri",
+      "english": "Fishing",
+      "bangla": "মাছ ধরা"
+    },
+    {
+      "id": 21,
+      "jp": "ダンス",
+      "kanji": "",
+      "romaji": "dansu",
+      "english": "Dance",
+      "bangla": "নাচ"
+    },
+    {
+      "id": 22,
+      "jp": "うたいます",
+      "kanji": "歌います",
+      "romaji": "utaimasu",
+      "english": "Sing",
+      "bangla": "গান গাওয়া"
+    },
+    {
+      "id": 23,
+      "jp": "えをかきます",
+      "kanji": "絵を描きます",
+      "romaji": "e o kakimasu",
+      "english": "Draw a picture",
+      "bangla": "ছবি আঁকা"
+    },
+    {
+      "id": 24,
+      "jp": "インターネット",
+      "kanji": "",
+      "romaji": "intaanetto",
+      "english": "Internet",
+      "bangla": "ইন্টারনেট"
+    },
+    {
+      "id": 25,
+      "jp": "コンピューター",
+      "kanji": "",
+      "romaji": "konpyuutaa",
+      "english": "Computer",
+      "bangla": "কম্পিউটার"
+    },
+    {
+      "id": 26,
+      "jp": "スマートフォン",
+      "kanji": "",
+      "romaji": "sumaatofon",
+      "english": "Smartphone",
+      "bangla": "স্মার্টফোন"
+    },
+    {
+      "id": 27,
+      "jp": "メール",
+      "kanji": "",
+      "romaji": "meeru",
+      "english": "Email",
+      "bangla": "ইমেইল"
+    },
+    {
+      "id": 28,
+      "jp": "でんわ",
+      "kanji": "電話",
+      "romaji": "denwa",
+      "english": "Telephone",
+      "bangla": "টেলিফোন"
+    },
+    {
+      "id": 29,
+      "jp": "ともだち",
+      "kanji": "友達",
+      "romaji": "tomodachi",
+      "english": "Friend",
+      "bangla": "বন্ধু"
+    },
+    {
+      "id": 30,
+      "jp": "パーティー",
+      "kanji": "",
+      "romaji": "paatii",
+      "english": "Party",
+      "bangla": "পার্টি"
+    },
+    {
+      "id": 31,
+      "jp": "コンサート",
+      "kanji": "",
+      "romaji": "konsaato",
+      "english": "Concert",
+      "bangla": "কনসার্ট"
+    },
+    {
+      "id": 32,
+      "jp": "びじゅつかん",
+      "kanji": "美術館",
+      "romaji": "bijutsukan",
+      "english": "Art museum",
+      "bangla": "চারুকলা জাদুঘর"
+    },
+    {
+      "id": 33,
+      "jp": "はくぶつかん",
+      "kanji": "博物館",
+      "romaji": "hakubutsukan",
+      "english": "Museum",
+      "bangla": "জাদুঘর"
+    },
+    {
+      "id": 34,
+      "jp": "どうぶつえん",
+      "kanji": "動物園",
+      "romaji": "doubutsuen",
+      "english": "Zoo",
+      "bangla": "চিড়িয়াখানা"
+    },
+    {
+      "id": 35,
+      "jp": "すいぞくかん",
+      "kanji": "水族館",
+      "romaji": "suizokukan",
+      "english": "Aquarium",
+      "bangla": "অ্যাকোয়ারিয়াম"
+    },
+    {
+      "id": 36,
+      "jp": "きっぷ",
+      "kanji": "切符",
+      "romaji": "kippu",
+      "english": "Ticket",
+      "bangla": "টিকিট"
+    },
+    {
+      "id": 37,
+      "jp": "あそびます",
+      "kanji": "遊びます",
+      "romaji": "asobimasu",
+      "english": "Play, have fun",
+      "bangla": "খেলা করা, আনন্দ করা"
+    },
+    {
+      "id": 38,
+      "jp": "たのしい",
+      "kanji": "楽しい",
+      "romaji": "tanoshii",
+      "english": "Fun, enjoyable",
+      "bangla": "আনন্দদায়ক"
+    },
+    {
+      "id": 39,
+      "jp": "おもしろい",
+      "kanji": "面白い",
+      "romaji": "omoshiroi",
+      "english": "Interesting",
+      "bangla": "মজার"
+    },
+    {
+      "id": 40,
+      "jp": "つまらない",
+      "kanji": "",
+      "romaji": "tsumaranai",
+      "english": "Boring",
+      "bangla": "বিরক্তিকর"
+    },
+    {
+      "id": 41,
+      "jp": "ゆうめい",
+      "kanji": "有名",
+      "romaji": "yuumei",
+      "english": "Famous",
+      "bangla": "বিখ্যাত"
+    },
+    {
+      "id": 42,
+      "jp": "にんき",
+      "kanji": "人気",
+      "romaji": "ninki",
+      "english": "Popular",
+      "bangla": "জনপ্রিয়"
+    },
+    {
+      "id": 43,
+      "jp": "しあい",
+      "kanji": "試合",
+      "romaji": "shiai",
+      "english": "Match, game",
+      "bangla": "খেলা, ম্যাচ"
+    },
+    {
+      "id": 44,
+      "jp": "おうえん",
+      "kanji": "応援",
+      "romaji": "ouen",
+      "english": "Cheering, support",
+      "bangla": "উৎসাহ, সমর্থন"
+    },
+    {
+      "id": 45,
+      "jp": "きゅうじつをすごします",
+      "kanji": "休日を過ごします",
+      "romaji": "kyuujitsu o sugoshimasu",
+      "english": "Spend a holiday",
+      "bangla": "ছুটির দিন কাটানো"
+    }
+  ]
+}

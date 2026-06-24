@@ -1,0 +1,250 @@
+{
+  "lessonId": 8,
+  "title": "Lesson 08",
+  "subtitle": "Adjective ও বর্ণনা",
+  "totalRules": 8,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "な Adjective ও い Adjective",
+      "shortMeaning": "বিশেষণের প্রকারভেদ",
+      "content": {
+        "meaning": "জাপানি Adjective দুই প্রকার",
+        "explanation": [
+          "な Adjective = 22টি বিশেষ adjective যা noun এর আগে な নেয়",
+          "い Adjective = বাকী অধিকাংশ adjective",
+          "い দিয়ে শেষ হওয়া adjective সাধারণত い adjective"
+        ],
+        "examples": [
+          {
+            "jp": "きれいな ひと",
+            "bn": "সুন্দর মানুষ"
+          },
+          {
+            "jp": "しずかな まち",
+            "bn": "শান্ত শহর"
+          },
+          {
+            "jp": "たかい やま",
+            "bn": "উঁচু পাহাড়"
+          },
+          {
+            "jp": "さむい ひ",
+            "bn": "ঠান্ডা দিন"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "Noun は Adjective です",
+      "shortMeaning": "Adjective দিয়ে বর্ণনা",
+      "content": {
+        "meaning": "কোন ব্যক্তি বা বস্তুর গুণ বর্ণনা",
+        "structures": [
+          "Noun は な-Adjective です",
+          "Noun は い-Adjective です"
+        ],
+        "forms": {
+          "naAdjective": [
+            {
+              "name": "Present Positive",
+              "pattern": "です"
+            },
+            {
+              "name": "Present Negative",
+              "pattern": "じゃありません"
+            },
+            {
+              "name": "Past Positive",
+              "pattern": "でした"
+            },
+            {
+              "name": "Past Negative",
+              "pattern": "じゃありませんでした"
+            }
+          ],
+          "iAdjective": [
+            {
+              "name": "Present Positive",
+              "pattern": "いです"
+            },
+            {
+              "name": "Present Negative",
+              "pattern": "くないです"
+            },
+            {
+              "name": "Past Positive",
+              "pattern": "かったです"
+            },
+            {
+              "name": "Past Negative",
+              "pattern": "くなかったです"
+            }
+          ]
+        },
+        "examples": [
+          {
+            "jp": "ワットさん は しんせつ です。",
+            "bn": "ওয়াট সান দয়ালু।"
+          },
+          {
+            "jp": "ワットさん は しんせつじゃありません。",
+            "bn": "ওয়াট সান দয়ালু নন।"
+          },
+          {
+            "jp": "ふじさん は たかいです。",
+            "bn": "ফুজি পাহাড় উঁচু।"
+          },
+          {
+            "jp": "ふじさん は たかくないです。",
+            "bn": "ফুজি পাহাড় উঁচু নয়।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "Adjective + Noun",
+      "shortMeaning": "বিশেষণসহ Noun",
+      "content": {
+        "meaning": "Adjective দিয়ে Noun বর্ণনা",
+        "structures": [
+          "な-Adjective + な + Noun",
+          "い-Adjective + Noun"
+        ],
+        "examples": [
+          {
+            "jp": "しんせつな ひと",
+            "bn": "দয়ালু মানুষ"
+          },
+          {
+            "jp": "しんせつな ひと でした。",
+            "bn": "দয়ালু মানুষ ছিলেন।"
+          },
+          {
+            "jp": "たかい やま",
+            "bn": "উঁচু পাহাড়"
+          },
+          {
+            "jp": "たかかった やま",
+            "bn": "উঁচু পাহাড় ছিল"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "とても / あまり",
+      "shortMeaning": "খুব / তেমন নয়",
+      "content": {
+        "meaning": "Adjective এর মাত্রা প্রকাশ",
+        "structure": "Adverb + Adjective",
+        "explanation": [
+          "とても = খুব, অনেক",
+          "あまり = তেমন নয়",
+          "とても এর পরে Positive adjective",
+          "あまり এর পরে Negative adjective"
+        ],
+        "examples": [
+          {
+            "jp": "ペキン は とても さむいです。",
+            "bn": "বেইজিং খুব ঠান্ডা।"
+          },
+          {
+            "jp": "これ は とても ゆうめいな えいが です。",
+            "bn": "এটি খুব বিখ্যাত একটি সিনেমা।"
+          },
+          {
+            "jp": "シャンハイ は あまり さむくないです。",
+            "bn": "সাংহাই তেমন ঠান্ডা নয়।"
+          },
+          {
+            "jp": "さくらだいがく は あまり ゆうめいな だいがく じゃありません。",
+            "bn": "সাকুরা বিশ্ববিদ্যালয় তেমন বিখ্যাত নয়।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "ruleTitle": "Noun は どうですか",
+      "shortMeaning": "কেমন?",
+      "content": {
+        "meaning": "কোনো কিছুর অবস্থা জানতে প্রশ্ন",
+        "structure": "Noun は どうですか",
+        "examples": [
+          {
+            "jp": "にほんの せいかつ は どうですか。",
+            "bn": "জাপানের জীবন কেমন?"
+          },
+          {
+            "jp": "たのしいです。",
+            "bn": "আনন্দদায়ক।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "ruleTitle": "N1 は どんな N2 ですか",
+      "shortMeaning": "কী ধরনের?",
+      "content": {
+        "meaning": "কোনো ব্যক্তি বা বস্তুর ধরন জানতে",
+        "structure": "N1 は どんな N2 ですか",
+        "examples": [
+          {
+            "jp": "なら は どんな まちですか。",
+            "bn": "নারা কী ধরনের শহর?"
+          },
+          {
+            "jp": "ふるい まち です。",
+            "bn": "পুরনো শহর।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "ruleTitle": "Sentence が Sentence",
+      "shortMeaning": "কিন্তু",
+      "content": {
+        "meaning": "দুটি বিপরীত তথ্য যুক্ত করা",
+        "structure": "Sentence 1 が Sentence 2",
+        "explanation": [
+          "が এখানে 'কিন্তু' অর্থে ব্যবহৃত হয়",
+          "দুটি বিপরীত ধারণা যুক্ত করে"
+        ],
+        "examples": [
+          {
+            "jp": "にほん の たべもの は おいしいですが、たかいです。",
+            "bn": "জাপানি খাবার সুস্বাদু কিন্তু দামি।"
+          }
+        ],
+        "notes": [
+          "と / や = এবং",
+          "そして = তারপর / এবং"
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "ruleTitle": "どれ",
+      "shortMeaning": "কোনটি?",
+      "content": {
+        "meaning": "তিন বা ততোধিক জিনিসের মধ্যে একটি নির্বাচন",
+        "structure": "Noun は どれですか",
+        "examples": [
+          {
+            "jp": "ミラさん の かさ は どれ ですか。",
+            "bn": "মিরা সানের ছাতা কোনটি?"
+          },
+          {
+            "jp": "あの あかい かさ です。",
+            "bn": "ওই লাল ছাতাটি।"
+          }
+        ]
+      }
+    }
+  ]
+}

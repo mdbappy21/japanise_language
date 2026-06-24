@@ -1,0 +1,367 @@
+{
+  "id": 1,
+  "lesson": 1,
+  "title": "Lesson 01",
+  "words": [
+    {
+      "id": 1,
+      "jp": "わたし",
+      "kanji": "私",
+      "romaji": "watashi",
+      "english": "I",
+      "bangla": "আমি"
+    },
+    {
+      "id": 2,
+      "jp": "わたしたち",
+      "kanji": "私たち",
+      "romaji": "watashitachi",
+      "english": "We",
+      "bangla": "আমরা"
+    },
+    {
+      "id": 3,
+      "jp": "わたしの",
+      "kanji": "私の",
+      "romaji": "watashi no",
+      "english": "My",
+      "bangla": "আমার"
+    },
+    {
+      "id": 4,
+      "jp": "あなた",
+      "kanji": "",
+      "romaji": "anata",
+      "english": "You",
+      "bangla": "আপনি / তুমি"
+    },
+    {
+      "id": 5,
+      "jp": "あなたの",
+      "kanji": "",
+      "romaji": "anata no",
+      "english": "Your",
+      "bangla": "আপনার / তোমার"
+    },
+    {
+      "id": 6,
+      "jp": "あのひと",
+      "kanji": "あの人",
+      "romaji": "ano hito",
+      "english": "That person, he, she",
+      "bangla": "ওই ব্যক্তি, সে, তিনি"
+    },
+    {
+      "id": 7,
+      "jp": "あのかた",
+      "kanji": "あの方",
+      "romaji": "ano kata",
+      "english": "That person (polite)",
+      "bangla": "ওই ভদ্রলোক / ভদ্রমহিলা"
+    },
+    {
+      "id": 8,
+      "jp": "みなさん",
+      "kanji": "皆さん",
+      "romaji": "minasan",
+      "english": "Ladies and Gentlemen, everyone",
+      "bangla": "সকলেই, সবাই"
+    },
+    {
+      "id": 9,
+      "jp": "～さん",
+      "kanji": "",
+      "romaji": "~san",
+      "english": "Mr., Mrs., Ms.",
+      "bangla": "জনাব, জনাবা"
+    },
+    {
+      "id": 10,
+      "jp": "～ちゃん",
+      "kanji": "",
+      "romaji": "~chan",
+      "english": "Suffix for children",
+      "bangla": "শিশুদের নামের পরে ব্যবহৃত সম্বোধন"
+    },
+    {
+      "id": 11,
+      "jp": "～くん",
+      "kanji": "～君",
+      "romaji": "~kun",
+      "english": "Suffix for boys",
+      "bangla": "ছেলেদের নামের পরে ব্যবহৃত সম্বোধন"
+    },
+    {
+      "id": 12,
+      "jp": "～じん",
+      "kanji": "～人",
+      "romaji": "~jin",
+      "english": "Nationality",
+      "bangla": "কোন দেশের নাগরিক"
+    },
+    {
+      "id": 13,
+      "jp": "せんせい",
+      "kanji": "先生",
+      "romaji": "sensei",
+      "english": "Teacher",
+      "bangla": "শিক্ষক"
+    },
+    {
+      "id": 14,
+      "jp": "がくせい",
+      "kanji": "学生",
+      "romaji": "gakusei",
+      "english": "Student",
+      "bangla": "শিক্ষার্থী"
+    },
+    {
+      "id": 15,
+      "jp": "かいしゃいん",
+      "kanji": "会社員",
+      "romaji": "kaishain",
+      "english": "Company employee",
+      "bangla": "কোম্পানির কর্মচারী"
+    },
+    {
+      "id": 16,
+      "jp": "しゃいん",
+      "kanji": "社員",
+      "romaji": "shain",
+      "english": "Employee",
+      "bangla": "কর্মচারী"
+    },
+    {
+      "id": 17,
+      "jp": "ぎんこういん",
+      "kanji": "銀行員",
+      "romaji": "ginkouin",
+      "english": "Bank employee",
+      "bangla": "ব্যাংক কর্মচারী"
+    },
+    {
+      "id": 18,
+      "jp": "いしゃ",
+      "kanji": "医者",
+      "romaji": "isha",
+      "english": "Doctor",
+      "bangla": "ডাক্তার"
+    },
+    {
+      "id": 19,
+      "jp": "けんきゅうしゃ",
+      "kanji": "研究者",
+      "romaji": "kenkyuusha",
+      "english": "Researcher",
+      "bangla": "গবেষক"
+    },
+    {
+      "id": 20,
+      "jp": "エンジニア",
+      "kanji": "",
+      "romaji": "enjinia",
+      "english": "Engineer",
+      "bangla": "ইঞ্জিনিয়ার"
+    },
+    {
+      "id": 21,
+      "jp": "だいがく",
+      "kanji": "大学",
+      "romaji": "daigaku",
+      "english": "University",
+      "bangla": "বিশ্ববিদ্যালয়"
+    },
+    {
+      "id": 22,
+      "jp": "びょういん",
+      "kanji": "病院",
+      "romaji": "byouin",
+      "english": "Hospital",
+      "bangla": "হাসপাতাল"
+    },
+    {
+      "id": 23,
+      "jp": "でんき",
+      "kanji": "電気",
+      "romaji": "denki",
+      "english": "Electricity",
+      "bangla": "বিদ্যুৎ"
+    },
+    {
+      "id": 24,
+      "jp": "だれ",
+      "kanji": "",
+      "romaji": "dare",
+      "english": "Who",
+      "bangla": "কে"
+    },
+    {
+      "id": 25,
+      "jp": "どなた",
+      "kanji": "",
+      "romaji": "donata",
+      "english": "Who (polite)",
+      "bangla": "কে (সম্মানসূচক)"
+    },
+    {
+      "id": 26,
+      "jp": "～さい",
+      "kanji": "～歳",
+      "romaji": "~sai",
+      "english": "Years old",
+      "bangla": "বছর বয়স"
+    },
+    {
+      "id": 27,
+      "jp": "なんさい",
+      "kanji": "何歳",
+      "romaji": "nansai",
+      "english": "How old",
+      "bangla": "কত বছর বয়স"
+    },
+    {
+      "id": 28,
+      "jp": "おいくつ",
+      "kanji": "",
+      "romaji": "oikutsu",
+      "english": "How old (polite)",
+      "bangla": "কত বছর বয়স (ভদ্র)"
+    },
+    {
+      "id": 29,
+      "jp": "はい",
+      "kanji": "",
+      "romaji": "hai",
+      "english": "Yes",
+      "bangla": "হ্যাঁ"
+    },
+    {
+      "id": 30,
+      "jp": "いいえ",
+      "kanji": "",
+      "romaji": "iie",
+      "english": "No",
+      "bangla": "না"
+    },
+    {
+      "id": 31,
+      "jp": "にほん",
+      "kanji": "日本",
+      "romaji": "nihon",
+      "english": "Japan",
+      "bangla": "জাপান"
+    },
+    {
+      "id": 32,
+      "jp": "バングラデシュ",
+      "kanji": "",
+      "romaji": "banguradeshu",
+      "english": "Bangladesh",
+      "bangla": "বাংলাদেশ"
+    },
+    {
+      "id": 33,
+      "jp": "アメリカ",
+      "kanji": "",
+      "romaji": "amerika",
+      "english": "America",
+      "bangla": "আমেরিকা"
+    },
+    {
+      "id": 34,
+      "jp": "イギリス",
+      "kanji": "",
+      "romaji": "igirisu",
+      "english": "United Kingdom",
+      "bangla": "যুক্তরাজ্য"
+    },
+    {
+      "id": 35,
+      "jp": "ちゅうごく",
+      "kanji": "中国",
+      "romaji": "chuugoku",
+      "english": "China",
+      "bangla": "চীন"
+    },
+    {
+      "id": 36,
+      "jp": "かんこく",
+      "kanji": "韓国",
+      "romaji": "kankoku",
+      "english": "South Korea",
+      "bangla": "দক্ষিণ কোরিয়া"
+    },
+    {
+      "id": 37,
+      "jp": "にほんご",
+      "kanji": "日本語",
+      "romaji": "nihongo",
+      "english": "Japanese language",
+      "bangla": "জাপানি ভাষা"
+    },
+    {
+      "id": 38,
+      "jp": "えいご",
+      "kanji": "英語",
+      "romaji": "eigo",
+      "english": "English language",
+      "bangla": "ইংরেজি ভাষা"
+    },
+    {
+      "id": 39,
+      "jp": "ベンガルご",
+      "kanji": "ベンガル語",
+      "romaji": "bengaru go",
+      "english": "Bengali language",
+      "bangla": "বাংলা ভাষা"
+    },
+    {
+      "id": 40,
+      "jp": "ちゅうごくご",
+      "kanji": "中国語",
+      "romaji": "chuugokugo",
+      "english": "Chinese language",
+      "bangla": "চীনা ভাষা"
+    },
+    {
+      "id": 41,
+      "jp": "がくせいしょう",
+      "kanji": "学生証",
+      "romaji": "gakuseishou",
+      "english": "Student ID card",
+      "bangla": "শিক্ষার্থী পরিচয়পত্র"
+    },
+    {
+      "id": 42,
+      "jp": "めいし",
+      "kanji": "名刺",
+      "romaji": "meishi",
+      "english": "Business card",
+      "bangla": "ভিজিটিং কার্ড"
+    },
+    {
+      "id": 43,
+      "jp": "パスポート",
+      "kanji": "",
+      "romaji": "pasupooto",
+      "english": "Passport",
+      "bangla": "পাসপোর্ট"
+    },
+    {
+      "id": 44,
+      "jp": "しゅっしん",
+      "kanji": "出身",
+      "romaji": "shusshin",
+      "english": "Hometown, birthplace",
+      "bangla": "জন্মস্থান"
+    },
+    {
+      "id": 45,
+      "jp": "よろしく",
+      "kanji": "",
+      "romaji": "yoroshiku",
+      "english": "Nice to meet you / Please treat me well",
+      "bangla": "আপনার সাথে পরিচিত হয়ে ভালো লাগলো"
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "id": 6,
+  "lesson": 6,
+  "title": "Lesson 06",
+  "words": [
+    {
+      "id": 1,
+      "jp": "かぞく",
+      "kanji": "家族",
+      "romaji": "kazoku",
+      "english": "Family",
+      "bangla": "পরিবার"
+    },
+    {
+      "id": 2,
+      "jp": "りょうしん",
+      "kanji": "両親",
+      "romaji": "ryoushin",
+      "english": "Parents",
+      "bangla": "মা-বাবা"
+    },
+    {
+      "id": 3,
+      "jp": "ちち",
+      "kanji": "父",
+      "romaji": "chichi",
+      "english": "My father",
+      "bangla": "আমার বাবা"
+    },
+    {
+      "id": 4,
+      "jp": "はは",
+      "kanji": "母",
+      "romaji": "haha",
+      "english": "My mother",
+      "bangla": "আমার মা"
+    },
+    {
+      "id": 5,
+      "jp": "おとうさん",
+      "kanji": "お父さん",
+      "romaji": "otousan",
+      "english": "Father",
+      "bangla": "বাবা"
+    },
+    {
+      "id": 6,
+      "jp": "おかあさん",
+      "kanji": "お母さん",
+      "romaji": "okaasan",
+      "english": "Mother",
+      "bangla": "মা"
+    },
+    {
+      "id": 7,
+      "jp": "あに",
+      "kanji": "兄",
+      "romaji": "ani",
+      "english": "My older brother",
+      "bangla": "আমার বড় ভাই"
+    },
+    {
+      "id": 8,
+      "jp": "あね",
+      "kanji": "姉",
+      "romaji": "ane",
+      "english": "My older sister",
+      "bangla": "আমার বড় বোন"
+    },
+    {
+      "id": 9,
+      "jp": "おにいさん",
+      "kanji": "お兄さん",
+      "romaji": "oniisan",
+      "english": "Older brother",
+      "bangla": "বড় ভাই"
+    },
+    {
+      "id": 10,
+      "jp": "おねえさん",
+      "kanji": "お姉さん",
+      "romaji": "oneesan",
+      "english": "Older sister",
+      "bangla": "বড় বোন"
+    },
+    {
+      "id": 11,
+      "jp": "おとうと",
+      "kanji": "弟",
+      "romaji": "otouto",
+      "english": "Younger brother",
+      "bangla": "ছোট ভাই"
+    },
+    {
+      "id": 12,
+      "jp": "いもうと",
+      "kanji": "妹",
+      "romaji": "imouto",
+      "english": "Younger sister",
+      "bangla": "ছোট বোন"
+    },
+    {
+      "id": 13,
+      "jp": "こども",
+      "kanji": "子供",
+      "romaji": "kodomo",
+      "english": "Child",
+      "bangla": "শিশু"
+    },
+    {
+      "id": 14,
+      "jp": "むすこ",
+      "kanji": "息子",
+      "romaji": "musuko",
+      "english": "Son",
+      "bangla": "পুত্র"
+    },
+    {
+      "id": 15,
+      "jp": "むすめ",
+      "kanji": "娘",
+      "romaji": "musume",
+      "english": "Daughter",
+      "bangla": "কন্যা"
+    },
+    {
+      "id": 16,
+      "jp": "おじいさん",
+      "kanji": "お爺さん",
+      "romaji": "ojiisan",
+      "english": "Grandfather",
+      "bangla": "দাদা / নানা"
+    },
+    {
+      "id": 17,
+      "jp": "おばあさん",
+      "kanji": "お婆さん",
+      "romaji": "obaasan",
+      "english": "Grandmother",
+      "bangla": "দাদী / নানী"
+    },
+    {
+      "id": 18,
+      "jp": "まご",
+      "kanji": "孫",
+      "romaji": "mago",
+      "english": "Grandchild",
+      "bangla": "নাতি / নাতনি"
+    },
+    {
+      "id": 19,
+      "jp": "おじ",
+      "kanji": "叔父",
+      "romaji": "oji",
+      "english": "Uncle",
+      "bangla": "চাচা / মামা"
+    },
+    {
+      "id": 20,
+      "jp": "おば",
+      "kanji": "叔母",
+      "romaji": "oba",
+      "english": "Aunt",
+      "bangla": "খালা / ফুফু"
+    },
+    {
+      "id": 21,
+      "jp": "いとこ",
+      "kanji": "",
+      "romaji": "itoko",
+      "english": "Cousin",
+      "bangla": "চাচাতো/মামাতো/খালাতো/ফুফাতো ভাই-বোন"
+    },
+    {
+      "id": 22,
+      "jp": "おっと",
+      "kanji": "夫",
+      "romaji": "otto",
+      "english": "Husband",
+      "bangla": "স্বামী"
+    },
+    {
+      "id": 23,
+      "jp": "つま",
+      "kanji": "妻",
+      "romaji": "tsuma",
+      "english": "Wife",
+      "bangla": "স্ত্রী"
+    },
+    {
+      "id": 24,
+      "jp": "ごしゅじん",
+      "kanji": "ご主人",
+      "romaji": "goshujin",
+      "english": "Someone else's husband",
+      "bangla": "অন্যের স্বামী"
+    },
+    {
+      "id": 25,
+      "jp": "おくさん",
+      "kanji": "奥さん",
+      "romaji": "okusan",
+      "english": "Someone else's wife",
+      "bangla": "অন্যের স্ত্রী"
+    },
+    {
+      "id": 26,
+      "jp": "けっこん",
+      "kanji": "結婚",
+      "romaji": "kekkon",
+      "english": "Marriage",
+      "bangla": "বিবাহ"
+    },
+    {
+      "id": 27,
+      "jp": "けっこんします",
+      "kanji": "結婚します",
+      "romaji": "kekkon shimasu",
+      "english": "Get married",
+      "bangla": "বিয়ে করা"
+    },
+    {
+      "id": 28,
+      "jp": "あかちゃん",
+      "kanji": "",
+      "romaji": "akachan",
+      "english": "Baby",
+      "bangla": "শিশু"
+    },
+    {
+      "id": 29,
+      "jp": "ふうふ",
+      "kanji": "夫婦",
+      "romaji": "fuufu",
+      "english": "Married couple",
+      "bangla": "দম্পতি"
+    },
+    {
+      "id": 30,
+      "jp": "しんせき",
+      "kanji": "親戚",
+      "romaji": "shinseki",
+      "english": "Relative",
+      "bangla": "আত্মীয়"
+    },
+    {
+      "id": 31,
+      "jp": "よめ",
+      "kanji": "嫁",
+      "romaji": "yome",
+      "english": "Bride, daughter-in-law",
+      "bangla": "বউ, পুত্রবধূ"
+    },
+    {
+      "id": 32,
+      "jp": "むこ",
+      "kanji": "婿",
+      "romaji": "muko",
+      "english": "Son-in-law",
+      "bangla": "জামাই"
+    },
+    {
+      "id": 33,
+      "jp": "かてい",
+      "kanji": "家庭",
+      "romaji": "katei",
+      "english": "Household",
+      "bangla": "গৃহস্থালি"
+    },
+    {
+      "id": 34,
+      "jp": "るす",
+      "kanji": "留守",
+      "romaji": "rusu",
+      "english": "Absence from home",
+      "bangla": "বাড়িতে না থাকা"
+    },
+    {
+      "id": 35,
+      "jp": "るすばん",
+      "kanji": "留守番",
+      "romaji": "rusuban",
+      "english": "House-sitting",
+      "bangla": "বাড়ি পাহারা দেওয়া"
+    },
+    {
+      "id": 36,
+      "jp": "なかよし",
+      "kanji": "仲良し",
+      "romaji": "nakayoshi",
+      "english": "Close friend",
+      "bangla": "ঘনিষ্ঠ বন্ধু"
+    },
+    {
+      "id": 37,
+      "jp": "おい",
+      "kanji": "甥",
+      "romaji": "oi",
+      "english": "Nephew",
+      "bangla": "ভাগ্নে/ভাতিজা"
+    },
+    {
+      "id": 38,
+      "jp": "めい",
+      "kanji": "姪",
+      "romaji": "mei",
+      "english": "Niece",
+      "bangla": "ভাগ্নি/ভাতিজি"
+    },
+    {
+      "id": 39,
+      "jp": "ひとりっこ",
+      "kanji": "一人っ子",
+      "romaji": "hitorikko",
+      "english": "Only child",
+      "bangla": "একমাত্র সন্তান"
+    },
+    {
+      "id": 40,
+      "jp": "ふたご",
+      "kanji": "双子",
+      "romaji": "futago",
+      "english": "Twins",
+      "bangla": "যমজ"
+    },
+    {
+      "id": 41,
+      "jp": "だんせい",
+      "kanji": "男性",
+      "romaji": "dansei",
+      "english": "Male",
+      "bangla": "পুরুষ"
+    },
+    {
+      "id": 42,
+      "jp": "じょせい",
+      "kanji": "女性",
+      "romaji": "josei",
+      "english": "Female",
+      "bangla": "নারী"
+    },
+    {
+      "id": 43,
+      "jp": "おとこのこ",
+      "kanji": "男の子",
+      "romaji": "otokonoko",
+      "english": "Boy",
+      "bangla": "ছেলে শিশু"
+    },
+    {
+      "id": 44,
+      "jp": "おんなのこ",
+      "kanji": "女の子",
+      "romaji": "onnanoko",
+      "english": "Girl",
+      "bangla": "মেয়ে শিশু"
+    },
+    {
+      "id": 45,
+      "jp": "かぞくしゃしん",
+      "kanji": "家族写真",
+      "romaji": "kazoku shashin",
+      "english": "Family photo",
+      "bangla": "পারিবারিক ছবি"
+    }
+  ]
+}

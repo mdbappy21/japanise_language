@@ -1,0 +1,367 @@
+{
+  "id": 13,
+  "lesson": 13,
+  "title": "Lesson 13",
+  "words": [
+    {
+      "id": 1,
+      "jp": "からだ",
+      "kanji": "体",
+      "romaji": "karada",
+      "english": "Body",
+      "bangla": "শরীর"
+    },
+    {
+      "id": 2,
+      "jp": "あたま",
+      "kanji": "頭",
+      "romaji": "atama",
+      "english": "Head",
+      "bangla": "মাথা"
+    },
+    {
+      "id": 3,
+      "jp": "かお",
+      "kanji": "顔",
+      "romaji": "kao",
+      "english": "Face",
+      "bangla": "মুখমণ্ডল"
+    },
+    {
+      "id": 4,
+      "jp": "め",
+      "kanji": "目",
+      "romaji": "me",
+      "english": "Eye",
+      "bangla": "চোখ"
+    },
+    {
+      "id": 5,
+      "jp": "みみ",
+      "kanji": "耳",
+      "romaji": "mimi",
+      "english": "Ear",
+      "bangla": "কান"
+    },
+    {
+      "id": 6,
+      "jp": "はな",
+      "kanji": "鼻",
+      "romaji": "hana",
+      "english": "Nose",
+      "bangla": "নাক"
+    },
+    {
+      "id": 7,
+      "jp": "くち",
+      "kanji": "口",
+      "romaji": "kuchi",
+      "english": "Mouth",
+      "bangla": "মুখ"
+    },
+    {
+      "id": 8,
+      "jp": "は",
+      "kanji": "歯",
+      "romaji": "ha",
+      "english": "Tooth",
+      "bangla": "দাঁত"
+    },
+    {
+      "id": 9,
+      "jp": "した",
+      "kanji": "舌",
+      "romaji": "shita",
+      "english": "Tongue",
+      "bangla": "জিহ্বা"
+    },
+    {
+      "id": 10,
+      "jp": "くび",
+      "kanji": "首",
+      "romaji": "kubi",
+      "english": "Neck",
+      "bangla": "গলা"
+    },
+    {
+      "id": 11,
+      "jp": "かた",
+      "kanji": "肩",
+      "romaji": "kata",
+      "english": "Shoulder",
+      "bangla": "কাঁধ"
+    },
+    {
+      "id": 12,
+      "jp": "うで",
+      "kanji": "腕",
+      "romaji": "ude",
+      "english": "Arm",
+      "bangla": "বাহু"
+    },
+    {
+      "id": 13,
+      "jp": "て",
+      "kanji": "手",
+      "romaji": "te",
+      "english": "Hand",
+      "bangla": "হাত"
+    },
+    {
+      "id": 14,
+      "jp": "ゆび",
+      "kanji": "指",
+      "romaji": "yubi",
+      "english": "Finger",
+      "bangla": "আঙুল"
+    },
+    {
+      "id": 15,
+      "jp": "むね",
+      "kanji": "胸",
+      "romaji": "mune",
+      "english": "Chest",
+      "bangla": "বুক"
+    },
+    {
+      "id": 16,
+      "jp": "せなか",
+      "kanji": "背中",
+      "romaji": "senaka",
+      "english": "Back",
+      "bangla": "পিঠ"
+    },
+    {
+      "id": 17,
+      "jp": "あし",
+      "kanji": "足",
+      "romaji": "ashi",
+      "english": "Leg, foot",
+      "bangla": "পা"
+    },
+    {
+      "id": 18,
+      "jp": "ひざ",
+      "kanji": "膝",
+      "romaji": "hiza",
+      "english": "Knee",
+      "bangla": "হাঁটু"
+    },
+    {
+      "id": 19,
+      "jp": "びょうき",
+      "kanji": "病気",
+      "romaji": "byouki",
+      "english": "Illness",
+      "bangla": "অসুস্থতা"
+    },
+    {
+      "id": 20,
+      "jp": "けんこう",
+      "kanji": "健康",
+      "romaji": "kenkou",
+      "english": "Health",
+      "bangla": "স্বাস্থ্য"
+    },
+    {
+      "id": 21,
+      "jp": "ねつ",
+      "kanji": "熱",
+      "romaji": "netsu",
+      "english": "Fever",
+      "bangla": "জ্বর"
+    },
+    {
+      "id": 22,
+      "jp": "せき",
+      "kanji": "咳",
+      "romaji": "seki",
+      "english": "Cough",
+      "bangla": "কাশি"
+    },
+    {
+      "id": 23,
+      "jp": "かぜ",
+      "kanji": "風邪",
+      "romaji": "kaze",
+      "english": "Cold",
+      "bangla": "সর্দি"
+    },
+    {
+      "id": 24,
+      "jp": "いたみ",
+      "kanji": "痛み",
+      "romaji": "itami",
+      "english": "Pain",
+      "bangla": "ব্যথা"
+    },
+    {
+      "id": 25,
+      "jp": "あたまがいたい",
+      "kanji": "頭が痛い",
+      "romaji": "atama ga itai",
+      "english": "Headache",
+      "bangla": "মাথাব্যথা"
+    },
+    {
+      "id": 26,
+      "jp": "おなかがいたい",
+      "kanji": "",
+      "romaji": "onaka ga itai",
+      "english": "Stomachache",
+      "bangla": "পেটব্যথা"
+    },
+    {
+      "id": 27,
+      "jp": "はがいたい",
+      "kanji": "歯が痛い",
+      "romaji": "ha ga itai",
+      "english": "Toothache",
+      "bangla": "দাঁতব্যথা"
+    },
+    {
+      "id": 28,
+      "jp": "つかれます",
+      "kanji": "疲れます",
+      "romaji": "tsukaremasu",
+      "english": "Become tired",
+      "bangla": "ক্লান্ত হওয়া"
+    },
+    {
+      "id": 29,
+      "jp": "つかれ",
+      "kanji": "疲れ",
+      "romaji": "tsukare",
+      "english": "Fatigue",
+      "bangla": "ক্লান্তি"
+    },
+    {
+      "id": 30,
+      "jp": "くすり",
+      "kanji": "薬",
+      "romaji": "kusuri",
+      "english": "Medicine",
+      "bangla": "ওষুধ"
+    },
+    {
+      "id": 31,
+      "jp": "のみます",
+      "kanji": "飲みます",
+      "romaji": "nomimasu",
+      "english": "Drink, take medicine",
+      "bangla": "পান করা"
+    },
+    {
+      "id": 32,
+      "jp": "びょういんへいきます",
+      "kanji": "病院へ行きます",
+      "romaji": "byouin e ikimasu",
+      "english": "Go to the hospital",
+      "bangla": "হাসপাতালে যাওয়া"
+    },
+    {
+      "id": 33,
+      "jp": "かんごし",
+      "kanji": "看護師",
+      "romaji": "kangoshi",
+      "english": "Nurse",
+      "bangla": "নার্স"
+    },
+    {
+      "id": 34,
+      "jp": "しんさつ",
+      "kanji": "診察",
+      "romaji": "shinsatsu",
+      "english": "Medical examination",
+      "bangla": "চিকিৎসা পরীক্ষা"
+    },
+    {
+      "id": 35,
+      "jp": "けんさ",
+      "kanji": "検査",
+      "romaji": "kensa",
+      "english": "Medical test",
+      "bangla": "পরীক্ষা"
+    },
+    {
+      "id": 36,
+      "jp": "ちりょう",
+      "kanji": "治療",
+      "romaji": "chiryou",
+      "english": "Treatment",
+      "bangla": "চিকিৎসা"
+    },
+    {
+      "id": 37,
+      "jp": "にゅういん",
+      "kanji": "入院",
+      "romaji": "nyuuin",
+      "english": "Hospitalization",
+      "bangla": "হাসপাতালে ভর্তি"
+    },
+    {
+      "id": 38,
+      "jp": "たいいん",
+      "kanji": "退院",
+      "romaji": "taiin",
+      "english": "Hospital discharge",
+      "bangla": "হাসপাতাল থেকে ছাড়া পাওয়া"
+    },
+    {
+      "id": 39,
+      "jp": "うんどう",
+      "kanji": "運動",
+      "romaji": "undou",
+      "english": "Exercise",
+      "bangla": "ব্যায়াম"
+    },
+    {
+      "id": 40,
+      "jp": "さんぽみち",
+      "kanji": "散歩道",
+      "romaji": "sanpomichi",
+      "english": "Walking path",
+      "bangla": "হাঁটার পথ"
+    },
+    {
+      "id": 41,
+      "jp": "げんき",
+      "kanji": "元気",
+      "romaji": "genki",
+      "english": "Healthy, energetic",
+      "bangla": "সুস্থ, প্রাণবন্ত"
+    },
+    {
+      "id": 42,
+      "jp": "きぶん",
+      "kanji": "気分",
+      "romaji": "kibun",
+      "english": "Feeling, mood",
+      "bangla": "মনের অবস্থা"
+    },
+    {
+      "id": 43,
+      "jp": "しんぱい",
+      "kanji": "心配",
+      "romaji": "shinpai",
+      "english": "Worry",
+      "bangla": "চিন্তা"
+    },
+    {
+      "id": 44,
+      "jp": "あんしん",
+      "kanji": "安心",
+      "romaji": "anshin",
+      "english": "Relief",
+      "bangla": "স্বস্তি"
+    },
+    {
+      "id": 45,
+      "jp": "かいふく",
+      "kanji": "回復",
+      "romaji": "kaifuku",
+      "english": "Recovery",
+      "bangla": "সুস্থ হয়ে ওঠা"
+    }
+  ]
+}

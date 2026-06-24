@@ -1,0 +1,121 @@
+{
+  "lessonId": 20,
+  "title": "Lesson 20",
+  "subtitle": "Plain Form (Casual Japanese)",
+  "totalRules": 3,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "Plain Form Basics",
+      "shortMeaning": "সাধারণ বা Casual Japanese",
+      "content": {
+        "meaning": "Lesson 20 থেকে Plain Form শুরু হয়। এটি বন্ধু, পরিবার ও অনানুষ্ঠানিক কথোপকথনে ব্যবহৃত হয়। Plain Form-এ ます এবং です ব্যবহার করা হয় না।",
+        "structure": "Dictionary Form / ない Form / た Form / なかった Form",
+        "explanation": [
+          "Present Positive → Dictionary Form",
+          "Present Negative → ない Form",
+          "Past Positive → た Form",
+          "Past Negative → なかった Form",
+          "Noun & な-Adjective Present Positive → だ",
+          "Noun & な-Adjective Present Negative → じゃない",
+          "Noun & な-Adjective Past Positive → だった",
+          "Noun & な-Adjective Past Negative → じゃなかった"
+        ],
+        "examples": [
+          {
+            "jp": "たべる",
+            "bn": "খাই"
+          },
+          {
+            "jp": "たべない",
+            "bn": "খাই না"
+          },
+          {
+            "jp": "たべた",
+            "bn": "খেয়েছিলাম"
+          },
+          {
+            "jp": "たべなかった",
+            "bn": "খাইনি"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "Polite Form → Plain Form",
+      "shortMeaning": "রূপান্তর নিয়ম",
+      "content": {
+        "meaning": "Polite Form কে Plain Form এ পরিবর্তনের নিয়ম",
+        "structure": "Polite → Plain",
+        "notes": [
+          "みます → みる",
+          "たべます → たべる",
+          "かきます → かく",
+          "みません → みない",
+          "たべました → たべた",
+          "かきませんでした → かかなかった",
+          "げんきです → げんきだ",
+          "げんきじゃありません → げんきじゃない",
+          "げんきでした → げんきだった",
+          "げんきじゃありませんでした → げんきじゃなかった"
+        ],
+        "examples": [
+          {
+            "jp": "テレビを みます → テレビを みる",
+            "bn": "টিভি দেখি"
+          },
+          {
+            "jp": "ごはん を たべました → ごはん を たべた",
+            "bn": "ভাত খেয়েছিলাম"
+          },
+          {
+            "jp": "まいにち いそがしいです → まいにち いそがしい",
+            "bn": "প্রতিদিন ব্যস্ত"
+          },
+          {
+            "jp": "ふじさん に のぼりたいです → ふじさん に のぼりたい",
+            "bn": "ফুজি পাহাড়ে উঠতে চাই"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "Conversation in Plain Style",
+      "shortMeaning": "অনানুষ্ঠানিক কথোপকথন",
+      "content": {
+        "meaning": "বন্ধু ও পরিবারের সাথে Casual Japanese ব্যবহার",
+        "structure": "Plain Form Conversation",
+        "explanation": [
+          "Question এ সাধারণত か ব্যবহৃত হয় না",
+          "Particles অনেক সময় বাদ দেওয়া হয়",
+          "～ている → ～てる হয়",
+          "けど = কিন্তু"
+        ],
+        "examples": [
+          {
+            "jp": "コーヒー を のむ？",
+            "bn": "কফি খাবে?"
+          },
+          {
+            "jp": "こんばん ひま？",
+            "bn": "আজ রাতে ফ্রি?"
+          },
+          {
+            "jp": "ごはん たべる？",
+            "bn": "ভাত খাবে?"
+          },
+          {
+            "jp": "じしょ、もってる？",
+            "bn": "ডিকশনারি আছে?"
+          },
+          {
+            "jp": "うん、からい けど おいしい。",
+            "bn": "হ্যাঁ, ঝাল কিন্তু সুস্বাদু।"
+          }
+        ]
+      }
+    }
+  ]
+}

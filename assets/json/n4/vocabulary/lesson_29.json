@@ -1,0 +1,431 @@
+{
+  "id": 29,
+  "lesson": 29,
+  "title": "Lesson 29",
+  "words": [
+    {
+      "id": 1,
+      "jp": "あきます",
+      "kanji": "開きます",
+      "romaji": "akimasu",
+      "english": "to open",
+      "bangla": "খোলা (দরজা খোলা হওয়া)"
+    },
+    {
+      "id": 2,
+      "jp": "しまります",
+      "kanji": "閉まります",
+      "romaji": "shimarimasu",
+      "english": "to close",
+      "bangla": "বন্ধ হওয়া"
+    },
+    {
+      "id": 3,
+      "jp": "つきます",
+      "kanji": "",
+      "romaji": "tsukimasu",
+      "english": "to turn on",
+      "bangla": "জ্বলা (বাতি)"
+    },
+    {
+      "id": 4,
+      "jp": "きえます",
+      "kanji": "消えます",
+      "romaji": "kiemasu",
+      "english": "to go out",
+      "bangla": "নিভে যাওয়া"
+    },
+    {
+      "id": 5,
+      "jp": "こわれます",
+      "kanji": "壊れます",
+      "romaji": "kowaremasu",
+      "english": "to break",
+      "bangla": "ভেঙে যাওয়া"
+    },
+    {
+      "id": 6,
+      "jp": "われます",
+      "kanji": "割れます",
+      "romaji": "waremasu",
+      "english": "to crack, break",
+      "bangla": "ফেটে যাওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "おれます",
+      "kanji": "折れます",
+      "romaji": "oremasu",
+      "english": "to snap",
+      "bangla": "ভেঙে যাওয়া (লম্বা কিছু)"
+    },
+    {
+      "id": 8,
+      "jp": "やぶれます",
+      "kanji": "破れます",
+      "romaji": "yaburemasu",
+      "english": "to tear",
+      "bangla": "ছিঁড়ে যাওয়া"
+    },
+    {
+      "id": 9,
+      "jp": "よごれます",
+      "kanji": "汚れます",
+      "romaji": "yogoremasu",
+      "english": "to get dirty",
+      "bangla": "নোংরা হওয়া"
+    },
+    {
+      "id": 10,
+      "jp": "つきます",
+      "kanji": "",
+      "romaji": "tsukimasu",
+      "english": "to be attached",
+      "bangla": "লেগে থাকা"
+    },
+    {
+      "id": 11,
+      "jp": "はずれます",
+      "kanji": "外れます",
+      "romaji": "hazuremasu",
+      "english": "to come off",
+      "bangla": "খুলে যাওয়া"
+    },
+    {
+      "id": 12,
+      "jp": "とまります",
+      "kanji": "止まります",
+      "romaji": "tomarimasu",
+      "english": "to stop",
+      "bangla": "থেমে যাওয়া"
+    },
+    {
+      "id": 13,
+      "jp": "まちがえます",
+      "kanji": "間違えます",
+      "romaji": "machigaemasu",
+      "english": "to make a mistake",
+      "bangla": "ভুল করা"
+    },
+    {
+      "id": 14,
+      "jp": "おとします",
+      "kanji": "落とします",
+      "romaji": "otoshimasu",
+      "english": "to drop",
+      "bangla": "ফেলে দেওয়া"
+    },
+    {
+      "id": 15,
+      "jp": "かかります",
+      "kanji": "",
+      "romaji": "kakarimasu",
+      "english": "to be locked",
+      "bangla": "লাগানো/তালা দেওয়া থাকা"
+    },
+    {
+      "id": 16,
+      "jp": "ふきます",
+      "kanji": "",
+      "romaji": "fukimasu",
+      "english": "to wipe",
+      "bangla": "মোছা"
+    },
+    {
+      "id": 17,
+      "jp": "とりかえます",
+      "kanji": "取り替えます",
+      "romaji": "torikaemasu",
+      "english": "to replace",
+      "bangla": "পরিবর্তন করা"
+    },
+    {
+      "id": 18,
+      "jp": "かたづけます",
+      "kanji": "片付けます",
+      "romaji": "katazukemasu",
+      "english": "to tidy up",
+      "bangla": "গুছিয়ে রাখা"
+    },
+    {
+      "id": 19,
+      "jp": "さら",
+      "kanji": "皿",
+      "romaji": "sara",
+      "english": "plate",
+      "bangla": "থালা"
+    },
+    {
+      "id": 20,
+      "jp": "ちゃわん",
+      "kanji": "茶碗",
+      "romaji": "chawan",
+      "english": "rice bowl",
+      "bangla": "ভাতের বাটি"
+    },
+    {
+      "id": 21,
+      "jp": "コップ",
+      "kanji": "",
+      "romaji": "koppu",
+      "english": "cup, glass",
+      "bangla": "গ্লাস"
+    },
+    {
+      "id": 22,
+      "jp": "ガラス",
+      "kanji": "",
+      "romaji": "garasu",
+      "english": "glass",
+      "bangla": "কাচ"
+    },
+    {
+      "id": 23,
+      "jp": "ふくろ",
+      "kanji": "袋",
+      "romaji": "fukuro",
+      "english": "bag",
+      "bangla": "ব্যাগ, থলে"
+    },
+    {
+      "id": 24,
+      "jp": "さいふ",
+      "kanji": "財布",
+      "romaji": "saifu",
+      "english": "wallet",
+      "bangla": "মানিব্যাগ"
+    },
+    {
+      "id": 25,
+      "jp": "えだ",
+      "kanji": "枝",
+      "romaji": "eda",
+      "english": "branch",
+      "bangla": "ডাল"
+    },
+    {
+      "id": 26,
+      "jp": "えきいん",
+      "kanji": "駅員",
+      "romaji": "ekiin",
+      "english": "station staff",
+      "bangla": "স্টেশন কর্মচারী"
+    },
+    {
+      "id": 27,
+      "jp": "このへん",
+      "kanji": "",
+      "romaji": "kono hen",
+      "english": "around here",
+      "bangla": "এই এলাকা"
+    },
+    {
+      "id": 28,
+      "jp": "へんじ",
+      "kanji": "返事",
+      "romaji": "henji",
+      "english": "reply",
+      "bangla": "উত্তর, জবাব"
+    },
+    {
+      "id": 29,
+      "jp": "おさきにどうぞ",
+      "kanji": "お先にどうぞ",
+      "romaji": "osaki ni douzo",
+      "english": "after you",
+      "bangla": "আপনি আগে যান"
+    },
+    {
+      "id": 30,
+      "jp": "げんじものがたり",
+      "kanji": "源氏物語",
+      "romaji": "Genji Monogatari",
+      "english": "The Tale of Genji",
+      "bangla": "গেনজি মনোগাতারি"
+    },
+    {
+      "id": 31,
+      "jp": "いまのでんしゃ",
+      "kanji": "今の電車",
+      "romaji": "ima no densha",
+      "english": "the train just now",
+      "bangla": "এইমাত্র চলে যাওয়া ট্রেন"
+    },
+    {
+      "id": 32,
+      "jp": "わすれもの",
+      "kanji": "忘れ物",
+      "romaji": "wasuremono",
+      "english": "lost property",
+      "bangla": "ভুলে ফেলে যাওয়া জিনিস"
+    },
+    {
+      "id": 33,
+      "jp": "このくらい",
+      "kanji": "",
+      "romaji": "kono kurai",
+      "english": "about this size",
+      "bangla": "এইটুকু"
+    },
+    {
+      "id": 34,
+      "jp": "～がわ",
+      "kanji": "～側",
+      "romaji": "~gawa",
+      "english": "side",
+      "bangla": "পাশ, দিক"
+    },
+    {
+      "id": 35,
+      "jp": "ポケット",
+      "kanji": "",
+      "romaji": "poketto",
+      "english": "pocket",
+      "bangla": "পকেট"
+    },
+    {
+      "id": 36,
+      "jp": "～へん",
+      "kanji": "～辺",
+      "romaji": "~hen",
+      "english": "area",
+      "bangla": "এলাকা"
+    },
+    {
+      "id": 37,
+      "jp": "おぼえていません",
+      "kanji": "覚えていません",
+      "romaji": "oboete imasen",
+      "english": "I don't remember",
+      "bangla": "মনে নেই"
+    },
+    {
+      "id": 38,
+      "jp": "ドア",
+      "kanji": "",
+      "romaji": "doa",
+      "english": "door",
+      "bangla": "দরজা"
+    },
+    {
+      "id": 39,
+      "jp": "でんき",
+      "kanji": "電気",
+      "romaji": "denki",
+      "english": "electricity, light",
+      "bangla": "বাতি, বিদ্যুৎ"
+    },
+    {
+      "id": 40,
+      "jp": "いす",
+      "kanji": "椅子",
+      "romaji": "isu",
+      "english": "chair",
+      "bangla": "চেয়ার"
+    },
+    {
+      "id": 41,
+      "jp": "かみ",
+      "kanji": "紙",
+      "romaji": "kami",
+      "english": "paper",
+      "bangla": "কাগজ"
+    },
+    {
+      "id": 42,
+      "jp": "ふく",
+      "kanji": "服",
+      "romaji": "fuku",
+      "english": "clothes",
+      "bangla": "কাপড়"
+    },
+    {
+      "id": 43,
+      "jp": "ボタン",
+      "kanji": "",
+      "romaji": "botan",
+      "english": "button",
+      "bangla": "বোতাম"
+    },
+    {
+      "id": 44,
+      "jp": "くるま",
+      "kanji": "車",
+      "romaji": "kuruma",
+      "english": "car",
+      "bangla": "গাড়ি"
+    },
+    {
+      "id": 45,
+      "jp": "かぎ",
+      "kanji": "鍵",
+      "romaji": "kagi",
+      "english": "key",
+      "bangla": "চাবি"
+    },
+    {
+      "id": 46,
+      "jp": "しゅうり",
+      "kanji": "修理",
+      "romaji": "shuuri",
+      "english": "repair",
+      "bangla": "মেরামত"
+    },
+    {
+      "id": 47,
+      "jp": "そうじ",
+      "kanji": "掃除",
+      "romaji": "souji",
+      "english": "cleaning",
+      "bangla": "পরিষ্কার করা"
+    },
+    {
+      "id": 48,
+      "jp": "でんしゃ",
+      "kanji": "電車",
+      "romaji": "densha",
+      "english": "train",
+      "bangla": "ট্রেন"
+    },
+    {
+      "id": 49,
+      "jp": "じこ",
+      "kanji": "事故",
+      "romaji": "jiko",
+      "english": "accident",
+      "bangla": "দুর্ঘটনা"
+    },
+    {
+      "id": 50,
+      "jp": "しつもん",
+      "kanji": "質問",
+      "romaji": "shitsumon",
+      "english": "question",
+      "bangla": "প্রশ্ন"
+    },
+    {
+      "id": 51,
+      "jp": "れい",
+      "kanji": "例",
+      "romaji": "rei",
+      "english": "example",
+      "bangla": "উদাহরণ"
+    },
+    {
+      "id": 52,
+      "jp": "せつめい",
+      "kanji": "説明",
+      "romaji": "setsumei",
+      "english": "explanation",
+      "bangla": "ব্যাখ্যা"
+    },
+    {
+      "id": 53,
+      "jp": "ほんとう",
+      "kanji": "本当",
+      "romaji": "hontou",
+      "english": "truth, really",
+      "bangla": "সত্যি, আসল"
+    }
+  ]
+}

@@ -3,7 +3,6 @@ import 'package:get/get.dart';
 import 'package:japanise_language/data/model/lesson_type_model.dart';
 import 'package:japanise_language/data/model/level_model.dart';
 import 'package:japanise_language/presentation/state_holders/home/home_controller.dart';
-import 'package:japanise_language/presentation/ui/screens/kanji/kanji_lesson_screen.dart';
 import 'package:japanise_language/presentation/ui/utils/lesson_navigator.dart';
 import 'package:japanise_language/presentation/ui/widgets/app_drawer.dart';
 import 'package:japanise_language/presentation/ui/widgets/app_floating_action_button.dart';

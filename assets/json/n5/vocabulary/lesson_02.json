@@ -1,0 +1,367 @@
+{
+  "id": 2,
+  "lesson": 2,
+  "title": "Lesson 02",
+  "words": [
+    {
+      "id": 1,
+      "jp": "ほん",
+      "kanji": "本",
+      "romaji": "hon",
+      "english": "Book",
+      "bangla": "বই"
+    },
+    {
+      "id": 2,
+      "jp": "じしょ",
+      "kanji": "辞書",
+      "romaji": "jisho",
+      "english": "Dictionary",
+      "bangla": "অভিধান"
+    },
+    {
+      "id": 3,
+      "jp": "ざっし",
+      "kanji": "雑誌",
+      "romaji": "zasshi",
+      "english": "Magazine",
+      "bangla": "ম্যাগাজিন"
+    },
+    {
+      "id": 4,
+      "jp": "しんぶん",
+      "kanji": "新聞",
+      "romaji": "shinbun",
+      "english": "Newspaper",
+      "bangla": "সংবাদপত্র"
+    },
+    {
+      "id": 5,
+      "jp": "ノート",
+      "kanji": "",
+      "romaji": "nooto",
+      "english": "Notebook",
+      "bangla": "খাতা"
+    },
+    {
+      "id": 6,
+      "jp": "てちょう",
+      "kanji": "手帳",
+      "romaji": "techou",
+      "english": "Pocket notebook",
+      "bangla": "পকেট নোটবুক"
+    },
+    {
+      "id": 7,
+      "jp": "カード",
+      "kanji": "",
+      "romaji": "kaado",
+      "english": "Card",
+      "bangla": "কার্ড"
+    },
+    {
+      "id": 8,
+      "jp": "テレホンカード",
+      "kanji": "",
+      "romaji": "terehon kaado",
+      "english": "Telephone card",
+      "bangla": "টেলিফোন কার্ড"
+    },
+    {
+      "id": 9,
+      "jp": "えんぴつ",
+      "kanji": "鉛筆",
+      "romaji": "enpitsu",
+      "english": "Pencil",
+      "bangla": "পেন্সিল"
+    },
+    {
+      "id": 10,
+      "jp": "ボールペン",
+      "kanji": "",
+      "romaji": "boorupen",
+      "english": "Ballpoint pen",
+      "bangla": "বলপেন"
+    },
+    {
+      "id": 11,
+      "jp": "シャープペンシル",
+      "kanji": "",
+      "romaji": "shaapu penshiru",
+      "english": "Mechanical pencil",
+      "bangla": "মেকানিক্যাল পেন্সিল"
+    },
+    {
+      "id": 12,
+      "jp": "けしゴム",
+      "kanji": "消しゴム",
+      "romaji": "keshi gomu",
+      "english": "Eraser",
+      "bangla": "রাবার"
+    },
+    {
+      "id": 13,
+      "jp": "かみ",
+      "kanji": "紙",
+      "romaji": "kami",
+      "english": "Paper",
+      "bangla": "কাগজ"
+    },
+    {
+      "id": 14,
+      "jp": "つくえ",
+      "kanji": "机",
+      "romaji": "tsukue",
+      "english": "Desk",
+      "bangla": "ডেস্ক"
+    },
+    {
+      "id": 15,
+      "jp": "いす",
+      "kanji": "椅子",
+      "romaji": "isu",
+      "english": "Chair",
+      "bangla": "চেয়ার"
+    },
+    {
+      "id": 16,
+      "jp": "きょうかしょ",
+      "kanji": "教科書",
+      "romaji": "kyoukasho",
+      "english": "Textbook",
+      "bangla": "পাঠ্যবই"
+    },
+    {
+      "id": 17,
+      "jp": "もんだい",
+      "kanji": "問題",
+      "romaji": "mondai",
+      "english": "Question, problem",
+      "bangla": "প্রশ্ন, সমস্যা"
+    },
+    {
+      "id": 18,
+      "jp": "こたえ",
+      "kanji": "答え",
+      "romaji": "kotae",
+      "english": "Answer",
+      "bangla": "উত্তর"
+    },
+    {
+      "id": 19,
+      "jp": "しゅくだい",
+      "kanji": "宿題",
+      "romaji": "shukudai",
+      "english": "Homework",
+      "bangla": "বাড়ির কাজ"
+    },
+    {
+      "id": 20,
+      "jp": "べんきょう",
+      "kanji": "勉強",
+      "romaji": "benkyou",
+      "english": "Study",
+      "bangla": "পড়াশোনা"
+    },
+    {
+      "id": 21,
+      "jp": "きょうしつ",
+      "kanji": "教室",
+      "romaji": "kyoushitsu",
+      "english": "Classroom",
+      "bangla": "শ্রেণিকক্ষ"
+    },
+    {
+      "id": 22,
+      "jp": "としょかん",
+      "kanji": "図書館",
+      "romaji": "toshokan",
+      "english": "Library",
+      "bangla": "গ্রন্থাগার"
+    },
+    {
+      "id": 23,
+      "jp": "じむしょ",
+      "kanji": "事務所",
+      "romaji": "jimusho",
+      "english": "Office",
+      "bangla": "অফিস"
+    },
+    {
+      "id": 24,
+      "jp": "しょくどう",
+      "kanji": "食堂",
+      "romaji": "shokudou",
+      "english": "Dining hall",
+      "bangla": "ক্যান্টিন"
+    },
+    {
+      "id": 25,
+      "jp": "かいぎしつ",
+      "kanji": "会議室",
+      "romaji": "kaigishitsu",
+      "english": "Meeting room",
+      "bangla": "মিটিং রুম"
+    },
+    {
+      "id": 26,
+      "jp": "うけつけ",
+      "kanji": "受付",
+      "romaji": "uketsuke",
+      "english": "Reception",
+      "bangla": "রিসেপশন"
+    },
+    {
+      "id": 27,
+      "jp": "ロビー",
+      "kanji": "",
+      "romaji": "robii",
+      "english": "Lobby",
+      "bangla": "লবি"
+    },
+    {
+      "id": 28,
+      "jp": "へや",
+      "kanji": "部屋",
+      "romaji": "heya",
+      "english": "Room",
+      "bangla": "কক্ষ"
+    },
+    {
+      "id": 29,
+      "jp": "かいだん",
+      "kanji": "階段",
+      "romaji": "kaidan",
+      "english": "Stairs",
+      "bangla": "সিঁড়ি"
+    },
+    {
+      "id": 30,
+      "jp": "エレベーター",
+      "kanji": "",
+      "romaji": "erebeetaa",
+      "english": "Elevator",
+      "bangla": "লিফট"
+    },
+    {
+      "id": 31,
+      "jp": "べんきょうします",
+      "kanji": "勉強します",
+      "romaji": "benkyou shimasu",
+      "english": "Study",
+      "bangla": "পড়াশোনা করা"
+    },
+    {
+      "id": 32,
+      "jp": "よみます",
+      "kanji": "読みます",
+      "romaji": "yomimasu",
+      "english": "Read",
+      "bangla": "পড়া"
+    },
+    {
+      "id": 33,
+      "jp": "かきます",
+      "kanji": "書きます",
+      "romaji": "kakimasu",
+      "english": "Write",
+      "bangla": "লেখা"
+    },
+    {
+      "id": 34,
+      "jp": "ききます",
+      "kanji": "聞きます",
+      "romaji": "kikimasu",
+      "english": "Listen, ask",
+      "bangla": "শোনা, জিজ্ঞাসা করা"
+    },
+    {
+      "id": 35,
+      "jp": "はなします",
+      "kanji": "話します",
+      "romaji": "hanashimasu",
+      "english": "Speak",
+      "bangla": "কথা বলা"
+    },
+    {
+      "id": 36,
+      "jp": "おぼえます",
+      "kanji": "覚えます",
+      "romaji": "oboemasu",
+      "english": "Memorize",
+      "bangla": "মুখস্থ করা"
+    },
+    {
+      "id": 37,
+      "jp": "わすれます",
+      "kanji": "忘れます",
+      "romaji": "wasuremasu",
+      "english": "Forget",
+      "bangla": "ভুলে যাওয়া"
+    },
+    {
+      "id": 38,
+      "jp": "れんしゅう",
+      "kanji": "練習",
+      "romaji": "renshuu",
+      "english": "Practice",
+      "bangla": "অনুশীলন"
+    },
+    {
+      "id": 39,
+      "jp": "テスト",
+      "kanji": "",
+      "romaji": "tesuto",
+      "english": "Test",
+      "bangla": "পরীক্ষা"
+    },
+    {
+      "id": 40,
+      "jp": "しけん",
+      "kanji": "試験",
+      "romaji": "shiken",
+      "english": "Examination",
+      "bangla": "পরীক্ষা"
+    },
+    {
+      "id": 41,
+      "jp": "せいせき",
+      "kanji": "成績",
+      "romaji": "seiseki",
+      "english": "Grade, result",
+      "bangla": "ফলাফল"
+    },
+    {
+      "id": 42,
+      "jp": "じゅぎょう",
+      "kanji": "授業",
+      "romaji": "jugyou",
+      "english": "Class, lesson",
+      "bangla": "ক্লাস"
+    },
+    {
+      "id": 43,
+      "jp": "がっこう",
+      "kanji": "学校",
+      "romaji": "gakkou",
+      "english": "School",
+      "bangla": "বিদ্যালয়"
+    },
+    {
+      "id": 44,
+      "jp": "だいがくせい",
+      "kanji": "大学生",
+      "romaji": "daigakusei",
+      "english": "University student",
+      "bangla": "বিশ্ববিদ্যালয়ের ছাত্র"
+    },
+    {
+      "id": 45,
+      "jp": "りゅうがくせい",
+      "kanji": "留学生",
+      "romaji": "ryuugakusei",
+      "english": "International student",
+      "bangla": "বিদেশি ছাত্র"
+    }
+  ]
+}

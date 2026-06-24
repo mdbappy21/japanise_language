@@ -1,0 +1,58 @@
+{
+  "weekId": 2,
+  "title": "Week 2",
+  "subtitle": "Going Out (でかける②)",
+  "description": "Learn kanji commonly used while traveling, using public transportation, and moving around the city.",
+  "totalDays": 7,
+  "days": [
+    {
+      "id": 1,
+      "title": "Bus Stop",
+      "titleJp": "バス停",
+      "type": "study",
+      "file": "day_1.json"
+    },
+    {
+      "id": 2,
+      "title": "Taxi",
+      "titleJp": "タクシー",
+      "type": "study",
+      "file": "day_2.json"
+    },
+    {
+      "id": 3,
+      "title": "Airport",
+      "titleJp": "空港",
+      "type": "study",
+      "file": "day_3.json"
+    },
+    {
+      "id": 4,
+      "title": "Travel",
+      "titleJp": "旅行",
+      "type": "study",
+      "file": "day_4.json"
+    },
+    {
+      "id": 5,
+      "title": "Map",
+      "titleJp": "地図",
+      "type": "study",
+      "file": "day_5.json"
+    },
+    {
+      "id": 6,
+      "title": "Direction",
+      "titleJp": "道案内",
+      "type": "study",
+      "file": "day_6.json"
+    },
+    {
+      "id": 7,
+      "title": "Weekly Review",
+      "titleJp": "実践問題",
+      "type": "practice",
+      "file": "day_7.json"
+    }
+  ]
+}

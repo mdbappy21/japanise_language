@@ -1,0 +1,367 @@
+{
+  "id": 12,
+  "lesson": 12,
+  "title": "Lesson 12",
+  "words": [
+    {
+      "id": 1,
+      "jp": "てんき",
+      "kanji": "天気",
+      "romaji": "tenki",
+      "english": "Weather",
+      "bangla": "আবহাওয়া"
+    },
+    {
+      "id": 2,
+      "jp": "はれ",
+      "kanji": "晴れ",
+      "romaji": "hare",
+      "english": "Sunny weather",
+      "bangla": "রৌদ্রোজ্জ্বল আবহাওয়া"
+    },
+    {
+      "id": 3,
+      "jp": "あめ",
+      "kanji": "雨",
+      "romaji": "ame",
+      "english": "Rain",
+      "bangla": "বৃষ্টি"
+    },
+    {
+      "id": 4,
+      "jp": "ゆき",
+      "kanji": "雪",
+      "romaji": "yuki",
+      "english": "Snow",
+      "bangla": "তুষার"
+    },
+    {
+      "id": 5,
+      "jp": "くもり",
+      "kanji": "曇り",
+      "romaji": "kumori",
+      "english": "Cloudy weather",
+      "bangla": "মেঘলা আবহাওয়া"
+    },
+    {
+      "id": 6,
+      "jp": "かぜ",
+      "kanji": "風",
+      "romaji": "kaze",
+      "english": "Wind",
+      "bangla": "বাতাস"
+    },
+    {
+      "id": 7,
+      "jp": "たいふう",
+      "kanji": "台風",
+      "romaji": "taifuu",
+      "english": "Typhoon",
+      "bangla": "ঘূর্ণিঝড়"
+    },
+    {
+      "id": 8,
+      "jp": "あつい",
+      "kanji": "暑い",
+      "romaji": "atsui",
+      "english": "Hot (weather)",
+      "bangla": "গরম"
+    },
+    {
+      "id": 9,
+      "jp": "さむい",
+      "kanji": "寒い",
+      "romaji": "samui",
+      "english": "Cold (weather)",
+      "bangla": "ঠান্ডা"
+    },
+    {
+      "id": 10,
+      "jp": "あたたかい",
+      "kanji": "暖かい",
+      "romaji": "atatakai",
+      "english": "Warm",
+      "bangla": "উষ্ণ"
+    },
+    {
+      "id": 11,
+      "jp": "すずしい",
+      "kanji": "涼しい",
+      "romaji": "suzushii",
+      "english": "Cool",
+      "bangla": "শীতল"
+    },
+    {
+      "id": 12,
+      "jp": "きおん",
+      "kanji": "気温",
+      "romaji": "kion",
+      "english": "Temperature",
+      "bangla": "তাপমাত্রা"
+    },
+    {
+      "id": 13,
+      "jp": "そら",
+      "kanji": "空",
+      "romaji": "sora",
+      "english": "Sky",
+      "bangla": "আকাশ"
+    },
+    {
+      "id": 14,
+      "jp": "くも",
+      "kanji": "雲",
+      "romaji": "kumo",
+      "english": "Cloud",
+      "bangla": "মেঘ"
+    },
+    {
+      "id": 15,
+      "jp": "たいよう",
+      "kanji": "太陽",
+      "romaji": "taiyou",
+      "english": "Sun",
+      "bangla": "সূর্য"
+    },
+    {
+      "id": 16,
+      "jp": "つき",
+      "kanji": "月",
+      "romaji": "tsuki",
+      "english": "Moon",
+      "bangla": "চাঁদ"
+    },
+    {
+      "id": 17,
+      "jp": "ほし",
+      "kanji": "星",
+      "romaji": "hoshi",
+      "english": "Star",
+      "bangla": "তারা"
+    },
+    {
+      "id": 18,
+      "jp": "はな",
+      "kanji": "花",
+      "romaji": "hana",
+      "english": "Flower",
+      "bangla": "ফুল"
+    },
+    {
+      "id": 19,
+      "jp": "き",
+      "kanji": "木",
+      "romaji": "ki",
+      "english": "Tree",
+      "bangla": "গাছ"
+    },
+    {
+      "id": 20,
+      "jp": "くさ",
+      "kanji": "草",
+      "romaji": "kusa",
+      "english": "Grass",
+      "bangla": "ঘাস"
+    },
+    {
+      "id": 21,
+      "jp": "はっぱ",
+      "kanji": "葉っぱ",
+      "romaji": "happa",
+      "english": "Leaf",
+      "bangla": "পাতা"
+    },
+    {
+      "id": 22,
+      "jp": "さくら",
+      "kanji": "桜",
+      "romaji": "sakura",
+      "english": "Cherry blossom",
+      "bangla": "চেরি ফুল"
+    },
+    {
+      "id": 23,
+      "jp": "たね",
+      "kanji": "種",
+      "romaji": "tane",
+      "english": "Seed",
+      "bangla": "বীজ"
+    },
+    {
+      "id": 24,
+      "jp": "しょくぶつ",
+      "kanji": "植物",
+      "romaji": "shokubutsu",
+      "english": "Plant",
+      "bangla": "উদ্ভিদ"
+    },
+    {
+      "id": 25,
+      "jp": "いし",
+      "kanji": "石",
+      "romaji": "ishi",
+      "english": "Stone",
+      "bangla": "পাথর"
+    },
+    {
+      "id": 26,
+      "jp": "すな",
+      "kanji": "砂",
+      "romaji": "suna",
+      "english": "Sand",
+      "bangla": "বালি"
+    },
+    {
+      "id": 27,
+      "jp": "ひかり",
+      "kanji": "光",
+      "romaji": "hikari",
+      "english": "Light",
+      "bangla": "আলো"
+    },
+    {
+      "id": 28,
+      "jp": "かげ",
+      "kanji": "影",
+      "romaji": "kage",
+      "english": "Shadow",
+      "bangla": "ছায়া"
+    },
+    {
+      "id": 29,
+      "jp": "おんど",
+      "kanji": "温度",
+      "romaji": "ondo",
+      "english": "Temperature",
+      "bangla": "উষ্ণতা"
+    },
+    {
+      "id": 30,
+      "jp": "しつど",
+      "kanji": "湿度",
+      "romaji": "shitsudo",
+      "english": "Humidity",
+      "bangla": "আর্দ্রতা"
+    },
+    {
+      "id": 31,
+      "jp": "かみなり",
+      "kanji": "雷",
+      "romaji": "kaminari",
+      "english": "Thunder",
+      "bangla": "বজ্রপাত"
+    },
+    {
+      "id": 32,
+      "jp": "いなずま",
+      "kanji": "稲妻",
+      "romaji": "inazuma",
+      "english": "Lightning",
+      "bangla": "বিদ্যুৎ চমক"
+    },
+    {
+      "id": 33,
+      "jp": "にじ",
+      "kanji": "虹",
+      "romaji": "niji",
+      "english": "Rainbow",
+      "bangla": "রংধনু"
+    },
+    {
+      "id": 34,
+      "jp": "あさひ",
+      "kanji": "朝日",
+      "romaji": "asahi",
+      "english": "Morning sun",
+      "bangla": "সকালের সূর্য"
+    },
+    {
+      "id": 35,
+      "jp": "ゆうひ",
+      "kanji": "夕日",
+      "romaji": "yuuhi",
+      "english": "Evening sun",
+      "bangla": "সূর্যাস্তের সূর্য"
+    },
+    {
+      "id": 36,
+      "jp": "ひので",
+      "kanji": "日の出",
+      "romaji": "hinode",
+      "english": "Sunrise",
+      "bangla": "সূর্যোদয়"
+    },
+    {
+      "id": 37,
+      "jp": "ひのいり",
+      "kanji": "日の入り",
+      "romaji": "hinoiri",
+      "english": "Sunset",
+      "bangla": "সূর্যাস্ত"
+    },
+    {
+      "id": 38,
+      "jp": "しぜん",
+      "kanji": "自然",
+      "romaji": "shizen",
+      "english": "Nature",
+      "bangla": "প্রকৃতি"
+    },
+    {
+      "id": 39,
+      "jp": "けしき",
+      "kanji": "景色",
+      "romaji": "keshiki",
+      "english": "Scenery",
+      "bangla": "প্রাকৃতিক দৃশ্য"
+    },
+    {
+      "id": 40,
+      "jp": "こうよう",
+      "kanji": "紅葉",
+      "romaji": "kouyou",
+      "english": "Autumn leaves",
+      "bangla": "শরতের রঙিন পাতা"
+    },
+    {
+      "id": 41,
+      "jp": "たき",
+      "kanji": "滝",
+      "romaji": "taki",
+      "english": "Waterfall",
+      "bangla": "ঝর্ণা"
+    },
+    {
+      "id": 42,
+      "jp": "おか",
+      "kanji": "丘",
+      "romaji": "oka",
+      "english": "Hill",
+      "bangla": "টিলা"
+    },
+    {
+      "id": 43,
+      "jp": "だいち",
+      "kanji": "大地",
+      "romaji": "daichi",
+      "english": "Earth, land",
+      "bangla": "ভূমি"
+    },
+    {
+      "id": 44,
+      "jp": "ながれ",
+      "kanji": "流れ",
+      "romaji": "nagare",
+      "english": "Flow",
+      "bangla": "প্রবাহ"
+    },
+    {
+      "id": 45,
+      "jp": "せかい",
+      "kanji": "世界",
+      "romaji": "sekai",
+      "english": "World",
+      "bangla": "পৃথিবী"
+    }
+  ]
+}

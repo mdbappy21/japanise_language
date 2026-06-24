@@ -1,0 +1,367 @@
+{
+  "id": 25,
+  "lesson": 25,
+  "title": "Lesson 25",
+  "words": [
+    {
+      "id": 1,
+      "jp": "ひと",
+      "kanji": "人",
+      "romaji": "hito",
+      "english": "Person",
+      "bangla": "মানুষ"
+    },
+    {
+      "id": 2,
+      "jp": "おとこ",
+      "kanji": "男",
+      "romaji": "otoko",
+      "english": "Man",
+      "bangla": "পুরুষ"
+    },
+    {
+      "id": 3,
+      "jp": "おんな",
+      "kanji": "女",
+      "romaji": "onna",
+      "english": "Woman",
+      "bangla": "নারী"
+    },
+    {
+      "id": 4,
+      "jp": "こども",
+      "kanji": "子供",
+      "romaji": "kodomo",
+      "english": "Child",
+      "bangla": "শিশু"
+    },
+    {
+      "id": 5,
+      "jp": "ともだち",
+      "kanji": "友達",
+      "romaji": "tomodachi",
+      "english": "Friend",
+      "bangla": "বন্ধু"
+    },
+    {
+      "id": 6,
+      "jp": "かぞく",
+      "kanji": "家族",
+      "romaji": "kazoku",
+      "english": "Family",
+      "bangla": "পরিবার"
+    },
+    {
+      "id": 7,
+      "jp": "ちち",
+      "kanji": "父",
+      "romaji": "chichi",
+      "english": "Father",
+      "bangla": "বাবা"
+    },
+    {
+      "id": 8,
+      "jp": "はは",
+      "kanji": "母",
+      "romaji": "haha",
+      "english": "Mother",
+      "bangla": "মা"
+    },
+    {
+      "id": 9,
+      "jp": "あに",
+      "kanji": "兄",
+      "romaji": "ani",
+      "english": "Older brother",
+      "bangla": "বড় ভাই"
+    },
+    {
+      "id": 10,
+      "jp": "あね",
+      "kanji": "姉",
+      "romaji": "ane",
+      "english": "Older sister",
+      "bangla": "বড় বোন"
+    },
+    {
+      "id": 11,
+      "jp": "おとうと",
+      "kanji": "弟",
+      "romaji": "otouto",
+      "english": "Younger brother",
+      "bangla": "ছোট ভাই"
+    },
+    {
+      "id": 12,
+      "jp": "いもうと",
+      "kanji": "妹",
+      "romaji": "imouto",
+      "english": "Younger sister",
+      "bangla": "ছোট বোন"
+    },
+    {
+      "id": 13,
+      "jp": "ふうふ",
+      "kanji": "夫婦",
+      "romaji": "fuufu",
+      "english": "Married couple",
+      "bangla": "দম্পতি"
+    },
+    {
+      "id": 14,
+      "jp": "おっと",
+      "kanji": "夫",
+      "romaji": "otto",
+      "english": "Husband",
+      "bangla": "স্বামী"
+    },
+    {
+      "id": 15,
+      "jp": "つま",
+      "kanji": "妻",
+      "romaji": "tsuma",
+      "english": "Wife",
+      "bangla": "স্ত্রী"
+    },
+    {
+      "id": 16,
+      "jp": "あかちゃん",
+      "kanji": "赤ちゃん",
+      "romaji": "akachan",
+      "english": "Baby",
+      "bangla": "শিশু"
+    },
+    {
+      "id": 17,
+      "jp": "みなさん",
+      "kanji": "皆さん",
+      "romaji": "minasan",
+      "english": "Everyone",
+      "bangla": "সবাই"
+    },
+    {
+      "id": 18,
+      "jp": "じぶん",
+      "kanji": "自分",
+      "romaji": "jibun",
+      "english": "Oneself",
+      "bangla": "নিজে"
+    },
+    {
+      "id": 19,
+      "jp": "せんしゅ",
+      "kanji": "選手",
+      "romaji": "senshu",
+      "english": "Player, athlete",
+      "bangla": "খেলোয়াড়"
+    },
+    {
+      "id": 20,
+      "jp": "ゆうじん",
+      "kanji": "友人",
+      "romaji": "yuujin",
+      "english": "Friend",
+      "bangla": "বন্ধু"
+    },
+    {
+      "id": 21,
+      "jp": "せんせい",
+      "kanji": "先生",
+      "romaji": "sensei",
+      "english": "Teacher",
+      "bangla": "শিক্ষক"
+    },
+    {
+      "id": 22,
+      "jp": "いしゃ",
+      "kanji": "医者",
+      "romaji": "isha",
+      "english": "Doctor",
+      "bangla": "ডাক্তার"
+    },
+    {
+      "id": 23,
+      "jp": "かんごし",
+      "kanji": "看護師",
+      "romaji": "kangoshi",
+      "english": "Nurse",
+      "bangla": "নার্স"
+    },
+    {
+      "id": 24,
+      "jp": "けいさつかん",
+      "kanji": "警察官",
+      "romaji": "keisatsukan",
+      "english": "Police officer",
+      "bangla": "পুলিশ কর্মকর্তা"
+    },
+    {
+      "id": 25,
+      "jp": "てんいん",
+      "kanji": "店員",
+      "romaji": "tenin",
+      "english": "Shop clerk",
+      "bangla": "দোকানের কর্মচারী"
+    },
+    {
+      "id": 26,
+      "jp": "うんてんしゅ",
+      "kanji": "運転手",
+      "romaji": "untenshu",
+      "english": "Driver",
+      "bangla": "চালক"
+    },
+    {
+      "id": 27,
+      "jp": "りょうりにん",
+      "kanji": "料理人",
+      "romaji": "ryourinin",
+      "english": "Cook",
+      "bangla": "রাঁধুনি"
+    },
+    {
+      "id": 28,
+      "jp": "かしゅ",
+      "kanji": "歌手",
+      "romaji": "kashu",
+      "english": "Singer",
+      "bangla": "গায়ক"
+    },
+    {
+      "id": 29,
+      "jp": "がか",
+      "kanji": "画家",
+      "romaji": "gaka",
+      "english": "Painter",
+      "bangla": "চিত্রশিল্পী"
+    },
+    {
+      "id": 30,
+      "jp": "スポーツ",
+      "kanji": "",
+      "romaji": "supootsu",
+      "english": "Sports",
+      "bangla": "খেলাধুলা"
+    },
+    {
+      "id": 31,
+      "jp": "サッカー",
+      "kanji": "",
+      "romaji": "sakkaa",
+      "english": "Soccer",
+      "bangla": "ফুটবল"
+    },
+    {
+      "id": 32,
+      "jp": "やきゅう",
+      "kanji": "野球",
+      "romaji": "yakyuu",
+      "english": "Baseball",
+      "bangla": "বেসবল"
+    },
+    {
+      "id": 33,
+      "jp": "テニス",
+      "kanji": "",
+      "romaji": "tenisu",
+      "english": "Tennis",
+      "bangla": "টেনিস"
+    },
+    {
+      "id": 34,
+      "jp": "おんがく",
+      "kanji": "音楽",
+      "romaji": "ongaku",
+      "english": "Music",
+      "bangla": "সঙ্গীত"
+    },
+    {
+      "id": 35,
+      "jp": "うた",
+      "kanji": "歌",
+      "romaji": "uta",
+      "english": "Song",
+      "bangla": "গান"
+    },
+    {
+      "id": 36,
+      "jp": "え",
+      "kanji": "絵",
+      "romaji": "e",
+      "english": "Picture",
+      "bangla": "ছবি"
+    },
+    {
+      "id": 37,
+      "jp": "えいが",
+      "kanji": "映画",
+      "romaji": "eiga",
+      "english": "Movie",
+      "bangla": "সিনেমা"
+    },
+    {
+      "id": 38,
+      "jp": "しゃしん",
+      "kanji": "写真",
+      "romaji": "shashin",
+      "english": "Photograph",
+      "bangla": "ছবি"
+    },
+    {
+      "id": 39,
+      "jp": "ほん",
+      "kanji": "本",
+      "romaji": "hon",
+      "english": "Book",
+      "bangla": "বই"
+    },
+    {
+      "id": 40,
+      "jp": "しんぶん",
+      "kanji": "新聞",
+      "romaji": "shinbun",
+      "english": "Newspaper",
+      "bangla": "সংবাদপত্র"
+    },
+    {
+      "id": 41,
+      "jp": "ざっし",
+      "kanji": "雑誌",
+      "romaji": "zasshi",
+      "english": "Magazine",
+      "bangla": "ম্যাগাজিন"
+    },
+    {
+      "id": 42,
+      "jp": "テレビ",
+      "kanji": "",
+      "romaji": "terebi",
+      "english": "Television",
+      "bangla": "টেলিভিশন"
+    },
+    {
+      "id": 43,
+      "jp": "ラジオ",
+      "kanji": "",
+      "romaji": "rajio",
+      "english": "Radio",
+      "bangla": "রেডিও"
+    },
+    {
+      "id": 44,
+      "jp": "ゆめ",
+      "kanji": "夢",
+      "romaji": "yume",
+      "english": "Dream",
+      "bangla": "স্বপ্ন"
+    },
+    {
+      "id": 45,
+      "jp": "しょうらい",
+      "kanji": "将来",
+      "romaji": "shourai",
+      "english": "Future",
+      "bangla": "ভবিষ্যৎ"
+    }
+  ]
+}

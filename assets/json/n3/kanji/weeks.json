@@ -1,0 +1,55 @@
+{
+  "level": "N3",
+  "totalWeeks": 6,
+  "defaultUnlockedWeeks": 1,
+  "weeks": [
+    {
+      "id": 1,
+      "title": "Week 1",
+      "subtitle": "Going Out (でかける①)",
+      "dayCount": 7,
+      "locked": false,
+      "folder": "week_1"
+    },
+    {
+      "id": 2,
+      "title": "Week 2",
+      "subtitle": "Going Out (でかける②)",
+      "dayCount": 7,
+      "locked": true,
+      "folder": "week_2"
+    },
+    {
+      "id": 3,
+      "title": "Week 3",
+      "subtitle": "Living",
+      "dayCount": 7,
+      "locked": true,
+      "folder": "week_3"
+    },
+    {
+      "id": 4,
+      "title": "Week 4",
+      "subtitle": "Shopping",
+      "dayCount": 7,
+      "locked": true,
+      "folder": "week_4"
+    },
+    {
+      "id": 5,
+      "title": "Week 5",
+      "subtitle": "Work & Study",
+      "dayCount": 7,
+      "locked": true,
+      "folder": "week_5"
+    },
+    {
+      "id": 6,
+      "title": "Week 6",
+      "subtitle": "Society & Review",
+      "dayCount": 7,
+      "locked": true,
+      "folder": "week_6"
+    }
+  ]
+}

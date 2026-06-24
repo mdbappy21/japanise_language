@@ -1,0 +1,367 @@
+{
+  "id": 11,
+  "lesson": 11,
+  "title": "Lesson 11",
+  "words": [
+    {
+      "id": 1,
+      "jp": "のりもの",
+      "kanji": "乗り物",
+      "romaji": "norimono",
+      "english": "Vehicle",
+      "bangla": "যানবাহন"
+    },
+    {
+      "id": 2,
+      "jp": "でんしゃ",
+      "kanji": "電車",
+      "romaji": "densha",
+      "english": "Train",
+      "bangla": "ট্রেন"
+    },
+    {
+      "id": 3,
+      "jp": "しんかんせん",
+      "kanji": "新幹線",
+      "romaji": "shinkansen",
+      "english": "Bullet train",
+      "bangla": "বুলেট ট্রেন"
+    },
+    {
+      "id": 4,
+      "jp": "ちかてつ",
+      "kanji": "地下鉄",
+      "romaji": "chikatetsu",
+      "english": "Subway",
+      "bangla": "পাতাল রেল"
+    },
+    {
+      "id": 5,
+      "jp": "バス",
+      "kanji": "",
+      "romaji": "basu",
+      "english": "Bus",
+      "bangla": "বাস"
+    },
+    {
+      "id": 6,
+      "jp": "タクシー",
+      "kanji": "",
+      "romaji": "takushii",
+      "english": "Taxi",
+      "bangla": "ট্যাক্সি"
+    },
+    {
+      "id": 7,
+      "jp": "じてんしゃ",
+      "kanji": "自転車",
+      "romaji": "jitensha",
+      "english": "Bicycle",
+      "bangla": "সাইকেল"
+    },
+    {
+      "id": 8,
+      "jp": "オートバイ",
+      "kanji": "",
+      "romaji": "ootobai",
+      "english": "Motorcycle",
+      "bangla": "মোটরসাইকেল"
+    },
+    {
+      "id": 9,
+      "jp": "くるま",
+      "kanji": "車",
+      "romaji": "kuruma",
+      "english": "Car",
+      "bangla": "গাড়ি"
+    },
+    {
+      "id": 10,
+      "jp": "ひこうき",
+      "kanji": "飛行機",
+      "romaji": "hikouki",
+      "english": "Airplane",
+      "bangla": "বিমান"
+    },
+    {
+      "id": 11,
+      "jp": "ふね",
+      "kanji": "船",
+      "romaji": "fune",
+      "english": "Ship",
+      "bangla": "জাহাজ"
+    },
+    {
+      "id": 12,
+      "jp": "あるいて",
+      "kanji": "歩いて",
+      "romaji": "aruite",
+      "english": "On foot",
+      "bangla": "হেঁটে"
+    },
+    {
+      "id": 13,
+      "jp": "うんてん",
+      "kanji": "運転",
+      "romaji": "unten",
+      "english": "Driving",
+      "bangla": "গাড়ি চালানো"
+    },
+    {
+      "id": 14,
+      "jp": "うんてんします",
+      "kanji": "運転します",
+      "romaji": "unten shimasu",
+      "english": "Drive",
+      "bangla": "গাড়ি চালানো"
+    },
+    {
+      "id": 15,
+      "jp": "のります",
+      "kanji": "乗ります",
+      "romaji": "norimasu",
+      "english": "Ride, board",
+      "bangla": "চড়া"
+    },
+    {
+      "id": 16,
+      "jp": "おります",
+      "kanji": "降ります",
+      "romaji": "orimasu",
+      "english": "Get off",
+      "bangla": "নামা"
+    },
+    {
+      "id": 17,
+      "jp": "しゅっぱつ",
+      "kanji": "出発",
+      "romaji": "shuppatsu",
+      "english": "Departure",
+      "bangla": "যাত্রা শুরু"
+    },
+    {
+      "id": 18,
+      "jp": "とうちゃく",
+      "kanji": "到着",
+      "romaji": "touchaku",
+      "english": "Arrival",
+      "bangla": "পৌঁছানো"
+    },
+    {
+      "id": 19,
+      "jp": "りょうきん",
+      "kanji": "料金",
+      "romaji": "ryoukin",
+      "english": "Fare",
+      "bangla": "ভাড়া"
+    },
+    {
+      "id": 20,
+      "jp": "ていきけん",
+      "kanji": "定期券",
+      "romaji": "teikiken",
+      "english": "Commuter pass",
+      "bangla": "মাসিক যাতায়াত পাস"
+    },
+    {
+      "id": 21,
+      "jp": "ホーム",
+      "kanji": "",
+      "romaji": "hoomu",
+      "english": "Platform",
+      "bangla": "প্ল্যাটফর্ম"
+    },
+    {
+      "id": 22,
+      "jp": "かいさつ",
+      "kanji": "改札",
+      "romaji": "kaisatsu",
+      "english": "Ticket gate",
+      "bangla": "টিকিট গেট"
+    },
+    {
+      "id": 23,
+      "jp": "じこくひょう",
+      "kanji": "時刻表",
+      "romaji": "jikokuhyou",
+      "english": "Timetable",
+      "bangla": "সময়সূচী"
+    },
+    {
+      "id": 24,
+      "jp": "のりば",
+      "kanji": "乗り場",
+      "romaji": "noriba",
+      "english": "Boarding area",
+      "bangla": "যাত্রী ওঠার স্থান"
+    },
+    {
+      "id": 25,
+      "jp": "バスてい",
+      "kanji": "バス停",
+      "romaji": "basutei",
+      "english": "Bus stop",
+      "bangla": "বাস স্টপ"
+    },
+    {
+      "id": 26,
+      "jp": "しんごう",
+      "kanji": "信号",
+      "romaji": "shingou",
+      "english": "Traffic light",
+      "bangla": "ট্রাফিক সিগন্যাল"
+    },
+    {
+      "id": 27,
+      "jp": "こうさてん",
+      "kanji": "交差点",
+      "romaji": "kousaten",
+      "english": "Intersection",
+      "bangla": "রাস্তার মোড়"
+    },
+    {
+      "id": 28,
+      "jp": "おうだんほどう",
+      "kanji": "横断歩道",
+      "romaji": "oudanhodou",
+      "english": "Crosswalk",
+      "bangla": "জেব্রা ক্রসিং"
+    },
+    {
+      "id": 29,
+      "jp": "ちゅうしゃじょう",
+      "kanji": "駐車場",
+      "romaji": "chuushajou",
+      "english": "Parking lot",
+      "bangla": "পার্কিং এলাকা"
+    },
+    {
+      "id": 30,
+      "jp": "こうそくどうろ",
+      "kanji": "高速道路",
+      "romaji": "kousokudouro",
+      "english": "Highway",
+      "bangla": "মহাসড়ক"
+    },
+    {
+      "id": 31,
+      "jp": "みちにまよいます",
+      "kanji": "道に迷います",
+      "romaji": "michi ni mayoimasu",
+      "english": "Get lost",
+      "bangla": "পথ হারানো"
+    },
+    {
+      "id": 32,
+      "jp": "むかえにいきます",
+      "kanji": "迎えに行きます",
+      "romaji": "mukae ni ikimasu",
+      "english": "Go to pick up",
+      "bangla": "নিতে যাওয়া"
+    },
+    {
+      "id": 33,
+      "jp": "みおくります",
+      "kanji": "見送ります",
+      "romaji": "miokurimasu",
+      "english": "See off",
+      "bangla": "বিদায় জানানো"
+    },
+    {
+      "id": 34,
+      "jp": "つきます",
+      "kanji": "着きます",
+      "romaji": "tsukimasu",
+      "english": "Arrive",
+      "bangla": "পৌঁছানো"
+    },
+    {
+      "id": 35,
+      "jp": "とおります",
+      "kanji": "通ります",
+      "romaji": "toorimasu",
+      "english": "Pass through",
+      "bangla": "অতিক্রম করা"
+    },
+    {
+      "id": 36,
+      "jp": "まがります",
+      "kanji": "曲がります",
+      "romaji": "magarimasu",
+      "english": "Turn",
+      "bangla": "মোড় নেওয়া"
+    },
+    {
+      "id": 37,
+      "jp": "わたります",
+      "kanji": "渡ります",
+      "romaji": "watarimasu",
+      "english": "Cross",
+      "bangla": "পার হওয়া"
+    },
+    {
+      "id": 38,
+      "jp": "とまります",
+      "kanji": "止まります",
+      "romaji": "tomarimasu",
+      "english": "Stop",
+      "bangla": "থামা"
+    },
+    {
+      "id": 39,
+      "jp": "いそぎます",
+      "kanji": "急ぎます",
+      "romaji": "isogimasu",
+      "english": "Hurry",
+      "bangla": "তাড়াহুড়া করা"
+    },
+    {
+      "id": 40,
+      "jp": "おくれます",
+      "kanji": "遅れます",
+      "romaji": "okuremasu",
+      "english": "Be late",
+      "bangla": "দেরি হওয়া"
+    },
+    {
+      "id": 41,
+      "jp": "よやく",
+      "kanji": "予約",
+      "romaji": "yoyaku",
+      "english": "Reservation",
+      "bangla": "সংরক্ষণ"
+    },
+    {
+      "id": 42,
+      "jp": "やこうバス",
+      "kanji": "夜行バス",
+      "romaji": "yakou basu",
+      "english": "Night bus",
+      "bangla": "রাতের বাস"
+    },
+    {
+      "id": 43,
+      "jp": "じゆうせき",
+      "kanji": "自由席",
+      "romaji": "jiyuuseki",
+      "english": "Unreserved seat",
+      "bangla": "সাধারণ আসন"
+    },
+    {
+      "id": 44,
+      "jp": "していせき",
+      "kanji": "指定席",
+      "romaji": "shiteiseki",
+      "english": "Reserved seat",
+      "bangla": "সংরক্ষিত আসন"
+    },
+    {
+      "id": 45,
+      "jp": "りょこうしゃ",
+      "kanji": "旅行者",
+      "romaji": "ryokousha",
+      "english": "Traveler",
+      "bangla": "ভ্রমণকারী"
+    }
+  ]
+}

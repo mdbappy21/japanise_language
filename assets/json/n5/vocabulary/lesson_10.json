@@ -1,0 +1,367 @@
+{
+  "id": 10,
+  "lesson": 10,
+  "title": "Lesson 10",
+  "words": [
+    {
+      "id": 1,
+      "jp": "いえ",
+      "kanji": "家",
+      "romaji": "ie",
+      "english": "House",
+      "bangla": "বাড়ি"
+    },
+    {
+      "id": 2,
+      "jp": "アパート",
+      "kanji": "",
+      "romaji": "apaato",
+      "english": "Apartment",
+      "bangla": "অ্যাপার্টমেন্ট"
+    },
+    {
+      "id": 3,
+      "jp": "マンション",
+      "kanji": "",
+      "romaji": "manshon",
+      "english": "Condominium",
+      "bangla": "ফ্ল্যাট"
+    },
+    {
+      "id": 4,
+      "jp": "へや",
+      "kanji": "部屋",
+      "romaji": "heya",
+      "english": "Room",
+      "bangla": "কক্ষ"
+    },
+    {
+      "id": 5,
+      "jp": "げんかん",
+      "kanji": "玄関",
+      "romaji": "genkan",
+      "english": "Entrance",
+      "bangla": "প্রবেশদ্বার"
+    },
+    {
+      "id": 6,
+      "jp": "だいどころ",
+      "kanji": "台所",
+      "romaji": "daidokoro",
+      "english": "Kitchen",
+      "bangla": "রান্নাঘর"
+    },
+    {
+      "id": 7,
+      "jp": "おふろ",
+      "kanji": "お風呂",
+      "romaji": "ofuro",
+      "english": "Bath",
+      "bangla": "গোসলখানা"
+    },
+    {
+      "id": 8,
+      "jp": "トイレ",
+      "kanji": "",
+      "romaji": "toire",
+      "english": "Toilet",
+      "bangla": "টয়লেট"
+    },
+    {
+      "id": 9,
+      "jp": "まど",
+      "kanji": "窓",
+      "romaji": "mado",
+      "english": "Window",
+      "bangla": "জানালা"
+    },
+    {
+      "id": 10,
+      "jp": "ドア",
+      "kanji": "",
+      "romaji": "doa",
+      "english": "Door",
+      "bangla": "দরজা"
+    },
+    {
+      "id": 11,
+      "jp": "ベッド",
+      "kanji": "",
+      "romaji": "beddo",
+      "english": "Bed",
+      "bangla": "বিছানা"
+    },
+    {
+      "id": 12,
+      "jp": "たな",
+      "kanji": "棚",
+      "romaji": "tana",
+      "english": "Shelf",
+      "bangla": "তাক"
+    },
+    {
+      "id": 13,
+      "jp": "れいぞうこ",
+      "kanji": "冷蔵庫",
+      "romaji": "reizouko",
+      "english": "Refrigerator",
+      "bangla": "ফ্রিজ"
+    },
+    {
+      "id": 14,
+      "jp": "せんたくき",
+      "kanji": "洗濯機",
+      "romaji": "sentakuki",
+      "english": "Washing machine",
+      "bangla": "ওয়াশিং মেশিন"
+    },
+    {
+      "id": 15,
+      "jp": "でんしレンジ",
+      "kanji": "電子レンジ",
+      "romaji": "denshi renji",
+      "english": "Microwave oven",
+      "bangla": "মাইক্রোওয়েভ ওভেন"
+    },
+    {
+      "id": 16,
+      "jp": "エアコン",
+      "kanji": "",
+      "romaji": "eakon",
+      "english": "Air conditioner",
+      "bangla": "এয়ার কন্ডিশনার"
+    },
+    {
+      "id": 17,
+      "jp": "でんきスタンド",
+      "kanji": "電気スタンド",
+      "romaji": "denki sutando",
+      "english": "Desk lamp",
+      "bangla": "টেবিল ল্যাম্প"
+    },
+    {
+      "id": 18,
+      "jp": "かがみ",
+      "kanji": "鏡",
+      "romaji": "kagami",
+      "english": "Mirror",
+      "bangla": "আয়না"
+    },
+    {
+      "id": 19,
+      "jp": "カーテン",
+      "kanji": "",
+      "romaji": "kaaten",
+      "english": "Curtain",
+      "bangla": "পর্দা"
+    },
+    {
+      "id": 20,
+      "jp": "じゅうたん",
+      "kanji": "",
+      "romaji": "juutan",
+      "english": "Carpet",
+      "bangla": "কার্পেট"
+    },
+    {
+      "id": 21,
+      "jp": "ソファ",
+      "kanji": "",
+      "romaji": "sofa",
+      "english": "Sofa",
+      "bangla": "সোফা"
+    },
+    {
+      "id": 22,
+      "jp": "テレビだい",
+      "kanji": "テレビ台",
+      "romaji": "terebi dai",
+      "english": "TV stand",
+      "bangla": "টিভি স্ট্যান্ড"
+    },
+    {
+      "id": 23,
+      "jp": "ほんだな",
+      "kanji": "本棚",
+      "romaji": "hondana",
+      "english": "Bookshelf",
+      "bangla": "বইয়ের তাক"
+    },
+    {
+      "id": 24,
+      "jp": "たんす",
+      "kanji": "",
+      "romaji": "tansu",
+      "english": "Chest of drawers",
+      "bangla": "কাপড় রাখার আলমারি"
+    },
+    {
+      "id": 25,
+      "jp": "クローゼット",
+      "kanji": "",
+      "romaji": "kuroozetto",
+      "english": "Closet",
+      "bangla": "ক্লোজেট"
+    },
+    {
+      "id": 26,
+      "jp": "ふとん",
+      "kanji": "布団",
+      "romaji": "futon",
+      "english": "Futon",
+      "bangla": "ফুতন বিছানা"
+    },
+    {
+      "id": 27,
+      "jp": "まくら",
+      "kanji": "枕",
+      "romaji": "makura",
+      "english": "Pillow",
+      "bangla": "বালিশ"
+    },
+    {
+      "id": 28,
+      "jp": "もうふ",
+      "kanji": "毛布",
+      "romaji": "moufu",
+      "english": "Blanket",
+      "bangla": "কম্বল"
+    },
+    {
+      "id": 29,
+      "jp": "そうじき",
+      "kanji": "掃除機",
+      "romaji": "soujiki",
+      "english": "Vacuum cleaner",
+      "bangla": "ভ্যাকুয়াম ক্লিনার"
+    },
+    {
+      "id": 30,
+      "jp": "ほうき",
+      "kanji": "",
+      "romaji": "houki",
+      "english": "Broom",
+      "bangla": "ঝাড়ু"
+    },
+    {
+      "id": 31,
+      "jp": "ちりとり",
+      "kanji": "",
+      "romaji": "chiritori",
+      "english": "Dustpan",
+      "bangla": "ময়লা তোলার পাত্র"
+    },
+    {
+      "id": 32,
+      "jp": "せっけん",
+      "kanji": "石鹸",
+      "romaji": "sekken",
+      "english": "Soap",
+      "bangla": "সাবান"
+    },
+    {
+      "id": 33,
+      "jp": "シャンプー",
+      "kanji": "",
+      "romaji": "shanpuu",
+      "english": "Shampoo",
+      "bangla": "শ্যাম্পু"
+    },
+    {
+      "id": 34,
+      "jp": "タオル",
+      "kanji": "",
+      "romaji": "taoru",
+      "english": "Towel",
+      "bangla": "তোয়ালে"
+    },
+    {
+      "id": 35,
+      "jp": "ティッシュ",
+      "kanji": "",
+      "romaji": "tisshu",
+      "english": "Tissue paper",
+      "bangla": "টিস্যু"
+    },
+    {
+      "id": 36,
+      "jp": "ごみばこ",
+      "kanji": "ごみ箱",
+      "romaji": "gomibako",
+      "english": "Trash can",
+      "bangla": "ময়লার ঝুড়ি"
+    },
+    {
+      "id": 37,
+      "jp": "でんとう",
+      "kanji": "電灯",
+      "romaji": "dentou",
+      "english": "Light",
+      "bangla": "বাতি"
+    },
+    {
+      "id": 38,
+      "jp": "コンセント",
+      "kanji": "",
+      "romaji": "konsento",
+      "english": "Electrical outlet",
+      "bangla": "বিদ্যুতের সকেট"
+    },
+    {
+      "id": 39,
+      "jp": "スイッチ",
+      "kanji": "",
+      "romaji": "suicchi",
+      "english": "Switch",
+      "bangla": "সুইচ"
+    },
+    {
+      "id": 40,
+      "jp": "リモコン",
+      "kanji": "",
+      "romaji": "rimokon",
+      "english": "Remote control",
+      "bangla": "রিমোট কন্ট্রোল"
+    },
+    {
+      "id": 41,
+      "jp": "かぎ",
+      "kanji": "鍵",
+      "romaji": "kagi",
+      "english": "Key",
+      "bangla": "চাবি"
+    },
+    {
+      "id": 42,
+      "jp": "ポスト",
+      "kanji": "",
+      "romaji": "posuto",
+      "english": "Mailbox",
+      "bangla": "ডাকবাক্স"
+    },
+    {
+      "id": 43,
+      "jp": "にわ",
+      "kanji": "庭",
+      "romaji": "niwa",
+      "english": "Garden",
+      "bangla": "বাগান"
+    },
+    {
+      "id": 44,
+      "jp": "ベランダ",
+      "kanji": "",
+      "romaji": "beranda",
+      "english": "Balcony",
+      "bangla": "বারান্দা"
+    },
+    {
+      "id": 45,
+      "jp": "いま",
+      "kanji": "居間",
+      "romaji": "ima",
+      "english": "Living room",
+      "bangla": "বসার ঘর"
+    }
+  ]
+}

@@ -1,52 +1,57 @@
 import 'package:get/get.dart';
 import 'package:japanise_language/data/model/lesson_type_model.dart';
 import 'package:japanise_language/data/model/level_model.dart';
+
+import 'package:japanise_language/presentation/state_holders/vocabulary_controller.dart';
+import 'package:japanise_language/presentation/state_holders/grammar_controller.dart';
+import 'package:japanise_language/presentation/ui/screens/grammar/grammar_lesson_screen.dart';
+
 import 'package:japanise_language/presentation/ui/screens/kanji/kanji_lesson_screen.dart';
+import 'package:japanise_language/presentation/ui/screens/vocabulary/vocabulary_lessons_screen.dart';
 
 class LessonNavigator {
   LessonNavigator._();
 
-  static void open({
-    required LevelModel level,
-    required LessonTypeModel lesson,
-  }) {
-    print("Lesson Title: '${lesson.title}'");
-    switch (lesson.title.toLowerCase()) {
+  static Future<void> open({required LevelModel level, required LessonTypeModel lesson,}) async {
+    final title = lesson.title.trim();
+
+    switch (title) {
       case 'কাঞ্জি':
-        Get.to(() => KanjiLessonScreen(level: level.level),
-        );
+        Get.to(() => KanjiLessonScreen(level: level.level));
         break;
 
       case 'শব্দভাণ্ডার':
-      // Get.to(() => VocabularyLessonScreen(level: level.level));
+        await Get.find<VocabularyController>().loadLessons(level: level.level.toLowerCase(),);
+        Get.to(() => VocabularyLessonsScreen(level: level.level));
         break;
 
       case 'ব্যাকরণ':
-      // Get.to(() => GrammarLessonScreen(level: level.level));
+        await Get.find<GrammarController>().loadLessons(level.level.toLowerCase(),);
+        Get.to(() => GrammarLessonsScreen(level: level.level));
         break;
 
       case 'গ্রুপ ভার্ব':
-      // Get.to(() => ReadingLessonScreen(level: level.level));
+        Get.snackbar('Coming Soon', 'Group Verb module is under development.');
         break;
 
       case 'লেসন মকটেস্ট':
-      // Get.to(() => ListeningLessonScreen(level: level.level));
+        Get.snackbar('Coming Soon', 'Lesson Mock Test module is under development.',);
         break;
 
       case 'Reading':
+        Get.snackbar('Coming Soon', 'Reading module is under development.');
         break;
 
       case 'Listening':
+        Get.snackbar('Coming Soon', 'Listening module is under development.');
         break;
 
       case 'Listening Test':
+        Get.snackbar('Coming Soon', 'Listening Test module is under development.',);
         break;
 
       default:
-        Get.snackbar(
-          'Coming Soon',
-          '${lesson.title} is under development.',
-        );
+        Get.snackbar('Coming Soon', '${lesson.title} is under development.');
     }
   }
 }

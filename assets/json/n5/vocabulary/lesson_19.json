@@ -1,0 +1,367 @@
+{
+  "id": 19,
+  "lesson": 19,
+  "title": "Lesson 19",
+  "words": [
+    {
+      "id": 1,
+      "jp": "どうぶつ",
+      "kanji": "動物",
+      "romaji": "doubutsu",
+      "english": "Animal",
+      "bangla": "প্রাণী"
+    },
+    {
+      "id": 2,
+      "jp": "いぬ",
+      "kanji": "犬",
+      "romaji": "inu",
+      "english": "Dog",
+      "bangla": "কুকুর"
+    },
+    {
+      "id": 3,
+      "jp": "ねこ",
+      "kanji": "猫",
+      "romaji": "neko",
+      "english": "Cat",
+      "bangla": "বিড়াল"
+    },
+    {
+      "id": 4,
+      "jp": "とり",
+      "kanji": "鳥",
+      "romaji": "tori",
+      "english": "Bird",
+      "bangla": "পাখি"
+    },
+    {
+      "id": 5,
+      "jp": "さかな",
+      "kanji": "魚",
+      "romaji": "sakana",
+      "english": "Fish",
+      "bangla": "মাছ"
+    },
+    {
+      "id": 6,
+      "jp": "うま",
+      "kanji": "馬",
+      "romaji": "uma",
+      "english": "Horse",
+      "bangla": "ঘোড়া"
+    },
+    {
+      "id": 7,
+      "jp": "うし",
+      "kanji": "牛",
+      "romaji": "ushi",
+      "english": "Cow",
+      "bangla": "গরু"
+    },
+    {
+      "id": 8,
+      "jp": "ぶた",
+      "kanji": "豚",
+      "romaji": "buta",
+      "english": "Pig",
+      "bangla": "শূকর"
+    },
+    {
+      "id": 9,
+      "jp": "ひつじ",
+      "kanji": "羊",
+      "romaji": "hitsuji",
+      "english": "Sheep",
+      "bangla": "ভেড়া"
+    },
+    {
+      "id": 10,
+      "jp": "やぎ",
+      "kanji": "山羊",
+      "romaji": "yagi",
+      "english": "Goat",
+      "bangla": "ছাগল"
+    },
+    {
+      "id": 11,
+      "jp": "にわとり",
+      "kanji": "鶏",
+      "romaji": "niwatori",
+      "english": "Chicken",
+      "bangla": "মুরগি"
+    },
+    {
+      "id": 12,
+      "jp": "あひる",
+      "kanji": "",
+      "romaji": "ahiru",
+      "english": "Duck",
+      "bangla": "হাঁস"
+    },
+    {
+      "id": 13,
+      "jp": "うさぎ",
+      "kanji": "",
+      "romaji": "usagi",
+      "english": "Rabbit",
+      "bangla": "খরগোশ"
+    },
+    {
+      "id": 14,
+      "jp": "ねずみ",
+      "kanji": "鼠",
+      "romaji": "nezumi",
+      "english": "Mouse, rat",
+      "bangla": "ইঁদুর"
+    },
+    {
+      "id": 15,
+      "jp": "しか",
+      "kanji": "鹿",
+      "romaji": "shika",
+      "english": "Deer",
+      "bangla": "হরিণ"
+    },
+    {
+      "id": 16,
+      "jp": "さる",
+      "kanji": "猿",
+      "romaji": "saru",
+      "english": "Monkey",
+      "bangla": "বানর"
+    },
+    {
+      "id": 17,
+      "jp": "ぞう",
+      "kanji": "象",
+      "romaji": "zou",
+      "english": "Elephant",
+      "bangla": "হাতি"
+    },
+    {
+      "id": 18,
+      "jp": "きりん",
+      "kanji": "",
+      "romaji": "kirin",
+      "english": "Giraffe",
+      "bangla": "জিরাফ"
+    },
+    {
+      "id": 19,
+      "jp": "ライオン",
+      "kanji": "",
+      "romaji": "raion",
+      "english": "Lion",
+      "bangla": "সিংহ"
+    },
+    {
+      "id": 20,
+      "jp": "とら",
+      "kanji": "虎",
+      "romaji": "tora",
+      "english": "Tiger",
+      "bangla": "বাঘ"
+    },
+    {
+      "id": 21,
+      "jp": "くま",
+      "kanji": "熊",
+      "romaji": "kuma",
+      "english": "Bear",
+      "bangla": "ভালুক"
+    },
+    {
+      "id": 22,
+      "jp": "おおかみ",
+      "kanji": "狼",
+      "romaji": "ookami",
+      "english": "Wolf",
+      "bangla": "নেকড়ে"
+    },
+    {
+      "id": 23,
+      "jp": "きつね",
+      "kanji": "狐",
+      "romaji": "kitsune",
+      "english": "Fox",
+      "bangla": "শিয়াল"
+    },
+    {
+      "id": 24,
+      "jp": "パンダ",
+      "kanji": "",
+      "romaji": "panda",
+      "english": "Panda",
+      "bangla": "পান্ডা"
+    },
+    {
+      "id": 25,
+      "jp": "コアラ",
+      "kanji": "",
+      "romaji": "koara",
+      "english": "Koala",
+      "bangla": "কোয়ালা"
+    },
+    {
+      "id": 26,
+      "jp": "かめ",
+      "kanji": "亀",
+      "romaji": "kame",
+      "english": "Turtle",
+      "bangla": "কচ্ছপ"
+    },
+    {
+      "id": 27,
+      "jp": "へび",
+      "kanji": "蛇",
+      "romaji": "hebi",
+      "english": "Snake",
+      "bangla": "সাপ"
+    },
+    {
+      "id": 28,
+      "jp": "かえる",
+      "kanji": "蛙",
+      "romaji": "kaeru",
+      "english": "Frog",
+      "bangla": "ব্যাঙ"
+    },
+    {
+      "id": 29,
+      "jp": "むし",
+      "kanji": "虫",
+      "romaji": "mushi",
+      "english": "Insect",
+      "bangla": "পোকামাকড়"
+    },
+    {
+      "id": 30,
+      "jp": "ちょう",
+      "kanji": "蝶",
+      "romaji": "chou",
+      "english": "Butterfly",
+      "bangla": "প্রজাপতি"
+    },
+    {
+      "id": 31,
+      "jp": "はち",
+      "kanji": "蜂",
+      "romaji": "hachi",
+      "english": "Bee",
+      "bangla": "মৌমাছি"
+    },
+    {
+      "id": 32,
+      "jp": "あり",
+      "kanji": "蟻",
+      "romaji": "ari",
+      "english": "Ant",
+      "bangla": "পিঁপড়া"
+    },
+    {
+      "id": 33,
+      "jp": "くも",
+      "kanji": "蜘蛛",
+      "romaji": "kumo",
+      "english": "Spider",
+      "bangla": "মাকড়সা"
+    },
+    {
+      "id": 34,
+      "jp": "か",
+      "kanji": "蚊",
+      "romaji": "ka",
+      "english": "Mosquito",
+      "bangla": "মশা"
+    },
+    {
+      "id": 35,
+      "jp": "イルカ",
+      "kanji": "",
+      "romaji": "iruka",
+      "english": "Dolphin",
+      "bangla": "ডলফিন"
+    },
+    {
+      "id": 36,
+      "jp": "くじら",
+      "kanji": "鯨",
+      "romaji": "kujira",
+      "english": "Whale",
+      "bangla": "তিমি"
+    },
+    {
+      "id": 37,
+      "jp": "さめ",
+      "kanji": "鮫",
+      "romaji": "same",
+      "english": "Shark",
+      "bangla": "হাঙর"
+    },
+    {
+      "id": 38,
+      "jp": "たこ",
+      "kanji": "蛸",
+      "romaji": "tako",
+      "english": "Octopus",
+      "bangla": "অক্টোপাস"
+    },
+    {
+      "id": 39,
+      "jp": "いか",
+      "kanji": "烏賊",
+      "romaji": "ika",
+      "english": "Squid",
+      "bangla": "স্কুইড"
+    },
+    {
+      "id": 40,
+      "jp": "ペット",
+      "kanji": "",
+      "romaji": "petto",
+      "english": "Pet",
+      "bangla": "পোষা প্রাণী"
+    },
+    {
+      "id": 41,
+      "jp": "しいく",
+      "kanji": "飼育",
+      "romaji": "shiiku",
+      "english": "Animal keeping",
+      "bangla": "পশুপালন"
+    },
+    {
+      "id": 42,
+      "jp": "えさ",
+      "kanji": "",
+      "romaji": "esa",
+      "english": "Animal feed",
+      "bangla": "পশুখাদ্য"
+    },
+    {
+      "id": 43,
+      "jp": "なきごえ",
+      "kanji": "鳴き声",
+      "romaji": "nakigoe",
+      "english": "Animal cry",
+      "bangla": "প্রাণীর ডাক"
+    },
+    {
+      "id": 44,
+      "jp": "やせい",
+      "kanji": "野生",
+      "romaji": "yasei",
+      "english": "Wild",
+      "bangla": "বন্য"
+    },
+    {
+      "id": 45,
+      "jp": "どうぶつえんのしいくいん",
+      "kanji": "動物園の飼育員",
+      "romaji": "doubutsuen no shiikuin",
+      "english": "Zookeeper",
+      "bangla": "চিড়িয়াখানার পরিচর্যাকারী"
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "id": 27,
+  "lesson": 27,
+  "title": "Lesson 27",
+  "words": [
+    {
+      "id": 1,
+      "jp": "かいます",
+      "kanji": "飼います",
+      "romaji": "kaimasu",
+      "english": "to keep, raise (an animal)",
+      "bangla": "পোষা, পালন করা"
+    },
+    {
+      "id": 2,
+      "jp": "はしります",
+      "kanji": "走ります",
+      "romaji": "hashirimasu",
+      "english": "to run, drive",
+      "bangla": "দৌড়ানো, গাড়ি চালানো"
+    },
+    {
+      "id": 3,
+      "jp": "みえます",
+      "kanji": "見えます",
+      "romaji": "miemasu",
+      "english": "can be seen",
+      "bangla": "দেখা যায়"
+    },
+    {
+      "id": 4,
+      "jp": "きこえます",
+      "kanji": "聞こえます",
+      "romaji": "kikoemasu",
+      "english": "can be heard",
+      "bangla": "শোনা যায়"
+    },
+    {
+      "id": 5,
+      "jp": "できます",
+      "kanji": "出来ます",
+      "romaji": "dekimasu",
+      "english": "can do, be completed",
+      "bangla": "তৈরি হওয়া, সম্ভব হওয়া"
+    },
+    {
+      "id": 6,
+      "jp": "ひらきます",
+      "kanji": "開きます",
+      "romaji": "hirakimasu",
+      "english": "to open",
+      "bangla": "খোলা, শুরু করা"
+    },
+    {
+      "id": 7,
+      "jp": "しんぱい",
+      "kanji": "心配",
+      "romaji": "shinpai",
+      "english": "worry",
+      "bangla": "চিন্তা, উদ্বেগ"
+    },
+    {
+      "id": 8,
+      "jp": "ペット",
+      "kanji": "",
+      "romaji": "petto",
+      "english": "pet",
+      "bangla": "পোষা প্রাণী"
+    },
+    {
+      "id": 9,
+      "jp": "とり",
+      "kanji": "鳥",
+      "romaji": "tori",
+      "english": "bird",
+      "bangla": "পাখি"
+    },
+    {
+      "id": 10,
+      "jp": "こえ",
+      "kanji": "声",
+      "romaji": "koe",
+      "english": "voice",
+      "bangla": "কণ্ঠস্বর, আওয়াজ"
+    },
+    {
+      "id": 11,
+      "jp": "なみ",
+      "kanji": "波",
+      "romaji": "nami",
+      "english": "wave",
+      "bangla": "ঢেউ"
+    },
+    {
+      "id": 12,
+      "jp": "はなび",
+      "kanji": "花火",
+      "romaji": "hanabi",
+      "english": "fireworks",
+      "bangla": "আতশবাজি"
+    },
+    {
+      "id": 13,
+      "jp": "どうぐ",
+      "kanji": "道具",
+      "romaji": "dougu",
+      "english": "tool",
+      "bangla": "যন্ত্রপাতি, সরঞ্জাম"
+    },
+    {
+      "id": 14,
+      "jp": "クリーニング",
+      "kanji": "",
+      "romaji": "kuriiningu",
+      "english": "dry cleaning",
+      "bangla": "ড্রাই ক্লিনিং"
+    },
+    {
+      "id": 15,
+      "jp": "いえ",
+      "kanji": "家",
+      "romaji": "ie",
+      "english": "house",
+      "bangla": "বাড়ি"
+    },
+    {
+      "id": 16,
+      "jp": "マンション",
+      "kanji": "",
+      "romaji": "manshon",
+      "english": "apartment building",
+      "bangla": "অ্যাপার্টমেন্ট"
+    },
+    {
+      "id": 17,
+      "jp": "キッチン",
+      "kanji": "",
+      "romaji": "kicchin",
+      "english": "kitchen",
+      "bangla": "রান্নাঘর"
+    },
+    {
+      "id": 18,
+      "jp": "～きょうしつ",
+      "kanji": "～教室",
+      "romaji": "~kyoushitsu",
+      "english": "classroom",
+      "bangla": "শিক্ষাকক্ষ"
+    },
+    {
+      "id": 19,
+      "jp": "パーティールーム",
+      "kanji": "",
+      "romaji": "paatii ruumu",
+      "english": "party room",
+      "bangla": "পার্টি রুম"
+    },
+    {
+      "id": 20,
+      "jp": "かた",
+      "kanji": "方",
+      "romaji": "kata",
+      "english": "person (polite)",
+      "bangla": "ভদ্রলোক, ব্যক্তি"
+    },
+    {
+      "id": 21,
+      "jp": "～ご",
+      "kanji": "～後",
+      "romaji": "~go",
+      "english": "after",
+      "bangla": "পরে"
+    },
+    {
+      "id": 22,
+      "jp": "～しか",
+      "kanji": "",
+      "romaji": "~shika",
+      "english": "only",
+      "bangla": "মাত্র"
+    },
+    {
+      "id": 23,
+      "jp": "ほかの",
+      "kanji": "他の",
+      "romaji": "hoka no",
+      "english": "other",
+      "bangla": "অন্য"
+    },
+    {
+      "id": 24,
+      "jp": "はっきり",
+      "kanji": "",
+      "romaji": "hakkiri",
+      "english": "clearly",
+      "bangla": "স্পষ্টভাবে"
+    },
+    {
+      "id": 25,
+      "jp": "とります",
+      "kanji": "取ります",
+      "romaji": "torimasu",
+      "english": "to take",
+      "bangla": "নেওয়া"
+    },
+    {
+      "id": 26,
+      "jp": "ほとんど",
+      "kanji": "",
+      "romaji": "hotondo",
+      "english": "almost, mostly",
+      "bangla": "প্রায়, অধিকাংশ"
+    },
+    {
+      "id": 27,
+      "jp": "かぐ",
+      "kanji": "家具",
+      "romaji": "kagu",
+      "english": "furniture",
+      "bangla": "আসবাবপত্র"
+    },
+    {
+      "id": 28,
+      "jp": "ほんだな",
+      "kanji": "本棚",
+      "romaji": "hondana",
+      "english": "bookshelf",
+      "bangla": "বইয়ের তাক"
+    },
+    {
+      "id": 29,
+      "jp": "いつか",
+      "kanji": "",
+      "romaji": "itsuka",
+      "english": "someday",
+      "bangla": "কোনো একদিন"
+    },
+    {
+      "id": 30,
+      "jp": "たてます",
+      "kanji": "建てます",
+      "romaji": "tatemasu",
+      "english": "to build",
+      "bangla": "নির্মাণ করা"
+    },
+    {
+      "id": 31,
+      "jp": "すばらしい",
+      "kanji": "",
+      "romaji": "subarashii",
+      "english": "wonderful",
+      "bangla": "চমৎকার"
+    },
+    {
+      "id": 32,
+      "jp": "こどもたち",
+      "kanji": "子供たち",
+      "romaji": "kodomotachi",
+      "english": "children",
+      "bangla": "বাচ্চারা"
+    },
+    {
+      "id": 33,
+      "jp": "だいすき",
+      "kanji": "大好き",
+      "romaji": "daisuki",
+      "english": "like very much",
+      "bangla": "খুব পছন্দ"
+    },
+    {
+      "id": 34,
+      "jp": "しゅじんこう",
+      "kanji": "主人公",
+      "romaji": "shujinkou",
+      "english": "main character",
+      "bangla": "নায়ক-নায়িকা"
+    },
+    {
+      "id": 35,
+      "jp": "かたち",
+      "kanji": "形",
+      "romaji": "katachi",
+      "english": "shape",
+      "bangla": "আকৃতি, গঠন"
+    },
+    {
+      "id": 36,
+      "jp": "ふしぎ",
+      "kanji": "不思議",
+      "romaji": "fushigi",
+      "english": "mysterious",
+      "bangla": "আশ্চর্যজনক"
+    },
+    {
+      "id": 37,
+      "jp": "ポケット",
+      "kanji": "",
+      "romaji": "poketto",
+      "english": "pocket",
+      "bangla": "পকেট"
+    },
+    {
+      "id": 38,
+      "jp": "たとえば",
+      "kanji": "例えば",
+      "romaji": "tatoeba",
+      "english": "for example",
+      "bangla": "উদাহরণস্বরূপ"
+    },
+    {
+      "id": 39,
+      "jp": "つけます",
+      "kanji": "付けます",
+      "romaji": "tsukemasu",
+      "english": "to attach",
+      "bangla": "লাগানো, সংযুক্ত করা"
+    },
+    {
+      "id": 40,
+      "jp": "じゆうに",
+      "kanji": "自由に",
+      "romaji": "jiyuu ni",
+      "english": "freely",
+      "bangla": "স্বাধীনভাবে"
+    },
+    {
+      "id": 41,
+      "jp": "そら",
+      "kanji": "空",
+      "romaji": "sora",
+      "english": "sky",
+      "bangla": "আকাশ"
+    },
+    {
+      "id": 42,
+      "jp": "とびます",
+      "kanji": "飛びます",
+      "romaji": "tobimasu",
+      "english": "to fly",
+      "bangla": "উড়া"
+    },
+    {
+      "id": 43,
+      "jp": "むかし",
+      "kanji": "昔",
+      "romaji": "mukashi",
+      "english": "long ago",
+      "bangla": "অনেকদিন আগে"
+    },
+    {
+      "id": 44,
+      "jp": "じぶん",
+      "kanji": "自分",
+      "romaji": "jibun",
+      "english": "oneself",
+      "bangla": "নিজে"
+    },
+    {
+      "id": 45,
+      "jp": "しょうらい",
+      "kanji": "将来",
+      "romaji": "shourai",
+      "english": "future",
+      "bangla": "ভবিষ্যৎ"
+    },
+    {
+      "id": 46,
+      "jp": "ドラえもん",
+      "kanji": "",
+      "romaji": "Doraemon",
+      "english": "Doraemon",
+      "bangla": "ডোরেমন"
+    }
+  ]
+}

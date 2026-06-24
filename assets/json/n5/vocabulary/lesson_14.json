@@ -1,0 +1,367 @@
+{
+  "id": 14,
+  "lesson": 14,
+  "title": "Lesson 14",
+  "words": [
+    {
+      "id": 1,
+      "jp": "よみます",
+      "kanji": "読みます",
+      "romaji": "yomimasu",
+      "english": "Read",
+      "bangla": "পড়া"
+    },
+    {
+      "id": 2,
+      "jp": "かきます",
+      "kanji": "書きます",
+      "romaji": "kakimasu",
+      "english": "Write",
+      "bangla": "লেখা"
+    },
+    {
+      "id": 3,
+      "jp": "ききます",
+      "kanji": "聞きます",
+      "romaji": "kikimasu",
+      "english": "Listen, ask",
+      "bangla": "শোনা, জিজ্ঞাসা করা"
+    },
+    {
+      "id": 4,
+      "jp": "はなします",
+      "kanji": "話します",
+      "romaji": "hanashimasu",
+      "english": "Speak",
+      "bangla": "কথা বলা"
+    },
+    {
+      "id": 5,
+      "jp": "おぼえます",
+      "kanji": "覚えます",
+      "romaji": "oboemasu",
+      "english": "Remember",
+      "bangla": "মনে রাখা"
+    },
+    {
+      "id": 6,
+      "jp": "わすれます",
+      "kanji": "忘れます",
+      "romaji": "wasuremasu",
+      "english": "Forget",
+      "bangla": "ভুলে যাওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "あけます",
+      "kanji": "開けます",
+      "romaji": "akemasu",
+      "english": "Open",
+      "bangla": "খোলা"
+    },
+    {
+      "id": 8,
+      "jp": "しめます",
+      "kanji": "閉めます",
+      "romaji": "shimemasu",
+      "english": "Close",
+      "bangla": "বন্ধ করা"
+    },
+    {
+      "id": 9,
+      "jp": "たちます",
+      "kanji": "立ちます",
+      "romaji": "tachimasu",
+      "english": "Stand up",
+      "bangla": "দাঁড়ানো"
+    },
+    {
+      "id": 10,
+      "jp": "すわります",
+      "kanji": "座ります",
+      "romaji": "suwarimasu",
+      "english": "Sit down",
+      "bangla": "বসা"
+    },
+    {
+      "id": 11,
+      "jp": "もちます",
+      "kanji": "持ちます",
+      "romaji": "mochimasu",
+      "english": "Hold, carry",
+      "bangla": "ধরা, বহন করা"
+    },
+    {
+      "id": 12,
+      "jp": "おきます",
+      "kanji": "置きます",
+      "romaji": "okimasu",
+      "english": "Put, place",
+      "bangla": "রাখা"
+    },
+    {
+      "id": 13,
+      "jp": "つかいます",
+      "kanji": "使います",
+      "romaji": "tsukaimasu",
+      "english": "Use",
+      "bangla": "ব্যবহার করা"
+    },
+    {
+      "id": 14,
+      "jp": "つくります",
+      "kanji": "作ります",
+      "romaji": "tsukurimasu",
+      "english": "Make",
+      "bangla": "তৈরি করা"
+    },
+    {
+      "id": 15,
+      "jp": "なおします",
+      "kanji": "直します",
+      "romaji": "naoshimasu",
+      "english": "Repair, correct",
+      "bangla": "মেরামত করা"
+    },
+    {
+      "id": 16,
+      "jp": "あらいます",
+      "kanji": "洗います",
+      "romaji": "araimasu",
+      "english": "Wash",
+      "bangla": "ধোয়া"
+    },
+    {
+      "id": 17,
+      "jp": "けします",
+      "kanji": "消します",
+      "romaji": "keshimasu",
+      "english": "Turn off, erase",
+      "bangla": "বন্ধ করা, মুছে ফেলা"
+    },
+    {
+      "id": 18,
+      "jp": "つけます",
+      "kanji": "付けます",
+      "romaji": "tsukemasu",
+      "english": "Turn on, attach",
+      "bangla": "চালু করা, লাগানো"
+    },
+    {
+      "id": 19,
+      "jp": "ひらきます",
+      "kanji": "開きます",
+      "romaji": "hirakimasu",
+      "english": "Open (door/event)",
+      "bangla": "খুলে যাওয়া"
+    },
+    {
+      "id": 20,
+      "jp": "とじます",
+      "kanji": "閉じます",
+      "romaji": "tojimasu",
+      "english": "Close (book/eyes)",
+      "bangla": "বন্ধ করা"
+    },
+    {
+      "id": 21,
+      "jp": "あげます",
+      "kanji": "",
+      "romaji": "agemasu",
+      "english": "Give",
+      "bangla": "দেওয়া"
+    },
+    {
+      "id": 22,
+      "jp": "もらいます",
+      "kanji": "",
+      "romaji": "moraimasu",
+      "english": "Receive",
+      "bangla": "গ্রহণ করা"
+    },
+    {
+      "id": 23,
+      "jp": "かします",
+      "kanji": "貸します",
+      "romaji": "kashimasu",
+      "english": "Lend",
+      "bangla": "ধার দেওয়া"
+    },
+    {
+      "id": 24,
+      "jp": "かります",
+      "kanji": "借ります",
+      "romaji": "karimasu",
+      "english": "Borrow",
+      "bangla": "ধার নেওয়া"
+    },
+    {
+      "id": 25,
+      "jp": "おしえます",
+      "kanji": "教えます",
+      "romaji": "oshiemasu",
+      "english": "Teach",
+      "bangla": "শেখানো"
+    },
+    {
+      "id": 26,
+      "jp": "ならいます",
+      "kanji": "習います",
+      "romaji": "naraimasu",
+      "english": "Learn",
+      "bangla": "শেখা"
+    },
+    {
+      "id": 27,
+      "jp": "れんしゅうします",
+      "kanji": "練習します",
+      "romaji": "renshuu shimasu",
+      "english": "Practice",
+      "bangla": "অনুশীলন করা"
+    },
+    {
+      "id": 28,
+      "jp": "しつもんします",
+      "kanji": "質問します",
+      "romaji": "shitsumon shimasu",
+      "english": "Ask a question",
+      "bangla": "প্রশ্ন করা"
+    },
+    {
+      "id": 29,
+      "jp": "へんじします",
+      "kanji": "返事します",
+      "romaji": "henji shimasu",
+      "english": "Reply",
+      "bangla": "উত্তর দেওয়া"
+    },
+    {
+      "id": 30,
+      "jp": "でんわします",
+      "kanji": "電話します",
+      "romaji": "denwa shimasu",
+      "english": "Call by phone",
+      "bangla": "ফোন করা"
+    },
+    {
+      "id": 31,
+      "jp": "しょうかいします",
+      "kanji": "紹介します",
+      "romaji": "shoukai shimasu",
+      "english": "Introduce",
+      "bangla": "পরিচয় করিয়ে দেওয়া"
+    },
+    {
+      "id": 32,
+      "jp": "てつだいます",
+      "kanji": "手伝います",
+      "romaji": "tetsudaimasu",
+      "english": "Help",
+      "bangla": "সাহায্য করা"
+    },
+    {
+      "id": 33,
+      "jp": "まちます",
+      "kanji": "待ちます",
+      "romaji": "machimasu",
+      "english": "Wait",
+      "bangla": "অপেক্ষা করা"
+    },
+    {
+      "id": 34,
+      "jp": "いそがします",
+      "kanji": "急がします",
+      "romaji": "isogasimasu",
+      "english": "Hurry someone",
+      "bangla": "তাড়া দেওয়া"
+    },
+    {
+      "id": 35,
+      "jp": "はいります",
+      "kanji": "入ります",
+      "romaji": "hairimasu",
+      "english": "Enter",
+      "bangla": "প্রবেশ করা"
+    },
+    {
+      "id": 36,
+      "jp": "でます",
+      "kanji": "出ます",
+      "romaji": "demasu",
+      "english": "Exit, leave",
+      "bangla": "বের হওয়া"
+    },
+    {
+      "id": 37,
+      "jp": "あがります",
+      "kanji": "上がります",
+      "romaji": "agarimasu",
+      "english": "Go up",
+      "bangla": "উপরে ওঠা"
+    },
+    {
+      "id": 38,
+      "jp": "さがります",
+      "kanji": "下がります",
+      "romaji": "sagarimasu",
+      "english": "Go down",
+      "bangla": "নিচে নামা"
+    },
+    {
+      "id": 39,
+      "jp": "はしります",
+      "kanji": "走ります",
+      "romaji": "hashirimasu",
+      "english": "Run",
+      "bangla": "দৌড়ানো"
+    },
+    {
+      "id": 40,
+      "jp": "あるきます",
+      "kanji": "歩きます",
+      "romaji": "arukimasu",
+      "english": "Walk",
+      "bangla": "হাঁটা"
+    },
+    {
+      "id": 41,
+      "jp": "とびます",
+      "kanji": "飛びます",
+      "romaji": "tobimasu",
+      "english": "Fly, jump",
+      "bangla": "উড়া, লাফ দেওয়া"
+    },
+    {
+      "id": 42,
+      "jp": "およぎます",
+      "kanji": "泳ぎます",
+      "romaji": "oyogimasu",
+      "english": "Swim",
+      "bangla": "সাঁতার কাটা"
+    },
+    {
+      "id": 43,
+      "jp": "のぼります",
+      "kanji": "登ります",
+      "romaji": "noborimasu",
+      "english": "Climb",
+      "bangla": "আরোহন করা"
+    },
+    {
+      "id": 44,
+      "jp": "おります",
+      "kanji": "降ります",
+      "romaji": "orimasu",
+      "english": "Get off, descend",
+      "bangla": "নামা"
+    },
+    {
+      "id": 45,
+      "jp": "うごきます",
+      "kanji": "動きます",
+      "romaji": "ugokimasu",
+      "english": "Move",
+      "bangla": "নড়াচড়া করা"
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "id": 24,
+  "lesson": 24,
+  "title": "Lesson 24",
+  "words": [
+    {
+      "id": 1,
+      "jp": "おはようございます",
+      "kanji": "",
+      "romaji": "ohayou gozaimasu",
+      "english": "Good morning",
+      "bangla": "সুপ্রভাত"
+    },
+    {
+      "id": 2,
+      "jp": "こんにちは",
+      "kanji": "",
+      "romaji": "konnichiwa",
+      "english": "Hello, good afternoon",
+      "bangla": "হ্যালো, শুভ অপরাহ্ন"
+    },
+    {
+      "id": 3,
+      "jp": "こんばんは",
+      "kanji": "",
+      "romaji": "konbanwa",
+      "english": "Good evening",
+      "bangla": "শুভ সন্ধ্যা"
+    },
+    {
+      "id": 4,
+      "jp": "おやすみなさい",
+      "kanji": "",
+      "romaji": "oyasuminasai",
+      "english": "Good night",
+      "bangla": "শুভ রাত্রি"
+    },
+    {
+      "id": 5,
+      "jp": "さようなら",
+      "kanji": "",
+      "romaji": "sayounara",
+      "english": "Goodbye",
+      "bangla": "বিদায়"
+    },
+    {
+      "id": 6,
+      "jp": "ありがとうございます",
+      "kanji": "",
+      "romaji": "arigatou gozaimasu",
+      "english": "Thank you",
+      "bangla": "ধন্যবাদ"
+    },
+    {
+      "id": 7,
+      "jp": "どういたしまして",
+      "kanji": "",
+      "romaji": "dou itashimashite",
+      "english": "You're welcome",
+      "bangla": "স্বাগতম"
+    },
+    {
+      "id": 8,
+      "jp": "すみません",
+      "kanji": "",
+      "romaji": "sumimasen",
+      "english": "Excuse me, sorry",
+      "bangla": "মাফ করবেন"
+    },
+    {
+      "id": 9,
+      "jp": "ごめんなさい",
+      "kanji": "",
+      "romaji": "gomennasai",
+      "english": "I'm sorry",
+      "bangla": "আমি দুঃখিত"
+    },
+    {
+      "id": 10,
+      "jp": "おねがいします",
+      "kanji": "",
+      "romaji": "onegaishimasu",
+      "english": "Please",
+      "bangla": "অনুগ্রহ করে"
+    },
+    {
+      "id": 11,
+      "jp": "はい",
+      "kanji": "",
+      "romaji": "hai",
+      "english": "Yes",
+      "bangla": "হ্যাঁ"
+    },
+    {
+      "id": 12,
+      "jp": "いいえ",
+      "kanji": "",
+      "romaji": "iie",
+      "english": "No",
+      "bangla": "না"
+    },
+    {
+      "id": 13,
+      "jp": "わかりました",
+      "kanji": "",
+      "romaji": "wakarimashita",
+      "english": "Understood",
+      "bangla": "বুঝেছি"
+    },
+    {
+      "id": 14,
+      "jp": "わかりません",
+      "kanji": "",
+      "romaji": "wakarimasen",
+      "english": "I don't understand",
+      "bangla": "আমি বুঝতে পারছি না"
+    },
+    {
+      "id": 15,
+      "jp": "だいじょうぶです",
+      "kanji": "大丈夫です",
+      "romaji": "daijoubu desu",
+      "english": "It's okay",
+      "bangla": "ঠিক আছে"
+    },
+    {
+      "id": 16,
+      "jp": "だめです",
+      "kanji": "",
+      "romaji": "dame desu",
+      "english": "Not allowed, no good",
+      "bangla": "ঠিক নয়"
+    },
+    {
+      "id": 17,
+      "jp": "もちろん",
+      "kanji": "",
+      "romaji": "mochiron",
+      "english": "Of course",
+      "bangla": "অবশ্যই"
+    },
+    {
+      "id": 18,
+      "jp": "たぶん",
+      "kanji": "",
+      "romaji": "tabun",
+      "english": "Maybe",
+      "bangla": "হয়তো"
+    },
+    {
+      "id": 19,
+      "jp": "ほんとうですか",
+      "kanji": "本当ですか",
+      "romaji": "hontou desu ka",
+      "english": "Really?",
+      "bangla": "সত্যি?"
+    },
+    {
+      "id": 20,
+      "jp": "そうです",
+      "kanji": "",
+      "romaji": "sou desu",
+      "english": "That's right",
+      "bangla": "ঠিক তাই"
+    },
+    {
+      "id": 21,
+      "jp": "もういちどおねがいします",
+      "kanji": "もう一度お願いします",
+      "romaji": "mou ichido onegaishimasu",
+      "english": "Please say it again",
+      "bangla": "আরেকবার বলবেন"
+    },
+    {
+      "id": 22,
+      "jp": "ゆっくりおねがいします",
+      "kanji": "",
+      "romaji": "yukkuri onegaishimasu",
+      "english": "Please speak slowly",
+      "bangla": "ধীরে বলুন"
+    },
+    {
+      "id": 23,
+      "jp": "てつだってください",
+      "kanji": "手伝ってください",
+      "romaji": "tetsudatte kudasai",
+      "english": "Please help me",
+      "bangla": "আমাকে সাহায্য করুন"
+    },
+    {
+      "id": 24,
+      "jp": "しつもんがあります",
+      "kanji": "質問があります",
+      "romaji": "shitsumon ga arimasu",
+      "english": "I have a question",
+      "bangla": "আমার একটি প্রশ্ন আছে"
+    },
+    {
+      "id": 25,
+      "jp": "どういういみですか",
+      "kanji": "どういう意味ですか",
+      "romaji": "dou iu imi desu ka",
+      "english": "What does it mean?",
+      "bangla": "এর অর্থ কী?"
+    },
+    {
+      "id": 26,
+      "jp": "なまえはなんですか",
+      "kanji": "名前は何ですか",
+      "romaji": "namae wa nan desu ka",
+      "english": "What is your name?",
+      "bangla": "আপনার নাম কী?"
+    },
+    {
+      "id": 27,
+      "jp": "はじめまして",
+      "kanji": "",
+      "romaji": "hajimemashite",
+      "english": "Nice to meet you",
+      "bangla": "আপনার সাথে পরিচিত হয়ে ভালো লাগলো"
+    },
+    {
+      "id": 28,
+      "jp": "よろしくおねがいします",
+      "kanji": "",
+      "romaji": "yoroshiku onegaishimasu",
+      "english": "Please treat me well",
+      "bangla": "সহযোগিতা করবেন"
+    },
+    {
+      "id": 29,
+      "jp": "こちらこそ",
+      "kanji": "",
+      "romaji": "kochira koso",
+      "english": "Likewise",
+      "bangla": "আমারও তাই"
+    },
+    {
+      "id": 30,
+      "jp": "げんきですか",
+      "kanji": "元気ですか",
+      "romaji": "genki desu ka",
+      "english": "How are you?",
+      "bangla": "আপনি কেমন আছেন?"
+    },
+    {
+      "id": 31,
+      "jp": "げんきです",
+      "kanji": "元気です",
+      "romaji": "genki desu",
+      "english": "I am fine",
+      "bangla": "আমি ভালো আছি"
+    },
+    {
+      "id": 32,
+      "jp": "いくらですか",
+      "kanji": "",
+      "romaji": "ikura desu ka",
+      "english": "How much is it?",
+      "bangla": "এটার দাম কত?"
+    },
+    {
+      "id": 33,
+      "jp": "これをください",
+      "kanji": "",
+      "romaji": "kore o kudasai",
+      "english": "Please give me this",
+      "bangla": "এটা দিন"
+    },
+    {
+      "id": 34,
+      "jp": "べつのものがありますか",
+      "kanji": "別の物がありますか",
+      "romaji": "betsu no mono ga arimasu ka",
+      "english": "Do you have another one?",
+      "bangla": "অন্যটি আছে কি?"
+    },
+    {
+      "id": 35,
+      "jp": "おすすめはなんですか",
+      "kanji": "",
+      "romaji": "osusume wa nan desu ka",
+      "english": "What do you recommend?",
+      "bangla": "আপনি কী সুপারিশ করবেন?"
+    },
+    {
+      "id": 36,
+      "jp": "メニューをください",
+      "kanji": "",
+      "romaji": "menyuu o kudasai",
+      "english": "Please give me the menu",
+      "bangla": "মেনু দিন"
+    },
+    {
+      "id": 37,
+      "jp": "みずをください",
+      "kanji": "水をください",
+      "romaji": "mizu o kudasai",
+      "english": "Please give me water",
+      "bangla": "পানি দিন"
+    },
+    {
+      "id": 38,
+      "jp": "おいしかったです",
+      "kanji": "",
+      "romaji": "oishikatta desu",
+      "english": "It was delicious",
+      "bangla": "খুব সুস্বাদু ছিল"
+    },
+    {
+      "id": 39,
+      "jp": "ごちそうさまでした",
+      "kanji": "",
+      "romaji": "gochisousama deshita",
+      "english": "Thank you for the meal",
+      "bangla": "খাবারের জন্য ধন্যবাদ"
+    },
+    {
+      "id": 40,
+      "jp": "きをつけて",
+      "kanji": "気を付けて",
+      "romaji": "ki o tsukete",
+      "english": "Take care",
+      "bangla": "সাবধানে থাকুন"
+    },
+    {
+      "id": 41,
+      "jp": "またあした",
+      "kanji": "また明日",
+      "romaji": "mata ashita",
+      "english": "See you tomorrow",
+      "bangla": "আগামীকাল দেখা হবে"
+    },
+    {
+      "id": 42,
+      "jp": "またね",
+      "kanji": "",
+      "romaji": "mata ne",
+      "english": "See you",
+      "bangla": "আবার দেখা হবে"
+    },
+    {
+      "id": 43,
+      "jp": "おつかれさまでした",
+      "kanji": "",
+      "romaji": "otsukaresama deshita",
+      "english": "Good job today",
+      "bangla": "আজকের কাজের জন্য ধন্যবাদ"
+    },
+    {
+      "id": 44,
+      "jp": "しつれいします",
+      "kanji": "失礼します",
+      "romaji": "shitsurei shimasu",
+      "english": "Excuse me",
+      "bangla": "মাফ করবেন"
+    },
+    {
+      "id": 45,
+      "jp": "またおあいしましょう",
+      "kanji": "またお会いしましょう",
+      "romaji": "mata oai shimashou",
+      "english": "Let's meet again",
+      "bangla": "আবার দেখা হবে"
+    }
+  ]
+}

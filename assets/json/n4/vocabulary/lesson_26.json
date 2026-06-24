@@ -1,0 +1,383 @@
+{
+  "id": 26,
+  "lesson": 26,
+  "title": "Lesson 26",
+  "words": [
+    {
+      "id": 1,
+      "jp": "みます",
+      "kanji": "見ます",
+      "romaji": "mimasu",
+      "english": "to see, to examine",
+      "bangla": "দেখা, পরীক্ষা করা"
+    },
+    {
+      "id": 2,
+      "jp": "さがします",
+      "kanji": "探します",
+      "romaji": "sagashimasu",
+      "english": "to search, to look for",
+      "bangla": "খোঁজা, সন্ধান করা"
+    },
+    {
+      "id": 3,
+      "jp": "おくれます",
+      "kanji": "遅れます",
+      "romaji": "okuremasu",
+      "english": "to be late",
+      "bangla": "দেরি করা, দেরি হওয়া"
+    },
+    {
+      "id": 4,
+      "jp": "まにあいます",
+      "kanji": "間に合います",
+      "romaji": "maniaimasu",
+      "english": "to be in time",
+      "bangla": "সময়মতো পৌঁছানো"
+    },
+    {
+      "id": 5,
+      "jp": "やります",
+      "kanji": "",
+      "romaji": "yarimasu",
+      "english": "to do",
+      "bangla": "করা"
+    },
+    {
+      "id": 6,
+      "jp": "ひろいます",
+      "kanji": "拾います",
+      "romaji": "hiroimasu",
+      "english": "to pick up",
+      "bangla": "কুড়িয়ে পাওয়া, তুলে নেওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "れんらくします",
+      "kanji": "連絡します",
+      "romaji": "renraku shimasu",
+      "english": "to contact",
+      "bangla": "যোগাযোগ করা"
+    },
+    {
+      "id": 8,
+      "jp": "きぶんがいい",
+      "kanji": "気分がいい",
+      "romaji": "kibun ga ii",
+      "english": "feel good",
+      "bangla": "ভালো লাগা"
+    },
+    {
+      "id": 9,
+      "jp": "きぶんがわるい",
+      "kanji": "気分が悪い",
+      "romaji": "kibun ga warui",
+      "english": "feel bad, feel sick",
+      "bangla": "খারাপ লাগা"
+    },
+    {
+      "id": 10,
+      "jp": "うんどうかい",
+      "kanji": "運動会",
+      "romaji": "undoukai",
+      "english": "sports festival",
+      "bangla": "ক্রীড়া অনুষ্ঠান"
+    },
+    {
+      "id": 11,
+      "jp": "ぼんおどり",
+      "kanji": "盆踊り",
+      "romaji": "bon odori",
+      "english": "Bon dance festival",
+      "bangla": "বন উৎসবের নাচ"
+    },
+    {
+      "id": 12,
+      "jp": "フリーマーケット",
+      "kanji": "",
+      "romaji": "furii maaketto",
+      "english": "flea market",
+      "bangla": "ফ্রি মার্কেট"
+    },
+    {
+      "id": 13,
+      "jp": "ばしょ",
+      "kanji": "場所",
+      "romaji": "basho",
+      "english": "place",
+      "bangla": "স্থান, জায়গা"
+    },
+    {
+      "id": 14,
+      "jp": "ボランティア",
+      "kanji": "",
+      "romaji": "borantia",
+      "english": "volunteer",
+      "bangla": "স্বেচ্ছাসেবক"
+    },
+    {
+      "id": 15,
+      "jp": "さいふ",
+      "kanji": "財布",
+      "romaji": "saifu",
+      "english": "wallet",
+      "bangla": "মানিব্যাগ"
+    },
+    {
+      "id": 16,
+      "jp": "ごみ",
+      "kanji": "",
+      "romaji": "gomi",
+      "english": "garbage, trash",
+      "bangla": "আবর্জনা, ময়লা"
+    },
+    {
+      "id": 17,
+      "jp": "こっかいぎじどう",
+      "kanji": "国会議事堂",
+      "romaji": "kokkai gijidou",
+      "english": "National Diet Building",
+      "bangla": "জাপানের সংসদ ভবন"
+    },
+    {
+      "id": 18,
+      "jp": "へいじつ",
+      "kanji": "平日",
+      "romaji": "heijitsu",
+      "english": "weekday",
+      "bangla": "কাজের দিন"
+    },
+    {
+      "id": 19,
+      "jp": "～べん",
+      "kanji": "～弁",
+      "romaji": "~ben",
+      "english": "dialect",
+      "bangla": "উপভাষা"
+    },
+    {
+      "id": 20,
+      "jp": "こんど",
+      "kanji": "今度",
+      "romaji": "kondo",
+      "english": "next time",
+      "bangla": "পরবর্তী সময়"
+    },
+    {
+      "id": 21,
+      "jp": "ずいぶん",
+      "kanji": "",
+      "romaji": "zuibun",
+      "english": "very, quite",
+      "bangla": "অনেক, প্রচুর"
+    },
+    {
+      "id": 22,
+      "jp": "ちょくせつ",
+      "kanji": "直接",
+      "romaji": "chokusetsu",
+      "english": "directly",
+      "bangla": "সরাসরি"
+    },
+    {
+      "id": 23,
+      "jp": "いつでも",
+      "kanji": "",
+      "romaji": "itsudemo",
+      "english": "anytime",
+      "bangla": "যেকোনো সময়"
+    },
+    {
+      "id": 24,
+      "jp": "どこでも",
+      "kanji": "",
+      "romaji": "dokodemo",
+      "english": "anywhere",
+      "bangla": "যেকোনো স্থান"
+    },
+    {
+      "id": 25,
+      "jp": "だれでも",
+      "kanji": "誰でも",
+      "romaji": "daredemo",
+      "english": "anyone",
+      "bangla": "যেকেউ"
+    },
+    {
+      "id": 26,
+      "jp": "なんでも",
+      "kanji": "何でも",
+      "romaji": "nandemo",
+      "english": "anything",
+      "bangla": "যেকোনো জিনিস"
+    },
+    {
+      "id": 27,
+      "jp": "こんな",
+      "kanji": "",
+      "romaji": "konna",
+      "english": "like this",
+      "bangla": "এই রকম"
+    },
+    {
+      "id": 28,
+      "jp": "そんな",
+      "kanji": "",
+      "romaji": "sonna",
+      "english": "like that",
+      "bangla": "সেই রকম"
+    },
+    {
+      "id": 29,
+      "jp": "あんな",
+      "kanji": "",
+      "romaji": "anna",
+      "english": "like that over there",
+      "bangla": "ঐ রকম"
+    },
+    {
+      "id": 30,
+      "jp": "エドヤストア",
+      "kanji": "",
+      "romaji": "Edoya Store",
+      "english": "Edoya Store",
+      "bangla": "এদোয়া স্টোর"
+    },
+    {
+      "id": 31,
+      "jp": "かいわ",
+      "kanji": "会話",
+      "romaji": "kaiwa",
+      "english": "conversation",
+      "bangla": "কথোপকথন"
+    },
+    {
+      "id": 32,
+      "jp": "かたづきます",
+      "kanji": "片付きます",
+      "romaji": "katazukimasu",
+      "english": "to be put in order",
+      "bangla": "গোছানো"
+    },
+    {
+      "id": 33,
+      "jp": "だします",
+      "kanji": "出します",
+      "romaji": "dashimasu",
+      "english": "to put out",
+      "bangla": "ফেলা, রাখা"
+    },
+    {
+      "id": 34,
+      "jp": "もえるごみ",
+      "kanji": "燃えるごみ",
+      "romaji": "moeru gomi",
+      "english": "burnable garbage",
+      "bangla": "পোড়ানো যায় এমন ময়লা"
+    },
+    {
+      "id": 35,
+      "jp": "おきば",
+      "kanji": "置き場",
+      "romaji": "okiba",
+      "english": "place to put things",
+      "bangla": "রাখার স্থান"
+    },
+    {
+      "id": 36,
+      "jp": "よこ",
+      "kanji": "横",
+      "romaji": "yoko",
+      "english": "side",
+      "bangla": "পাশে"
+    },
+    {
+      "id": 37,
+      "jp": "びん",
+      "kanji": "瓶",
+      "romaji": "bin",
+      "english": "bottle",
+      "bangla": "বোতল"
+    },
+    {
+      "id": 38,
+      "jp": "かん",
+      "kanji": "缶",
+      "romaji": "kan",
+      "english": "can",
+      "bangla": "ক্যান"
+    },
+    {
+      "id": 39,
+      "jp": "ガス",
+      "kanji": "",
+      "romaji": "gasu",
+      "english": "gas",
+      "bangla": "গ্যাস"
+    },
+    {
+      "id": 40,
+      "jp": "うちゅう",
+      "kanji": "宇宙",
+      "romaji": "uchuu",
+      "english": "space, universe",
+      "bangla": "মহাকাশ"
+    },
+    {
+      "id": 41,
+      "jp": "～さま",
+      "kanji": "～様",
+      "romaji": "~sama",
+      "english": "Mr./Mrs. (honorific)",
+      "bangla": "মহোদয়"
+    },
+    {
+      "id": 42,
+      "jp": "うちゅうせん",
+      "kanji": "宇宙船",
+      "romaji": "uchuusen",
+      "english": "spaceship",
+      "bangla": "মহাকাশযান"
+    },
+    {
+      "id": 43,
+      "jp": "こわい",
+      "kanji": "怖い",
+      "romaji": "kowai",
+      "english": "scary",
+      "bangla": "ভয়ঙ্কর"
+    },
+    {
+      "id": 44,
+      "jp": "うちゅうステーション",
+      "kanji": "宇宙ステーション",
+      "romaji": "uchuu suteeshon",
+      "english": "space station",
+      "bangla": "মহাকাশ স্টেশন"
+    },
+    {
+      "id": 45,
+      "jp": "ちがいます",
+      "kanji": "違います",
+      "romaji": "chigaimasu",
+      "english": "to be different",
+      "bangla": "ভিন্ন, আলাদা"
+    },
+    {
+      "id": 46,
+      "jp": "うちゅうひこうし",
+      "kanji": "宇宙飛行士",
+      "romaji": "uchuu hikoushi",
+      "english": "astronaut",
+      "bangla": "মহাকাশচারী"
+    },
+    {
+      "id": 47,
+      "jp": "ほしであきひこ",
+      "kanji": "星出彰彦",
+      "romaji": "Hoshide Akihiko",
+      "english": "Japanese astronaut",
+      "bangla": "জাপানি মহাকাশচারীর নাম"
+    }
+  ]
+}

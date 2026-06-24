@@ -1,0 +1,367 @@
+{
+  "id": 8,
+  "lesson": 8,
+  "title": "Lesson 08",
+  "words": [
+    {
+      "id": 1,
+      "jp": "かいもの",
+      "kanji": "買い物",
+      "romaji": "kaimono",
+      "english": "Shopping",
+      "bangla": "কেনাকাটা"
+    },
+    {
+      "id": 2,
+      "jp": "みせ",
+      "kanji": "店",
+      "romaji": "mise",
+      "english": "Shop, store",
+      "bangla": "দোকান"
+    },
+    {
+      "id": 3,
+      "jp": "うりば",
+      "kanji": "売り場",
+      "romaji": "uriba",
+      "english": "Sales floor",
+      "bangla": "বিক্রয় বিভাগ"
+    },
+    {
+      "id": 4,
+      "jp": "かいけい",
+      "kanji": "会計",
+      "romaji": "kaikei",
+      "english": "Bill, payment",
+      "bangla": "বিল, মূল্য পরিশোধ"
+    },
+    {
+      "id": 5,
+      "jp": "ねだん",
+      "kanji": "値段",
+      "romaji": "nedan",
+      "english": "Price",
+      "bangla": "দাম"
+    },
+    {
+      "id": 6,
+      "jp": "やすい",
+      "kanji": "安い",
+      "romaji": "yasui",
+      "english": "Cheap",
+      "bangla": "সস্তা"
+    },
+    {
+      "id": 7,
+      "jp": "たかい",
+      "kanji": "高い",
+      "romaji": "takai",
+      "english": "Expensive",
+      "bangla": "দামি"
+    },
+    {
+      "id": 8,
+      "jp": "うります",
+      "kanji": "売ります",
+      "romaji": "urimasu",
+      "english": "Sell",
+      "bangla": "বিক্রি করা"
+    },
+    {
+      "id": 9,
+      "jp": "かいます",
+      "kanji": "買います",
+      "romaji": "kaimasu",
+      "english": "Buy",
+      "bangla": "কেনা"
+    },
+    {
+      "id": 10,
+      "jp": "おかね",
+      "kanji": "お金",
+      "romaji": "okane",
+      "english": "Money",
+      "bangla": "টাকা"
+    },
+    {
+      "id": 11,
+      "jp": "えん",
+      "kanji": "円",
+      "romaji": "en",
+      "english": "Yen",
+      "bangla": "ইয়েন"
+    },
+    {
+      "id": 12,
+      "jp": "せんえん",
+      "kanji": "千円",
+      "romaji": "sen en",
+      "english": "1000 yen",
+      "bangla": "১০০০ ইয়েন"
+    },
+    {
+      "id": 13,
+      "jp": "おつり",
+      "kanji": "お釣り",
+      "romaji": "otsuri",
+      "english": "Change",
+      "bangla": "খুচরা টাকা"
+    },
+    {
+      "id": 14,
+      "jp": "ふく",
+      "kanji": "服",
+      "romaji": "fuku",
+      "english": "Clothes",
+      "bangla": "কাপড়"
+    },
+    {
+      "id": 15,
+      "jp": "シャツ",
+      "kanji": "",
+      "romaji": "shatsu",
+      "english": "Shirt",
+      "bangla": "শার্ট"
+    },
+    {
+      "id": 16,
+      "jp": "ズボン",
+      "kanji": "",
+      "romaji": "zubon",
+      "english": "Trousers",
+      "bangla": "প্যান্ট"
+    },
+    {
+      "id": 17,
+      "jp": "くつ",
+      "kanji": "靴",
+      "romaji": "kutsu",
+      "english": "Shoes",
+      "bangla": "জুতা"
+    },
+    {
+      "id": 18,
+      "jp": "ぼうし",
+      "kanji": "帽子",
+      "romaji": "boushi",
+      "english": "Hat",
+      "bangla": "টুপি"
+    },
+    {
+      "id": 19,
+      "jp": "コート",
+      "kanji": "",
+      "romaji": "kooto",
+      "english": "Coat",
+      "bangla": "কোট"
+    },
+    {
+      "id": 20,
+      "jp": "セーター",
+      "kanji": "",
+      "romaji": "seetaa",
+      "english": "Sweater",
+      "bangla": "সুইটার"
+    },
+    {
+      "id": 21,
+      "jp": "かばん",
+      "kanji": "",
+      "romaji": "kaban",
+      "english": "Bag",
+      "bangla": "ব্যাগ"
+    },
+    {
+      "id": 22,
+      "jp": "さいふ",
+      "kanji": "財布",
+      "romaji": "saifu",
+      "english": "Wallet",
+      "bangla": "মানিব্যাগ"
+    },
+    {
+      "id": 23,
+      "jp": "とけい",
+      "kanji": "時計",
+      "romaji": "tokei",
+      "english": "Watch, clock",
+      "bangla": "ঘড়ি"
+    },
+    {
+      "id": 24,
+      "jp": "アクセサリー",
+      "kanji": "",
+      "romaji": "akusesarii",
+      "english": "Accessory",
+      "bangla": "অলংকার"
+    },
+    {
+      "id": 25,
+      "jp": "ゆびわ",
+      "kanji": "指輪",
+      "romaji": "yubiwa",
+      "english": "Ring",
+      "bangla": "আংটি"
+    },
+    {
+      "id": 26,
+      "jp": "くろ",
+      "kanji": "黒",
+      "romaji": "kuro",
+      "english": "Black",
+      "bangla": "কালো"
+    },
+    {
+      "id": 27,
+      "jp": "しろ",
+      "kanji": "白",
+      "romaji": "shiro",
+      "english": "White",
+      "bangla": "সাদা"
+    },
+    {
+      "id": 28,
+      "jp": "あか",
+      "kanji": "赤",
+      "romaji": "aka",
+      "english": "Red",
+      "bangla": "লাল"
+    },
+    {
+      "id": 29,
+      "jp": "あお",
+      "kanji": "青",
+      "romaji": "ao",
+      "english": "Blue",
+      "bangla": "নীল"
+    },
+    {
+      "id": 30,
+      "jp": "きいろ",
+      "kanji": "黄色",
+      "romaji": "kiiro",
+      "english": "Yellow",
+      "bangla": "হলুদ"
+    },
+    {
+      "id": 31,
+      "jp": "みどり",
+      "kanji": "緑",
+      "romaji": "midori",
+      "english": "Green",
+      "bangla": "সবুজ"
+    },
+    {
+      "id": 32,
+      "jp": "サイズ",
+      "kanji": "",
+      "romaji": "saizu",
+      "english": "Size",
+      "bangla": "সাইজ"
+    },
+    {
+      "id": 33,
+      "jp": "おおきい",
+      "kanji": "大きい",
+      "romaji": "ookii",
+      "english": "Large",
+      "bangla": "বড়"
+    },
+    {
+      "id": 34,
+      "jp": "ちいさい",
+      "kanji": "小さい",
+      "romaji": "chiisai",
+      "english": "Small",
+      "bangla": "ছোট"
+    },
+    {
+      "id": 35,
+      "jp": "ながい",
+      "kanji": "長い",
+      "romaji": "nagai",
+      "english": "Long",
+      "bangla": "লম্বা"
+    },
+    {
+      "id": 36,
+      "jp": "みじかい",
+      "kanji": "短い",
+      "romaji": "mijikai",
+      "english": "Short",
+      "bangla": "খাটো, ছোট"
+    },
+    {
+      "id": 37,
+      "jp": "きゃく",
+      "kanji": "客",
+      "romaji": "kyaku",
+      "english": "Customer",
+      "bangla": "ক্রেতা"
+    },
+    {
+      "id": 38,
+      "jp": "てんいん",
+      "kanji": "店員",
+      "romaji": "tenin",
+      "english": "Shop clerk",
+      "bangla": "দোকানের কর্মচারী"
+    },
+    {
+      "id": 39,
+      "jp": "げんきん",
+      "kanji": "現金",
+      "romaji": "genkin",
+      "english": "Cash",
+      "bangla": "নগদ টাকা"
+    },
+    {
+      "id": 40,
+      "jp": "クレジットカード",
+      "kanji": "",
+      "romaji": "kurejitto kaado",
+      "english": "Credit card",
+      "bangla": "ক্রেডিট কার্ড"
+    },
+    {
+      "id": 41,
+      "jp": "わりびき",
+      "kanji": "割引",
+      "romaji": "waribiki",
+      "english": "Discount",
+      "bangla": "ছাড়"
+    },
+    {
+      "id": 42,
+      "jp": "バーゲン",
+      "kanji": "",
+      "romaji": "baagen",
+      "english": "Sale",
+      "bangla": "সেল"
+    },
+    {
+      "id": 43,
+      "jp": "しょうひん",
+      "kanji": "商品",
+      "romaji": "shouhin",
+      "english": "Product",
+      "bangla": "পণ্য"
+    },
+    {
+      "id": 44,
+      "jp": "ほしい",
+      "kanji": "",
+      "romaji": "hoshii",
+      "english": "Want",
+      "bangla": "চাই"
+    },
+    {
+      "id": 45,
+      "jp": "えらびます",
+      "kanji": "選びます",
+      "romaji": "erabimasu",
+      "english": "Choose",
+      "bangla": "নির্বাচন করা"
+    }
+  ]
+}

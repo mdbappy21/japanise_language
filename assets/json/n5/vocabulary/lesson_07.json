@@ -1,0 +1,367 @@
+{
+  "id": 7,
+  "lesson": 7,
+  "title": "Lesson 07",
+  "words": [
+    {
+      "id": 1,
+      "jp": "たべもの",
+      "kanji": "食べ物",
+      "romaji": "tabemono",
+      "english": "Food",
+      "bangla": "খাবার"
+    },
+    {
+      "id": 2,
+      "jp": "のみもの",
+      "kanji": "飲み物",
+      "romaji": "nomimono",
+      "english": "Drink",
+      "bangla": "পানীয়"
+    },
+    {
+      "id": 3,
+      "jp": "ごはん",
+      "kanji": "ご飯",
+      "romaji": "gohan",
+      "english": "Rice, meal",
+      "bangla": "ভাত, খাবার"
+    },
+    {
+      "id": 4,
+      "jp": "パン",
+      "kanji": "",
+      "romaji": "pan",
+      "english": "Bread",
+      "bangla": "রুটি"
+    },
+    {
+      "id": 5,
+      "jp": "たまご",
+      "kanji": "卵",
+      "romaji": "tamago",
+      "english": "Egg",
+      "bangla": "ডিম"
+    },
+    {
+      "id": 6,
+      "jp": "にく",
+      "kanji": "肉",
+      "romaji": "niku",
+      "english": "Meat",
+      "bangla": "মাংস"
+    },
+    {
+      "id": 7,
+      "jp": "ぎゅうにく",
+      "kanji": "牛肉",
+      "romaji": "gyuuniku",
+      "english": "Beef",
+      "bangla": "গরুর মাংস"
+    },
+    {
+      "id": 8,
+      "jp": "とりにく",
+      "kanji": "鶏肉",
+      "romaji": "toriniku",
+      "english": "Chicken",
+      "bangla": "মুরগির মাংস"
+    },
+    {
+      "id": 9,
+      "jp": "さかな",
+      "kanji": "魚",
+      "romaji": "sakana",
+      "english": "Fish",
+      "bangla": "মাছ"
+    },
+    {
+      "id": 10,
+      "jp": "やさい",
+      "kanji": "野菜",
+      "romaji": "yasai",
+      "english": "Vegetable",
+      "bangla": "সবজি"
+    },
+    {
+      "id": 11,
+      "jp": "くだもの",
+      "kanji": "果物",
+      "romaji": "kudamono",
+      "english": "Fruit",
+      "bangla": "ফল"
+    },
+    {
+      "id": 12,
+      "jp": "りんご",
+      "kanji": "",
+      "romaji": "ringo",
+      "english": "Apple",
+      "bangla": "আপেল"
+    },
+    {
+      "id": 13,
+      "jp": "みかん",
+      "kanji": "",
+      "romaji": "mikan",
+      "english": "Mandarin orange",
+      "bangla": "কমলা"
+    },
+    {
+      "id": 14,
+      "jp": "バナナ",
+      "kanji": "",
+      "romaji": "banana",
+      "english": "Banana",
+      "bangla": "কলা"
+    },
+    {
+      "id": 15,
+      "jp": "いちご",
+      "kanji": "",
+      "romaji": "ichigo",
+      "english": "Strawberry",
+      "bangla": "স্ট্রবেরি"
+    },
+    {
+      "id": 16,
+      "jp": "おちゃ",
+      "kanji": "お茶",
+      "romaji": "ocha",
+      "english": "Tea",
+      "bangla": "চা"
+    },
+    {
+      "id": 17,
+      "jp": "こうちゃ",
+      "kanji": "紅茶",
+      "romaji": "koucha",
+      "english": "Black tea",
+      "bangla": "লাল চা"
+    },
+    {
+      "id": 18,
+      "jp": "コーヒー",
+      "kanji": "",
+      "romaji": "koohii",
+      "english": "Coffee",
+      "bangla": "কফি"
+    },
+    {
+      "id": 19,
+      "jp": "ぎゅうにゅう",
+      "kanji": "牛乳",
+      "romaji": "gyuunyuu",
+      "english": "Milk",
+      "bangla": "দুধ"
+    },
+    {
+      "id": 20,
+      "jp": "みず",
+      "kanji": "水",
+      "romaji": "mizu",
+      "english": "Water",
+      "bangla": "পানি"
+    },
+    {
+      "id": 21,
+      "jp": "ジュース",
+      "kanji": "",
+      "romaji": "juusu",
+      "english": "Juice",
+      "bangla": "জুস"
+    },
+    {
+      "id": 22,
+      "jp": "ビール",
+      "kanji": "",
+      "romaji": "biiru",
+      "english": "Beer",
+      "bangla": "বিয়ার"
+    },
+    {
+      "id": 23,
+      "jp": "ケーキ",
+      "kanji": "",
+      "romaji": "keeki",
+      "english": "Cake",
+      "bangla": "কেক"
+    },
+    {
+      "id": 24,
+      "jp": "アイスクリーム",
+      "kanji": "",
+      "romaji": "aisukuriimu",
+      "english": "Ice cream",
+      "bangla": "আইসক্রিম"
+    },
+    {
+      "id": 25,
+      "jp": "チョコレート",
+      "kanji": "",
+      "romaji": "chokoreeto",
+      "english": "Chocolate",
+      "bangla": "চকলেট"
+    },
+    {
+      "id": 26,
+      "jp": "さとう",
+      "kanji": "砂糖",
+      "romaji": "satou",
+      "english": "Sugar",
+      "bangla": "চিনি"
+    },
+    {
+      "id": 27,
+      "jp": "しお",
+      "kanji": "塩",
+      "romaji": "shio",
+      "english": "Salt",
+      "bangla": "লবণ"
+    },
+    {
+      "id": 28,
+      "jp": "しょうゆ",
+      "kanji": "醤油",
+      "romaji": "shouyu",
+      "english": "Soy sauce",
+      "bangla": "সয়াসস"
+    },
+    {
+      "id": 29,
+      "jp": "カレー",
+      "kanji": "",
+      "romaji": "karee",
+      "english": "Curry",
+      "bangla": "কারি"
+    },
+    {
+      "id": 30,
+      "jp": "スープ",
+      "kanji": "",
+      "romaji": "suupu",
+      "english": "Soup",
+      "bangla": "স্যুপ"
+    },
+    {
+      "id": 31,
+      "jp": "ラーメン",
+      "kanji": "",
+      "romaji": "raamen",
+      "english": "Ramen",
+      "bangla": "রামেন"
+    },
+    {
+      "id": 32,
+      "jp": "うどん",
+      "kanji": "",
+      "romaji": "udon",
+      "english": "Udon",
+      "bangla": "উদোন"
+    },
+    {
+      "id": 33,
+      "jp": "そば",
+      "kanji": "",
+      "romaji": "soba",
+      "english": "Soba noodles",
+      "bangla": "সোবা নুডলস"
+    },
+    {
+      "id": 34,
+      "jp": "すし",
+      "kanji": "寿司",
+      "romaji": "sushi",
+      "english": "Sushi",
+      "bangla": "সুশি"
+    },
+    {
+      "id": 35,
+      "jp": "おべんとう",
+      "kanji": "お弁当",
+      "romaji": "obentou",
+      "english": "Lunch box",
+      "bangla": "লাঞ্চ বক্স"
+    },
+    {
+      "id": 36,
+      "jp": "レストランメニュー",
+      "kanji": "",
+      "romaji": "resutoran menyuu",
+      "english": "Restaurant menu",
+      "bangla": "রেস্টুরেন্ট মেনু"
+    },
+    {
+      "id": 37,
+      "jp": "ちゅうもん",
+      "kanji": "注文",
+      "romaji": "chuumon",
+      "english": "Order",
+      "bangla": "অর্ডার"
+    },
+    {
+      "id": 38,
+      "jp": "りょうり",
+      "kanji": "料理",
+      "romaji": "ryouri",
+      "english": "Dish, cuisine",
+      "bangla": "রান্না, খাবার"
+    },
+    {
+      "id": 39,
+      "jp": "ナイフ",
+      "kanji": "",
+      "romaji": "naifu",
+      "english": "Knife",
+      "bangla": "ছুরি"
+    },
+    {
+      "id": 40,
+      "jp": "フォーク",
+      "kanji": "",
+      "romaji": "fooku",
+      "english": "Fork",
+      "bangla": "কাঁটা চামচ"
+    },
+    {
+      "id": 41,
+      "jp": "スプーン",
+      "kanji": "",
+      "romaji": "supuun",
+      "english": "Spoon",
+      "bangla": "চামচ"
+    },
+    {
+      "id": 42,
+      "jp": "はし",
+      "kanji": "箸",
+      "romaji": "hashi",
+      "english": "Chopsticks",
+      "bangla": "খাওয়ার কাঠি"
+    },
+    {
+      "id": 43,
+      "jp": "さら",
+      "kanji": "皿",
+      "romaji": "sara",
+      "english": "Plate",
+      "bangla": "প্লেট"
+    },
+    {
+      "id": 44,
+      "jp": "コップ",
+      "kanji": "",
+      "romaji": "koppu",
+      "english": "Cup, glass",
+      "bangla": "গ্লাস"
+    },
+    {
+      "id": 45,
+      "jp": "おなか",
+      "kanji": "",
+      "romaji": "onaka",
+      "english": "Stomach, belly",
+      "bangla": "পেট"
+    }
+  ]
+}

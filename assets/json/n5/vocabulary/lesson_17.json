@@ -1,0 +1,367 @@
+{
+  "id": 17,
+  "lesson": 17,
+  "title": "Lesson 17",
+  "words": [
+    {
+      "id": 1,
+      "jp": "しごと",
+      "kanji": "仕事",
+      "romaji": "shigoto",
+      "english": "Work, job",
+      "bangla": "কাজ, চাকরি"
+    },
+    {
+      "id": 2,
+      "jp": "かいしゃ",
+      "kanji": "会社",
+      "romaji": "kaisha",
+      "english": "Company",
+      "bangla": "কোম্পানি"
+    },
+    {
+      "id": 3,
+      "jp": "かいしゃいん",
+      "kanji": "会社員",
+      "romaji": "kaishain",
+      "english": "Office worker",
+      "bangla": "কোম্পানির কর্মচারী"
+    },
+    {
+      "id": 4,
+      "jp": "じむしょ",
+      "kanji": "事務所",
+      "romaji": "jimusho",
+      "english": "Office",
+      "bangla": "অফিস"
+    },
+    {
+      "id": 5,
+      "jp": "しゃちょう",
+      "kanji": "社長",
+      "romaji": "shachou",
+      "english": "Company president",
+      "bangla": "কোম্পানির সভাপতি"
+    },
+    {
+      "id": 6,
+      "jp": "ぶちょう",
+      "kanji": "部長",
+      "romaji": "buchou",
+      "english": "Department manager",
+      "bangla": "বিভাগীয় প্রধান"
+    },
+    {
+      "id": 7,
+      "jp": "どうりょう",
+      "kanji": "同僚",
+      "romaji": "douryou",
+      "english": "Colleague",
+      "bangla": "সহকর্মী"
+    },
+    {
+      "id": 8,
+      "jp": "アルバイト",
+      "kanji": "",
+      "romaji": "arubaito",
+      "english": "Part-time job",
+      "bangla": "খণ্ডকালীন চাকরি"
+    },
+    {
+      "id": 9,
+      "jp": "ぎんこういん",
+      "kanji": "銀行員",
+      "romaji": "ginkouin",
+      "english": "Bank employee",
+      "bangla": "ব্যাংক কর্মচারী"
+    },
+    {
+      "id": 10,
+      "jp": "いしゃ",
+      "kanji": "医者",
+      "romaji": "isha",
+      "english": "Doctor",
+      "bangla": "ডাক্তার"
+    },
+    {
+      "id": 11,
+      "jp": "エンジニア",
+      "kanji": "",
+      "romaji": "enjinia",
+      "english": "Engineer",
+      "bangla": "প্রকৌশলী"
+    },
+    {
+      "id": 12,
+      "jp": "けいさつかん",
+      "kanji": "警察官",
+      "romaji": "keisatsukan",
+      "english": "Police officer",
+      "bangla": "পুলিশ কর্মকর্তা"
+    },
+    {
+      "id": 13,
+      "jp": "てんいん",
+      "kanji": "店員",
+      "romaji": "tenin",
+      "english": "Shop employee",
+      "bangla": "দোকানের কর্মচারী"
+    },
+    {
+      "id": 14,
+      "jp": "うけつけ",
+      "kanji": "受付",
+      "romaji": "uketsuke",
+      "english": "Reception desk",
+      "bangla": "রিসেপশন"
+    },
+    {
+      "id": 15,
+      "jp": "かいぎ",
+      "kanji": "会議",
+      "romaji": "kaigi",
+      "english": "Meeting",
+      "bangla": "সভা"
+    },
+    {
+      "id": 16,
+      "jp": "よてい",
+      "kanji": "予定",
+      "romaji": "yotei",
+      "english": "Schedule, plan",
+      "bangla": "সময়সূচী, পরিকল্পনা"
+    },
+    {
+      "id": 17,
+      "jp": "やくそく",
+      "kanji": "約束",
+      "romaji": "yakusoku",
+      "english": "Appointment, promise",
+      "bangla": "অ্যাপয়েন্টমেন্ট, প্রতিশ্রুতি"
+    },
+    {
+      "id": 18,
+      "jp": "めいし",
+      "kanji": "名刺",
+      "romaji": "meishi",
+      "english": "Business card",
+      "bangla": "ভিজিটিং কার্ড"
+    },
+    {
+      "id": 19,
+      "jp": "しりょう",
+      "kanji": "資料",
+      "romaji": "shiryou",
+      "english": "Document, material",
+      "bangla": "নথি, তথ্যপত্র"
+    },
+    {
+      "id": 20,
+      "jp": "ファイル",
+      "kanji": "",
+      "romaji": "fairu",
+      "english": "File",
+      "bangla": "ফাইল"
+    },
+    {
+      "id": 21,
+      "jp": "パソコン",
+      "kanji": "",
+      "romaji": "pasokon",
+      "english": "Personal computer",
+      "bangla": "কম্পিউটার"
+    },
+    {
+      "id": 22,
+      "jp": "プリンター",
+      "kanji": "",
+      "romaji": "purintaa",
+      "english": "Printer",
+      "bangla": "প্রিন্টার"
+    },
+    {
+      "id": 23,
+      "jp": "コピーき",
+      "kanji": "コピー機",
+      "romaji": "kopii ki",
+      "english": "Photocopier",
+      "bangla": "ফটোকপি মেশিন"
+    },
+    {
+      "id": 24,
+      "jp": "でんたく",
+      "kanji": "電卓",
+      "romaji": "dentaku",
+      "english": "Calculator",
+      "bangla": "ক্যালকুলেটর"
+    },
+    {
+      "id": 25,
+      "jp": "つくえ",
+      "kanji": "机",
+      "romaji": "tsukue",
+      "english": "Desk",
+      "bangla": "ডেস্ক"
+    },
+    {
+      "id": 26,
+      "jp": "いす",
+      "kanji": "椅子",
+      "romaji": "isu",
+      "english": "Chair",
+      "bangla": "চেয়ার"
+    },
+    {
+      "id": 27,
+      "jp": "いんさつ",
+      "kanji": "印刷",
+      "romaji": "insatsu",
+      "english": "Printing",
+      "bangla": "মুদ্রণ"
+    },
+    {
+      "id": 28,
+      "jp": "コピーします",
+      "kanji": "",
+      "romaji": "kopii shimasu",
+      "english": "Make a copy",
+      "bangla": "কপি করা"
+    },
+    {
+      "id": 29,
+      "jp": "サインします",
+      "kanji": "",
+      "romaji": "sain shimasu",
+      "english": "Sign",
+      "bangla": "স্বাক্ষর করা"
+    },
+    {
+      "id": 30,
+      "jp": "そうだんします",
+      "kanji": "相談します",
+      "romaji": "soudan shimasu",
+      "english": "Consult",
+      "bangla": "পরামর্শ করা"
+    },
+    {
+      "id": 31,
+      "jp": "れんらくします",
+      "kanji": "連絡します",
+      "romaji": "renraku shimasu",
+      "english": "Contact",
+      "bangla": "যোগাযোগ করা"
+    },
+    {
+      "id": 32,
+      "jp": "せつめいします",
+      "kanji": "説明します",
+      "romaji": "setsumei shimasu",
+      "english": "Explain",
+      "bangla": "ব্যাখ্যা করা"
+    },
+    {
+      "id": 33,
+      "jp": "りかいします",
+      "kanji": "理解します",
+      "romaji": "rikai shimasu",
+      "english": "Understand",
+      "bangla": "বুঝতে পারা"
+    },
+    {
+      "id": 34,
+      "jp": "さんせいします",
+      "kanji": "賛成します",
+      "romaji": "sansei shimasu",
+      "english": "Agree",
+      "bangla": "সম্মত হওয়া"
+    },
+    {
+      "id": 35,
+      "jp": "はんたいします",
+      "kanji": "反対します",
+      "romaji": "hantai shimasu",
+      "english": "Disagree",
+      "bangla": "অসম্মত হওয়া"
+    },
+    {
+      "id": 36,
+      "jp": "しゅっちょう",
+      "kanji": "出張",
+      "romaji": "shucchou",
+      "english": "Business trip",
+      "bangla": "অফিসিয়াল সফর"
+    },
+    {
+      "id": 37,
+      "jp": "ざんぎょう",
+      "kanji": "残業",
+      "romaji": "zangyou",
+      "english": "Overtime work",
+      "bangla": "অতিরিক্ত কাজ"
+    },
+    {
+      "id": 38,
+      "jp": "きゅうりょう",
+      "kanji": "給料",
+      "romaji": "kyuuryou",
+      "english": "Salary",
+      "bangla": "বেতন"
+    },
+    {
+      "id": 39,
+      "jp": "やすみじかん",
+      "kanji": "休み時間",
+      "romaji": "yasumi jikan",
+      "english": "Break time",
+      "bangla": "বিরতির সময়"
+    },
+    {
+      "id": 40,
+      "jp": "ひるやすみ",
+      "kanji": "昼休み",
+      "romaji": "hiru yasumi",
+      "english": "Lunch break",
+      "bangla": "দুপুরের বিরতি"
+    },
+    {
+      "id": 41,
+      "jp": "しゅうしょく",
+      "kanji": "就職",
+      "romaji": "shuushoku",
+      "english": "Employment",
+      "bangla": "চাকরিতে যোগদান"
+    },
+    {
+      "id": 42,
+      "jp": "たいしょく",
+      "kanji": "退職",
+      "romaji": "taishoku",
+      "english": "Retirement, resignation",
+      "bangla": "চাকরি ছাড়া"
+    },
+    {
+      "id": 43,
+      "jp": "りれきしょ",
+      "kanji": "履歴書",
+      "romaji": "rirekisho",
+      "english": "Resume",
+      "bangla": "জীবনবৃত্তান্ত"
+    },
+    {
+      "id": 44,
+      "jp": "めんせつ",
+      "kanji": "面接",
+      "romaji": "mensetsu",
+      "english": "Interview",
+      "bangla": "সাক্ষাৎকার"
+    },
+    {
+      "id": 45,
+      "jp": "けいやく",
+      "kanji": "契約",
+      "romaji": "keiyaku",
+      "english": "Contract",
+      "bangla": "চুক্তি"
+    }
+  ]
+}

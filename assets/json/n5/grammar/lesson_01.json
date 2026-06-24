@@ -1,0 +1,188 @@
+{
+  "lessonId": 1,
+  "title": "Lesson 01",
+  "subtitle": "পরিচয় ও দেশ",
+  "totalRules": 6,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "N1 は N2 です",
+      "shortMeaning": "পরিচয় দেওয়া",
+      "content": {
+        "meaning": "N1 হলো N2",
+        "structure": "N1 + は + N2 + です",
+        "explanation": [
+          "N1 = Subject",
+          "は (wa) Topic Marker",
+          "N2 = পরিচয় বা অবস্থা",
+          "です = ভদ্র সমাপ্তি"
+        ],
+        "notes": [
+          "Verb থাকলে です ব্যবহার হবে না।",
+          "Verb sentence হলে ます ব্যবহৃত হবে।"
+        ],
+        "examples": [
+          {
+            "jp": "わたし は マイクミラ です。",
+            "romaji": "Watashi wa Maiku Mira desu.",
+            "bn": "আমি মাইক মিলার।"
+          },
+          {
+            "jp": "わたし は がくせい です。",
+            "romaji": "Watashi wa gakusei desu.",
+            "bn": "আমি ছাত্র।"
+          },
+          {
+            "jp": "わたし は いしゃ です。",
+            "romaji": "Watashi wa isha desu.",
+            "bn": "আমি ডাক্তার।"
+          },
+          {
+            "jp": "わたし は かいしゃいん です。",
+            "romaji": "Watashi wa kaishain desu.",
+            "bn": "আমি কোম্পানির কর্মচারী।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "N1 は N2 じゃありません",
+      "shortMeaning": "নেতিবাচক পরিচয়",
+      "content": {
+        "meaning": "N1 হলো না N2",
+        "structure": "N1 + は + N2 + じゃありません",
+        "forms": [
+          {
+            "name": "Present Positive",
+            "pattern": "です"
+          },
+          {
+            "name": "Present Negative",
+            "pattern": "じゃありません"
+          },
+          {
+            "name": "Past Positive",
+            "pattern": "でした"
+          },
+          {
+            "name": "Past Negative",
+            "pattern": "じゃありませんでした"
+          }
+        ],
+        "examples": [
+          {
+            "jp": "わたし は がくせい じゃありません。",
+            "bn": "আমি ছাত্র নই।"
+          },
+          {
+            "jp": "わたし は がくせい でした。",
+            "bn": "আমি ছাত্র ছিলাম।"
+          },
+          {
+            "jp": "わたし は がくせい じゃありませんでした。",
+            "bn": "আমি ছাত্র ছিলাম না।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "Sentence + か",
+      "shortMeaning": "প্রশ্ন করা",
+      "content": {
+        "meaning": "প্রশ্নবোধক বাক্য",
+        "structure": "Sentence + か",
+        "explanation": [
+          "か হলো প্রশ্নবোধক Particle",
+          "বাক্যের শেষে বসে",
+          "ですか হলে উত্তরে です ব্যবহৃত হয়",
+          "ますか হলে উত্তরে ます ব্যবহৃত হয়"
+        ],
+        "examples": [
+          {
+            "jp": "あなた は がくせい ですか。",
+            "bn": "তুমি কি ছাত্র?"
+          },
+          {
+            "jp": "ミラさん は アメリカじん ですか。",
+            "bn": "মিরা সান কি আমেরিকান?"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "～も",
+      "shortMeaning": "এছাড়াও / ও",
+      "content": {
+        "meaning": "ও, এছাড়াও",
+        "structure": "Noun + も",
+        "explanation": [
+          "は এর পরিবর্তে も ব্যবহৃত হয়",
+          "একই তথ্য অন্য কারও ক্ষেত্রেও সত্য হলে ব্যবহার করা হয়"
+        ],
+        "examples": [
+          {
+            "jp": "わたし は がくせい です。",
+            "bn": "আমি ছাত্র।"
+          },
+          {
+            "jp": "あなた も がくせい です。",
+            "bn": "তুমিও ছাত্র।"
+          },
+          {
+            "jp": "あのかた も がくせい です。",
+            "bn": "উনিও ছাত্র।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "ruleTitle": "N1 の N2",
+      "shortMeaning": "এর / Of",
+      "content": {
+        "meaning": "এর, Of",
+        "structure": "N1 + の + N2",
+        "explanation": [
+          "の একটি Possessive Particle",
+          "দুটি Noun কে সংযুক্ত করে"
+        ],
+        "examples": [
+          {
+            "jp": "わたし は だいがく の がくせい です。",
+            "bn": "আমি বিশ্ববিদ্যালয়ের ছাত্র।"
+          },
+          {
+            "jp": "ミラさん は IMC の しゃいん です。",
+            "bn": "মিরা সান IMC এর কর্মচারী।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "ruleTitle": "～さん",
+      "shortMeaning": "সম্মানসূচক",
+      "content": {
+        "meaning": "Mr. / Mrs. / Ms.",
+        "structure": "Name + さん",
+        "explanation": [
+          "প্রাপ্তবয়স্ক ব্যক্তির নামের পরে ব্যবহৃত হয়",
+          "সম্মান প্রকাশ করে"
+        ],
+        "examples": [
+          {
+            "jp": "ミラさん",
+            "bn": "মিরা সান"
+          },
+          {
+            "jp": "やまださん",
+            "bn": "ইয়ামাদা সান"
+          }
+        ]
+      }
+    }
+  ]
+}

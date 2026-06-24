@@ -1,0 +1,367 @@
+{
+  "id": 3,
+  "lesson": 3,
+  "title": "Lesson 03",
+  "words": [
+    {
+      "id": 1,
+      "jp": "ここ",
+      "kanji": "",
+      "romaji": "koko",
+      "english": "Here",
+      "bangla": "এখানে"
+    },
+    {
+      "id": 2,
+      "jp": "そこ",
+      "kanji": "",
+      "romaji": "soko",
+      "english": "There (near you)",
+      "bangla": "ওখানে"
+    },
+    {
+      "id": 3,
+      "jp": "あそこ",
+      "kanji": "",
+      "romaji": "asoko",
+      "english": "Over there",
+      "bangla": "ওইখানে"
+    },
+    {
+      "id": 4,
+      "jp": "どこ",
+      "kanji": "",
+      "romaji": "doko",
+      "english": "Where",
+      "bangla": "কোথায়"
+    },
+    {
+      "id": 5,
+      "jp": "こちら",
+      "kanji": "",
+      "romaji": "kochira",
+      "english": "This way",
+      "bangla": "এই দিকে"
+    },
+    {
+      "id": 6,
+      "jp": "そちら",
+      "kanji": "",
+      "romaji": "sochira",
+      "english": "That way",
+      "bangla": "ওই দিকে"
+    },
+    {
+      "id": 7,
+      "jp": "あちら",
+      "kanji": "",
+      "romaji": "achira",
+      "english": "That way over there",
+      "bangla": "সেই দিকে"
+    },
+    {
+      "id": 8,
+      "jp": "どちら",
+      "kanji": "",
+      "romaji": "dochira",
+      "english": "Which way",
+      "bangla": "কোন দিকে"
+    },
+    {
+      "id": 9,
+      "jp": "うち",
+      "kanji": "家",
+      "romaji": "uchi",
+      "english": "Home",
+      "bangla": "বাড়ি"
+    },
+    {
+      "id": 10,
+      "jp": "まち",
+      "kanji": "町",
+      "romaji": "machi",
+      "english": "Town",
+      "bangla": "শহর"
+    },
+    {
+      "id": 11,
+      "jp": "みち",
+      "kanji": "道",
+      "romaji": "michi",
+      "english": "Road",
+      "bangla": "রাস্তা"
+    },
+    {
+      "id": 12,
+      "jp": "えき",
+      "kanji": "駅",
+      "romaji": "eki",
+      "english": "Station",
+      "bangla": "স্টেশন"
+    },
+    {
+      "id": 13,
+      "jp": "くうこう",
+      "kanji": "空港",
+      "romaji": "kuukou",
+      "english": "Airport",
+      "bangla": "বিমানবন্দর"
+    },
+    {
+      "id": 14,
+      "jp": "みなと",
+      "kanji": "港",
+      "romaji": "minato",
+      "english": "Port",
+      "bangla": "বন্দর"
+    },
+    {
+      "id": 15,
+      "jp": "ホテル",
+      "kanji": "",
+      "romaji": "hoteru",
+      "english": "Hotel",
+      "bangla": "হোটেল"
+    },
+    {
+      "id": 16,
+      "jp": "レストラン",
+      "kanji": "",
+      "romaji": "resutoran",
+      "english": "Restaurant",
+      "bangla": "রেস্টুরেন্ট"
+    },
+    {
+      "id": 17,
+      "jp": "きっさてん",
+      "kanji": "喫茶店",
+      "romaji": "kissaten",
+      "english": "Coffee shop",
+      "bangla": "কফি শপ"
+    },
+    {
+      "id": 18,
+      "jp": "ほんや",
+      "kanji": "本屋",
+      "romaji": "honya",
+      "english": "Bookstore",
+      "bangla": "বইয়ের দোকান"
+    },
+    {
+      "id": 19,
+      "jp": "ぎんこう",
+      "kanji": "銀行",
+      "romaji": "ginkou",
+      "english": "Bank",
+      "bangla": "ব্যাংক"
+    },
+    {
+      "id": 20,
+      "jp": "ゆうびんきょく",
+      "kanji": "郵便局",
+      "romaji": "yuubinkyoku",
+      "english": "Post office",
+      "bangla": "ডাকঘর"
+    },
+    {
+      "id": 21,
+      "jp": "びょういん",
+      "kanji": "病院",
+      "romaji": "byouin",
+      "english": "Hospital",
+      "bangla": "হাসপাতাল"
+    },
+    {
+      "id": 22,
+      "jp": "こうえん",
+      "kanji": "公園",
+      "romaji": "kouen",
+      "english": "Park",
+      "bangla": "উদ্যান"
+    },
+    {
+      "id": 23,
+      "jp": "デパート",
+      "kanji": "",
+      "romaji": "depaato",
+      "english": "Department store",
+      "bangla": "ডিপার্টমেন্ট স্টোর"
+    },
+    {
+      "id": 24,
+      "jp": "スーパー",
+      "kanji": "",
+      "romaji": "suupaa",
+      "english": "Supermarket",
+      "bangla": "সুপারমার্কেট"
+    },
+    {
+      "id": 25,
+      "jp": "コンビニ",
+      "kanji": "",
+      "romaji": "konbini",
+      "english": "Convenience store",
+      "bangla": "কনভিনিয়েন্স স্টোর"
+    },
+    {
+      "id": 26,
+      "jp": "こうばん",
+      "kanji": "交番",
+      "romaji": "kouban",
+      "english": "Police box",
+      "bangla": "পুলিশ বক্স"
+    },
+    {
+      "id": 27,
+      "jp": "てら",
+      "kanji": "寺",
+      "romaji": "tera",
+      "english": "Temple",
+      "bangla": "মন্দির"
+    },
+    {
+      "id": 28,
+      "jp": "じんじゃ",
+      "kanji": "神社",
+      "romaji": "jinja",
+      "english": "Shrine",
+      "bangla": "শিন্তো মন্দির"
+    },
+    {
+      "id": 29,
+      "jp": "はし",
+      "kanji": "橋",
+      "romaji": "hashi",
+      "english": "Bridge",
+      "bangla": "সেতু"
+    },
+    {
+      "id": 30,
+      "jp": "かわ",
+      "kanji": "川",
+      "romaji": "kawa",
+      "english": "River",
+      "bangla": "নদী"
+    },
+    {
+      "id": 31,
+      "jp": "うみ",
+      "kanji": "海",
+      "romaji": "umi",
+      "english": "Sea",
+      "bangla": "সমুদ্র"
+    },
+    {
+      "id": 32,
+      "jp": "やま",
+      "kanji": "山",
+      "romaji": "yama",
+      "english": "Mountain",
+      "bangla": "পাহাড়"
+    },
+    {
+      "id": 33,
+      "jp": "もり",
+      "kanji": "森",
+      "romaji": "mori",
+      "english": "Forest",
+      "bangla": "বন"
+    },
+    {
+      "id": 34,
+      "jp": "いけ",
+      "kanji": "池",
+      "romaji": "ike",
+      "english": "Pond",
+      "bangla": "পুকুর"
+    },
+    {
+      "id": 35,
+      "jp": "しま",
+      "kanji": "島",
+      "romaji": "shima",
+      "english": "Island",
+      "bangla": "দ্বীপ"
+    },
+    {
+      "id": 36,
+      "jp": "むら",
+      "kanji": "村",
+      "romaji": "mura",
+      "english": "Village",
+      "bangla": "গ্রাম"
+    },
+    {
+      "id": 37,
+      "jp": "ひがし",
+      "kanji": "東",
+      "romaji": "higashi",
+      "english": "East",
+      "bangla": "পূর্ব"
+    },
+    {
+      "id": 38,
+      "jp": "にし",
+      "kanji": "西",
+      "romaji": "nishi",
+      "english": "West",
+      "bangla": "পশ্চিম"
+    },
+    {
+      "id": 39,
+      "jp": "みなみ",
+      "kanji": "南",
+      "romaji": "minami",
+      "english": "South",
+      "bangla": "দক্ষিণ"
+    },
+    {
+      "id": 40,
+      "jp": "きた",
+      "kanji": "北",
+      "romaji": "kita",
+      "english": "North",
+      "bangla": "উত্তর"
+    },
+    {
+      "id": 41,
+      "jp": "みぎ",
+      "kanji": "右",
+      "romaji": "migi",
+      "english": "Right",
+      "bangla": "ডান"
+    },
+    {
+      "id": 42,
+      "jp": "ひだり",
+      "kanji": "左",
+      "romaji": "hidari",
+      "english": "Left",
+      "bangla": "বাম"
+    },
+    {
+      "id": 43,
+      "jp": "まえ",
+      "kanji": "前",
+      "romaji": "mae",
+      "english": "Front",
+      "bangla": "সামনে"
+    },
+    {
+      "id": 44,
+      "jp": "うしろ",
+      "kanji": "後ろ",
+      "romaji": "ushiro",
+      "english": "Behind",
+      "bangla": "পেছনে"
+    },
+    {
+      "id": 45,
+      "jp": "となり",
+      "kanji": "隣",
+      "romaji": "tonari",
+      "english": "Next to",
+      "bangla": "পাশে"
+    }
+  ]
+}

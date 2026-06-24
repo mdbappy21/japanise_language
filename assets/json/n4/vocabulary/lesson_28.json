@@ -1,0 +1,471 @@
+{
+  "id": 28,
+  "lesson": 28,
+  "title": "Lesson 28",
+  "words": [
+    {
+      "id": 1,
+      "jp": "うれます",
+      "kanji": "売れます",
+      "romaji": "uremasu",
+      "english": "to sell well",
+      "bangla": "বিক্রি হওয়া"
+    },
+    {
+      "id": 2,
+      "jp": "おどります",
+      "kanji": "踊ります",
+      "romaji": "odorimasu",
+      "english": "to dance",
+      "bangla": "নাচা"
+    },
+    {
+      "id": 3,
+      "jp": "かみます",
+      "kanji": "噛みます",
+      "romaji": "kamimasu",
+      "english": "to chew, bite",
+      "bangla": "চিবানো, কামড়ানো"
+    },
+    {
+      "id": 4,
+      "jp": "えらびます",
+      "kanji": "選びます",
+      "romaji": "erabimasu",
+      "english": "to choose",
+      "bangla": "নির্বাচন করা"
+    },
+    {
+      "id": 5,
+      "jp": "かよいます",
+      "kanji": "通います",
+      "romaji": "kayoimasu",
+      "english": "to commute, attend regularly",
+      "bangla": "নিয়মিত যাতায়াত করা"
+    },
+    {
+      "id": 6,
+      "jp": "メモします",
+      "kanji": "",
+      "romaji": "memo shimasu",
+      "english": "to take notes",
+      "bangla": "নোট করা"
+    },
+    {
+      "id": 7,
+      "jp": "まじめ",
+      "kanji": "真面目",
+      "romaji": "majime",
+      "english": "serious, diligent",
+      "bangla": "গম্ভীর, মনোযোগী"
+    },
+    {
+      "id": 8,
+      "jp": "ねっしん",
+      "kanji": "熱心",
+      "romaji": "nesshin",
+      "english": "enthusiastic",
+      "bangla": "উৎসাহী"
+    },
+    {
+      "id": 9,
+      "jp": "えらい",
+      "kanji": "偉い",
+      "romaji": "erai",
+      "english": "great, admirable",
+      "bangla": "মহান, সম্মানিত"
+    },
+    {
+      "id": 10,
+      "jp": "ちょうどいい",
+      "kanji": "",
+      "romaji": "choudo ii",
+      "english": "just right",
+      "bangla": "ঠিকমতো"
+    },
+    {
+      "id": 11,
+      "jp": "けしき",
+      "kanji": "景色",
+      "romaji": "keshiki",
+      "english": "scenery",
+      "bangla": "দৃশ্য"
+    },
+    {
+      "id": 12,
+      "jp": "びよういん",
+      "kanji": "美容院",
+      "romaji": "biyouin",
+      "english": "beauty salon",
+      "bangla": "বিউটি পার্লার"
+    },
+    {
+      "id": 13,
+      "jp": "だいどころ",
+      "kanji": "台所",
+      "romaji": "daidokoro",
+      "english": "kitchen",
+      "bangla": "রান্নাঘর"
+    },
+    {
+      "id": 14,
+      "jp": "けいけん",
+      "kanji": "経験",
+      "romaji": "keiken",
+      "english": "experience",
+      "bangla": "অভিজ্ঞতা"
+    },
+    {
+      "id": 15,
+      "jp": "ちから",
+      "kanji": "力",
+      "romaji": "chikara",
+      "english": "strength",
+      "bangla": "শক্তি"
+    },
+    {
+      "id": 16,
+      "jp": "にんき",
+      "kanji": "人気",
+      "romaji": "ninki",
+      "english": "popularity",
+      "bangla": "জনপ্রিয়তা"
+    },
+    {
+      "id": 17,
+      "jp": "かたち",
+      "kanji": "形",
+      "romaji": "katachi",
+      "english": "shape",
+      "bangla": "আকৃতি"
+    },
+    {
+      "id": 18,
+      "jp": "いろ",
+      "kanji": "色",
+      "romaji": "iro",
+      "english": "color",
+      "bangla": "রং"
+    },
+    {
+      "id": 19,
+      "jp": "あじ",
+      "kanji": "味",
+      "romaji": "aji",
+      "english": "taste",
+      "bangla": "স্বাদ"
+    },
+    {
+      "id": 20,
+      "jp": "ガム",
+      "kanji": "",
+      "romaji": "gamu",
+      "english": "gum",
+      "bangla": "চুইংগাম"
+    },
+    {
+      "id": 21,
+      "jp": "しなもの",
+      "kanji": "品物",
+      "romaji": "shinamono",
+      "english": "goods",
+      "bangla": "পণ্য"
+    },
+    {
+      "id": 22,
+      "jp": "ねだん",
+      "kanji": "値段",
+      "romaji": "nedan",
+      "english": "price",
+      "bangla": "দাম"
+    },
+    {
+      "id": 23,
+      "jp": "きゅうりょう",
+      "kanji": "給料",
+      "romaji": "kyuuryou",
+      "english": "salary",
+      "bangla": "বেতন"
+    },
+    {
+      "id": 24,
+      "jp": "ボーナス",
+      "kanji": "",
+      "romaji": "boonasu",
+      "english": "bonus",
+      "bangla": "বোনাস"
+    },
+    {
+      "id": 25,
+      "jp": "ばんぐみ",
+      "kanji": "番組",
+      "romaji": "bangumi",
+      "english": "program",
+      "bangla": "অনুষ্ঠান"
+    },
+    {
+      "id": 26,
+      "jp": "ドラマ",
+      "kanji": "",
+      "romaji": "dorama",
+      "english": "drama",
+      "bangla": "নাটক"
+    },
+    {
+      "id": 27,
+      "jp": "しょうせつ",
+      "kanji": "小説",
+      "romaji": "shousetsu",
+      "english": "novel",
+      "bangla": "উপন্যাস"
+    },
+    {
+      "id": 28,
+      "jp": "しょうせつか",
+      "kanji": "小説家",
+      "romaji": "shousetsuka",
+      "english": "novelist",
+      "bangla": "ঔপন্যাসিক"
+    },
+    {
+      "id": 29,
+      "jp": "かしゅ",
+      "kanji": "歌手",
+      "romaji": "kashu",
+      "english": "singer",
+      "bangla": "গায়ক"
+    },
+    {
+      "id": 30,
+      "jp": "かんりにん",
+      "kanji": "管理人",
+      "romaji": "kanrinin",
+      "english": "manager, caretaker",
+      "bangla": "তত্ত্বাবধায়ক"
+    },
+    {
+      "id": 31,
+      "jp": "むすこ",
+      "kanji": "息子",
+      "romaji": "musuko",
+      "english": "my son",
+      "bangla": "ছেলে (নিজের)"
+    },
+    {
+      "id": 32,
+      "jp": "むすこさん",
+      "kanji": "息子さん",
+      "romaji": "musuko-san",
+      "english": "someone else's son",
+      "bangla": "ছেলে (অন্যের)"
+    },
+    {
+      "id": 33,
+      "jp": "むすめ",
+      "kanji": "娘",
+      "romaji": "musume",
+      "english": "my daughter",
+      "bangla": "মেয়ে (নিজের)"
+    },
+    {
+      "id": 34,
+      "jp": "むすめさん",
+      "kanji": "娘さん",
+      "romaji": "musume-san",
+      "english": "someone else's daughter",
+      "bangla": "মেয়ে (অন্যের)"
+    },
+    {
+      "id": 35,
+      "jp": "じぶん",
+      "kanji": "自分",
+      "romaji": "jibun",
+      "english": "oneself",
+      "bangla": "নিজে"
+    },
+    {
+      "id": 36,
+      "jp": "しょうらい",
+      "kanji": "将来",
+      "romaji": "shourai",
+      "english": "future",
+      "bangla": "ভবিষ্যৎ"
+    },
+    {
+      "id": 37,
+      "jp": "しばらく",
+      "kanji": "",
+      "romaji": "shibaraku",
+      "english": "for a while",
+      "bangla": "কিছুক্ষণ"
+    },
+    {
+      "id": 38,
+      "jp": "たいてい",
+      "kanji": "",
+      "romaji": "taitei",
+      "english": "usually",
+      "bangla": "সাধারণত"
+    },
+    {
+      "id": 39,
+      "jp": "それに",
+      "kanji": "",
+      "romaji": "sore ni",
+      "english": "besides, moreover",
+      "bangla": "তাছাড়া"
+    },
+    {
+      "id": 40,
+      "jp": "それで",
+      "kanji": "",
+      "romaji": "sorede",
+      "english": "therefore",
+      "bangla": "সেজন্য"
+    },
+    {
+      "id": 41,
+      "jp": "けしき",
+      "kanji": "景色",
+      "romaji": "keshiki",
+      "english": "view, scenery",
+      "bangla": "দৃশ্য"
+    },
+    {
+      "id": 42,
+      "jp": "ふしぎ",
+      "kanji": "不思議",
+      "romaji": "fushigi",
+      "english": "mysterious",
+      "bangla": "অদ্ভুত, রহস্যময়"
+    },
+    {
+      "id": 43,
+      "jp": "むかし",
+      "kanji": "昔",
+      "romaji": "mukashi",
+      "english": "old times, long ago",
+      "bangla": "অনেক আগে, অতীতে"
+    },
+    {
+      "id": 44,
+      "jp": "そら",
+      "kanji": "空",
+      "romaji": "sora",
+      "english": "sky",
+      "bangla": "আকাশ"
+    },
+    {
+      "id": 45,
+      "jp": "とびます",
+      "kanji": "飛びます",
+      "romaji": "tobimasu",
+      "english": "to fly",
+      "bangla": "উড়া"
+    },
+    {
+      "id": 46,
+      "jp": "こどもたち",
+      "kanji": "子供たち",
+      "romaji": "kodomotachi",
+      "english": "children",
+      "bangla": "বাচ্চারা"
+    },
+    {
+      "id": 47,
+      "jp": "いじめます",
+      "kanji": "",
+      "romaji": "ijimemasu",
+      "english": "to bully",
+      "bangla": "উত্যক্ত করা"
+    },
+    {
+      "id": 48,
+      "jp": "かめ",
+      "kanji": "亀",
+      "romaji": "kame",
+      "english": "turtle",
+      "bangla": "কচ্ছপ"
+    },
+    {
+      "id": 49,
+      "jp": "たすけます",
+      "kanji": "助けます",
+      "romaji": "tasukemasu",
+      "english": "to help",
+      "bangla": "সাহায্য করা"
+    },
+    {
+      "id": 50,
+      "jp": "やさしい",
+      "kanji": "優しい",
+      "romaji": "yasashii",
+      "english": "kind",
+      "bangla": "দয়ালু"
+    },
+    {
+      "id": 51,
+      "jp": "おひめさま",
+      "kanji": "お姫様",
+      "romaji": "ohimesama",
+      "english": "princess",
+      "bangla": "রাজকুমারী"
+    },
+    {
+      "id": 52,
+      "jp": "くらします",
+      "kanji": "暮らします",
+      "romaji": "kurashimasu",
+      "english": "to live",
+      "bangla": "জীবনযাপন করা"
+    },
+    {
+      "id": 53,
+      "jp": "りく",
+      "kanji": "陸",
+      "romaji": "riku",
+      "english": "land",
+      "bangla": "স্থলভাগ"
+    },
+    {
+      "id": 54,
+      "jp": "すると",
+      "kanji": "",
+      "romaji": "suruto",
+      "english": "then",
+      "bangla": "তখন"
+    },
+    {
+      "id": 55,
+      "jp": "けむり",
+      "kanji": "煙",
+      "romaji": "kemuri",
+      "english": "smoke",
+      "bangla": "ধোঁয়া"
+    },
+    {
+      "id": 56,
+      "jp": "まっしろ",
+      "kanji": "真っ白",
+      "romaji": "masshiro",
+      "english": "pure white",
+      "bangla": "একদম সাদা"
+    },
+    {
+      "id": 57,
+      "jp": "なかみ",
+      "kanji": "中身",
+      "romaji": "nakami",
+      "english": "contents",
+      "bangla": "ভেতরের জিনিস"
+    },
+    {
+      "id": 58,
+      "jp": "うらしまたろう",
+      "kanji": "浦島太郎",
+      "romaji": "Urashima Tarou",
+      "english": "Urashima Taro",
+      "bangla": "জাপানি লোককাহিনীর চরিত্র"
+    }
+  ]
+}

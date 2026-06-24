@@ -82,7 +82,7 @@ class _KanjiLessonScreenState extends State<KanjiLessonScreen> {
 
                       mainAxisSpacing: 20,
 
-                      childAspectRatio: .82,
+                      childAspectRatio: .76,
                     ),
 
                     itemBuilder: (context, index) {

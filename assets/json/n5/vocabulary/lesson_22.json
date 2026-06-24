@@ -1,0 +1,367 @@
+{
+  "id": 22,
+  "lesson": 22,
+  "title": "Lesson 22",
+  "words": [
+    {
+      "id": 1,
+      "jp": "ぶんか",
+      "kanji": "文化",
+      "romaji": "bunka",
+      "english": "Culture",
+      "bangla": "সংস্কৃতি"
+    },
+    {
+      "id": 2,
+      "jp": "まつり",
+      "kanji": "祭り",
+      "romaji": "matsuri",
+      "english": "Festival",
+      "bangla": "উৎসব"
+    },
+    {
+      "id": 3,
+      "jp": "ぎょうじ",
+      "kanji": "行事",
+      "romaji": "gyouji",
+      "english": "Event",
+      "bangla": "অনুষ্ঠান"
+    },
+    {
+      "id": 4,
+      "jp": "しゅくじつ",
+      "kanji": "祝日",
+      "romaji": "shukujitsu",
+      "english": "National holiday",
+      "bangla": "জাতীয় ছুটি"
+    },
+    {
+      "id": 5,
+      "jp": "しょうがつ",
+      "kanji": "正月",
+      "romaji": "shougatsu",
+      "english": "New Year",
+      "bangla": "নববর্ষ"
+    },
+    {
+      "id": 6,
+      "jp": "たなばた",
+      "kanji": "七夕",
+      "romaji": "tanabata",
+      "english": "Tanabata Festival",
+      "bangla": "তানাবাতা উৎসব"
+    },
+    {
+      "id": 7,
+      "jp": "はなみ",
+      "kanji": "花見",
+      "romaji": "hanami",
+      "english": "Cherry blossom viewing",
+      "bangla": "ফুল দেখা"
+    },
+    {
+      "id": 8,
+      "jp": "おてら",
+      "kanji": "お寺",
+      "romaji": "otera",
+      "english": "Buddhist temple",
+      "bangla": "বৌদ্ধ মন্দির"
+    },
+    {
+      "id": 9,
+      "jp": "じんじゃ",
+      "kanji": "神社",
+      "romaji": "jinja",
+      "english": "Shinto shrine",
+      "bangla": "শিন্তো মন্দির"
+    },
+    {
+      "id": 10,
+      "jp": "おまいり",
+      "kanji": "お参り",
+      "romaji": "omairi",
+      "english": "Temple/shrine visit",
+      "bangla": "মন্দির দর্শন"
+    },
+    {
+      "id": 11,
+      "jp": "おいわい",
+      "kanji": "お祝い",
+      "romaji": "oiwai",
+      "english": "Celebration",
+      "bangla": "উদযাপন"
+    },
+    {
+      "id": 12,
+      "jp": "プレゼント",
+      "kanji": "",
+      "romaji": "purezento",
+      "english": "Gift",
+      "bangla": "উপহার"
+    },
+    {
+      "id": 13,
+      "jp": "けっこんしき",
+      "kanji": "結婚式",
+      "romaji": "kekkonshiki",
+      "english": "Wedding ceremony",
+      "bangla": "বিবাহ অনুষ্ঠান"
+    },
+    {
+      "id": 14,
+      "jp": "たんじょうび",
+      "kanji": "誕生日",
+      "romaji": "tanjoubi",
+      "english": "Birthday",
+      "bangla": "জন্মদিন"
+    },
+    {
+      "id": 15,
+      "jp": "パーティーかいじょう",
+      "kanji": "パーティー会場",
+      "romaji": "paatii kaijou",
+      "english": "Party venue",
+      "bangla": "অনুষ্ঠানস্থল"
+    },
+    {
+      "id": 16,
+      "jp": "おみやげ",
+      "kanji": "",
+      "romaji": "omiyage",
+      "english": "Souvenir",
+      "bangla": "স্মারক উপহার"
+    },
+    {
+      "id": 17,
+      "jp": "でんとう",
+      "kanji": "伝統",
+      "romaji": "dentou",
+      "english": "Tradition",
+      "bangla": "ঐতিহ্য"
+    },
+    {
+      "id": 18,
+      "jp": "れきし",
+      "kanji": "歴史",
+      "romaji": "rekishi",
+      "english": "History",
+      "bangla": "ইতিহাস"
+    },
+    {
+      "id": 19,
+      "jp": "きねんび",
+      "kanji": "記念日",
+      "romaji": "kinenbi",
+      "english": "Anniversary",
+      "bangla": "বার্ষিকী"
+    },
+    {
+      "id": 20,
+      "jp": "せいじん",
+      "kanji": "成人",
+      "romaji": "seijin",
+      "english": "Adult",
+      "bangla": "প্রাপ্তবয়স্ক"
+    },
+    {
+      "id": 21,
+      "jp": "ちゃどう",
+      "kanji": "茶道",
+      "romaji": "sadou",
+      "english": "Tea ceremony",
+      "bangla": "চা অনুষ্ঠান"
+    },
+    {
+      "id": 22,
+      "jp": "かどう",
+      "kanji": "華道",
+      "romaji": "kadou",
+      "english": "Flower arrangement",
+      "bangla": "ফুল সাজানোর শিল্প"
+    },
+    {
+      "id": 23,
+      "jp": "しょどう",
+      "kanji": "書道",
+      "romaji": "shodou",
+      "english": "Japanese calligraphy",
+      "bangla": "জাপানি ক্যালিগ্রাফি"
+    },
+    {
+      "id": 24,
+      "jp": "おんせん",
+      "kanji": "温泉",
+      "romaji": "onsen",
+      "english": "Hot spring",
+      "bangla": "উষ্ণ প্রস্রবণ"
+    },
+    {
+      "id": 25,
+      "jp": "りょかん",
+      "kanji": "旅館",
+      "romaji": "ryokan",
+      "english": "Japanese inn",
+      "bangla": "জাপানি সরাইখানা"
+    },
+    {
+      "id": 26,
+      "jp": "たたみ",
+      "kanji": "畳",
+      "romaji": "tatami",
+      "english": "Tatami mat",
+      "bangla": "তাতামি মাদুর"
+    },
+    {
+      "id": 27,
+      "jp": "ふじさん",
+      "kanji": "富士山",
+      "romaji": "fujisan",
+      "english": "Mount Fuji",
+      "bangla": "ফুজি পর্বত"
+    },
+    {
+      "id": 28,
+      "jp": "こいのぼり",
+      "kanji": "",
+      "romaji": "koinobori",
+      "english": "Carp streamer",
+      "bangla": "কইনোবোরি পতাকা"
+    },
+    {
+      "id": 29,
+      "jp": "ひなまつり",
+      "kanji": "ひな祭り",
+      "romaji": "hinamatsuri",
+      "english": "Girls' Festival",
+      "bangla": "মেয়েদের উৎসব"
+    },
+    {
+      "id": 30,
+      "jp": "こどものひ",
+      "kanji": "子供の日",
+      "romaji": "kodomo no hi",
+      "english": "Children's Day",
+      "bangla": "শিশু দিবস"
+    },
+    {
+      "id": 31,
+      "jp": "おぼん",
+      "kanji": "お盆",
+      "romaji": "obon",
+      "english": "Obon Festival",
+      "bangla": "ওবোন উৎসব"
+    },
+    {
+      "id": 32,
+      "jp": "もち",
+      "kanji": "餅",
+      "romaji": "mochi",
+      "english": "Rice cake",
+      "bangla": "মোচি"
+    },
+    {
+      "id": 33,
+      "jp": "おせちりょうり",
+      "kanji": "おせち料理",
+      "romaji": "osechi ryouri",
+      "english": "New Year food",
+      "bangla": "নববর্ষের খাবার"
+    },
+    {
+      "id": 34,
+      "jp": "わしょく",
+      "kanji": "和食",
+      "romaji": "washoku",
+      "english": "Japanese food",
+      "bangla": "জাপানি খাবার"
+    },
+    {
+      "id": 35,
+      "jp": "れいぎ",
+      "kanji": "礼儀",
+      "romaji": "reigi",
+      "english": "Manners",
+      "bangla": "শিষ্টাচার"
+    },
+    {
+      "id": 36,
+      "jp": "あいさつ",
+      "kanji": "挨拶",
+      "romaji": "aisatsu",
+      "english": "Greeting",
+      "bangla": "অভিবাদন"
+    },
+    {
+      "id": 37,
+      "jp": "おじぎ",
+      "kanji": "",
+      "romaji": "ojigi",
+      "english": "Bow",
+      "bangla": "নমস্কার করার ভঙ্গি"
+    },
+    {
+      "id": 38,
+      "jp": "しゅうかん",
+      "kanji": "習慣",
+      "romaji": "shuukan",
+      "english": "Custom, habit",
+      "bangla": "রীতি, অভ্যাস"
+    },
+    {
+      "id": 39,
+      "jp": "ちいき",
+      "kanji": "地域",
+      "romaji": "chiiki",
+      "english": "Region",
+      "bangla": "অঞ্চল"
+    },
+    {
+      "id": 40,
+      "jp": "こくさいこうりゅう",
+      "kanji": "国際交流",
+      "romaji": "kokusai kouryuu",
+      "english": "International exchange",
+      "bangla": "আন্তর্জাতিক সাংস্কৃতিক বিনিময়"
+    },
+    {
+      "id": 41,
+      "jp": "みんぞく",
+      "kanji": "民族",
+      "romaji": "minzoku",
+      "english": "Ethnic group",
+      "bangla": "জাতিগোষ্ঠী"
+    },
+    {
+      "id": 42,
+      "jp": "かんこうきゃく",
+      "kanji": "観光客",
+      "romaji": "kankoukyaku",
+      "english": "Tourist",
+      "bangla": "পর্যটক"
+    },
+    {
+      "id": 43,
+      "jp": "きねんしゃしん",
+      "kanji": "記念写真",
+      "romaji": "kinen shashin",
+      "english": "Commemorative photo",
+      "bangla": "স্মারক ছবি"
+    },
+    {
+      "id": 44,
+      "jp": "ゆかたをきます",
+      "kanji": "浴衣を着ます",
+      "romaji": "yukata o kimasu",
+      "english": "Wear a yukata",
+      "bangla": "ইউকাতা পরা"
+    },
+    {
+      "id": 45,
+      "jp": "ぶんかたいけん",
+      "kanji": "文化体験",
+      "romaji": "bunka taiken",
+      "english": "Cultural experience",
+      "bangla": "সাংস্কৃতিক অভিজ্ঞতা"
+    }
+  ]
+}

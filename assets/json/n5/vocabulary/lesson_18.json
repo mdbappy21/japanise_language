@@ -1,0 +1,367 @@
+{
+  "id": 18,
+  "lesson": 18,
+  "title": "Lesson 18",
+  "words": [
+    {
+      "id": 1,
+      "jp": "つうしん",
+      "kanji": "通信",
+      "romaji": "tsuushin",
+      "english": "Communication",
+      "bangla": "যোগাযোগ"
+    },
+    {
+      "id": 2,
+      "jp": "メッセージ",
+      "kanji": "",
+      "romaji": "messeji",
+      "english": "Message",
+      "bangla": "বার্তা"
+    },
+    {
+      "id": 3,
+      "jp": "てがみ",
+      "kanji": "手紙",
+      "romaji": "tegami",
+      "english": "Letter",
+      "bangla": "চিঠি"
+    },
+    {
+      "id": 4,
+      "jp": "はがき",
+      "kanji": "",
+      "romaji": "hagaki",
+      "english": "Postcard",
+      "bangla": "পোস্টকার্ড"
+    },
+    {
+      "id": 5,
+      "jp": "ばんごう",
+      "kanji": "番号",
+      "romaji": "bangou",
+      "english": "Number",
+      "bangla": "নম্বর"
+    },
+    {
+      "id": 6,
+      "jp": "じゅうしょ",
+      "kanji": "住所",
+      "romaji": "juusho",
+      "english": "Address",
+      "bangla": "ঠিকানা"
+    },
+    {
+      "id": 7,
+      "jp": "けいたいでんわ",
+      "kanji": "携帯電話",
+      "romaji": "keitai denwa",
+      "english": "Mobile phone",
+      "bangla": "মোবাইল ফোন"
+    },
+    {
+      "id": 8,
+      "jp": "でんわばんごう",
+      "kanji": "電話番号",
+      "romaji": "denwa bangou",
+      "english": "Phone number",
+      "bangla": "ফোন নম্বর"
+    },
+    {
+      "id": 9,
+      "jp": "チャット",
+      "kanji": "",
+      "romaji": "chatto",
+      "english": "Chat",
+      "bangla": "চ্যাট"
+    },
+    {
+      "id": 10,
+      "jp": "ウェブサイト",
+      "kanji": "",
+      "romaji": "webusaito",
+      "english": "Website",
+      "bangla": "ওয়েবসাইট"
+    },
+    {
+      "id": 11,
+      "jp": "ページ",
+      "kanji": "",
+      "romaji": "peeji",
+      "english": "Page",
+      "bangla": "পৃষ্ঠা"
+    },
+    {
+      "id": 12,
+      "jp": "ユーザー",
+      "kanji": "",
+      "romaji": "yuuzaa",
+      "english": "User",
+      "bangla": "ব্যবহারকারী"
+    },
+    {
+      "id": 13,
+      "jp": "パスワード",
+      "kanji": "",
+      "romaji": "pasuwaado",
+      "english": "Password",
+      "bangla": "পাসওয়ার্ড"
+    },
+    {
+      "id": 14,
+      "jp": "アカウント",
+      "kanji": "",
+      "romaji": "akaunto",
+      "english": "Account",
+      "bangla": "অ্যাকাউন্ট"
+    },
+    {
+      "id": 15,
+      "jp": "ログイン",
+      "kanji": "",
+      "romaji": "roguin",
+      "english": "Login",
+      "bangla": "লগইন"
+    },
+    {
+      "id": 16,
+      "jp": "ログアウト",
+      "kanji": "",
+      "romaji": "roguauto",
+      "english": "Logout",
+      "bangla": "লগআউট"
+    },
+    {
+      "id": 17,
+      "jp": "ダウンロード",
+      "kanji": "",
+      "romaji": "daunroodo",
+      "english": "Download",
+      "bangla": "ডাউনলোড"
+    },
+    {
+      "id": 18,
+      "jp": "アップロード",
+      "kanji": "",
+      "romaji": "appuroodo",
+      "english": "Upload",
+      "bangla": "আপলোড"
+    },
+    {
+      "id": 19,
+      "jp": "データ",
+      "kanji": "",
+      "romaji": "deeta",
+      "english": "Data",
+      "bangla": "ডেটা"
+    },
+    {
+      "id": 20,
+      "jp": "アプリ",
+      "kanji": "",
+      "romaji": "apuri",
+      "english": "Application, app",
+      "bangla": "অ্যাপ"
+    },
+    {
+      "id": 21,
+      "jp": "キーボード",
+      "kanji": "",
+      "romaji": "kiiboodo",
+      "english": "Keyboard",
+      "bangla": "কীবোর্ড"
+    },
+    {
+      "id": 22,
+      "jp": "マウス",
+      "kanji": "",
+      "romaji": "mausu",
+      "english": "Mouse",
+      "bangla": "মাউস"
+    },
+    {
+      "id": 23,
+      "jp": "がめん",
+      "kanji": "画面",
+      "romaji": "gamen",
+      "english": "Screen",
+      "bangla": "স্ক্রিন"
+    },
+    {
+      "id": 24,
+      "jp": "しゃしんをとります",
+      "kanji": "写真を撮ります",
+      "romaji": "shashin o torimasu",
+      "english": "Take a photo",
+      "bangla": "ছবি তোলা"
+    },
+    {
+      "id": 25,
+      "jp": "ビデオ",
+      "kanji": "",
+      "romaji": "bideo",
+      "english": "Video",
+      "bangla": "ভিডিও"
+    },
+    {
+      "id": 26,
+      "jp": "おんせい",
+      "kanji": "音声",
+      "romaji": "onsei",
+      "english": "Voice, audio",
+      "bangla": "অডিও"
+    },
+    {
+      "id": 27,
+      "jp": "どうが",
+      "kanji": "動画",
+      "romaji": "douga",
+      "english": "Video clip",
+      "bangla": "ভিডিও ক্লিপ"
+    },
+    {
+      "id": 28,
+      "jp": "けんさく",
+      "kanji": "検索",
+      "romaji": "kensaku",
+      "english": "Search",
+      "bangla": "অনুসন্ধান"
+    },
+    {
+      "id": 29,
+      "jp": "クリックします",
+      "kanji": "",
+      "romaji": "kurikku shimasu",
+      "english": "Click",
+      "bangla": "ক্লিক করা"
+    },
+    {
+      "id": 30,
+      "jp": "にゅうりょくします",
+      "kanji": "入力します",
+      "romaji": "nyuuryoku shimasu",
+      "english": "Input, enter",
+      "bangla": "ইনপুট করা"
+    },
+    {
+      "id": 31,
+      "jp": "へんしんします",
+      "kanji": "返信します",
+      "romaji": "henshin shimasu",
+      "english": "Reply to a message",
+      "bangla": "বার্তার উত্তর দেওয়া"
+    },
+    {
+      "id": 32,
+      "jp": "そうしんします",
+      "kanji": "送信します",
+      "romaji": "soushin shimasu",
+      "english": "Send",
+      "bangla": "পাঠানো"
+    },
+    {
+      "id": 33,
+      "jp": "じゅしんします",
+      "kanji": "受信します",
+      "romaji": "jushin shimasu",
+      "english": "Receive",
+      "bangla": "গ্রহণ করা"
+    },
+    {
+      "id": 34,
+      "jp": "つうわ",
+      "kanji": "通話",
+      "romaji": "tsuuwa",
+      "english": "Phone call",
+      "bangla": "ফোনালাপ"
+    },
+    {
+      "id": 35,
+      "jp": "オンライン",
+      "kanji": "",
+      "romaji": "onrain",
+      "english": "Online",
+      "bangla": "অনলাইন"
+    },
+    {
+      "id": 36,
+      "jp": "オフライン",
+      "kanji": "",
+      "romaji": "ofurain",
+      "english": "Offline",
+      "bangla": "অফলাইন"
+    },
+    {
+      "id": 37,
+      "jp": "ネットワーク",
+      "kanji": "",
+      "romaji": "nettowaaku",
+      "english": "Network",
+      "bangla": "নেটওয়ার্ক"
+    },
+    {
+      "id": 38,
+      "jp": "Wi-Fi",
+      "kanji": "",
+      "romaji": "waifai",
+      "english": "Wi-Fi",
+      "bangla": "ওয়াই-ফাই"
+    },
+    {
+      "id": 39,
+      "jp": "SNS",
+      "kanji": "",
+      "romaji": "esuenuesu",
+      "english": "Social media",
+      "bangla": "সামাজিক যোগাযোগ মাধ্যম"
+    },
+    {
+      "id": 40,
+      "jp": "ニュース",
+      "kanji": "",
+      "romaji": "nyuusu",
+      "english": "News",
+      "bangla": "সংবাদ"
+    },
+    {
+      "id": 41,
+      "jp": "じょうほう",
+      "kanji": "情報",
+      "romaji": "jouhou",
+      "english": "Information",
+      "bangla": "তথ্য"
+    },
+    {
+      "id": 42,
+      "jp": "せってい",
+      "kanji": "設定",
+      "romaji": "settei",
+      "english": "Settings",
+      "bangla": "সেটিংস"
+    },
+    {
+      "id": 43,
+      "jp": "つうち",
+      "kanji": "通知",
+      "romaji": "tsuuchi",
+      "english": "Notification",
+      "bangla": "বিজ্ঞপ্তি"
+    },
+    {
+      "id": 44,
+      "jp": "でんげん",
+      "kanji": "電源",
+      "romaji": "dengen",
+      "english": "Power supply",
+      "bangla": "বিদ্যুৎ সংযোগ"
+    },
+    {
+      "id": 45,
+      "jp": "じどう",
+      "kanji": "自動",
+      "romaji": "jidou",
+      "english": "Automatic",
+      "bangla": "স্বয়ংক্রিয়"
+    }
+  ]
+}

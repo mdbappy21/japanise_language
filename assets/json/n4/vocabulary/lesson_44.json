@@ -1,0 +1,367 @@
+{
+  "id": 44,
+  "lesson": 44,
+  "title": "Lesson 44",
+  "words": [
+    {
+      "id": 1,
+      "jp": "なきます",
+      "kanji": "泣きます",
+      "romaji": "nakimasu",
+      "english": "to cry",
+      "bangla": "কাঁদা"
+    },
+    {
+      "id": 2,
+      "jp": "わらいます",
+      "kanji": "笑います",
+      "romaji": "waraimasu",
+      "english": "to laugh",
+      "bangla": "হাসা"
+    },
+    {
+      "id": 3,
+      "jp": "ねむります",
+      "kanji": "眠ります",
+      "romaji": "nemurimasu",
+      "english": "to sleep",
+      "bangla": "ঘুমানো"
+    },
+    {
+      "id": 4,
+      "jp": "かわきます",
+      "kanji": "乾きます",
+      "romaji": "kawakimasu",
+      "english": "to dry",
+      "bangla": "শুকানো"
+    },
+    {
+      "id": 5,
+      "jp": "ぬれます",
+      "kanji": "濡れます",
+      "romaji": "nuremasu",
+      "english": "to get wet",
+      "bangla": "ভিজা"
+    },
+    {
+      "id": 6,
+      "jp": "すべります",
+      "kanji": "滑ります",
+      "romaji": "suberimasu",
+      "english": "to slip",
+      "bangla": "পিছলানো"
+    },
+    {
+      "id": 7,
+      "jp": "おきます",
+      "kanji": "起きます",
+      "romaji": "okimasu",
+      "english": "to happen",
+      "bangla": "ঘটা"
+    },
+    {
+      "id": 8,
+      "jp": "ちょうせつします",
+      "kanji": "調節します",
+      "romaji": "chousetsu shimasu",
+      "english": "to adjust",
+      "bangla": "সমন্বয় করা"
+    },
+    {
+      "id": 9,
+      "jp": "あんぜん",
+      "kanji": "安全",
+      "romaji": "anzen",
+      "english": "safe",
+      "bangla": "নিরাপদ"
+    },
+    {
+      "id": 10,
+      "jp": "きけん",
+      "kanji": "危険",
+      "romaji": "kiken",
+      "english": "dangerous",
+      "bangla": "বিপদজনক"
+    },
+    {
+      "id": 11,
+      "jp": "こい",
+      "kanji": "濃い",
+      "romaji": "koi",
+      "english": "strong, thick",
+      "bangla": "কড়া, গাঢ়"
+    },
+    {
+      "id": 12,
+      "jp": "うすい",
+      "kanji": "薄い",
+      "romaji": "usui",
+      "english": "thin, weak",
+      "bangla": "পাতলা, হালকা"
+    },
+    {
+      "id": 13,
+      "jp": "あつい",
+      "kanji": "厚い",
+      "romaji": "atsui",
+      "english": "thick",
+      "bangla": "পুরু"
+    },
+    {
+      "id": 14,
+      "jp": "ふとい",
+      "kanji": "太い",
+      "romaji": "futoi",
+      "english": "fat, thick",
+      "bangla": "মোটা"
+    },
+    {
+      "id": 15,
+      "jp": "ほそい",
+      "kanji": "細い",
+      "romaji": "hosoi",
+      "english": "thin",
+      "bangla": "চিকন"
+    },
+    {
+      "id": 16,
+      "jp": "くうき",
+      "kanji": "空気",
+      "romaji": "kuuki",
+      "english": "air",
+      "bangla": "বাতাস"
+    },
+    {
+      "id": 17,
+      "jp": "なみだ",
+      "kanji": "涙",
+      "romaji": "namida",
+      "english": "tear",
+      "bangla": "চোখের পানি"
+    },
+    {
+      "id": 18,
+      "jp": "わしょく",
+      "kanji": "和食",
+      "romaji": "washoku",
+      "english": "Japanese food",
+      "bangla": "জাপানি খাবার"
+    },
+    {
+      "id": 19,
+      "jp": "ようしょく",
+      "kanji": "洋食",
+      "romaji": "youshoku",
+      "english": "Western food",
+      "bangla": "পাশ্চাত্য খাবার"
+    },
+    {
+      "id": 20,
+      "jp": "おかず",
+      "kanji": "",
+      "romaji": "okazu",
+      "english": "side dish",
+      "bangla": "তরকারি"
+    },
+    {
+      "id": 21,
+      "jp": "りょう",
+      "kanji": "量",
+      "romaji": "ryou",
+      "english": "quantity",
+      "bangla": "পরিমাণ"
+    },
+    {
+      "id": 22,
+      "jp": "～ばい",
+      "kanji": "～倍",
+      "romaji": "~bai",
+      "english": "times",
+      "bangla": "গুণ"
+    },
+    {
+      "id": 23,
+      "jp": "シングル",
+      "kanji": "",
+      "romaji": "shinguru",
+      "english": "single room",
+      "bangla": "সিঙ্গেল"
+    },
+    {
+      "id": 24,
+      "jp": "ツイン",
+      "kanji": "",
+      "romaji": "tsuin",
+      "english": "twin room",
+      "bangla": "টুইন"
+    },
+    {
+      "id": 25,
+      "jp": "せんたくもの",
+      "kanji": "洗濯物",
+      "romaji": "sentakumono",
+      "english": "laundry",
+      "bangla": "ধোয়ার কাপড়"
+    },
+    {
+      "id": 26,
+      "jp": "DVD",
+      "kanji": "",
+      "romaji": "DVD",
+      "english": "DVD",
+      "bangla": "ডিভিডি"
+    },
+    {
+      "id": 27,
+      "jp": "ホテルひろしま",
+      "kanji": "",
+      "romaji": "Hoteru Hiroshima",
+      "english": "Hotel Hiroshima",
+      "bangla": "হোটেলের নাম"
+    },
+    {
+      "id": 28,
+      "jp": "どうなさいますか",
+      "kanji": "",
+      "romaji": "dou nasaimasu ka",
+      "english": "What would you like?",
+      "bangla": "কি করবেন?"
+    },
+    {
+      "id": 29,
+      "jp": "カット",
+      "kanji": "",
+      "romaji": "katto",
+      "english": "haircut",
+      "bangla": "চুল কাটা"
+    },
+    {
+      "id": 30,
+      "jp": "シャンプー",
+      "kanji": "",
+      "romaji": "shanpuu",
+      "english": "shampoo",
+      "bangla": "শ্যাম্পু"
+    },
+    {
+      "id": 31,
+      "jp": "どういうふうになさいますか",
+      "kanji": "",
+      "romaji": "dou iu fuu ni nasaimasu ka",
+      "english": "How would you like it?",
+      "bangla": "কীভাবে করবেন?"
+    },
+    {
+      "id": 32,
+      "jp": "ショート",
+      "kanji": "",
+      "romaji": "shooto",
+      "english": "short",
+      "bangla": "ছোট"
+    },
+    {
+      "id": 33,
+      "jp": "～みたいにしてください",
+      "kanji": "",
+      "romaji": "~mitai ni shite kudasai",
+      "english": "Please make it like ~",
+      "bangla": "~ এর মতো করুন"
+    },
+    {
+      "id": 34,
+      "jp": "これでよろしいでしょうか",
+      "kanji": "",
+      "romaji": "kore de yoroshii deshou ka",
+      "english": "Is this okay?",
+      "bangla": "এভাবে ঠিক আছে কি?"
+    },
+    {
+      "id": 35,
+      "jp": "おつかれさまでした",
+      "kanji": "お疲れ様でした",
+      "romaji": "otsukaresama deshita",
+      "english": "Thank you for your hard work",
+      "bangla": "অনেক ধন্যবাদ"
+    },
+    {
+      "id": 36,
+      "jp": "いやがります",
+      "kanji": "嫌がります",
+      "romaji": "iyagarimasu",
+      "english": "to dislike",
+      "bangla": "অপছন্দ করা"
+    },
+    {
+      "id": 37,
+      "jp": "また",
+      "kanji": "",
+      "romaji": "mata",
+      "english": "again",
+      "bangla": "আবার"
+    },
+    {
+      "id": 38,
+      "jp": "うまく",
+      "kanji": "",
+      "romaji": "umaku",
+      "english": "well, skillfully",
+      "bangla": "ভালোভাবে"
+    },
+    {
+      "id": 39,
+      "jp": "じゅんじょ",
+      "kanji": "順序",
+      "romaji": "junjo",
+      "english": "order, sequence",
+      "bangla": "ক্রম"
+    },
+    {
+      "id": 40,
+      "jp": "あんしん",
+      "kanji": "安心",
+      "romaji": "anshin",
+      "english": "relief, peace of mind",
+      "bangla": "মানসিক শান্তি"
+    },
+    {
+      "id": 41,
+      "jp": "ひょうげん",
+      "kanji": "表現",
+      "romaji": "hyougen",
+      "english": "expression",
+      "bangla": "অভিব্যক্তি"
+    },
+    {
+      "id": 42,
+      "jp": "たとえば",
+      "kanji": "例えば",
+      "romaji": "tatoeba",
+      "english": "for example",
+      "bangla": "উদাহরণস্বরূপ"
+    },
+    {
+      "id": 43,
+      "jp": "わかれます",
+      "kanji": "分かれます",
+      "romaji": "wakaremasu",
+      "english": "to separate",
+      "bangla": "পৃথক হওয়া"
+    },
+    {
+      "id": 44,
+      "jp": "これら",
+      "kanji": "",
+      "romaji": "korera",
+      "english": "these",
+      "bangla": "এগুলো"
+    },
+    {
+      "id": 45,
+      "jp": "えんぎがわるい",
+      "kanji": "縁起が悪い",
+      "romaji": "engi ga warui",
+      "english": "unlucky",
+      "bangla": "অশুভ, ভাগ্য খারাপ"
+    }
+  ]
+}

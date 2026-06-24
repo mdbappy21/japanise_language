@@ -1,0 +1,391 @@
+{
+  "id": 30,
+  "lesson": 30,
+  "title": "Lesson 30",
+  "words": [
+    {
+      "id": 1,
+      "jp": "はります",
+      "kanji": "貼ります",
+      "romaji": "harimasu",
+      "english": "to put up, stick",
+      "bangla": "লাগানো, সাঁটানো"
+    },
+    {
+      "id": 2,
+      "jp": "かけます",
+      "kanji": "掛けます",
+      "romaji": "kakemasu",
+      "english": "to hang",
+      "bangla": "ঝুলানো"
+    },
+    {
+      "id": 3,
+      "jp": "かざります",
+      "kanji": "飾ります",
+      "romaji": "kazarimasu",
+      "english": "to decorate",
+      "bangla": "সাজানো"
+    },
+    {
+      "id": 4,
+      "jp": "ならべます",
+      "kanji": "並べます",
+      "romaji": "narabemasu",
+      "english": "to arrange",
+      "bangla": "সাজিয়ে রাখা"
+    },
+    {
+      "id": 5,
+      "jp": "うえます",
+      "kanji": "植えます",
+      "romaji": "uemasu",
+      "english": "to plant",
+      "bangla": "রোপণ করা"
+    },
+    {
+      "id": 6,
+      "jp": "もどします",
+      "kanji": "戻します",
+      "romaji": "modoshimasu",
+      "english": "to return",
+      "bangla": "ফিরিয়ে দেওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "まとめます",
+      "kanji": "",
+      "romaji": "matomemasu",
+      "english": "to put together",
+      "bangla": "একত্র করা"
+    },
+    {
+      "id": 8,
+      "jp": "しまいます",
+      "kanji": "",
+      "romaji": "shimaimasu",
+      "english": "to put away",
+      "bangla": "গুছিয়ে রাখা"
+    },
+    {
+      "id": 9,
+      "jp": "きめます",
+      "kanji": "決めます",
+      "romaji": "kimemasu",
+      "english": "to decide",
+      "bangla": "সিদ্ধান্ত নেওয়া"
+    },
+    {
+      "id": 10,
+      "jp": "しらせます",
+      "kanji": "知らせます",
+      "romaji": "shirasemasu",
+      "english": "to inform",
+      "bangla": "জানানো"
+    },
+    {
+      "id": 11,
+      "jp": "そうだんします",
+      "kanji": "相談します",
+      "romaji": "soudan shimasu",
+      "english": "to consult",
+      "bangla": "পরামর্শ করা"
+    },
+    {
+      "id": 12,
+      "jp": "よていひょう",
+      "kanji": "予定表",
+      "romaji": "yoteihyou",
+      "english": "schedule",
+      "bangla": "সময়সূচি"
+    },
+    {
+      "id": 13,
+      "jp": "ごみばこ",
+      "kanji": "ごみ箱",
+      "romaji": "gomibako",
+      "english": "trash box",
+      "bangla": "ডাস্টবিন"
+    },
+    {
+      "id": 14,
+      "jp": "にんぎょう",
+      "kanji": "人形",
+      "romaji": "ningyou",
+      "english": "doll",
+      "bangla": "পুতুল"
+    },
+    {
+      "id": 15,
+      "jp": "かびん",
+      "kanji": "花瓶",
+      "romaji": "kabin",
+      "english": "flower vase",
+      "bangla": "ফুলদানি"
+    },
+    {
+      "id": 16,
+      "jp": "かがみ",
+      "kanji": "鏡",
+      "romaji": "kagami",
+      "english": "mirror",
+      "bangla": "আয়না"
+    },
+    {
+      "id": 17,
+      "jp": "ひきだし",
+      "kanji": "引き出し",
+      "romaji": "hikidashi",
+      "english": "drawer",
+      "bangla": "ড্রয়ার"
+    },
+    {
+      "id": 18,
+      "jp": "げんかん",
+      "kanji": "玄関",
+      "romaji": "genkan",
+      "english": "entrance",
+      "bangla": "প্রবেশদ্বার"
+    },
+    {
+      "id": 19,
+      "jp": "ろうか",
+      "kanji": "廊下",
+      "romaji": "rouka",
+      "english": "corridor",
+      "bangla": "করিডোর"
+    },
+    {
+      "id": 20,
+      "jp": "かべ",
+      "kanji": "壁",
+      "romaji": "kabe",
+      "english": "wall",
+      "bangla": "দেয়াল"
+    },
+    {
+      "id": 21,
+      "jp": "いけ",
+      "kanji": "池",
+      "romaji": "ike",
+      "english": "pond",
+      "bangla": "পুকুর"
+    },
+    {
+      "id": 22,
+      "jp": "こうばん",
+      "kanji": "交番",
+      "romaji": "kouban",
+      "english": "police box",
+      "bangla": "পুলিশ বক্স"
+    },
+    {
+      "id": 23,
+      "jp": "もと",
+      "kanji": "元",
+      "romaji": "moto",
+      "english": "original place",
+      "bangla": "আগের জায়গা"
+    },
+    {
+      "id": 24,
+      "jp": "まわり",
+      "kanji": "周り",
+      "romaji": "mawari",
+      "english": "around",
+      "bangla": "চারপাশ"
+    },
+    {
+      "id": 25,
+      "jp": "まんなか",
+      "kanji": "真ん中",
+      "romaji": "mannaka",
+      "english": "center",
+      "bangla": "মাঝখান"
+    },
+    {
+      "id": 26,
+      "jp": "すみ",
+      "kanji": "隅",
+      "romaji": "sumi",
+      "english": "corner",
+      "bangla": "কোণা"
+    },
+    {
+      "id": 27,
+      "jp": "まだ",
+      "kanji": "",
+      "romaji": "mada",
+      "english": "not yet",
+      "bangla": "এখনও না"
+    },
+    {
+      "id": 28,
+      "jp": "よてい",
+      "kanji": "予定",
+      "romaji": "yotei",
+      "english": "plan, schedule",
+      "bangla": "পরিকল্পনা, সময়সূচি"
+    },
+    {
+      "id": 29,
+      "jp": "おしらせ",
+      "kanji": "お知らせ",
+      "romaji": "oshirase",
+      "english": "notice, announcement",
+      "bangla": "বিজ্ঞপ্তি, ঘোষণা"
+    },
+    {
+      "id": 30,
+      "jp": "きんえん",
+      "kanji": "禁煙",
+      "romaji": "kin'en",
+      "english": "no smoking",
+      "bangla": "ধূমপান নিষেধ"
+    },
+    {
+      "id": 31,
+      "jp": "ゆうしょうします",
+      "kanji": "優勝します",
+      "romaji": "yuushou shimasu",
+      "english": "to win championship",
+      "bangla": "চ্যাম্পিয়ন হওয়া"
+    },
+    {
+      "id": 32,
+      "jp": "せんしゅ",
+      "kanji": "選手",
+      "romaji": "senshu",
+      "english": "player, athlete",
+      "bangla": "খেলোয়াড়"
+    },
+    {
+      "id": 33,
+      "jp": "きぼう",
+      "kanji": "希望",
+      "romaji": "kibou",
+      "english": "hope, wish",
+      "bangla": "আশা, ইচ্ছা"
+    },
+    {
+      "id": 34,
+      "jp": "いけん",
+      "kanji": "意見",
+      "romaji": "iken",
+      "english": "opinion",
+      "bangla": "মতামত"
+    },
+    {
+      "id": 35,
+      "jp": "はんたい",
+      "kanji": "反対",
+      "romaji": "hantai",
+      "english": "opposition",
+      "bangla": "বিরোধিতা"
+    },
+    {
+      "id": 36,
+      "jp": "せいさん",
+      "kanji": "生産",
+      "romaji": "seisan",
+      "english": "production",
+      "bangla": "উৎপাদন"
+    },
+    {
+      "id": 37,
+      "jp": "こうじょう",
+      "kanji": "工場",
+      "romaji": "koujou",
+      "english": "factory",
+      "bangla": "কারখানা"
+    },
+    {
+      "id": 38,
+      "jp": "けいかく",
+      "kanji": "計画",
+      "romaji": "keikaku",
+      "english": "plan",
+      "bangla": "পরিকল্পনা"
+    },
+    {
+      "id": 39,
+      "jp": "れんらく",
+      "kanji": "連絡",
+      "romaji": "renraku",
+      "english": "contact",
+      "bangla": "যোগাযোগ"
+    },
+    {
+      "id": 40,
+      "jp": "じゅんび",
+      "kanji": "準備",
+      "romaji": "junbi",
+      "english": "preparation",
+      "bangla": "প্রস্তুতি"
+    },
+    {
+      "id": 41,
+      "jp": "しりょう",
+      "kanji": "資料",
+      "romaji": "shiryou",
+      "english": "materials, documents",
+      "bangla": "তথ্যপত্র"
+    },
+    {
+      "id": 42,
+      "jp": "ひつよう",
+      "kanji": "必要",
+      "romaji": "hitsuyou",
+      "english": "necessary",
+      "bangla": "প্রয়োজনীয়"
+    },
+    {
+      "id": 43,
+      "jp": "むだ",
+      "kanji": "無駄",
+      "romaji": "muda",
+      "english": "wasteful",
+      "bangla": "অপচয়"
+    },
+    {
+      "id": 44,
+      "jp": "あんぜん",
+      "kanji": "安全",
+      "romaji": "anzen",
+      "english": "safety",
+      "bangla": "নিরাপত্তা"
+    },
+    {
+      "id": 45,
+      "jp": "きけん",
+      "kanji": "危険",
+      "romaji": "kiken",
+      "english": "danger",
+      "bangla": "বিপদ"
+    },
+    {
+      "id": 46,
+      "jp": "ルール",
+      "kanji": "",
+      "romaji": "ruuru",
+      "english": "rule",
+      "bangla": "নিয়ম"
+    },
+    {
+      "id": 47,
+      "jp": "マナー",
+      "kanji": "",
+      "romaji": "manaa",
+      "english": "manner",
+      "bangla": "শিষ্টাচার"
+    },
+    {
+      "id": 48,
+      "jp": "きまり",
+      "kanji": "決まり",
+      "romaji": "kimari",
+      "english": "regulation, rule",
+      "bangla": "নিয়ম, বিধান"
+    }
+  ]
+}

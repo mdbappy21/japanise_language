@@ -1,0 +1,279 @@
+{
+  "id": 49,
+  "lesson": 49,
+  "title": "Lesson 49",
+  "words": [
+    {
+      "id": 1,
+      "jp": "りようします",
+      "kanji": "利用します",
+      "romaji": "riyou shimasu",
+      "english": "to use",
+      "bangla": "ব্যবহার করা"
+    },
+    {
+      "id": 2,
+      "jp": "つとめます",
+      "kanji": "勤めます",
+      "romaji": "tsutomemasu",
+      "english": "to work for",
+      "bangla": "চাকরি করা"
+    },
+    {
+      "id": 3,
+      "jp": "かけます",
+      "kanji": "掛けます",
+      "romaji": "kakemasu",
+      "english": "to sit",
+      "bangla": "বসা"
+    },
+    {
+      "id": 4,
+      "jp": "すごします",
+      "kanji": "過ごします",
+      "romaji": "sugoshimasu",
+      "english": "to spend (time)",
+      "bangla": "সময় কাটানো"
+    },
+    {
+      "id": 5,
+      "jp": "いらっしゃいます",
+      "kanji": "",
+      "romaji": "irasshaimasu",
+      "english": "to come, go, be (honorific)",
+      "bangla": "আসা, যাওয়া"
+    },
+    {
+      "id": 6,
+      "jp": "めしあがります",
+      "kanji": "召し上がります",
+      "romaji": "meshiagarimasu",
+      "english": "to eat, drink (honorific)",
+      "bangla": "খাওয়া, পান করা"
+    },
+    {
+      "id": 7,
+      "jp": "おっしゃいます",
+      "kanji": "",
+      "romaji": "osshaimasu",
+      "english": "to say (honorific)",
+      "bangla": "বলা"
+    },
+    {
+      "id": 8,
+      "jp": "なさいます",
+      "kanji": "",
+      "romaji": "nasaimasu",
+      "english": "to do (honorific)",
+      "bangla": "করা"
+    },
+    {
+      "id": 9,
+      "jp": "ごらんになります",
+      "kanji": "ご覧になります",
+      "romaji": "goran ni narimasu",
+      "english": "to see (honorific)",
+      "bangla": "দেখা"
+    },
+    {
+      "id": 10,
+      "jp": "ごぞんじです",
+      "kanji": "ご存じです",
+      "romaji": "gozonji desu",
+      "english": "to know (honorific)",
+      "bangla": "জানা, চেনা"
+    },
+    {
+      "id": 11,
+      "jp": "あいさつ",
+      "kanji": "挨拶",
+      "romaji": "aisatsu",
+      "english": "greeting",
+      "bangla": "অভিবাদন"
+    },
+    {
+      "id": 12,
+      "jp": "バスてい",
+      "kanji": "バス停",
+      "romaji": "basutei",
+      "english": "bus stop",
+      "bangla": "বাস স্টপ"
+    },
+    {
+      "id": 13,
+      "jp": "おくさま",
+      "kanji": "奥様",
+      "romaji": "okusama",
+      "english": "someone's wife",
+      "bangla": "অন্যের স্ত্রী"
+    },
+    {
+      "id": 14,
+      "jp": "～さま",
+      "kanji": "～様",
+      "romaji": "~sama",
+      "english": "Mr./Mrs. (honorific)",
+      "bangla": "সাহেব, মহাশয়"
+    },
+    {
+      "id": 15,
+      "jp": "たまに",
+      "kanji": "",
+      "romaji": "tamani",
+      "english": "occasionally",
+      "bangla": "মাঝে মাঝে"
+    },
+    {
+      "id": 16,
+      "jp": "どなたでも",
+      "kanji": "",
+      "romaji": "donata demo",
+      "english": "anyone (honorific)",
+      "bangla": "যে কেউ"
+    },
+    {
+      "id": 17,
+      "jp": "～といいます",
+      "kanji": "",
+      "romaji": "~ to iimasu",
+      "english": "is called",
+      "bangla": "বলা হয়"
+    },
+    {
+      "id": 18,
+      "jp": "～ねん～くみ",
+      "kanji": "～年～組",
+      "romaji": "~nen ~kumi",
+      "english": "grade and class",
+      "bangla": "শ্রেণি ও সেকশন"
+    },
+    {
+      "id": 19,
+      "jp": "ねつをだします",
+      "kanji": "熱を出します",
+      "romaji": "netsu o dashimasu",
+      "english": "to get a fever",
+      "bangla": "জ্বর হওয়া"
+    },
+    {
+      "id": 20,
+      "jp": "よろしくおつたえください",
+      "kanji": "よろしくお伝えください",
+      "romaji": "yoroshiku otsutae kudasai",
+      "english": "please give my regards",
+      "bangla": "আমার শুভেচ্ছা জানাবেন"
+    },
+    {
+      "id": 21,
+      "jp": "しつれいいたします",
+      "kanji": "失礼いたします",
+      "romaji": "shitsurei itashimasu",
+      "english": "excuse me",
+      "bangla": "মাফ করবেন"
+    },
+    {
+      "id": 22,
+      "jp": "ひまわりしょうがっこう",
+      "kanji": "ひまわり小学校",
+      "romaji": "Himawari Shougakkou",
+      "english": "Himawari Elementary School",
+      "bangla": "স্কুলের নাম"
+    },
+    {
+      "id": 23,
+      "jp": "けいれき",
+      "kanji": "経歴",
+      "romaji": "keireki",
+      "english": "personal history, career",
+      "bangla": "ব্যক্তিগত ইতিহাস"
+    },
+    {
+      "id": 24,
+      "jp": "いがくぶ",
+      "kanji": "医学部",
+      "romaji": "igakubu",
+      "english": "medical faculty",
+      "bangla": "মেডিকেল অনুষদ"
+    },
+    {
+      "id": 25,
+      "jp": "めざします",
+      "kanji": "目指します",
+      "romaji": "mezashimasu",
+      "english": "to aim for",
+      "bangla": "লক্ষ্য স্থির করা"
+    },
+    {
+      "id": 26,
+      "jp": "すすみます",
+      "kanji": "進みます",
+      "romaji": "susumimasu",
+      "english": "to advance",
+      "bangla": "এগিয়ে যাওয়া"
+    },
+    {
+      "id": 27,
+      "jp": "IPSさいぼう",
+      "kanji": "iPS細胞",
+      "romaji": "ai pi es saibou",
+      "english": "iPS cell",
+      "bangla": "আইপিএস কোষ"
+    },
+    {
+      "id": 28,
+      "jp": "かいはつします",
+      "kanji": "開発します",
+      "romaji": "kaihatsu shimasu",
+      "english": "to develop",
+      "bangla": "উন্নয়ন করা"
+    },
+    {
+      "id": 29,
+      "jp": "マウス",
+      "kanji": "",
+      "romaji": "mausu",
+      "english": "mouse",
+      "bangla": "ইঁদুর"
+    },
+    {
+      "id": 30,
+      "jp": "ヒト",
+      "kanji": "人",
+      "romaji": "hito",
+      "english": "human",
+      "bangla": "মানুষ"
+    },
+    {
+      "id": 31,
+      "jp": "じゅしょうします",
+      "kanji": "受賞します",
+      "romaji": "jushou shimasu",
+      "english": "to receive an award",
+      "bangla": "পুরস্কার লাভ করা"
+    },
+    {
+      "id": 32,
+      "jp": "こうえんかい",
+      "kanji": "講演会",
+      "romaji": "kouenkai",
+      "english": "lecture meeting",
+      "bangla": "বক্তৃতা সভা"
+    },
+    {
+      "id": 33,
+      "jp": "やまなかしんや",
+      "kanji": "山中伸弥",
+      "romaji": "Yamanaka Shinya",
+      "english": "Shinya Yamanaka",
+      "bangla": "জাপানি চিকিৎসা বিজ্ঞানী"
+    },
+    {
+      "id": 34,
+      "jp": "ノーベルしょう",
+      "kanji": "ノーベル賞",
+      "romaji": "Nooberu shou",
+      "english": "Nobel Prize",
+      "bangla": "নোবেল পুরস্কার"
+    }
+  ]
+}

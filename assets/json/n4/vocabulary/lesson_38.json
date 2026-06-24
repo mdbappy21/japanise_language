@@ -1,0 +1,463 @@
+{
+  "id": 38,
+  "lesson": 38,
+  "title": "Lesson 38",
+  "words": [
+    {
+      "id": 1,
+      "jp": "さんかします",
+      "kanji": "参加します",
+      "romaji": "sanka shimasu",
+      "english": "to participate",
+      "bangla": "অংশগ্রহণ করা"
+    },
+    {
+      "id": 2,
+      "jp": "そだてます",
+      "kanji": "育てます",
+      "romaji": "sodatemasu",
+      "english": "to raise, bring up",
+      "bangla": "লালন-পালন করা"
+    },
+    {
+      "id": 3,
+      "jp": "はこびます",
+      "kanji": "運びます",
+      "romaji": "hakobimasu",
+      "english": "to carry",
+      "bangla": "বহন করা"
+    },
+    {
+      "id": 4,
+      "jp": "にゅういんします",
+      "kanji": "入院します",
+      "romaji": "nyuuin shimasu",
+      "english": "to be hospitalized",
+      "bangla": "হাসপাতালে ভর্তি হওয়া"
+    },
+    {
+      "id": 5,
+      "jp": "たいいんします",
+      "kanji": "退院します",
+      "romaji": "taiin shimasu",
+      "english": "to leave hospital",
+      "bangla": "হাসপাতাল ত্যাগ করা"
+    },
+    {
+      "id": 6,
+      "jp": "いれます",
+      "kanji": "入れます",
+      "romaji": "iremasu",
+      "english": "to switch on",
+      "bangla": "চালু করা"
+    },
+    {
+      "id": 7,
+      "jp": "きります",
+      "kanji": "切ります",
+      "romaji": "kirimasu",
+      "english": "to switch off",
+      "bangla": "বন্ধ করা"
+    },
+    {
+      "id": 8,
+      "jp": "かけます",
+      "kanji": "掛けます",
+      "romaji": "kakemasu",
+      "english": "to lock",
+      "bangla": "তালা লাগানো"
+    },
+    {
+      "id": 9,
+      "jp": "つきます",
+      "kanji": "付きます",
+      "romaji": "tsukimasu",
+      "english": "to tell a lie, attach",
+      "bangla": "মিথ্যা বলা, সংযুক্ত হওয়া"
+    },
+    {
+      "id": 10,
+      "jp": "きもちがいい",
+      "kanji": "気持ちがいい",
+      "romaji": "kimochi ga ii",
+      "english": "to feel good",
+      "bangla": "ভালো লাগা"
+    },
+    {
+      "id": 11,
+      "jp": "きもちがわるい",
+      "kanji": "気持ちが悪い",
+      "romaji": "kimochi ga warui",
+      "english": "to feel sick",
+      "bangla": "খারাপ লাগা"
+    },
+    {
+      "id": 12,
+      "jp": "おおきな",
+      "kanji": "大きな",
+      "romaji": "ookina",
+      "english": "big",
+      "bangla": "বড়"
+    },
+    {
+      "id": 13,
+      "jp": "ちいさな",
+      "kanji": "小さな",
+      "romaji": "chiisana",
+      "english": "small",
+      "bangla": "ছোট"
+    },
+    {
+      "id": 14,
+      "jp": "あかちゃん",
+      "kanji": "赤ちゃん",
+      "romaji": "akachan",
+      "english": "baby",
+      "bangla": "শিশু"
+    },
+    {
+      "id": 15,
+      "jp": "しょうがっこう",
+      "kanji": "小学校",
+      "romaji": "shougakkou",
+      "english": "elementary school",
+      "bangla": "প্রাথমিক বিদ্যালয়"
+    },
+    {
+      "id": 16,
+      "jp": "ちゅうがっこう",
+      "kanji": "中学校",
+      "romaji": "chuugakkou",
+      "english": "junior high school",
+      "bangla": "মাধ্যমিক বিদ্যালয়"
+    },
+    {
+      "id": 17,
+      "jp": "えきまえ",
+      "kanji": "駅前",
+      "romaji": "ekimae",
+      "english": "in front of the station",
+      "bangla": "স্টেশনের সামনে"
+    },
+    {
+      "id": 18,
+      "jp": "かいがん",
+      "kanji": "海岸",
+      "romaji": "kaigan",
+      "english": "seashore",
+      "bangla": "সমুদ্রতীর"
+    },
+    {
+      "id": 19,
+      "jp": "こうじょう",
+      "kanji": "工場",
+      "romaji": "koujou",
+      "english": "factory",
+      "bangla": "কারখানা"
+    },
+    {
+      "id": 20,
+      "jp": "むら",
+      "kanji": "村",
+      "romaji": "mura",
+      "english": "village",
+      "bangla": "গ্রাম"
+    },
+    {
+      "id": 21,
+      "jp": "かな",
+      "kanji": "",
+      "romaji": "kana",
+      "english": "kana",
+      "bangla": "হিরাগানা ও কাতাকানা"
+    },
+    {
+      "id": 22,
+      "jp": "ゆびわ",
+      "kanji": "指輪",
+      "romaji": "yubiwa",
+      "english": "ring",
+      "bangla": "আংটি"
+    },
+    {
+      "id": 23,
+      "jp": "でんげん",
+      "kanji": "電源",
+      "romaji": "dengen",
+      "english": "power supply",
+      "bangla": "পাওয়ার সুইচ"
+    },
+    {
+      "id": 24,
+      "jp": "しゅうかん",
+      "kanji": "習慣",
+      "romaji": "shuukan",
+      "english": "habit",
+      "bangla": "অভ্যাস"
+    },
+    {
+      "id": 25,
+      "jp": "けんこう",
+      "kanji": "健康",
+      "romaji": "kenkou",
+      "english": "health",
+      "bangla": "স্বাস্থ্য"
+    },
+    {
+      "id": 26,
+      "jp": "～せい",
+      "kanji": "～製",
+      "romaji": "~sei",
+      "english": "made in",
+      "bangla": "তৈরী"
+    },
+    {
+      "id": 27,
+      "jp": "おととし",
+      "kanji": "",
+      "romaji": "ototoshi",
+      "english": "the year before last",
+      "bangla": "গত বছরের আগের বছর"
+    },
+    {
+      "id": 28,
+      "jp": "あ、いけない",
+      "kanji": "",
+      "romaji": "a, ikenai",
+      "english": "oh no!",
+      "bangla": "ওহ! এটা ঠিক হয়নি"
+    },
+    {
+      "id": 29,
+      "jp": "おさきに",
+      "kanji": "お先に",
+      "romaji": "osaki ni",
+      "english": "excuse me for leaving first",
+      "bangla": "আমি আগে যাচ্ছি"
+    },
+    {
+      "id": 30,
+      "jp": "げんばくドーム",
+      "kanji": "原爆ドーム",
+      "romaji": "genbaku dome",
+      "english": "Atomic Bomb Dome",
+      "bangla": "হিরোশিমা স্মৃতিস্তম্ভ"
+    },
+    {
+      "id": 31,
+      "jp": "いずもたいしゃ",
+      "kanji": "出雲大社",
+      "romaji": "Izumo Taisha",
+      "english": "Izumo Shrine",
+      "bangla": "ইজুমো তাইশা মন্দির"
+    },
+    {
+      "id": 32,
+      "jp": "チェンマイ",
+      "kanji": "",
+      "romaji": "Chenmai",
+      "english": "Chiang Mai",
+      "bangla": "চিয়াংমাই"
+    },
+    {
+      "id": 33,
+      "jp": "かいらん",
+      "kanji": "回覧",
+      "romaji": "kairan",
+      "english": "circulation notice",
+      "bangla": "বিজ্ঞপ্তি"
+    },
+    {
+      "id": 34,
+      "jp": "けんきゅうしつ",
+      "kanji": "研究室",
+      "romaji": "kenkyuushitsu",
+      "english": "laboratory",
+      "bangla": "গবেষণাগার"
+    },
+    {
+      "id": 35,
+      "jp": "きちんと",
+      "kanji": "",
+      "romaji": "kichinto",
+      "english": "properly",
+      "bangla": "সঠিকভাবে"
+    },
+    {
+      "id": 36,
+      "jp": "せいりします",
+      "kanji": "整理します",
+      "romaji": "seiri shimasu",
+      "english": "to organize",
+      "bangla": "গুছিয়ে রাখা"
+    },
+    {
+      "id": 37,
+      "jp": "ほうほう",
+      "kanji": "方法",
+      "romaji": "houhou",
+      "english": "method",
+      "bangla": "পদ্ধতি"
+    },
+    {
+      "id": 38,
+      "jp": "～という",
+      "kanji": "",
+      "romaji": "~to iu",
+      "english": "called",
+      "bangla": "বলে"
+    },
+    {
+      "id": 39,
+      "jp": "～さつ",
+      "kanji": "～冊",
+      "romaji": "~satsu",
+      "english": "counter for books",
+      "bangla": "খানা (বই গণনা)"
+    },
+    {
+      "id": 40,
+      "jp": "はんこ",
+      "kanji": "判子",
+      "romaji": "hanko",
+      "english": "seal, stamp",
+      "bangla": "সিল"
+    },
+    {
+      "id": 41,
+      "jp": "おします",
+      "kanji": "押します",
+      "romaji": "oshimasu",
+      "english": "to stamp",
+      "bangla": "সিল মারা"
+    },
+    {
+      "id": 42,
+      "jp": "ふたご",
+      "kanji": "双子",
+      "romaji": "futago",
+      "english": "twins",
+      "bangla": "যমজ"
+    },
+    {
+      "id": 43,
+      "jp": "しまい",
+      "kanji": "姉妹",
+      "romaji": "shimai",
+      "english": "sisters",
+      "bangla": "বোনেরা"
+    },
+    {
+      "id": 44,
+      "jp": "５ねんせい",
+      "kanji": "五年生",
+      "romaji": "go nensei",
+      "english": "fifth grader",
+      "bangla": "পঞ্চম শ্রেণীর ছাত্র"
+    },
+    {
+      "id": 45,
+      "jp": "にています",
+      "kanji": "似ています",
+      "romaji": "niteimasu",
+      "english": "to resemble",
+      "bangla": "মিল থাকা"
+    },
+    {
+      "id": 46,
+      "jp": "せいかく",
+      "kanji": "性格",
+      "romaji": "seikaku",
+      "english": "character",
+      "bangla": "চরিত্র"
+    },
+    {
+      "id": 47,
+      "jp": "おとなしい",
+      "kanji": "",
+      "romaji": "otonashii",
+      "english": "quiet, gentle",
+      "bangla": "শান্ত"
+    },
+    {
+      "id": 48,
+      "jp": "やさしい",
+      "kanji": "優しい",
+      "romaji": "yasashii",
+      "english": "kind",
+      "bangla": "দয়ালু"
+    },
+    {
+      "id": 49,
+      "jp": "せわをします",
+      "kanji": "世話をします",
+      "romaji": "sewa o shimasu",
+      "english": "to take care of",
+      "bangla": "যত্ন নেওয়া"
+    },
+    {
+      "id": 50,
+      "jp": "じかんがたちます",
+      "kanji": "時間が経ちます",
+      "romaji": "jikan ga tachimasu",
+      "english": "time passes",
+      "bangla": "সময় পার হওয়া"
+    },
+    {
+      "id": 51,
+      "jp": "だいすき",
+      "kanji": "大好き",
+      "romaji": "daisuki",
+      "english": "love very much",
+      "bangla": "খুব পছন্দ"
+    },
+    {
+      "id": 52,
+      "jp": "～てん",
+      "kanji": "～点",
+      "romaji": "~ten",
+      "english": "point, score",
+      "bangla": "নম্বর"
+    },
+    {
+      "id": 53,
+      "jp": "きがつよい",
+      "kanji": "気が強い",
+      "romaji": "ki ga tsuyoi",
+      "english": "strong-willed",
+      "bangla": "দৃঢ়চেতা"
+    },
+    {
+      "id": 54,
+      "jp": "けんかします",
+      "kanji": "喧嘩します",
+      "romaji": "kenka shimasu",
+      "english": "to quarrel",
+      "bangla": "ঝগড়া করা"
+    },
+    {
+      "id": 55,
+      "jp": "ふしぎ",
+      "kanji": "不思議",
+      "romaji": "fushigi",
+      "english": "mysterious",
+      "bangla": "রহস্যময়"
+    },
+    {
+      "id": 56,
+      "jp": "ねんれい",
+      "kanji": "年齢",
+      "romaji": "nenrei",
+      "english": "age",
+      "bangla": "বয়স"
+    },
+    {
+      "id": 57,
+      "jp": "しかた",
+      "kanji": "仕方",
+      "romaji": "shikata",
+      "english": "way, method",
+      "bangla": "উপায়"
+    }
+  ]
+}

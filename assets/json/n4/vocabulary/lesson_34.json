@@ -1,0 +1,407 @@
+{
+  "id": 34,
+  "lesson": 34,
+  "title": "Lesson 34",
+  "words": [
+    {
+      "id": 1,
+      "jp": "みがきます",
+      "kanji": "磨きます",
+      "romaji": "migakimasu",
+      "english": "to brush, polish",
+      "bangla": "দাঁত মাজা, ব্রাশ করা"
+    },
+    {
+      "id": 2,
+      "jp": "くみたてます",
+      "kanji": "組み立てます",
+      "romaji": "kumitatemasu",
+      "english": "to assemble",
+      "bangla": "সংযোজন করা, জোড়া লাগানো"
+    },
+    {
+      "id": 3,
+      "jp": "おります",
+      "kanji": "折ります",
+      "romaji": "orimasu",
+      "english": "to fold, break",
+      "bangla": "ভাঁজ করা"
+    },
+    {
+      "id": 4,
+      "jp": "きがつきます",
+      "kanji": "気が付きます",
+      "romaji": "ki ga tsukimasu",
+      "english": "to notice",
+      "bangla": "খেয়াল করা, লক্ষ্য করা"
+    },
+    {
+      "id": 5,
+      "jp": "つけます",
+      "kanji": "付けます",
+      "romaji": "tsukemasu",
+      "english": "to add, attach",
+      "bangla": "দেওয়া, লাগানো"
+    },
+    {
+      "id": 6,
+      "jp": "みつかります",
+      "kanji": "見つかります",
+      "romaji": "mitsukarimasu",
+      "english": "to be found",
+      "bangla": "খুঁজে পাওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "しつもんします",
+      "kanji": "質問します",
+      "romaji": "shitsumon shimasu",
+      "english": "to ask a question",
+      "bangla": "প্রশ্ন করা"
+    },
+    {
+      "id": 8,
+      "jp": "さします",
+      "kanji": "差します",
+      "romaji": "sashimasu",
+      "english": "to hold up (umbrella)",
+      "bangla": "ছাতা ধরা"
+    },
+    {
+      "id": 9,
+      "jp": "スポーツクラブ",
+      "kanji": "",
+      "romaji": "supootsu kurabu",
+      "english": "sports club",
+      "bangla": "স্পোর্টস ক্লাব"
+    },
+    {
+      "id": 10,
+      "jp": "おしろ",
+      "kanji": "お城",
+      "romaji": "oshiro",
+      "english": "castle",
+      "bangla": "দুর্গ, কেল্লা"
+    },
+    {
+      "id": 11,
+      "jp": "せつめいしょ",
+      "kanji": "説明書",
+      "romaji": "setsumeisho",
+      "english": "manual",
+      "bangla": "ব্যবহার নির্দেশিকা"
+    },
+    {
+      "id": 12,
+      "jp": "ず",
+      "kanji": "図",
+      "romaji": "zu",
+      "english": "diagram",
+      "bangla": "চিত্র"
+    },
+    {
+      "id": 13,
+      "jp": "せん",
+      "kanji": "線",
+      "romaji": "sen",
+      "english": "line",
+      "bangla": "রেখা"
+    },
+    {
+      "id": 14,
+      "jp": "やじるし",
+      "kanji": "矢印",
+      "romaji": "yajirushi",
+      "english": "arrow mark",
+      "bangla": "তীর চিহ্ন"
+    },
+    {
+      "id": 15,
+      "jp": "くろ",
+      "kanji": "黒",
+      "romaji": "kuro",
+      "english": "black",
+      "bangla": "কালো"
+    },
+    {
+      "id": 16,
+      "jp": "しろ",
+      "kanji": "白",
+      "romaji": "shiro",
+      "english": "white",
+      "bangla": "সাদা"
+    },
+    {
+      "id": 17,
+      "jp": "あか",
+      "kanji": "赤",
+      "romaji": "aka",
+      "english": "red",
+      "bangla": "লাল"
+    },
+    {
+      "id": 18,
+      "jp": "あお",
+      "kanji": "青",
+      "romaji": "ao",
+      "english": "blue",
+      "bangla": "নীল"
+    },
+    {
+      "id": 19,
+      "jp": "こん",
+      "kanji": "紺",
+      "romaji": "kon",
+      "english": "navy blue",
+      "bangla": "গাঢ় নীল"
+    },
+    {
+      "id": 20,
+      "jp": "きいろ",
+      "kanji": "黄色",
+      "romaji": "kiiro",
+      "english": "yellow",
+      "bangla": "হলুদ"
+    },
+    {
+      "id": 21,
+      "jp": "ちゃいろ",
+      "kanji": "茶色",
+      "romaji": "chairo",
+      "english": "brown",
+      "bangla": "বাদামী"
+    },
+    {
+      "id": 22,
+      "jp": "しょうゆ",
+      "kanji": "",
+      "romaji": "shouyu",
+      "english": "soy sauce",
+      "bangla": "সয়া সস"
+    },
+    {
+      "id": 23,
+      "jp": "ソース",
+      "kanji": "",
+      "romaji": "soosu",
+      "english": "sauce",
+      "bangla": "সস"
+    },
+    {
+      "id": 24,
+      "jp": "おきゃくさん",
+      "kanji": "お客さん",
+      "romaji": "okyakusan",
+      "english": "guest, customer",
+      "bangla": "অতিথি, ক্রেতা"
+    },
+    {
+      "id": 25,
+      "jp": "～か～",
+      "kanji": "",
+      "romaji": "~ka ~",
+      "english": "or",
+      "bangla": "অথবা"
+    },
+    {
+      "id": 26,
+      "jp": "ゆうべ",
+      "kanji": "",
+      "romaji": "yuube",
+      "english": "last night",
+      "bangla": "গতরাত"
+    },
+    {
+      "id": 27,
+      "jp": "さっき",
+      "kanji": "",
+      "romaji": "sakki",
+      "english": "a little while ago",
+      "bangla": "কিছুক্ষণ আগে"
+    },
+    {
+      "id": 28,
+      "jp": "さどう",
+      "kanji": "茶道",
+      "romaji": "sadou",
+      "english": "tea ceremony",
+      "bangla": "চা অনুষ্ঠান"
+    },
+    {
+      "id": 29,
+      "jp": "おちゃをたてます",
+      "kanji": "お茶を点てます",
+      "romaji": "ocha o tatemasu",
+      "english": "to prepare green tea",
+      "bangla": "গ্রিন টি তৈরি করা"
+    },
+    {
+      "id": 30,
+      "jp": "さきに",
+      "kanji": "先に",
+      "romaji": "saki ni",
+      "english": "first, ahead",
+      "bangla": "আগে"
+    },
+    {
+      "id": 31,
+      "jp": "のせます",
+      "kanji": "載せます",
+      "romaji": "nosemasu",
+      "english": "to place on",
+      "bangla": "রাখা, বসানো"
+    },
+    {
+      "id": 32,
+      "jp": "これでいいですか",
+      "kanji": "",
+      "romaji": "kore de ii desu ka",
+      "english": "Is this okay?",
+      "bangla": "এটা ঠিক আছে কি?"
+    },
+    {
+      "id": 33,
+      "jp": "いかがですか",
+      "kanji": "",
+      "romaji": "ikaga desu ka",
+      "english": "How is it?",
+      "bangla": "এটা কেমন?"
+    },
+    {
+      "id": 34,
+      "jp": "にがい",
+      "kanji": "苦い",
+      "romaji": "nigai",
+      "english": "bitter",
+      "bangla": "তিতা"
+    },
+    {
+      "id": 35,
+      "jp": "おやこどんぶり",
+      "kanji": "親子丼",
+      "romaji": "oyakodon",
+      "english": "chicken and egg rice bowl",
+      "bangla": "জাপানি খাবার (মুরগি ও ডিম)"
+    },
+    {
+      "id": 36,
+      "jp": "ざいりょう",
+      "kanji": "材料",
+      "romaji": "zairyou",
+      "english": "ingredient",
+      "bangla": "উপাদান"
+    },
+    {
+      "id": 37,
+      "jp": "～ぶん",
+      "kanji": "～分",
+      "romaji": "~bun",
+      "english": "portion",
+      "bangla": "অংশ, ভাগ"
+    },
+    {
+      "id": 38,
+      "jp": "～グラム",
+      "kanji": "",
+      "romaji": "~guramu",
+      "english": "gram",
+      "bangla": "গ্রাম"
+    },
+    {
+      "id": 39,
+      "jp": "～こ",
+      "kanji": "～個",
+      "romaji": "~ko",
+      "english": "counter for small objects",
+      "bangla": "টি"
+    },
+    {
+      "id": 40,
+      "jp": "たまねぎ",
+      "kanji": "玉ねぎ",
+      "romaji": "tamanegi",
+      "english": "onion",
+      "bangla": "পেঁয়াজ"
+    },
+    {
+      "id": 41,
+      "jp": "よんぶんのいち",
+      "kanji": "４分の１",
+      "romaji": "yon bun no ichi",
+      "english": "one fourth",
+      "bangla": "চার ভাগের এক ভাগ"
+    },
+    {
+      "id": 42,
+      "jp": "ちょうみりょう",
+      "kanji": "調味料",
+      "romaji": "choumiryou",
+      "english": "seasoning",
+      "bangla": "মসলা, স্বাদবর্ধক"
+    },
+    {
+      "id": 43,
+      "jp": "てきとうなおおきさに",
+      "kanji": "適当な大きさに",
+      "romaji": "tekitou na ookisa ni",
+      "english": "into suitable size",
+      "bangla": "উপযুক্ত আকারে"
+    },
+    {
+      "id": 44,
+      "jp": "なべ",
+      "kanji": "鍋",
+      "romaji": "nabe",
+      "english": "pot",
+      "bangla": "হাঁড়ি, পাত্র"
+    },
+    {
+      "id": 45,
+      "jp": "ひ",
+      "kanji": "火",
+      "romaji": "hi",
+      "english": "fire",
+      "bangla": "আগুন"
+    },
+    {
+      "id": 46,
+      "jp": "ひにかけます",
+      "kanji": "火にかけます",
+      "romaji": "hi ni kakemasu",
+      "english": "to put on the fire",
+      "bangla": "আগুনে বসানো"
+    },
+    {
+      "id": 47,
+      "jp": "にます",
+      "kanji": "煮ます",
+      "romaji": "nimasu",
+      "english": "to boil, cook",
+      "bangla": "রান্না করা, সিদ্ধ করা"
+    },
+    {
+      "id": 48,
+      "jp": "にえます",
+      "kanji": "煮えます",
+      "romaji": "niemasu",
+      "english": "to be cooked",
+      "bangla": "সিদ্ধ হওয়া"
+    },
+    {
+      "id": 49,
+      "jp": "どんぶり",
+      "kanji": "丼",
+      "romaji": "donburi",
+      "english": "rice bowl dish",
+      "bangla": "ডনবুরি (জাপানি খাবার)"
+    },
+    {
+      "id": 50,
+      "jp": "たちます",
+      "kanji": "経ちます",
+      "romaji": "tachimasu",
+      "english": "time passes",
+      "bangla": "সময় পার হওয়া"
+    }
+  ]
+}

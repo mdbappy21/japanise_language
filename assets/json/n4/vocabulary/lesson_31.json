@@ -1,0 +1,335 @@
+{
+  "id": 31,
+  "lesson": 31,
+  "title": "Lesson 31",
+  "words": [
+    {
+      "id": 1,
+      "jp": "つづけます",
+      "kanji": "続けます",
+      "romaji": "tsuzukemasu",
+      "english": "to continue",
+      "bangla": "চালিয়ে যাওয়া, অব্যাহত রাখা"
+    },
+    {
+      "id": 2,
+      "jp": "みつけます",
+      "kanji": "見つけます",
+      "romaji": "mitsukemasu",
+      "english": "to find",
+      "bangla": "খুঁজে বের করা"
+    },
+    {
+      "id": 3,
+      "jp": "とります",
+      "kanji": "取ります",
+      "romaji": "torimasu",
+      "english": "to take (a holiday)",
+      "bangla": "ছুটি নেওয়া"
+    },
+    {
+      "id": 4,
+      "jp": "うけます",
+      "kanji": "受けます",
+      "romaji": "ukemasu",
+      "english": "to take (an exam)",
+      "bangla": "পরীক্ষায় অংশগ্রহণ করা"
+    },
+    {
+      "id": 5,
+      "jp": "もうしこみます",
+      "kanji": "申し込みます",
+      "romaji": "moushikomimasu",
+      "english": "to apply",
+      "bangla": "আবেদন করা"
+    },
+    {
+      "id": 6,
+      "jp": "きゅうけいします",
+      "kanji": "休憩します",
+      "romaji": "kyuukei shimasu",
+      "english": "to take a break",
+      "bangla": "বিশ্রাম নেওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "れんきゅう",
+      "kanji": "連休",
+      "romaji": "renkyuu",
+      "english": "consecutive holidays",
+      "bangla": "টানা ছুটি"
+    },
+    {
+      "id": 8,
+      "jp": "さくぶん",
+      "kanji": "作文",
+      "romaji": "sakubun",
+      "english": "composition",
+      "bangla": "রচনা"
+    },
+    {
+      "id": 9,
+      "jp": "はっぴょう",
+      "kanji": "発表",
+      "romaji": "happyou",
+      "english": "presentation, announcement",
+      "bangla": "ঘোষণা, উপস্থাপনা"
+    },
+    {
+      "id": 10,
+      "jp": "てんらんかい",
+      "kanji": "展覧会",
+      "romaji": "tenrankai",
+      "english": "exhibition",
+      "bangla": "প্রদর্শনী"
+    },
+    {
+      "id": 11,
+      "jp": "けっこんしき",
+      "kanji": "結婚式",
+      "romaji": "kekkonshiki",
+      "english": "wedding ceremony",
+      "bangla": "বিবাহ অনুষ্ঠান"
+    },
+    {
+      "id": 12,
+      "jp": "おそうしき",
+      "kanji": "お葬式",
+      "romaji": "osoushiki",
+      "english": "funeral",
+      "bangla": "অন্ত্যেষ্টিক্রিয়া"
+    },
+    {
+      "id": 13,
+      "jp": "しき",
+      "kanji": "式",
+      "romaji": "shiki",
+      "english": "ceremony",
+      "bangla": "অনুষ্ঠান"
+    },
+    {
+      "id": 14,
+      "jp": "ほんしゃ",
+      "kanji": "本社",
+      "romaji": "honsha",
+      "english": "head office",
+      "bangla": "প্রধান কার্যালয়"
+    },
+    {
+      "id": 15,
+      "jp": "してん",
+      "kanji": "支店",
+      "romaji": "shiten",
+      "english": "branch office",
+      "bangla": "শাখা অফিস"
+    },
+    {
+      "id": 16,
+      "jp": "きょうかい",
+      "kanji": "教会",
+      "romaji": "kyoukai",
+      "english": "church",
+      "bangla": "গির্জা"
+    },
+    {
+      "id": 17,
+      "jp": "だいがくいん",
+      "kanji": "大学院",
+      "romaji": "daigakuin",
+      "english": "graduate school",
+      "bangla": "স্নাতকোত্তর বিদ্যালয়"
+    },
+    {
+      "id": 18,
+      "jp": "どうぶつえん",
+      "kanji": "動物園",
+      "romaji": "doubutsuen",
+      "english": "zoo",
+      "bangla": "চিড়িয়াখানা"
+    },
+    {
+      "id": 19,
+      "jp": "おんせん",
+      "kanji": "温泉",
+      "romaji": "onsen",
+      "english": "hot spring",
+      "bangla": "উষ্ণ প্রস্রবণ"
+    },
+    {
+      "id": 20,
+      "jp": "かえり",
+      "kanji": "帰り",
+      "romaji": "kaeri",
+      "english": "return, way back",
+      "bangla": "ফেরা, প্রত্যাবর্তন"
+    },
+    {
+      "id": 21,
+      "jp": "おこさん",
+      "kanji": "お子さん",
+      "romaji": "okosan",
+      "english": "child (someone else's)",
+      "bangla": "অন্যের সন্তান"
+    },
+    {
+      "id": 22,
+      "jp": "～ごう",
+      "kanji": "～号",
+      "romaji": "~gou",
+      "english": "number",
+      "bangla": "নম্বর"
+    },
+    {
+      "id": 23,
+      "jp": "～のほう",
+      "kanji": "～の方",
+      "romaji": "~no hou",
+      "english": "direction of",
+      "bangla": "দিক"
+    },
+    {
+      "id": 24,
+      "jp": "ずっと",
+      "kanji": "",
+      "romaji": "zutto",
+      "english": "all the time",
+      "bangla": "সবসময়"
+    },
+    {
+      "id": 25,
+      "jp": "バリ",
+      "kanji": "",
+      "romaji": "Bari",
+      "english": "Bali",
+      "bangla": "বালি"
+    },
+    {
+      "id": 26,
+      "jp": "ピカソ",
+      "kanji": "",
+      "romaji": "Pikaso",
+      "english": "Picasso",
+      "bangla": "পিকাসো"
+    },
+    {
+      "id": 27,
+      "jp": "のぞみ",
+      "kanji": "のぞみ",
+      "romaji": "Nozomi",
+      "english": "Nozomi (Shinkansen)",
+      "bangla": "নোজোমি"
+    },
+    {
+      "id": 28,
+      "jp": "しんこうべ",
+      "kanji": "新神戸",
+      "romaji": "Shin-Kobe",
+      "english": "Shin-Kobe Station",
+      "bangla": "শিন-কোবে"
+    },
+    {
+      "id": 29,
+      "jp": "のこります",
+      "kanji": "残ります",
+      "romaji": "nokorimasu",
+      "english": "to remain",
+      "bangla": "থেকে যাওয়া"
+    },
+    {
+      "id": 30,
+      "jp": "にゅうがくしけん",
+      "kanji": "入学試験",
+      "romaji": "nyuugaku shiken",
+      "english": "entrance examination",
+      "bangla": "ভর্তি পরীক্ষা"
+    },
+    {
+      "id": 31,
+      "jp": "つきに",
+      "kanji": "月に",
+      "romaji": "tsuki ni",
+      "english": "per month",
+      "bangla": "প্রতি মাসে"
+    },
+    {
+      "id": 32,
+      "jp": "よみもの",
+      "kanji": "読み物",
+      "romaji": "yomimono",
+      "english": "reading material",
+      "bangla": "পাঠ্যবস্তু"
+    },
+    {
+      "id": 33,
+      "jp": "むら",
+      "kanji": "村",
+      "romaji": "mura",
+      "english": "village",
+      "bangla": "গ্রাম"
+    },
+    {
+      "id": 34,
+      "jp": "そつぎょうします",
+      "kanji": "卒業します",
+      "romaji": "sotsugyou shimasu",
+      "english": "to graduate",
+      "bangla": "স্নাতক হওয়া"
+    },
+    {
+      "id": 35,
+      "jp": "えいがかん",
+      "kanji": "映画館",
+      "romaji": "eigakan",
+      "english": "movie theater",
+      "bangla": "সিনেমা হল"
+    },
+    {
+      "id": 36,
+      "jp": "いや",
+      "kanji": "嫌",
+      "romaji": "iya",
+      "english": "unpleasant, dislike",
+      "bangla": "অপছন্দ, বিরক্তিকর"
+    },
+    {
+      "id": 37,
+      "jp": "そら",
+      "kanji": "空",
+      "romaji": "sora",
+      "english": "sky",
+      "bangla": "আকাশ"
+    },
+    {
+      "id": 38,
+      "jp": "とじます",
+      "kanji": "閉じます",
+      "romaji": "tojimasu",
+      "english": "to close",
+      "bangla": "বন্ধ করা"
+    },
+    {
+      "id": 39,
+      "jp": "とかい",
+      "kanji": "都会",
+      "romaji": "tokai",
+      "english": "city",
+      "bangla": "বড় শহর"
+    },
+    {
+      "id": 40,
+      "jp": "こどもたち",
+      "kanji": "子供たち",
+      "romaji": "kodomotachi",
+      "english": "children",
+      "bangla": "শিশুরা"
+    },
+    {
+      "id": 41,
+      "jp": "じゆうに",
+      "kanji": "自由に",
+      "romaji": "jiyuu ni",
+      "english": "freely",
+      "bangla": "স্বাধীনভাবে"
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "id": 35,
+  "lesson": 35,
+  "title": "Lesson 35",
+  "words": [
+    {
+      "id": 1,
+      "jp": "さきます",
+      "kanji": "咲きます",
+      "romaji": "sakimasu",
+      "english": "to bloom",
+      "bangla": "ফুল ফোটা"
+    },
+    {
+      "id": 2,
+      "jp": "かわります",
+      "kanji": "変わります",
+      "romaji": "kawarimasu",
+      "english": "to change",
+      "bangla": "পরিবর্তন হওয়া"
+    },
+    {
+      "id": 3,
+      "jp": "こまります",
+      "kanji": "困ります",
+      "romaji": "komarimasu",
+      "english": "to be in trouble",
+      "bangla": "সমস্যায় পড়া"
+    },
+    {
+      "id": 4,
+      "jp": "つけます",
+      "kanji": "付けます",
+      "romaji": "tsukemasu",
+      "english": "to mark",
+      "bangla": "চিহ্নিত করা"
+    },
+    {
+      "id": 5,
+      "jp": "なおります",
+      "kanji": "治ります",
+      "romaji": "naorimasu",
+      "english": "to recover, be repaired",
+      "bangla": "সুস্থ হওয়া, ঠিক হওয়া"
+    },
+    {
+      "id": 6,
+      "jp": "クリックします",
+      "kanji": "",
+      "romaji": "kurikku shimasu",
+      "english": "to click",
+      "bangla": "ক্লিক করা"
+    },
+    {
+      "id": 7,
+      "jp": "にゅうりょくします",
+      "kanji": "入力します",
+      "romaji": "nyuuryoku shimasu",
+      "english": "to input",
+      "bangla": "প্রবেশ করানো"
+    },
+    {
+      "id": 8,
+      "jp": "ただしい",
+      "kanji": "正しい",
+      "romaji": "tadashii",
+      "english": "correct",
+      "bangla": "সঠিক"
+    },
+    {
+      "id": 9,
+      "jp": "むこう",
+      "kanji": "向こう",
+      "romaji": "mukou",
+      "english": "over there",
+      "bangla": "ওপারে, ঐদিকে"
+    },
+    {
+      "id": 10,
+      "jp": "しま",
+      "kanji": "島",
+      "romaji": "shima",
+      "english": "island",
+      "bangla": "দ্বীপ"
+    },
+    {
+      "id": 11,
+      "jp": "みなと",
+      "kanji": "港",
+      "romaji": "minato",
+      "english": "port",
+      "bangla": "বন্দর"
+    },
+    {
+      "id": 12,
+      "jp": "きんじょ",
+      "kanji": "近所",
+      "romaji": "kinjo",
+      "english": "neighborhood",
+      "bangla": "প্রতিবেশ, আশেপাশ"
+    },
+    {
+      "id": 13,
+      "jp": "おくじょう",
+      "kanji": "屋上",
+      "romaji": "okujou",
+      "english": "rooftop",
+      "bangla": "ছাদ"
+    },
+    {
+      "id": 14,
+      "jp": "かいがい",
+      "kanji": "海外",
+      "romaji": "kaigai",
+      "english": "overseas",
+      "bangla": "বিদেশ"
+    },
+    {
+      "id": 15,
+      "jp": "やまのぼり",
+      "kanji": "山登り",
+      "romaji": "yamanobori",
+      "english": "mountain climbing",
+      "bangla": "পাহাড়ে চড়া"
+    },
+    {
+      "id": 16,
+      "jp": "れきし",
+      "kanji": "歴史",
+      "romaji": "rekishi",
+      "english": "history",
+      "bangla": "ইতিহাস"
+    },
+    {
+      "id": 17,
+      "jp": "きかい",
+      "kanji": "機会",
+      "romaji": "kikai",
+      "english": "opportunity",
+      "bangla": "সুযোগ"
+    },
+    {
+      "id": 18,
+      "jp": "きょか",
+      "kanji": "許可",
+      "romaji": "kyoka",
+      "english": "permission",
+      "bangla": "অনুমতি"
+    },
+    {
+      "id": 19,
+      "jp": "まる",
+      "kanji": "丸",
+      "romaji": "maru",
+      "english": "circle",
+      "bangla": "বৃত্ত"
+    },
+    {
+      "id": 20,
+      "jp": "ふりがな",
+      "kanji": "",
+      "romaji": "furigana",
+      "english": "furigana",
+      "bangla": "ফুরিগানা"
+    },
+    {
+      "id": 21,
+      "jp": "せつび",
+      "kanji": "設備",
+      "romaji": "setsubi",
+      "english": "facility",
+      "bangla": "সুবিধা, ব্যবস্থা"
+    },
+    {
+      "id": 22,
+      "jp": "レバー",
+      "kanji": "",
+      "romaji": "rebaa",
+      "english": "lever",
+      "bangla": "লিভার, নিয়ন্ত্রণ-দণ্ড"
+    },
+    {
+      "id": 23,
+      "jp": "キー",
+      "kanji": "",
+      "romaji": "kii",
+      "english": "key",
+      "bangla": "চাবি"
+    },
+    {
+      "id": 24,
+      "jp": "カーテン",
+      "kanji": "",
+      "romaji": "kaaten",
+      "english": "curtain",
+      "bangla": "পর্দা"
+    },
+    {
+      "id": 25,
+      "jp": "ひも",
+      "kanji": "紐",
+      "romaji": "himo",
+      "english": "string, cord",
+      "bangla": "দড়ি"
+    },
+    {
+      "id": 26,
+      "jp": "すいはんき",
+      "kanji": "炊飯器",
+      "romaji": "suihanki",
+      "english": "rice cooker",
+      "bangla": "রাইস কুকার"
+    },
+    {
+      "id": 27,
+      "jp": "は",
+      "kanji": "葉",
+      "romaji": "ha",
+      "english": "leaf",
+      "bangla": "পাতা"
+    },
+    {
+      "id": 28,
+      "jp": "むかし",
+      "kanji": "昔",
+      "romaji": "mukashi",
+      "english": "old times",
+      "bangla": "আগেকার দিন"
+    },
+    {
+      "id": 29,
+      "jp": "もっと",
+      "kanji": "",
+      "romaji": "motto",
+      "english": "more",
+      "bangla": "আরও"
+    },
+    {
+      "id": 30,
+      "jp": "これでおわります",
+      "kanji": "これで終わります",
+      "romaji": "kore de owarimasu",
+      "english": "that's all",
+      "bangla": "এখানেই শেষ"
+    },
+    {
+      "id": 31,
+      "jp": "はこね",
+      "kanji": "箱根",
+      "romaji": "Hakone",
+      "english": "Hakone",
+      "bangla": "হাকোনে"
+    },
+    {
+      "id": 32,
+      "jp": "にっこう",
+      "kanji": "日光",
+      "romaji": "Nikkou",
+      "english": "Nikko",
+      "bangla": "নিক্কো"
+    },
+    {
+      "id": 33,
+      "jp": "アフリカ",
+      "kanji": "",
+      "romaji": "Afurika",
+      "english": "Africa",
+      "bangla": "আফ্রিকা"
+    },
+    {
+      "id": 34,
+      "jp": "マンガミュージアム",
+      "kanji": "",
+      "romaji": "manga myuujiamu",
+      "english": "Manga Museum",
+      "bangla": "মাঙ্গা মিউজিয়াম"
+    },
+    {
+      "id": 35,
+      "jp": "みんなのがっこう",
+      "kanji": "みんなの学校",
+      "romaji": "Minna no Gakkou",
+      "english": "Japanese language school",
+      "bangla": "জাপানি ভাষা স্কুল"
+    },
+    {
+      "id": 36,
+      "jp": "だいこくずし",
+      "kanji": "大黒ずし",
+      "romaji": "Daikoku Zushi",
+      "english": "Daikoku Sushi",
+      "bangla": "সুশি রেস্টুরেন্টের নাম"
+    },
+    {
+      "id": 37,
+      "jp": "IMCパソコンきょうしつ",
+      "kanji": "IMCパソコン教室",
+      "romaji": "IMC pasokon kyoushitsu",
+      "english": "IMC Computer School",
+      "bangla": "কম্পিউটার স্কুলের নাম"
+    },
+    {
+      "id": 38,
+      "jp": "ははのあじ",
+      "kanji": "母の味",
+      "romaji": "haha no aji",
+      "english": "Mother's Taste",
+      "bangla": "বইয়ের নাম"
+    },
+    {
+      "id": 39,
+      "jp": "はる",
+      "kanji": "春",
+      "romaji": "haru",
+      "english": "spring",
+      "bangla": "বসন্ত"
+    },
+    {
+      "id": 40,
+      "jp": "さとうしか",
+      "kanji": "佐藤歯科",
+      "romaji": "Satou Shika",
+      "english": "Sato Dental Clinic",
+      "bangla": "ডেন্টাল ক্লিনিকের নাম"
+    },
+    {
+      "id": 41,
+      "jp": "まいにちクッキング",
+      "kanji": "",
+      "romaji": "mainichi kukkingu",
+      "english": "Everyday Cooking",
+      "bangla": "রান্নার স্কুলের নাম"
+    },
+    {
+      "id": 42,
+      "jp": "それなら",
+      "kanji": "",
+      "romaji": "sore nara",
+      "english": "if that's the case",
+      "bangla": "তাহলে"
+    },
+    {
+      "id": 43,
+      "jp": "やこうバス",
+      "kanji": "夜行バス",
+      "romaji": "yakou basu",
+      "english": "night bus",
+      "bangla": "রাতের বাস"
+    },
+    {
+      "id": 44,
+      "jp": "さあ",
+      "kanji": "",
+      "romaji": "saa",
+      "english": "well...",
+      "bangla": "আচ্ছা..., উম..."
+    },
+    {
+      "id": 45,
+      "jp": "りょこうしゃ",
+      "kanji": "旅行社",
+      "romaji": "ryokousha",
+      "english": "travel agency",
+      "bangla": "ট্রাভেল এজেন্সি"
+    },
+    {
+      "id": 46,
+      "jp": "くわしい",
+      "kanji": "詳しい",
+      "romaji": "kuwashii",
+      "english": "detailed, knowledgeable",
+      "bangla": "বিস্তারিত"
+    },
+    {
+      "id": 47,
+      "jp": "スキーじょう",
+      "kanji": "スキー場",
+      "romaji": "sukii jou",
+      "english": "ski resort",
+      "bangla": "স্কি খেলার মাঠ"
+    },
+    {
+      "id": 48,
+      "jp": "くさつ",
+      "kanji": "草津",
+      "romaji": "Kusatsu",
+      "english": "Kusatsu",
+      "bangla": "কুসাতসু"
+    },
+    {
+      "id": 49,
+      "jp": "しがこうげん",
+      "kanji": "志賀高原",
+      "romaji": "Shiga Kougen",
+      "english": "Shiga Highlands",
+      "bangla": "শিগা উচ্চভূমি"
+    },
+    {
+      "id": 50,
+      "jp": "しゅ",
+      "kanji": "朱",
+      "romaji": "shu",
+      "english": "vermilion",
+      "bangla": "সিঁদুর লাল রং"
+    },
+    {
+      "id": 51,
+      "jp": "まじわります",
+      "kanji": "交わります",
+      "romaji": "majiwarimasu",
+      "english": "to associate, mix",
+      "bangla": "একত্রিত হওয়া"
+    },
+    {
+      "id": 52,
+      "jp": "ことわざ",
+      "kanji": "諺",
+      "romaji": "kotowaza",
+      "english": "proverb",
+      "bangla": "প্রবাদ"
+    },
+    {
+      "id": 53,
+      "jp": "かんけい",
+      "kanji": "関係",
+      "romaji": "kankei",
+      "english": "relationship",
+      "bangla": "সম্পর্ক"
+    },
+    {
+      "id": 54,
+      "jp": "なかよくします",
+      "kanji": "仲良くします",
+      "romaji": "nakayoku shimasu",
+      "english": "to get along well",
+      "bangla": "ভালো সম্পর্ক রাখা"
+    },
+    {
+      "id": 55,
+      "jp": "ひつよう",
+      "kanji": "必要",
+      "romaji": "hitsuyou",
+      "english": "necessary",
+      "bangla": "প্রয়োজনীয়"
+    }
+  ]
+}

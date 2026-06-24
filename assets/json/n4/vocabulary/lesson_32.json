@@ -1,0 +1,463 @@
+{
+  "id": 32,
+  "lesson": 32,
+  "title": "Lesson 32",
+  "words": [
+    {
+      "id": 1,
+      "jp": "うんどうします",
+      "kanji": "運動します",
+      "romaji": "undou shimasu",
+      "english": "to exercise",
+      "bangla": "ব্যায়াম করা"
+    },
+    {
+      "id": 2,
+      "jp": "せいこうします",
+      "kanji": "成功します",
+      "romaji": "seikou shimasu",
+      "english": "to succeed",
+      "bangla": "সফল হওয়া"
+    },
+    {
+      "id": 3,
+      "jp": "しっぱいします",
+      "kanji": "失敗します",
+      "romaji": "shippai shimasu",
+      "english": "to fail",
+      "bangla": "ব্যর্থ হওয়া"
+    },
+    {
+      "id": 4,
+      "jp": "ごうかくします",
+      "kanji": "合格します",
+      "romaji": "goukaku shimasu",
+      "english": "to pass",
+      "bangla": "পাস করা"
+    },
+    {
+      "id": 5,
+      "jp": "やみます",
+      "kanji": "止みます",
+      "romaji": "yamimasu",
+      "english": "to stop (rain)",
+      "bangla": "থেমে যাওয়া (বৃষ্টি)"
+    },
+    {
+      "id": 6,
+      "jp": "はれます",
+      "kanji": "晴れます",
+      "romaji": "haremasu",
+      "english": "to clear up",
+      "bangla": "আকাশ পরিষ্কার হওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "くもります",
+      "kanji": "曇ります",
+      "romaji": "kumorimasu",
+      "english": "to become cloudy",
+      "bangla": "মেঘলা হওয়া"
+    },
+    {
+      "id": 8,
+      "jp": "つづきます",
+      "kanji": "続きます",
+      "romaji": "tsuzukimasu",
+      "english": "to continue",
+      "bangla": "চলতে থাকা"
+    },
+    {
+      "id": 9,
+      "jp": "ひきます",
+      "kanji": "引きます",
+      "romaji": "hikimasu",
+      "english": "to catch (a cold)",
+      "bangla": "সর্দি লাগা"
+    },
+    {
+      "id": 10,
+      "jp": "ひやします",
+      "kanji": "冷やします",
+      "romaji": "hiyashimasu",
+      "english": "to cool",
+      "bangla": "ঠান্ডা করা"
+    },
+    {
+      "id": 11,
+      "jp": "こみます",
+      "kanji": "込みます",
+      "romaji": "komimasu",
+      "english": "to be crowded",
+      "bangla": "ভিড় হওয়া"
+    },
+    {
+      "id": 12,
+      "jp": "すきます",
+      "kanji": "空きます",
+      "romaji": "sukimasu",
+      "english": "to become empty",
+      "bangla": "ফাঁকা হওয়া"
+    },
+    {
+      "id": 13,
+      "jp": "でます",
+      "kanji": "出ます",
+      "romaji": "demasu",
+      "english": "to participate",
+      "bangla": "অংশগ্রহণ করা"
+    },
+    {
+      "id": 14,
+      "jp": "むりをします",
+      "kanji": "無理をします",
+      "romaji": "muri o shimasu",
+      "english": "to overdo",
+      "bangla": "অসুবিধাজনক কিছু করা"
+    },
+    {
+      "id": 15,
+      "jp": "じゅうぶん",
+      "kanji": "十分",
+      "romaji": "juubun",
+      "english": "enough",
+      "bangla": "যথেষ্ট"
+    },
+    {
+      "id": 16,
+      "jp": "おかしい",
+      "kanji": "",
+      "romaji": "okashii",
+      "english": "strange, funny",
+      "bangla": "অদ্ভুত, হাস্যকর"
+    },
+    {
+      "id": 17,
+      "jp": "うるさい",
+      "kanji": "",
+      "romaji": "urusai",
+      "english": "noisy",
+      "bangla": "কোলাহলপূর্ণ"
+    },
+    {
+      "id": 18,
+      "jp": "せんせい",
+      "kanji": "先生",
+      "romaji": "sensei",
+      "english": "teacher, doctor",
+      "bangla": "শিক্ষক, ডাক্তার"
+    },
+    {
+      "id": 19,
+      "jp": "やけど",
+      "kanji": "",
+      "romaji": "yakedo",
+      "english": "burn",
+      "bangla": "পোড়া"
+    },
+    {
+      "id": 20,
+      "jp": "けが",
+      "kanji": "怪我",
+      "romaji": "kega",
+      "english": "injury",
+      "bangla": "আঘাত"
+    },
+    {
+      "id": 21,
+      "jp": "せき",
+      "kanji": "咳",
+      "romaji": "seki",
+      "english": "cough",
+      "bangla": "কাশি"
+    },
+    {
+      "id": 22,
+      "jp": "インフルエンザ",
+      "kanji": "",
+      "romaji": "infuruenza",
+      "english": "influenza",
+      "bangla": "ইনফ্লুয়েঞ্জা"
+    },
+    {
+      "id": 23,
+      "jp": "そら",
+      "kanji": "空",
+      "romaji": "sora",
+      "english": "sky",
+      "bangla": "আকাশ"
+    },
+    {
+      "id": 24,
+      "jp": "たいよう",
+      "kanji": "太陽",
+      "romaji": "taiyou",
+      "english": "sun",
+      "bangla": "সূর্য"
+    },
+    {
+      "id": 25,
+      "jp": "ほし",
+      "kanji": "星",
+      "romaji": "hoshi",
+      "english": "star",
+      "bangla": "তারা"
+    },
+    {
+      "id": 26,
+      "jp": "かぜ",
+      "kanji": "風",
+      "romaji": "kaze",
+      "english": "wind",
+      "bangla": "বাতাস"
+    },
+    {
+      "id": 27,
+      "jp": "ひがし",
+      "kanji": "東",
+      "romaji": "higashi",
+      "english": "east",
+      "bangla": "পূর্ব"
+    },
+    {
+      "id": 28,
+      "jp": "にし",
+      "kanji": "西",
+      "romaji": "nishi",
+      "english": "west",
+      "bangla": "পশ্চিম"
+    },
+    {
+      "id": 29,
+      "jp": "みなみ",
+      "kanji": "南",
+      "romaji": "minami",
+      "english": "south",
+      "bangla": "দক্ষিণ"
+    },
+    {
+      "id": 30,
+      "jp": "きた",
+      "kanji": "北",
+      "romaji": "kita",
+      "english": "north",
+      "bangla": "উত্তর"
+    },
+    {
+      "id": 31,
+      "jp": "こくさい",
+      "kanji": "国際",
+      "romaji": "kokusai",
+      "english": "international",
+      "bangla": "আন্তর্জাতিক"
+    },
+    {
+      "id": 32,
+      "jp": "すいどう",
+      "kanji": "水道",
+      "romaji": "suidou",
+      "english": "water supply",
+      "bangla": "পানির সংযোগ"
+    },
+    {
+      "id": 33,
+      "jp": "エンジン",
+      "kanji": "",
+      "romaji": "enjin",
+      "english": "engine",
+      "bangla": "ইঞ্জিন"
+    },
+    {
+      "id": 34,
+      "jp": "チーム",
+      "kanji": "",
+      "romaji": "chiimu",
+      "english": "team",
+      "bangla": "দল"
+    },
+    {
+      "id": 35,
+      "jp": "こんや",
+      "kanji": "今夜",
+      "romaji": "konya",
+      "english": "tonight",
+      "bangla": "আজ রাত"
+    },
+    {
+      "id": 36,
+      "jp": "ゆうがた",
+      "kanji": "夕方",
+      "romaji": "yuugata",
+      "english": "evening",
+      "bangla": "সন্ধ্যাবেলা"
+    },
+    {
+      "id": 37,
+      "jp": "まえ",
+      "kanji": "前",
+      "romaji": "mae",
+      "english": "before",
+      "bangla": "আগে"
+    },
+    {
+      "id": 38,
+      "jp": "おそく",
+      "kanji": "遅く",
+      "romaji": "osoku",
+      "english": "late",
+      "bangla": "দেরিতে"
+    },
+    {
+      "id": 39,
+      "jp": "こんなに",
+      "kanji": "",
+      "romaji": "konna ni",
+      "english": "this much",
+      "bangla": "এতটা"
+    },
+    {
+      "id": 40,
+      "jp": "そんなに",
+      "kanji": "",
+      "romaji": "sonna ni",
+      "english": "that much",
+      "bangla": "ততটা"
+    },
+    {
+      "id": 41,
+      "jp": "あんなに",
+      "kanji": "",
+      "romaji": "anna ni",
+      "english": "that much (over there)",
+      "bangla": "ওতটা"
+    },
+    {
+      "id": 42,
+      "jp": "ヨーロッパ",
+      "kanji": "",
+      "romaji": "Yooroppa",
+      "english": "Europe",
+      "bangla": "ইউরোপ"
+    },
+    {
+      "id": 43,
+      "jp": "げんき",
+      "kanji": "元気",
+      "romaji": "genki",
+      "english": "healthy, energetic",
+      "bangla": "সুস্থ, প্রাণবন্ত"
+    },
+    {
+      "id": 44,
+      "jp": "い",
+      "kanji": "胃",
+      "romaji": "i",
+      "english": "stomach",
+      "bangla": "পাকস্থলী"
+    },
+    {
+      "id": 45,
+      "jp": "ストレス",
+      "kanji": "",
+      "romaji": "sutoresu",
+      "english": "stress",
+      "bangla": "মানসিক চাপ"
+    },
+    {
+      "id": 46,
+      "jp": "それはいけませんね",
+      "kanji": "",
+      "romaji": "sore wa ikemasen ne",
+      "english": "That's not good",
+      "bangla": "সেটা ঠিক নয়"
+    },
+    {
+      "id": 47,
+      "jp": "ほしうらない",
+      "kanji": "星占い",
+      "romaji": "hoshi uranai",
+      "english": "horoscope",
+      "bangla": "রাশিফল"
+    },
+    {
+      "id": 48,
+      "jp": "おうしざ",
+      "kanji": "牡牛座",
+      "romaji": "oushiza",
+      "english": "Taurus",
+      "bangla": "বৃষ রাশি"
+    },
+    {
+      "id": 49,
+      "jp": "はたらきすぎ",
+      "kanji": "働きすぎ",
+      "romaji": "hatarakisugi",
+      "english": "overworking",
+      "bangla": "অতিরিক্ত কাজ করা"
+    },
+    {
+      "id": 50,
+      "jp": "こまります",
+      "kanji": "困ります",
+      "romaji": "komarimasu",
+      "english": "to be troubled",
+      "bangla": "সমস্যায় পড়া"
+    },
+    {
+      "id": 51,
+      "jp": "たからくじ",
+      "kanji": "宝くじ",
+      "romaji": "takarakuji",
+      "english": "lottery ticket",
+      "bangla": "লটারি"
+    },
+    {
+      "id": 52,
+      "jp": "あたります",
+      "kanji": "当たります",
+      "romaji": "atarimasu",
+      "english": "to win (lottery)",
+      "bangla": "লাগা, জেতা"
+    },
+    {
+      "id": 53,
+      "jp": "けんこう",
+      "kanji": "健康",
+      "romaji": "kenkou",
+      "english": "health",
+      "bangla": "স্বাস্থ্য"
+    },
+    {
+      "id": 54,
+      "jp": "れんあい",
+      "kanji": "恋愛",
+      "romaji": "renai",
+      "english": "romance, love",
+      "bangla": "প্রেম, ভালোবাসা"
+    },
+    {
+      "id": 55,
+      "jp": "こいびと",
+      "kanji": "恋人",
+      "romaji": "koibito",
+      "english": "lover, boyfriend/girlfriend",
+      "bangla": "প্রেমিক/প্রেমিকা"
+    },
+    {
+      "id": 56,
+      "jp": "ラッキーアイテム",
+      "kanji": "",
+      "romaji": "rakkii aitemu",
+      "english": "lucky item",
+      "bangla": "সৌভাগ্যের বস্তু"
+    },
+    {
+      "id": 57,
+      "jp": "いし",
+      "kanji": "石",
+      "romaji": "ishi",
+      "english": "stone",
+      "bangla": "পাথর"
+    }
+  ]
+}

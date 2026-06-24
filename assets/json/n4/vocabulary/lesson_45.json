@@ -1,0 +1,231 @@
+{
+  "id": 45,
+  "lesson": 45,
+  "title": "Lesson 45",
+  "words": [
+    {
+      "id": 1,
+      "jp": "しんじます",
+      "kanji": "信じます",
+      "romaji": "shinjimasu",
+      "english": "to believe",
+      "bangla": "বিশ্বাস করা"
+    },
+    {
+      "id": 2,
+      "jp": "キャンセルします",
+      "kanji": "",
+      "romaji": "kyanseru shimasu",
+      "english": "to cancel",
+      "bangla": "ক্যানসেল করা"
+    },
+    {
+      "id": 3,
+      "jp": "しらせます",
+      "kanji": "知らせます",
+      "romaji": "shirasemasu",
+      "english": "to inform",
+      "bangla": "জানানো"
+    },
+    {
+      "id": 4,
+      "jp": "ほしょうしょ",
+      "kanji": "保証書",
+      "romaji": "hoshousho",
+      "english": "guarantee certificate",
+      "bangla": "গ্যারান্টি পত্র"
+    },
+    {
+      "id": 5,
+      "jp": "りょうしゅうしょ",
+      "kanji": "領収書",
+      "romaji": "ryoushuusho",
+      "english": "receipt",
+      "bangla": "রসিদ"
+    },
+    {
+      "id": 6,
+      "jp": "キャンプ",
+      "kanji": "",
+      "romaji": "kyanpu",
+      "english": "camp",
+      "bangla": "ক্যাম্প"
+    },
+    {
+      "id": 7,
+      "jp": "ちゅうし",
+      "kanji": "中止",
+      "romaji": "chuushi",
+      "english": "cancellation, suspension",
+      "bangla": "বাতিল করা"
+    },
+    {
+      "id": 8,
+      "jp": "てん",
+      "kanji": "点",
+      "romaji": "ten",
+      "english": "point, mark",
+      "bangla": "পয়েন্ট"
+    },
+    {
+      "id": 9,
+      "jp": "うめ",
+      "kanji": "梅",
+      "romaji": "ume",
+      "english": "Japanese plum",
+      "bangla": "উমে (জাপানি বরই)"
+    },
+    {
+      "id": 10,
+      "jp": "１１０ばん",
+      "kanji": "110番",
+      "romaji": "hyaku juu ban",
+      "english": "police emergency number",
+      "bangla": "১১০ নম্বর"
+    },
+    {
+      "id": 11,
+      "jp": "１１９ばん",
+      "kanji": "119番",
+      "romaji": "hyaku juu kyuu ban",
+      "english": "fire/ambulance emergency number",
+      "bangla": "১১৯ নম্বর"
+    },
+    {
+      "id": 12,
+      "jp": "きゅうに",
+      "kanji": "急に",
+      "romaji": "kyuu ni",
+      "english": "suddenly",
+      "bangla": "হঠাৎ করে"
+    },
+    {
+      "id": 13,
+      "jp": "むりに",
+      "kanji": "無理に",
+      "romaji": "muri ni",
+      "english": "forcibly",
+      "bangla": "জোরপূর্বক"
+    },
+    {
+      "id": 14,
+      "jp": "たのしみにしています",
+      "kanji": "楽しみにしています",
+      "romaji": "tanoshimi ni shiteimasu",
+      "english": "looking forward to",
+      "bangla": "আগ্রহের সাথে অপেক্ষা করা"
+    },
+    {
+      "id": 15,
+      "jp": "いじょうです",
+      "kanji": "以上です",
+      "romaji": "ijou desu",
+      "english": "that's all",
+      "bangla": "এখানেই শেষ"
+    },
+    {
+      "id": 16,
+      "jp": "かかりいん",
+      "kanji": "係員",
+      "romaji": "kakariin",
+      "english": "person in charge",
+      "bangla": "দায়িত্বপ্রাপ্ত কর্মকর্তা"
+    },
+    {
+      "id": 17,
+      "jp": "コース",
+      "kanji": "",
+      "romaji": "koosu",
+      "english": "course",
+      "bangla": "কোর্স"
+    },
+    {
+      "id": 18,
+      "jp": "スタート",
+      "kanji": "",
+      "romaji": "sutaato",
+      "english": "start",
+      "bangla": "শুরু"
+    },
+    {
+      "id": 19,
+      "jp": "～い",
+      "kanji": "～位",
+      "romaji": "~i",
+      "english": "rank, place",
+      "bangla": "তম (১ম, ২য়, ৩য়)"
+    },
+    {
+      "id": 20,
+      "jp": "ゆうしょうします",
+      "kanji": "優勝します",
+      "romaji": "yuushou shimasu",
+      "english": "to win a championship",
+      "bangla": "বিজয়ী হওয়া"
+    },
+    {
+      "id": 21,
+      "jp": "なやみ",
+      "kanji": "悩み",
+      "romaji": "nayami",
+      "english": "worry, trouble",
+      "bangla": "দুশ্চিন্তা"
+    },
+    {
+      "id": 22,
+      "jp": "めざまし",
+      "kanji": "目覚まし",
+      "romaji": "mezamashi",
+      "english": "alarm clock",
+      "bangla": "এলার্ম ঘড়ি"
+    },
+    {
+      "id": 23,
+      "jp": "めがさめます",
+      "kanji": "目が覚めます",
+      "romaji": "me ga samemasu",
+      "english": "to wake up",
+      "bangla": "ঘুম ভাঙা"
+    },
+    {
+      "id": 24,
+      "jp": "だいがくせい",
+      "kanji": "大学生",
+      "romaji": "daigakusei",
+      "english": "university student",
+      "bangla": "বিশ্ববিদ্যালয়ের ছাত্র"
+    },
+    {
+      "id": 25,
+      "jp": "かいとう",
+      "kanji": "解答",
+      "romaji": "kaitou",
+      "english": "answer, solution",
+      "bangla": "উত্তর"
+    },
+    {
+      "id": 26,
+      "jp": "なります",
+      "kanji": "鳴ります",
+      "romaji": "narimasu",
+      "english": "to ring, sound",
+      "bangla": "বেজে ওঠা"
+    },
+    {
+      "id": 27,
+      "jp": "セットします",
+      "kanji": "",
+      "romaji": "setto shimasu",
+      "english": "to set",
+      "bangla": "সেট করা"
+    },
+    {
+      "id": 28,
+      "jp": "それでも",
+      "kanji": "",
+      "romaji": "sore demo",
+      "english": "even so, nevertheless",
+      "bangla": "তবুও"
+    }
+  ]
+}

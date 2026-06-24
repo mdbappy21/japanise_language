@@ -1,0 +1,439 @@
+{
+  "id": 42,
+  "lesson": 42,
+  "title": "Lesson 42",
+  "words": [
+    {
+      "id": 1,
+      "jp": "つつみます",
+      "kanji": "包みます",
+      "romaji": "tsutsumimasu",
+      "english": "to wrap",
+      "bangla": "মোড়ানো"
+    },
+    {
+      "id": 2,
+      "jp": "わかします",
+      "kanji": "沸かします",
+      "romaji": "wakashimasu",
+      "english": "to boil",
+      "bangla": "ফুটানো"
+    },
+    {
+      "id": 3,
+      "jp": "まぜます",
+      "kanji": "混ぜます",
+      "romaji": "mazemasu",
+      "english": "to mix",
+      "bangla": "মেশানো"
+    },
+    {
+      "id": 4,
+      "jp": "けいさんします",
+      "kanji": "計算します",
+      "romaji": "keisan shimasu",
+      "english": "to calculate",
+      "bangla": "হিসাব করা"
+    },
+    {
+      "id": 5,
+      "jp": "ならびます",
+      "kanji": "並びます",
+      "romaji": "narabimasu",
+      "english": "to line up",
+      "bangla": "সারিবদ্ধ হওয়া"
+    },
+    {
+      "id": 6,
+      "jp": "じょうぶ",
+      "kanji": "丈夫",
+      "romaji": "joubu",
+      "english": "strong, durable",
+      "bangla": "শক্তিশালী"
+    },
+    {
+      "id": 7,
+      "jp": "アパート",
+      "kanji": "",
+      "romaji": "apaato",
+      "english": "apartment",
+      "bangla": "অ্যাপার্টমেন্ট"
+    },
+    {
+      "id": 8,
+      "jp": "べんごし",
+      "kanji": "弁護士",
+      "romaji": "bengoshi",
+      "english": "lawyer",
+      "bangla": "উকিল"
+    },
+    {
+      "id": 9,
+      "jp": "おんがくか",
+      "kanji": "音楽家",
+      "romaji": "ongakuka",
+      "english": "musician",
+      "bangla": "সঙ্গীতজ্ঞ"
+    },
+    {
+      "id": 10,
+      "jp": "こどもたち",
+      "kanji": "子供たち",
+      "romaji": "kodomotachi",
+      "english": "children",
+      "bangla": "শিশুরা"
+    },
+    {
+      "id": 11,
+      "jp": "しぜん",
+      "kanji": "自然",
+      "romaji": "shizen",
+      "english": "nature",
+      "bangla": "প্রকৃতি"
+    },
+    {
+      "id": 12,
+      "jp": "きょういく",
+      "kanji": "教育",
+      "romaji": "kyouiku",
+      "english": "education",
+      "bangla": "শিক্ষা"
+    },
+    {
+      "id": 13,
+      "jp": "ぶんか",
+      "kanji": "文化",
+      "romaji": "bunka",
+      "english": "culture",
+      "bangla": "সংস্কৃতি"
+    },
+    {
+      "id": 14,
+      "jp": "しゃかい",
+      "kanji": "社会",
+      "romaji": "shakai",
+      "english": "society",
+      "bangla": "সমাজ"
+    },
+    {
+      "id": 15,
+      "jp": "せいじ",
+      "kanji": "政治",
+      "romaji": "seiji",
+      "english": "politics",
+      "bangla": "রাজনীতি"
+    },
+    {
+      "id": 16,
+      "jp": "ほうりつ",
+      "kanji": "法律",
+      "romaji": "houritsu",
+      "english": "law",
+      "bangla": "আইন"
+    },
+    {
+      "id": 17,
+      "jp": "せんそう",
+      "kanji": "戦争",
+      "romaji": "sensou",
+      "english": "war",
+      "bangla": "যুদ্ধ"
+    },
+    {
+      "id": 18,
+      "jp": "へいわ",
+      "kanji": "平和",
+      "romaji": "heiwa",
+      "english": "peace",
+      "bangla": "শান্তি"
+    },
+    {
+      "id": 19,
+      "jp": "もくてき",
+      "kanji": "目的",
+      "romaji": "mokuteki",
+      "english": "purpose",
+      "bangla": "উদ্দেশ্য"
+    },
+    {
+      "id": 20,
+      "jp": "ろんぶん",
+      "kanji": "論文",
+      "romaji": "ronbun",
+      "english": "thesis, research paper",
+      "bangla": "গবেষণাপত্র"
+    },
+    {
+      "id": 21,
+      "jp": "たのしみ",
+      "kanji": "楽しみ",
+      "romaji": "tanoshimi",
+      "english": "enjoyment",
+      "bangla": "আনন্দ"
+    },
+    {
+      "id": 22,
+      "jp": "ミキサー",
+      "kanji": "",
+      "romaji": "mikisaa",
+      "english": "mixer",
+      "bangla": "মিক্সার"
+    },
+    {
+      "id": 23,
+      "jp": "やかん",
+      "kanji": "薬缶",
+      "romaji": "yakan",
+      "english": "kettle",
+      "bangla": "কেটলি"
+    },
+    {
+      "id": 24,
+      "jp": "ふた",
+      "kanji": "蓋",
+      "romaji": "futa",
+      "english": "lid",
+      "bangla": "ঢাকনা"
+    },
+    {
+      "id": 25,
+      "jp": "せんぬき",
+      "kanji": "栓抜き",
+      "romaji": "sennuki",
+      "english": "bottle opener",
+      "bangla": "বোতল খোলার যন্ত্র"
+    },
+    {
+      "id": 26,
+      "jp": "かんきり",
+      "kanji": "缶切り",
+      "romaji": "kankiri",
+      "english": "can opener",
+      "bangla": "টিন কাটার যন্ত্র"
+    },
+    {
+      "id": 27,
+      "jp": "かんづめ",
+      "kanji": "缶詰",
+      "romaji": "kanzume",
+      "english": "canned food",
+      "bangla": "টিনজাত খাদ্য"
+    },
+    {
+      "id": 28,
+      "jp": "のしぶくろ",
+      "kanji": "のし袋",
+      "romaji": "noshibukuro",
+      "english": "gift envelope",
+      "bangla": "উপহারের খাম"
+    },
+    {
+      "id": 29,
+      "jp": "ふろしき",
+      "kanji": "風呂敷",
+      "romaji": "furoshiki",
+      "english": "wrapping cloth",
+      "bangla": "কাপড়ের মোড়ক"
+    },
+    {
+      "id": 30,
+      "jp": "そろばん",
+      "kanji": "算盤",
+      "romaji": "soroban",
+      "english": "abacus",
+      "bangla": "গণনার যন্ত্র"
+    },
+    {
+      "id": 31,
+      "jp": "たいおんけい",
+      "kanji": "体温計",
+      "romaji": "taionkei",
+      "english": "thermometer",
+      "bangla": "থার্মোমিটার"
+    },
+    {
+      "id": 32,
+      "jp": "ざいりょう",
+      "kanji": "材料",
+      "romaji": "zairyou",
+      "english": "ingredient, material",
+      "bangla": "উপাদান"
+    },
+    {
+      "id": 33,
+      "jp": "ある",
+      "kanji": "",
+      "romaji": "aru",
+      "english": "a certain",
+      "bangla": "একটি, কোনো"
+    },
+    {
+      "id": 34,
+      "jp": "いっしょうけんめい",
+      "kanji": "一生懸命",
+      "romaji": "isshoukenmei",
+      "english": "with all one's effort",
+      "bangla": "সর্বাত্মক চেষ্টা"
+    },
+    {
+      "id": 35,
+      "jp": "なぜ",
+      "kanji": "",
+      "romaji": "naze",
+      "english": "why",
+      "bangla": "কেন"
+    },
+    {
+      "id": 36,
+      "jp": "どのくらい",
+      "kanji": "",
+      "romaji": "dono kurai",
+      "english": "how much, how long",
+      "bangla": "কত"
+    },
+    {
+      "id": 37,
+      "jp": "こくれん",
+      "kanji": "国連",
+      "romaji": "kokuren",
+      "english": "United Nations",
+      "bangla": "জাতিসংঘ"
+    },
+    {
+      "id": 38,
+      "jp": "エリーゼのために",
+      "kanji": "",
+      "romaji": "Erīze no tame ni",
+      "english": "Für Elise",
+      "bangla": "এলিসের জন্য"
+    },
+    {
+      "id": 39,
+      "jp": "ベートーベン",
+      "kanji": "",
+      "romaji": "Beetōben",
+      "english": "Beethoven",
+      "bangla": "বিথোভেন"
+    },
+    {
+      "id": 40,
+      "jp": "こどもニュース",
+      "kanji": "子供ニュース",
+      "romaji": "kodomo nyuusu",
+      "english": "Children's News",
+      "bangla": "শিশু সংবাদ"
+    },
+    {
+      "id": 41,
+      "jp": "でます",
+      "kanji": "出ます",
+      "romaji": "demasu",
+      "english": "to be paid (bonus)",
+      "bangla": "বোনাস পাওয়া"
+    },
+    {
+      "id": 42,
+      "jp": "はんぶん",
+      "kanji": "半分",
+      "romaji": "hanbun",
+      "english": "half",
+      "bangla": "অর্ধেক"
+    },
+    {
+      "id": 43,
+      "jp": "ローン",
+      "kanji": "",
+      "romaji": "roon",
+      "english": "loan",
+      "bangla": "ঋণ"
+    },
+    {
+      "id": 44,
+      "jp": "カップめん",
+      "kanji": "カップ麺",
+      "romaji": "kappu men",
+      "english": "cup noodles",
+      "bangla": "কাপ নুডলস"
+    },
+    {
+      "id": 45,
+      "jp": "せかいはつ",
+      "kanji": "世界初",
+      "romaji": "sekai hatsu",
+      "english": "world's first",
+      "bangla": "বিশ্বের প্রথম"
+    },
+    {
+      "id": 46,
+      "jp": "～によって",
+      "kanji": "",
+      "romaji": "~ni yotte",
+      "english": "by means of",
+      "bangla": "দ্বারা"
+    },
+    {
+      "id": 47,
+      "jp": "どんぶり",
+      "kanji": "丼",
+      "romaji": "donburi",
+      "english": "rice bowl dish",
+      "bangla": "ডনবুরি"
+    },
+    {
+      "id": 48,
+      "jp": "めん",
+      "kanji": "麺",
+      "romaji": "men",
+      "english": "noodles",
+      "bangla": "নুডলস"
+    },
+    {
+      "id": 49,
+      "jp": "ひろめます",
+      "kanji": "広めます",
+      "romaji": "hiromemasu",
+      "english": "to spread",
+      "bangla": "প্রচার করা"
+    },
+    {
+      "id": 50,
+      "jp": "しじょうちょうさ",
+      "kanji": "市場調査",
+      "romaji": "shijou chousa",
+      "english": "market research",
+      "bangla": "বাজার গবেষণা"
+    },
+    {
+      "id": 51,
+      "jp": "わります",
+      "kanji": "割ります",
+      "romaji": "warimasu",
+      "english": "to divide",
+      "bangla": "ভাগ করা"
+    },
+    {
+      "id": 52,
+      "jp": "そそぎます",
+      "kanji": "注ぎます",
+      "romaji": "sosogimasu",
+      "english": "to pour",
+      "bangla": "ঢালা"
+    },
+    {
+      "id": 53,
+      "jp": "チキンラーメン",
+      "kanji": "",
+      "romaji": "chikin raamen",
+      "english": "Chicken Ramen",
+      "bangla": "চিকেন রামেন"
+    },
+    {
+      "id": 54,
+      "jp": "あんどうももふく",
+      "kanji": "安藤百福",
+      "romaji": "Andou Momofuku",
+      "english": "Momofuku Ando",
+      "bangla": "মোমোফুকু আন্দো"
+    }
+  ]
+}

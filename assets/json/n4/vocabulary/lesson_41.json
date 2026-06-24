@@ -1,0 +1,487 @@
+{
+  "id": 41,
+  "lesson": 41,
+  "title": "Lesson 41",
+  "words": [
+    {
+      "id": 1,
+      "jp": "いただきます",
+      "kanji": "頂きます",
+      "romaji": "itadakimasu",
+      "english": "to receive; let's eat",
+      "bangla": "গ্রহণ করা, খাওয়া শুরু করা"
+    },
+    {
+      "id": 2,
+      "jp": "くださいます",
+      "kanji": "下さいます",
+      "romaji": "kudasaimasu",
+      "english": "to give (honorific)",
+      "bangla": "দেওয়া"
+    },
+    {
+      "id": 3,
+      "jp": "やります",
+      "kanji": "",
+      "romaji": "yarimasu",
+      "english": "to give, do",
+      "bangla": "দেওয়া, করা"
+    },
+    {
+      "id": 4,
+      "jp": "あげます",
+      "kanji": "上げます",
+      "romaji": "agemasu",
+      "english": "to raise, give",
+      "bangla": "উপরে তোলা, দেওয়া"
+    },
+    {
+      "id": 5,
+      "jp": "さげます",
+      "kanji": "下げます",
+      "romaji": "sagemasu",
+      "english": "to lower",
+      "bangla": "নিচে নামানো"
+    },
+    {
+      "id": 6,
+      "jp": "しんせつにします",
+      "kanji": "親切にします",
+      "romaji": "shinsetsu ni shimasu",
+      "english": "to be kind",
+      "bangla": "সদয় হওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "かわいい",
+      "kanji": "",
+      "romaji": "kawaii",
+      "english": "cute",
+      "bangla": "সুন্দর, মিষ্টি"
+    },
+    {
+      "id": 8,
+      "jp": "めずらしい",
+      "kanji": "珍しい",
+      "romaji": "mezurashii",
+      "english": "rare",
+      "bangla": "ব্যতিক্রমী, বিরল"
+    },
+    {
+      "id": 9,
+      "jp": "おいわい",
+      "kanji": "お祝い",
+      "romaji": "oiwai",
+      "english": "celebration, gift",
+      "bangla": "অভিনন্দন, শুভেচ্ছা উপহার"
+    },
+    {
+      "id": 10,
+      "jp": "おとしだま",
+      "kanji": "お年玉",
+      "romaji": "otoshidama",
+      "english": "New Year's gift money",
+      "bangla": "নববর্ষের উপহার"
+    },
+    {
+      "id": 11,
+      "jp": "おみまい",
+      "kanji": "お見舞い",
+      "romaji": "omimai",
+      "english": "visit to a sick person",
+      "bangla": "রোগী দেখতে যাওয়া"
+    },
+    {
+      "id": 12,
+      "jp": "きょうみ",
+      "kanji": "興味",
+      "romaji": "kyoumi",
+      "english": "interest",
+      "bangla": "আগ্রহ"
+    },
+    {
+      "id": 13,
+      "jp": "じょうほう",
+      "kanji": "情報",
+      "romaji": "jouhou",
+      "english": "information",
+      "bangla": "তথ্য"
+    },
+    {
+      "id": 14,
+      "jp": "ぶんぽう",
+      "kanji": "文法",
+      "romaji": "bunpou",
+      "english": "grammar",
+      "bangla": "ব্যাকরণ"
+    },
+    {
+      "id": 15,
+      "jp": "はつおん",
+      "kanji": "発音",
+      "romaji": "hatsuon",
+      "english": "pronunciation",
+      "bangla": "উচ্চারণ"
+    },
+    {
+      "id": 16,
+      "jp": "さる",
+      "kanji": "猿",
+      "romaji": "saru",
+      "english": "monkey",
+      "bangla": "বানর"
+    },
+    {
+      "id": 17,
+      "jp": "えさ",
+      "kanji": "餌",
+      "romaji": "esa",
+      "english": "feed, food",
+      "bangla": "খাদ্য"
+    },
+    {
+      "id": 18,
+      "jp": "おもちゃ",
+      "kanji": "",
+      "romaji": "omocha",
+      "english": "toy",
+      "bangla": "খেলনা"
+    },
+    {
+      "id": 19,
+      "jp": "えほん",
+      "kanji": "絵本",
+      "romaji": "ehon",
+      "english": "picture book",
+      "bangla": "ছবির বই"
+    },
+    {
+      "id": 20,
+      "jp": "えはがき",
+      "kanji": "絵葉書",
+      "romaji": "ehagaki",
+      "english": "postcard",
+      "bangla": "ছবিযুক্ত পোস্টকার্ড"
+    },
+    {
+      "id": 21,
+      "jp": "ドライバー",
+      "kanji": "",
+      "romaji": "doraibaa",
+      "english": "screwdriver",
+      "bangla": "স্ক্রু ড্রাইভার"
+    },
+    {
+      "id": 22,
+      "jp": "ハンカチ",
+      "kanji": "",
+      "romaji": "hankachi",
+      "english": "handkerchief",
+      "bangla": "রুমাল"
+    },
+    {
+      "id": 23,
+      "jp": "くつした",
+      "kanji": "靴下",
+      "romaji": "kutsushita",
+      "english": "socks",
+      "bangla": "মোজা"
+    },
+    {
+      "id": 24,
+      "jp": "てぶくろ",
+      "kanji": "手袋",
+      "romaji": "tebukuro",
+      "english": "gloves",
+      "bangla": "দস্তানা"
+    },
+    {
+      "id": 25,
+      "jp": "ようちえん",
+      "kanji": "幼稚園",
+      "romaji": "youchien",
+      "english": "kindergarten",
+      "bangla": "কিন্ডারগার্টেন"
+    },
+    {
+      "id": 26,
+      "jp": "だんぼう",
+      "kanji": "暖房",
+      "romaji": "danbou",
+      "english": "heater",
+      "bangla": "হিটার"
+    },
+    {
+      "id": 27,
+      "jp": "れいぼう",
+      "kanji": "冷房",
+      "romaji": "reibou",
+      "english": "air conditioning",
+      "bangla": "এয়ার কন্ডিশন"
+    },
+    {
+      "id": 28,
+      "jp": "おんど",
+      "kanji": "温度",
+      "romaji": "ondo",
+      "english": "temperature",
+      "bangla": "তাপমাত্রা"
+    },
+    {
+      "id": 29,
+      "jp": "そふ",
+      "kanji": "祖父",
+      "romaji": "sofu",
+      "english": "grandfather (own)",
+      "bangla": "দাদা, নানা"
+    },
+    {
+      "id": 30,
+      "jp": "そぼ",
+      "kanji": "祖母",
+      "romaji": "sobo",
+      "english": "grandmother (own)",
+      "bangla": "দাদি, নানি"
+    },
+    {
+      "id": 31,
+      "jp": "まご",
+      "kanji": "孫",
+      "romaji": "mago",
+      "english": "grandchild",
+      "bangla": "নাতি, নাতনি"
+    },
+    {
+      "id": 32,
+      "jp": "おまごさん",
+      "kanji": "お孫さん",
+      "romaji": "omagosan",
+      "english": "someone's grandchild",
+      "bangla": "অন্যের নাতি-নাতনি"
+    },
+    {
+      "id": 33,
+      "jp": "おじ",
+      "kanji": "伯父・叔父",
+      "romaji": "oji",
+      "english": "uncle (own)",
+      "bangla": "চাচা, মামা, খালু"
+    },
+    {
+      "id": 34,
+      "jp": "おじさん",
+      "kanji": "",
+      "romaji": "ojisan",
+      "english": "uncle (someone else's)",
+      "bangla": "চাচা, মামা"
+    },
+    {
+      "id": 35,
+      "jp": "おば",
+      "kanji": "伯母・叔母",
+      "romaji": "oba",
+      "english": "aunt (own)",
+      "bangla": "চাচি, খালা, মামী"
+    },
+    {
+      "id": 36,
+      "jp": "おばさん",
+      "kanji": "",
+      "romaji": "obasan",
+      "english": "aunt (someone else's)",
+      "bangla": "চাচি, খালা, মামী"
+    },
+    {
+      "id": 37,
+      "jp": "かんりにん",
+      "kanji": "管理人",
+      "romaji": "kanrinin",
+      "english": "manager, caretaker",
+      "bangla": "কেয়ারটেকার, ম্যানেজার"
+    },
+    {
+      "id": 38,
+      "jp": "～さん",
+      "kanji": "",
+      "romaji": "~san",
+      "english": "Mr./Ms.",
+      "bangla": "জনাব, মিস"
+    },
+    {
+      "id": 39,
+      "jp": "このあいだ",
+      "kanji": "この間",
+      "romaji": "kono aida",
+      "english": "the other day",
+      "bangla": "কিছুদিন আগে"
+    },
+    {
+      "id": 40,
+      "jp": "ひとこと",
+      "kanji": "一言",
+      "romaji": "hitokoto",
+      "english": "a few words",
+      "bangla": "কিছু কথা"
+    },
+    {
+      "id": 41,
+      "jp": "～ずつ",
+      "kanji": "",
+      "romaji": "~zutsu",
+      "english": "each",
+      "bangla": "প্রত্যেকে, করে"
+    },
+    {
+      "id": 42,
+      "jp": "ふたり",
+      "kanji": "二人",
+      "romaji": "futari",
+      "english": "two people",
+      "bangla": "দুইজন"
+    },
+    {
+      "id": 43,
+      "jp": "おたく",
+      "kanji": "お宅",
+      "romaji": "otaku",
+      "english": "home, house",
+      "bangla": "বাড়ি"
+    },
+    {
+      "id": 44,
+      "jp": "どうぞおしあわせに",
+      "kanji": "どうぞお幸せに",
+      "romaji": "douzo oshiawase ni",
+      "english": "Best wishes for your happiness",
+      "bangla": "সুখী হোন"
+    },
+    {
+      "id": 45,
+      "jp": "むかしばなし",
+      "kanji": "昔話",
+      "romaji": "mukashibanashi",
+      "english": "folk tale",
+      "bangla": "পুরানো গল্প"
+    },
+    {
+      "id": 46,
+      "jp": "ある",
+      "kanji": "",
+      "romaji": "aru",
+      "english": "a certain",
+      "bangla": "এক, কোনো এক"
+    },
+    {
+      "id": 47,
+      "jp": "おとこ",
+      "kanji": "男",
+      "romaji": "otoko",
+      "english": "man",
+      "bangla": "পুরুষ"
+    },
+    {
+      "id": 48,
+      "jp": "こどもたち",
+      "kanji": "子供たち",
+      "romaji": "kodomotachi",
+      "english": "children",
+      "bangla": "ছেলেমেয়েরা"
+    },
+    {
+      "id": 49,
+      "jp": "いじめます",
+      "kanji": "",
+      "romaji": "ijimemasu",
+      "english": "to bully",
+      "bangla": "উত্যক্ত করা"
+    },
+    {
+      "id": 50,
+      "jp": "かめ",
+      "kanji": "亀",
+      "romaji": "kame",
+      "english": "turtle",
+      "bangla": "কচ্ছপ"
+    },
+    {
+      "id": 51,
+      "jp": "たすけます",
+      "kanji": "助けます",
+      "romaji": "tasukemasu",
+      "english": "to help",
+      "bangla": "সাহায্য করা"
+    },
+    {
+      "id": 52,
+      "jp": "やさしい",
+      "kanji": "優しい",
+      "romaji": "yasashii",
+      "english": "kind",
+      "bangla": "দয়ালু"
+    },
+    {
+      "id": 53,
+      "jp": "おひめさま",
+      "kanji": "お姫様",
+      "romaji": "ohimesama",
+      "english": "princess",
+      "bangla": "রাজকুমারী"
+    },
+    {
+      "id": 54,
+      "jp": "くらします",
+      "kanji": "暮らします",
+      "romaji": "kurashimasu",
+      "english": "to live",
+      "bangla": "জীবনযাপন করা"
+    },
+    {
+      "id": 55,
+      "jp": "りく",
+      "kanji": "陸",
+      "romaji": "riku",
+      "english": "land",
+      "bangla": "স্থলভাগ"
+    },
+    {
+      "id": 56,
+      "jp": "すると",
+      "kanji": "",
+      "romaji": "suruto",
+      "english": "then",
+      "bangla": "তখন, তারপর"
+    },
+    {
+      "id": 57,
+      "jp": "けむり",
+      "kanji": "煙",
+      "romaji": "kemuri",
+      "english": "smoke",
+      "bangla": "ধোঁয়া"
+    },
+    {
+      "id": 58,
+      "jp": "まっしろ",
+      "kanji": "真っ白",
+      "romaji": "masshiro",
+      "english": "pure white",
+      "bangla": "একদম সাদা"
+    },
+    {
+      "id": 59,
+      "jp": "なかみ",
+      "kanji": "中身",
+      "romaji": "nakami",
+      "english": "contents",
+      "bangla": "ভেতরের জিনিস"
+    },
+    {
+      "id": 60,
+      "jp": "うらしまたろう",
+      "kanji": "浦島太郎",
+      "romaji": "Urashima Tarou",
+      "english": "Urashima Taro",
+      "bangla": "জাপানি লোককাহিনীর চরিত্র"
+    }
+  ]
+}

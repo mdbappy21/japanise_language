@@ -1,0 +1,415 @@
+{
+  "id": 39,
+  "lesson": 39,
+  "title": "Lesson 39",
+  "words": [
+    {
+      "id": 1,
+      "jp": "こたえます",
+      "kanji": "答えます",
+      "romaji": "kotaemasu",
+      "english": "to answer",
+      "bangla": "উত্তর দেওয়া"
+    },
+    {
+      "id": 2,
+      "jp": "たおれます",
+      "kanji": "倒れます",
+      "romaji": "taoremasu",
+      "english": "to collapse",
+      "bangla": "ভেঙে পড়া"
+    },
+    {
+      "id": 3,
+      "jp": "とおります",
+      "kanji": "通ります",
+      "romaji": "toorimasu",
+      "english": "to pass through",
+      "bangla": "অতিক্রম করা"
+    },
+    {
+      "id": 4,
+      "jp": "しにます",
+      "kanji": "死にます",
+      "romaji": "shinimasu",
+      "english": "to die",
+      "bangla": "মারা যাওয়া"
+    },
+    {
+      "id": 5,
+      "jp": "びっくりします",
+      "kanji": "",
+      "romaji": "bikkuri shimasu",
+      "english": "to be surprised",
+      "bangla": "অবাক হওয়া"
+    },
+    {
+      "id": 6,
+      "jp": "がっかりします",
+      "kanji": "",
+      "romaji": "gakkari shimasu",
+      "english": "to be disappointed",
+      "bangla": "হতাশ হওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "あんしんします",
+      "kanji": "安心します",
+      "romaji": "anshin shimasu",
+      "english": "to feel relieved",
+      "bangla": "নিশ্চিন্ত হওয়া"
+    },
+    {
+      "id": 8,
+      "jp": "けんかします",
+      "kanji": "喧嘩します",
+      "romaji": "kenka shimasu",
+      "english": "to quarrel",
+      "bangla": "ঝগড়া করা"
+    },
+    {
+      "id": 9,
+      "jp": "りこんします",
+      "kanji": "離婚します",
+      "romaji": "rikon shimasu",
+      "english": "to divorce",
+      "bangla": "বিবাহ বিচ্ছেদ করা"
+    },
+    {
+      "id": 10,
+      "jp": "ふとります",
+      "kanji": "太ります",
+      "romaji": "futorimasu",
+      "english": "to gain weight",
+      "bangla": "মোটা হওয়া"
+    },
+    {
+      "id": 11,
+      "jp": "やせます",
+      "kanji": "痩せます",
+      "romaji": "yasemasu",
+      "english": "to lose weight",
+      "bangla": "চিকন হওয়া"
+    },
+    {
+      "id": 12,
+      "jp": "ふくざつ",
+      "kanji": "複雑",
+      "romaji": "fukuzatsu",
+      "english": "complex",
+      "bangla": "জটিল"
+    },
+    {
+      "id": 13,
+      "jp": "じゃま",
+      "kanji": "邪魔",
+      "romaji": "jama",
+      "english": "obstacle, nuisance",
+      "bangla": "বাধা"
+    },
+    {
+      "id": 14,
+      "jp": "かたい",
+      "kanji": "硬い",
+      "romaji": "katai",
+      "english": "hard",
+      "bangla": "শক্ত"
+    },
+    {
+      "id": 15,
+      "jp": "やわらかい",
+      "kanji": "柔らかい",
+      "romaji": "yawarakai",
+      "english": "soft",
+      "bangla": "নরম"
+    },
+    {
+      "id": 16,
+      "jp": "きたない",
+      "kanji": "汚い",
+      "romaji": "kitanai",
+      "english": "dirty",
+      "bangla": "নোংরা"
+    },
+    {
+      "id": 17,
+      "jp": "うれしい",
+      "kanji": "嬉しい",
+      "romaji": "ureshii",
+      "english": "happy",
+      "bangla": "খুশি"
+    },
+    {
+      "id": 18,
+      "jp": "かなしい",
+      "kanji": "悲しい",
+      "romaji": "kanashii",
+      "english": "sad",
+      "bangla": "দুঃখিত"
+    },
+    {
+      "id": 19,
+      "jp": "はずかしい",
+      "kanji": "恥ずかしい",
+      "romaji": "hazukashii",
+      "english": "embarrassed",
+      "bangla": "লজ্জিত"
+    },
+    {
+      "id": 20,
+      "jp": "しゅしょう",
+      "kanji": "首相",
+      "romaji": "shushou",
+      "english": "prime minister",
+      "bangla": "প্রধানমন্ত্রী"
+    },
+    {
+      "id": 21,
+      "jp": "じしん",
+      "kanji": "地震",
+      "romaji": "jishin",
+      "english": "earthquake",
+      "bangla": "ভূমিকম্প"
+    },
+    {
+      "id": 22,
+      "jp": "つなみ",
+      "kanji": "津波",
+      "romaji": "tsunami",
+      "english": "tsunami",
+      "bangla": "সুনামি"
+    },
+    {
+      "id": 23,
+      "jp": "たいふう",
+      "kanji": "台風",
+      "romaji": "taifuu",
+      "english": "typhoon",
+      "bangla": "টাইফুন"
+    },
+    {
+      "id": 24,
+      "jp": "かみなり",
+      "kanji": "雷",
+      "romaji": "kaminari",
+      "english": "thunder",
+      "bangla": "বজ্রপাত"
+    },
+    {
+      "id": 25,
+      "jp": "かじ",
+      "kanji": "火事",
+      "romaji": "kaji",
+      "english": "fire",
+      "bangla": "অগ্নিকাণ্ড"
+    },
+    {
+      "id": 26,
+      "jp": "じこ",
+      "kanji": "事故",
+      "romaji": "jiko",
+      "english": "accident",
+      "bangla": "দুর্ঘটনা"
+    },
+    {
+      "id": 27,
+      "jp": "ハイキング",
+      "kanji": "",
+      "romaji": "haikingu",
+      "english": "hiking",
+      "bangla": "হাইকিং"
+    },
+    {
+      "id": 28,
+      "jp": "おみあい",
+      "kanji": "お見合い",
+      "romaji": "omiai",
+      "english": "arranged marriage meeting",
+      "bangla": "পাত্র-পাত্রীর সাক্ষাৎ"
+    },
+    {
+      "id": 29,
+      "jp": "そうさ",
+      "kanji": "操作",
+      "romaji": "sousa",
+      "english": "operation",
+      "bangla": "অপারেশন, পরিচালনা"
+    },
+    {
+      "id": 30,
+      "jp": "かいじょう",
+      "kanji": "会場",
+      "romaji": "kaijou",
+      "english": "venue",
+      "bangla": "অনুষ্ঠানের স্থান"
+    },
+    {
+      "id": 31,
+      "jp": "～だい",
+      "kanji": "～代",
+      "romaji": "~dai",
+      "english": "charge, fee",
+      "bangla": "খরচ, বিল"
+    },
+    {
+      "id": 32,
+      "jp": "～や",
+      "kanji": "～屋",
+      "romaji": "~ya",
+      "english": "shop",
+      "bangla": "দোকান"
+    },
+    {
+      "id": 33,
+      "jp": "フロント",
+      "kanji": "",
+      "romaji": "furonto",
+      "english": "front desk",
+      "bangla": "রিসেপশন ডেস্ক"
+    },
+    {
+      "id": 34,
+      "jp": "～ごうしつ",
+      "kanji": "～号室",
+      "romaji": "~goushitsu",
+      "english": "room number",
+      "bangla": "নম্বর রুম"
+    },
+    {
+      "id": 35,
+      "jp": "タオル",
+      "kanji": "",
+      "romaji": "taoru",
+      "english": "towel",
+      "bangla": "তোয়ালে"
+    },
+    {
+      "id": 36,
+      "jp": "せっけん",
+      "kanji": "石鹸",
+      "romaji": "sekken",
+      "english": "soap",
+      "bangla": "সাবান"
+    },
+    {
+      "id": 37,
+      "jp": "おおぜい",
+      "kanji": "大勢",
+      "romaji": "oozei",
+      "english": "many people",
+      "bangla": "অনেক লোক"
+    },
+    {
+      "id": 38,
+      "jp": "おつかれさまでした",
+      "kanji": "お疲れ様でした",
+      "romaji": "otsukaresama deshita",
+      "english": "thank you for your hard work",
+      "bangla": "কষ্ট করার জন্য ধন্যবাদ"
+    },
+    {
+      "id": 39,
+      "jp": "うかがいます",
+      "kanji": "伺います",
+      "romaji": "ukagaimasu",
+      "english": "to visit (humble)",
+      "bangla": "আমি আসছি"
+    },
+    {
+      "id": 40,
+      "jp": "とちゅうで",
+      "kanji": "途中で",
+      "romaji": "tochuu de",
+      "english": "on the way",
+      "bangla": "পথে"
+    },
+    {
+      "id": 41,
+      "jp": "トラック",
+      "kanji": "",
+      "romaji": "torakku",
+      "english": "truck",
+      "bangla": "ট্রাক"
+    },
+    {
+      "id": 42,
+      "jp": "ぶつかります",
+      "kanji": "ぶつかります",
+      "romaji": "butsukarimasu",
+      "english": "to collide",
+      "bangla": "ধাক্কা লাগা"
+    },
+    {
+      "id": 43,
+      "jp": "おとな",
+      "kanji": "大人",
+      "romaji": "otona",
+      "english": "adult",
+      "bangla": "প্রাপ্তবয়স্ক"
+    },
+    {
+      "id": 44,
+      "jp": "しかし",
+      "kanji": "",
+      "romaji": "shikashi",
+      "english": "however",
+      "bangla": "কিন্তু"
+    },
+    {
+      "id": 45,
+      "jp": "また",
+      "kanji": "",
+      "romaji": "mata",
+      "english": "also, again",
+      "bangla": "আবার, এবং"
+    },
+    {
+      "id": 46,
+      "jp": "ようふく",
+      "kanji": "洋服",
+      "romaji": "youfuku",
+      "english": "western clothes",
+      "bangla": "পাশ্চাত্য পোশাক"
+    },
+    {
+      "id": 47,
+      "jp": "せいようかします",
+      "kanji": "西洋化します",
+      "romaji": "seiyouka shimasu",
+      "english": "to westernize",
+      "bangla": "পাশ্চাত্যকরণ করা"
+    },
+    {
+      "id": 48,
+      "jp": "あいます",
+      "kanji": "合います",
+      "romaji": "aimasu",
+      "english": "to fit, suit",
+      "bangla": "মানানসই হওয়া"
+    },
+    {
+      "id": 49,
+      "jp": "いまでは",
+      "kanji": "今では",
+      "romaji": "ima dewa",
+      "english": "nowadays",
+      "bangla": "বর্তমানে"
+    },
+    {
+      "id": 50,
+      "jp": "せいじんしき",
+      "kanji": "成人式",
+      "romaji": "seijinshiki",
+      "english": "coming of age ceremony",
+      "bangla": "প্রাপ্তবয়স্ক হওয়ার অনুষ্ঠান"
+    },
+    {
+      "id": 51,
+      "jp": "でんとうてき",
+      "kanji": "伝統的",
+      "romaji": "dentouteki",
+      "english": "traditional",
+      "bangla": "ঐতিহ্যগত"
+    }
+  ]
+}

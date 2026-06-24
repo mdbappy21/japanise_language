@@ -1,0 +1,279 @@
+{
+  "id": 47,
+  "lesson": 47,
+  "title": "Lesson 47",
+  "words": [
+    {
+      "id": 1,
+      "jp": "ふきます",
+      "kanji": "吹きます",
+      "romaji": "fukimasu",
+      "english": "to blow",
+      "bangla": "প্রবাহিত হওয়া"
+    },
+    {
+      "id": 2,
+      "jp": "もえます",
+      "kanji": "燃えます",
+      "romaji": "moemasu",
+      "english": "to burn",
+      "bangla": "পোড়া"
+    },
+    {
+      "id": 3,
+      "jp": "なくなります",
+      "kanji": "亡くなります",
+      "romaji": "nakunarimasu",
+      "english": "to pass away",
+      "bangla": "মৃত্যুবরণ করা"
+    },
+    {
+      "id": 4,
+      "jp": "あつまります",
+      "kanji": "集まります",
+      "romaji": "atsumarimasu",
+      "english": "to gather",
+      "bangla": "একত্রিত হওয়া"
+    },
+    {
+      "id": 5,
+      "jp": "わかれます",
+      "kanji": "別れます",
+      "romaji": "wakaremasu",
+      "english": "to separate",
+      "bangla": "আলাদা হওয়া"
+    },
+    {
+      "id": 6,
+      "jp": "します",
+      "kanji": "",
+      "romaji": "shimasu",
+      "english": "to occur, be heard, be smelled, taste",
+      "bangla": "হওয়া, শোনা যাওয়া, গন্ধ পাওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "きびしい",
+      "kanji": "厳しい",
+      "romaji": "kibishii",
+      "english": "strict",
+      "bangla": "কঠোর"
+    },
+    {
+      "id": 8,
+      "jp": "ひどい",
+      "kanji": "",
+      "romaji": "hidoi",
+      "english": "terrible",
+      "bangla": "ভয়ংকর, গুরুতর"
+    },
+    {
+      "id": 9,
+      "jp": "こわい",
+      "kanji": "怖い",
+      "romaji": "kowai",
+      "english": "frightening",
+      "bangla": "ভয়ংকর"
+    },
+    {
+      "id": 10,
+      "jp": "じっけん",
+      "kanji": "実験",
+      "romaji": "jikken",
+      "english": "experiment",
+      "bangla": "পরীক্ষা, গবেষণা"
+    },
+    {
+      "id": 11,
+      "jp": "データ",
+      "kanji": "",
+      "romaji": "deeta",
+      "english": "data",
+      "bangla": "উপাত্ত"
+    },
+    {
+      "id": 12,
+      "jp": "じんこう",
+      "kanji": "人口",
+      "romaji": "jinkou",
+      "english": "population",
+      "bangla": "জনসংখ্যা"
+    },
+    {
+      "id": 13,
+      "jp": "におい",
+      "kanji": "匂い",
+      "romaji": "nioi",
+      "english": "smell",
+      "bangla": "গন্ধ"
+    },
+    {
+      "id": 14,
+      "jp": "かがく",
+      "kanji": "科学",
+      "romaji": "kagaku",
+      "english": "science",
+      "bangla": "বিজ্ঞান"
+    },
+    {
+      "id": 15,
+      "jp": "いがく",
+      "kanji": "医学",
+      "romaji": "igaku",
+      "english": "medical science",
+      "bangla": "চিকিৎসা বিজ্ঞান"
+    },
+    {
+      "id": 16,
+      "jp": "ぶんがく",
+      "kanji": "文学",
+      "romaji": "bungaku",
+      "english": "literature",
+      "bangla": "সাহিত্য"
+    },
+    {
+      "id": 17,
+      "jp": "パトカー",
+      "kanji": "",
+      "romaji": "patokaa",
+      "english": "police car",
+      "bangla": "পুলিশের গাড়ি"
+    },
+    {
+      "id": 18,
+      "jp": "きゅうきゅうしゃ",
+      "kanji": "救急車",
+      "romaji": "kyuukyuusha",
+      "english": "ambulance",
+      "bangla": "অ্যাম্বুলেন্স"
+    },
+    {
+      "id": 19,
+      "jp": "さんせい",
+      "kanji": "賛成",
+      "romaji": "sansei",
+      "english": "agreement",
+      "bangla": "সমর্থন"
+    },
+    {
+      "id": 20,
+      "jp": "はんたい",
+      "kanji": "反対",
+      "romaji": "hantai",
+      "english": "opposition",
+      "bangla": "বিরোধিতা"
+    },
+    {
+      "id": 21,
+      "jp": "だいとうりょう",
+      "kanji": "大統領",
+      "romaji": "daitouryou",
+      "english": "president",
+      "bangla": "প্রেসিডেন্ট"
+    },
+    {
+      "id": 22,
+      "jp": "～によると",
+      "kanji": "",
+      "romaji": "~ ni yoru to",
+      "english": "according to",
+      "bangla": "অনুসারে"
+    },
+    {
+      "id": 23,
+      "jp": "こんやくします",
+      "kanji": "婚約します",
+      "romaji": "konyaku shimasu",
+      "english": "to get engaged",
+      "bangla": "বাগদান করা"
+    },
+    {
+      "id": 24,
+      "jp": "どうも",
+      "kanji": "",
+      "romaji": "doumo",
+      "english": "thanks",
+      "bangla": "ধন্যবাদ"
+    },
+    {
+      "id": 25,
+      "jp": "こいびと",
+      "kanji": "恋人",
+      "romaji": "koibito",
+      "english": "lover, boyfriend, girlfriend",
+      "bangla": "প্রেমিক/প্রেমিকা"
+    },
+    {
+      "id": 26,
+      "jp": "あいて",
+      "kanji": "相手",
+      "romaji": "aite",
+      "english": "partner, companion",
+      "bangla": "সঙ্গী, পাত্র, পাত্রী"
+    },
+    {
+      "id": 27,
+      "jp": "しりあいます",
+      "kanji": "知り合います",
+      "romaji": "shiriaimasu",
+      "english": "to get acquainted",
+      "bangla": "পরিচিত হওয়া"
+    },
+    {
+      "id": 28,
+      "jp": "けしょう",
+      "kanji": "化粧",
+      "romaji": "keshou",
+      "english": "makeup",
+      "bangla": "মেকআপ"
+    },
+    {
+      "id": 29,
+      "jp": "せわをします",
+      "kanji": "世話をします",
+      "romaji": "sewa o shimasu",
+      "english": "to take care of",
+      "bangla": "যত্ন নেওয়া"
+    },
+    {
+      "id": 30,
+      "jp": "じょせい",
+      "kanji": "女性",
+      "romaji": "josei",
+      "english": "woman",
+      "bangla": "নারী"
+    },
+    {
+      "id": 31,
+      "jp": "だんせい",
+      "kanji": "男性",
+      "romaji": "dansei",
+      "english": "man",
+      "bangla": "পুরুষ"
+    },
+    {
+      "id": 32,
+      "jp": "ながいきします",
+      "kanji": "長生きします",
+      "romaji": "nagaiki shimasu",
+      "english": "to live long",
+      "bangla": "দীর্ঘজীবী হওয়া"
+    },
+    {
+      "id": 33,
+      "jp": "りゆう",
+      "kanji": "理由",
+      "romaji": "riyuu",
+      "english": "reason",
+      "bangla": "কারণ"
+    },
+    {
+      "id": 34,
+      "jp": "かんけい",
+      "kanji": "関係",
+      "romaji": "kankei",
+      "english": "relationship",
+      "bangla": "সম্পর্ক"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": 43,
+  "lesson": 43,
+  "title": "Lesson 43",
+  "words": [
+    {
+      "id": 1,
+      "jp": "ふえます",
+      "kanji": "増えます",
+      "romaji": "fuemasu",
+      "english": "to increase",
+      "bangla": "বৃদ্ধি পাওয়া"
+    },
+    {
+      "id": 2,
+      "jp": "へります",
+      "kanji": "減ります",
+      "romaji": "herimasu",
+      "english": "to decrease",
+      "bangla": "কমে যাওয়া"
+    },
+    {
+      "id": 3,
+      "jp": "あがります",
+      "kanji": "上がります",
+      "romaji": "agarimasu",
+      "english": "to rise",
+      "bangla": "বাড়া, উপরে ওঠা"
+    },
+    {
+      "id": 4,
+      "jp": "さがります",
+      "kanji": "下がります",
+      "romaji": "sagarimasu",
+      "english": "to fall, decrease",
+      "bangla": "কমে যাওয়া"
+    },
+    {
+      "id": 5,
+      "jp": "きれます",
+      "kanji": "切れます",
+      "romaji": "kiremasu",
+      "english": "to snap, break",
+      "bangla": "ছিঁড়ে যাওয়া"
+    },
+    {
+      "id": 6,
+      "jp": "とれます",
+      "kanji": "取れます",
+      "romaji": "toremasu",
+      "english": "to come off",
+      "bangla": "খুলে যাওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "おちます",
+      "kanji": "落ちます",
+      "romaji": "ochimasu",
+      "english": "to fall",
+      "bangla": "পড়ে যাওয়া"
+    },
+    {
+      "id": 8,
+      "jp": "なくなります",
+      "kanji": "無くなります",
+      "romaji": "nakunarimasu",
+      "english": "to run out",
+      "bangla": "শেষ হয়ে যাওয়া"
+    },
+    {
+      "id": 9,
+      "jp": "へん",
+      "kanji": "変",
+      "romaji": "hen",
+      "english": "strange",
+      "bangla": "অদ্ভুত"
+    },
+    {
+      "id": 10,
+      "jp": "しあわせ",
+      "kanji": "幸せ",
+      "romaji": "shiawase",
+      "english": "happy",
+      "bangla": "সুখী"
+    },
+    {
+      "id": 11,
+      "jp": "らく",
+      "kanji": "楽",
+      "romaji": "raku",
+      "english": "easy, comfortable",
+      "bangla": "সহজ"
+    },
+    {
+      "id": 12,
+      "jp": "うまい",
+      "kanji": "",
+      "romaji": "umai",
+      "english": "delicious, skillful",
+      "bangla": "মজার, দক্ষ"
+    },
+    {
+      "id": 13,
+      "jp": "まずい",
+      "kanji": "",
+      "romaji": "mazui",
+      "english": "bad tasting",
+      "bangla": "বিস্বাদ"
+    },
+    {
+      "id": 14,
+      "jp": "つまらない",
+      "kanji": "",
+      "romaji": "tsumaranai",
+      "english": "boring",
+      "bangla": "বিরক্তিকর"
+    },
+    {
+      "id": 15,
+      "jp": "やさしい",
+      "kanji": "優しい",
+      "romaji": "yasashii",
+      "english": "kind",
+      "bangla": "দয়ালু"
+    },
+    {
+      "id": 16,
+      "jp": "ガソリン",
+      "kanji": "",
+      "romaji": "gasorin",
+      "english": "gasoline",
+      "bangla": "পেট্রোল"
+    },
+    {
+      "id": 17,
+      "jp": "ひ",
+      "kanji": "火",
+      "romaji": "hi",
+      "english": "fire",
+      "bangla": "আগুন"
+    },
+    {
+      "id": 18,
+      "jp": "パンフレット",
+      "kanji": "",
+      "romaji": "panfuretto",
+      "english": "pamphlet",
+      "bangla": "প্যামফলেট"
+    },
+    {
+      "id": 19,
+      "jp": "いまにも",
+      "kanji": "",
+      "romaji": "ima ni mo",
+      "english": "at any moment",
+      "bangla": "যেকোনো মুহূর্তে"
+    },
+    {
+      "id": 20,
+      "jp": "わあ",
+      "kanji": "",
+      "romaji": "waa",
+      "english": "wow",
+      "bangla": "ওয়াও!"
+    },
+    {
+      "id": 21,
+      "jp": "ばら",
+      "kanji": "薔薇",
+      "romaji": "bara",
+      "english": "rose",
+      "bangla": "গোলাপ"
+    },
+    {
+      "id": 22,
+      "jp": "ドライブ",
+      "kanji": "",
+      "romaji": "doraibu",
+      "english": "drive",
+      "bangla": "ড্রাইভ"
+    },
+    {
+      "id": 23,
+      "jp": "りゆう",
+      "kanji": "理由",
+      "romaji": "riyuu",
+      "english": "reason",
+      "bangla": "কারণ"
+    },
+    {
+      "id": 24,
+      "jp": "あやまります",
+      "kanji": "謝ります",
+      "romaji": "ayamarimasu",
+      "english": "to apologize",
+      "bangla": "মাফ চাওয়া"
+    },
+    {
+      "id": 25,
+      "jp": "しりあいます",
+      "kanji": "知り合います",
+      "romaji": "shiriai masu",
+      "english": "to get acquainted",
+      "bangla": "পরিচিত হওয়া"
+    }
+  ]
+}

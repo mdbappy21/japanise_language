@@ -1,0 +1,503 @@
+{
+  "id": 37,
+  "lesson": 37,
+  "title": "Lesson 37",
+  "words": [
+    {
+      "id": 1,
+      "jp": "ほめます",
+      "kanji": "褒めます",
+      "romaji": "homemasu",
+      "english": "to praise",
+      "bangla": "প্রশংসা করা"
+    },
+    {
+      "id": 2,
+      "jp": "しかります",
+      "kanji": "叱ります",
+      "romaji": "shikarimasu",
+      "english": "to scold",
+      "bangla": "বকা দেওয়া"
+    },
+    {
+      "id": 3,
+      "jp": "さそいます",
+      "kanji": "誘います",
+      "romaji": "sasoimasu",
+      "english": "to invite",
+      "bangla": "আমন্ত্রণ করা"
+    },
+    {
+      "id": 4,
+      "jp": "しょうたいします",
+      "kanji": "招待します",
+      "romaji": "shoutai shimasu",
+      "english": "to invite",
+      "bangla": "নিমন্ত্রণ করা"
+    },
+    {
+      "id": 5,
+      "jp": "たのみます",
+      "kanji": "頼みます",
+      "romaji": "tanomimasu",
+      "english": "to request",
+      "bangla": "অনুরোধ করা"
+    },
+    {
+      "id": 6,
+      "jp": "ちゅういします",
+      "kanji": "注意します",
+      "romaji": "chuui shimasu",
+      "english": "to warn",
+      "bangla": "সতর্ক করা"
+    },
+    {
+      "id": 7,
+      "jp": "とります",
+      "kanji": "取ります",
+      "romaji": "torimasu",
+      "english": "to take away",
+      "bangla": "কেড়ে নেওয়া"
+    },
+    {
+      "id": 8,
+      "jp": "ふみます",
+      "kanji": "踏みます",
+      "romaji": "fumimasu",
+      "english": "to step on",
+      "bangla": "পদদলিত করা"
+    },
+    {
+      "id": 9,
+      "jp": "こわします",
+      "kanji": "壊します",
+      "romaji": "kowashimasu",
+      "english": "to break",
+      "bangla": "ভাঙা, নষ্ট করা"
+    },
+    {
+      "id": 10,
+      "jp": "よごします",
+      "kanji": "汚します",
+      "romaji": "yogoshimasu",
+      "english": "to make dirty",
+      "bangla": "ময়লা করা"
+    },
+    {
+      "id": 11,
+      "jp": "おこないます",
+      "kanji": "行います",
+      "romaji": "okonaimasu",
+      "english": "to hold, conduct",
+      "bangla": "আয়োজন করা"
+    },
+    {
+      "id": 12,
+      "jp": "ゆしゅつします",
+      "kanji": "輸出します",
+      "romaji": "yushutsu shimasu",
+      "english": "to export",
+      "bangla": "রপ্তানি করা"
+    },
+    {
+      "id": 13,
+      "jp": "ゆにゅうします",
+      "kanji": "輸入します",
+      "romaji": "yunyuu shimasu",
+      "english": "to import",
+      "bangla": "আমদানি করা"
+    },
+    {
+      "id": 14,
+      "jp": "ほんやくします",
+      "kanji": "翻訳します",
+      "romaji": "honyaku shimasu",
+      "english": "to translate",
+      "bangla": "অনুবাদ করা"
+    },
+    {
+      "id": 15,
+      "jp": "はつめいします",
+      "kanji": "発明します",
+      "romaji": "hatsumei shimasu",
+      "english": "to invent",
+      "bangla": "উদ্ভাবন করা"
+    },
+    {
+      "id": 16,
+      "jp": "はっけんします",
+      "kanji": "発見します",
+      "romaji": "hakken shimasu",
+      "english": "to discover",
+      "bangla": "আবিষ্কার করা"
+    },
+    {
+      "id": 17,
+      "jp": "こめ",
+      "kanji": "米",
+      "romaji": "kome",
+      "english": "rice",
+      "bangla": "চাল"
+    },
+    {
+      "id": 18,
+      "jp": "むぎ",
+      "kanji": "麦",
+      "romaji": "mugi",
+      "english": "wheat",
+      "bangla": "গম"
+    },
+    {
+      "id": 19,
+      "jp": "せきゆ",
+      "kanji": "石油",
+      "romaji": "sekiyu",
+      "english": "petroleum",
+      "bangla": "খনিজ তেল"
+    },
+    {
+      "id": 20,
+      "jp": "げんりょう",
+      "kanji": "原料",
+      "romaji": "genryou",
+      "english": "raw material",
+      "bangla": "উপাদান"
+    },
+    {
+      "id": 21,
+      "jp": "インスタントラーメン",
+      "kanji": "",
+      "romaji": "insutanto raamen",
+      "english": "instant noodles",
+      "bangla": "ইনস্ট্যান্ট রামেন"
+    },
+    {
+      "id": 22,
+      "jp": "デート",
+      "kanji": "",
+      "romaji": "deeto",
+      "english": "date",
+      "bangla": "ডেট"
+    },
+    {
+      "id": 23,
+      "jp": "どろぼう",
+      "kanji": "泥棒",
+      "romaji": "dorobou",
+      "english": "thief",
+      "bangla": "চোর"
+    },
+    {
+      "id": 24,
+      "jp": "けいかん",
+      "kanji": "警官",
+      "romaji": "keikan",
+      "english": "police officer",
+      "bangla": "পুলিশ কর্মকর্তা"
+    },
+    {
+      "id": 25,
+      "jp": "せかいじゅう",
+      "kanji": "世界中",
+      "romaji": "sekaijuu",
+      "english": "all over the world",
+      "bangla": "সারা পৃথিবী জুড়ে"
+    },
+    {
+      "id": 26,
+      "jp": "～じゅう",
+      "kanji": "～中",
+      "romaji": "~juu",
+      "english": "throughout",
+      "bangla": "জুড়ে"
+    },
+    {
+      "id": 27,
+      "jp": "～せいき",
+      "kanji": "～世紀",
+      "romaji": "~seiki",
+      "english": "century",
+      "bangla": "শতাব্দী"
+    },
+    {
+      "id": 28,
+      "jp": "なにご",
+      "kanji": "何語",
+      "romaji": "nanigo",
+      "english": "what language",
+      "bangla": "কোন ভাষা"
+    },
+    {
+      "id": 29,
+      "jp": "だれか",
+      "kanji": "",
+      "romaji": "dareka",
+      "english": "someone",
+      "bangla": "কেউ একজন"
+    },
+    {
+      "id": 30,
+      "jp": "よかったですね",
+      "kanji": "",
+      "romaji": "yokatta desu ne",
+      "english": "That's great, isn't it?",
+      "bangla": "ভালো হয়েছে, তাই না?"
+    },
+    {
+      "id": 31,
+      "jp": "オリンピック",
+      "kanji": "",
+      "romaji": "orinpikku",
+      "english": "Olympics",
+      "bangla": "অলিম্পিক"
+    },
+    {
+      "id": 32,
+      "jp": "ワールドカップ",
+      "kanji": "",
+      "romaji": "waarudo kappu",
+      "english": "World Cup",
+      "bangla": "বিশ্বকাপ"
+    },
+    {
+      "id": 33,
+      "jp": "とうだいじ",
+      "kanji": "東大寺",
+      "romaji": "Toudaiji",
+      "english": "Todaiji Temple",
+      "bangla": "তোদাইজি মন্দির"
+    },
+    {
+      "id": 34,
+      "jp": "だいぶつ",
+      "kanji": "大仏",
+      "romaji": "daibutsu",
+      "english": "Great Buddha",
+      "bangla": "বড় বুদ্ধ মূর্তি"
+    },
+    {
+      "id": 35,
+      "jp": "えどじだい",
+      "kanji": "江戸時代",
+      "romaji": "Edo jidai",
+      "english": "Edo Period",
+      "bangla": "এদো যুগ"
+    },
+    {
+      "id": 36,
+      "jp": "ポルトガル",
+      "kanji": "",
+      "romaji": "Porutogaru",
+      "english": "Portugal",
+      "bangla": "পর্তুগাল"
+    },
+    {
+      "id": 37,
+      "jp": "サウジアラビア",
+      "kanji": "",
+      "romaji": "Sauji Arabia",
+      "english": "Saudi Arabia",
+      "bangla": "সৌদি আরব"
+    },
+    {
+      "id": 38,
+      "jp": "ロシア",
+      "kanji": "",
+      "romaji": "Roshia",
+      "english": "Russia",
+      "bangla": "রাশিয়া"
+    },
+    {
+      "id": 39,
+      "jp": "みなさま",
+      "kanji": "皆様",
+      "romaji": "minasama",
+      "english": "everyone (polite)",
+      "bangla": "সম্মানিত উপস্থিত সকল"
+    },
+    {
+      "id": 40,
+      "jp": "やけます",
+      "kanji": "焼けます",
+      "romaji": "yakemasu",
+      "english": "to be baked, burned",
+      "bangla": "পোড়া"
+    },
+    {
+      "id": 41,
+      "jp": "そのご",
+      "kanji": "その後",
+      "romaji": "sono go",
+      "english": "after that",
+      "bangla": "তারপর"
+    },
+    {
+      "id": 42,
+      "jp": "せかいいさん",
+      "kanji": "世界遺産",
+      "romaji": "sekai isan",
+      "english": "World Heritage Site",
+      "bangla": "বিশ্ব ঐতিহ্য স্থান"
+    },
+    {
+      "id": 43,
+      "jp": "～のーつ",
+      "kanji": "",
+      "romaji": "no tsu",
+      "english": "'s (possessive)",
+      "bangla": "এর"
+    },
+    {
+      "id": 44,
+      "jp": "きんいろ",
+      "kanji": "金色",
+      "romaji": "kiniro",
+      "english": "golden color",
+      "bangla": "সোনালী রং"
+    },
+    {
+      "id": 45,
+      "jp": "ほんもの",
+      "kanji": "本物",
+      "romaji": "honmono",
+      "english": "genuine article",
+      "bangla": "আসল জিনিস"
+    },
+    {
+      "id": 46,
+      "jp": "きん",
+      "kanji": "金",
+      "romaji": "kin",
+      "english": "gold",
+      "bangla": "স্বর্ণ"
+    },
+    {
+      "id": 47,
+      "jp": "～キロ",
+      "kanji": "",
+      "romaji": "~kiro",
+      "english": "kilogram, kilometer",
+      "bangla": "কিলো"
+    },
+    {
+      "id": 48,
+      "jp": "うつくしい",
+      "kanji": "美しい",
+      "romaji": "utsukushii",
+      "english": "beautiful",
+      "bangla": "সুন্দর"
+    },
+    {
+      "id": 49,
+      "jp": "ごうか",
+      "kanji": "豪華",
+      "romaji": "gouka",
+      "english": "luxurious",
+      "bangla": "বিলাসবহুল"
+    },
+    {
+      "id": 50,
+      "jp": "ちょうこく",
+      "kanji": "彫刻",
+      "romaji": "choukoku",
+      "english": "sculpture",
+      "bangla": "ভাস্কর্য"
+    },
+    {
+      "id": 51,
+      "jp": "いいつたえ",
+      "kanji": "言い伝え",
+      "romaji": "iitsutae",
+      "english": "legend",
+      "bangla": "ঐতিহ্যগত গল্প"
+    },
+    {
+      "id": 52,
+      "jp": "ねむります",
+      "kanji": "眠ります",
+      "romaji": "nemurimasu",
+      "english": "to sleep",
+      "bangla": "ঘুমানো"
+    },
+    {
+      "id": 53,
+      "jp": "ほります",
+      "kanji": "彫ります",
+      "romaji": "horimasu",
+      "english": "to carve",
+      "bangla": "খোদাই করা"
+    },
+    {
+      "id": 54,
+      "jp": "なかま",
+      "kanji": "仲間",
+      "romaji": "nakama",
+      "english": "companion",
+      "bangla": "সঙ্গী, দলের লোক"
+    },
+    {
+      "id": 55,
+      "jp": "しかし",
+      "kanji": "",
+      "romaji": "shikashi",
+      "english": "however",
+      "bangla": "কিন্তু"
+    },
+    {
+      "id": 56,
+      "jp": "そのあと",
+      "kanji": "その後",
+      "romaji": "sono ato",
+      "english": "after that",
+      "bangla": "তারপর"
+    },
+    {
+      "id": 57,
+      "jp": "いっしょうけんめい",
+      "kanji": "一生懸命",
+      "romaji": "isshoukenmei",
+      "english": "with all one's effort",
+      "bangla": "প্রাণপণে"
+    },
+    {
+      "id": 58,
+      "jp": "ねずみ",
+      "kanji": "鼠",
+      "romaji": "nezumi",
+      "english": "mouse",
+      "bangla": "ইঁদুর"
+    },
+    {
+      "id": 59,
+      "jp": "いっぴきもいません",
+      "kanji": "一匹もいません",
+      "romaji": "ippiki mo imasen",
+      "english": "there isn't even one",
+      "bangla": "একটিও নেই"
+    },
+    {
+      "id": 60,
+      "jp": "とうしょうぐう",
+      "kanji": "東照宮",
+      "romaji": "Toshogu",
+      "english": "Toshogu Shrine",
+      "bangla": "তোশোগু মন্দির"
+    },
+    {
+      "id": 61,
+      "jp": "ねむりねこ",
+      "kanji": "眠り猫",
+      "romaji": "Nemuri Neko",
+      "english": "Sleeping Cat",
+      "bangla": "ঘুমন্ত বিড়াল"
+    },
+    {
+      "id": 62,
+      "jp": "ひだりじんごろう",
+      "kanji": "左甚五郎",
+      "romaji": "Hidari Jingoro",
+      "english": "Famous Japanese sculptor",
+      "bangla": "বিখ্যাত জাপানি ভাস্কর"
+    }
+  ]
+}

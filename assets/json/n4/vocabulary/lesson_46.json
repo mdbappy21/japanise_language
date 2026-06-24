@@ -1,0 +1,263 @@
+{
+  "id": 46,
+  "lesson": 46,
+  "title": "Lesson 46",
+  "words": [
+    {
+      "id": 1,
+      "jp": "わたします",
+      "kanji": "渡します",
+      "romaji": "watashimasu",
+      "english": "to hand over",
+      "bangla": "হস্তান্তর করা"
+    },
+    {
+      "id": 2,
+      "jp": "かえってきます",
+      "kanji": "帰って来ます",
+      "romaji": "kaette kimasu",
+      "english": "to come back",
+      "bangla": "ফিরে আসা"
+    },
+    {
+      "id": 3,
+      "jp": "でます",
+      "kanji": "出ます",
+      "romaji": "demasu",
+      "english": "to depart",
+      "bangla": "ছাড়া, যাত্রা করা"
+    },
+    {
+      "id": 4,
+      "jp": "とどきます",
+      "kanji": "届きます",
+      "romaji": "todokimasu",
+      "english": "to be delivered",
+      "bangla": "পৌঁছানো, সরবরাহ হওয়া"
+    },
+    {
+      "id": 5,
+      "jp": "にゅうがくします",
+      "kanji": "入学します",
+      "romaji": "nyuugaku shimasu",
+      "english": "to enter school/university",
+      "bangla": "ভর্তি হওয়া"
+    },
+    {
+      "id": 6,
+      "jp": "そつぎょうします",
+      "kanji": "卒業します",
+      "romaji": "sotsugyou shimasu",
+      "english": "to graduate",
+      "bangla": "স্নাতক হওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "やきます",
+      "kanji": "焼きます",
+      "romaji": "yakimasu",
+      "english": "to bake, grill",
+      "bangla": "পোড়া, ভাজা"
+    },
+    {
+      "id": 8,
+      "jp": "やけます",
+      "kanji": "焼けます",
+      "romaji": "yakemasu",
+      "english": "to be baked",
+      "bangla": "পোড়া, সেঁকা হওয়া"
+    },
+    {
+      "id": 9,
+      "jp": "るす",
+      "kanji": "留守",
+      "romaji": "rusu",
+      "english": "absence",
+      "bangla": "বাড়িতে না থাকা"
+    },
+    {
+      "id": 10,
+      "jp": "たくはいびん",
+      "kanji": "宅配便",
+      "romaji": "takuhai-bin",
+      "english": "delivery service",
+      "bangla": "ডেলিভারি সার্ভিস"
+    },
+    {
+      "id": 11,
+      "jp": "げんいん",
+      "kanji": "原因",
+      "romaji": "genin",
+      "english": "cause",
+      "bangla": "কারণ"
+    },
+    {
+      "id": 12,
+      "jp": "こちら",
+      "kanji": "",
+      "romaji": "kochira",
+      "english": "this way",
+      "bangla": "এই দিকে"
+    },
+    {
+      "id": 13,
+      "jp": "～のところ",
+      "kanji": "",
+      "romaji": "~ no tokoro",
+      "english": "place of ~",
+      "bangla": "~ এর জায়গায়"
+    },
+    {
+      "id": 14,
+      "jp": "はんとし",
+      "kanji": "半年",
+      "romaji": "hantoshi",
+      "english": "half a year",
+      "bangla": "অর্ধেক বছর"
+    },
+    {
+      "id": 15,
+      "jp": "ちょうど",
+      "kanji": "",
+      "romaji": "choudo",
+      "english": "exactly",
+      "bangla": "ঠিকভাবে"
+    },
+    {
+      "id": 16,
+      "jp": "たったいま",
+      "kanji": "たった今",
+      "romaji": "tatta ima",
+      "english": "just now",
+      "bangla": "এইমাত্র"
+    },
+    {
+      "id": 17,
+      "jp": "いまいいですか",
+      "kanji": "",
+      "romaji": "ima ii desu ka",
+      "english": "Is now a good time?",
+      "bangla": "এখন কথা বলা যাবে?"
+    },
+    {
+      "id": 18,
+      "jp": "ガスサービス",
+      "kanji": "",
+      "romaji": "gasu saabisu",
+      "english": "gas service center",
+      "bangla": "গ্যাস সার্ভিস সেন্টার"
+    },
+    {
+      "id": 19,
+      "jp": "ガスレンジ",
+      "kanji": "",
+      "romaji": "gasu renji",
+      "english": "gas stove",
+      "bangla": "গ্যাসের চুলা"
+    },
+    {
+      "id": 20,
+      "jp": "ぐあい",
+      "kanji": "具合",
+      "romaji": "guai",
+      "english": "condition",
+      "bangla": "অবস্থা"
+    },
+    {
+      "id": 21,
+      "jp": "もうしわけありません",
+      "kanji": "申し訳ありません",
+      "romaji": "moushiwake arimasen",
+      "english": "I'm very sorry",
+      "bangla": "আমি দুঃখিত"
+    },
+    {
+      "id": 22,
+      "jp": "どちらさまでしょうか",
+      "kanji": "",
+      "romaji": "dochira-sama deshou ka",
+      "english": "Who is speaking?",
+      "bangla": "আপনি কে বলছেন?"
+    },
+    {
+      "id": 23,
+      "jp": "おまたせしました",
+      "kanji": "お待たせしました",
+      "romaji": "omatase shimashita",
+      "english": "Sorry to keep you waiting",
+      "bangla": "অপেক্ষা করানোর জন্য দুঃখিত"
+    },
+    {
+      "id": 24,
+      "jp": "むかいます",
+      "kanji": "向かいます",
+      "romaji": "mukaimasu",
+      "english": "to head toward",
+      "bangla": "রওনা হওয়া"
+    },
+    {
+      "id": 25,
+      "jp": "ついています",
+      "kanji": "",
+      "romaji": "tsuiteimasu",
+      "english": "to be lucky",
+      "bangla": "ভাগ্যবান হওয়া"
+    },
+    {
+      "id": 26,
+      "jp": "ゆか",
+      "kanji": "床",
+      "romaji": "yuka",
+      "english": "floor",
+      "bangla": "মেঝে"
+    },
+    {
+      "id": 27,
+      "jp": "ころびます",
+      "kanji": "転びます",
+      "romaji": "korobimasu",
+      "english": "to fall down",
+      "bangla": "পড়ে যাওয়া"
+    },
+    {
+      "id": 28,
+      "jp": "ベル",
+      "kanji": "",
+      "romaji": "beru",
+      "english": "bell",
+      "bangla": "বেল"
+    },
+    {
+      "id": 29,
+      "jp": "なります",
+      "kanji": "鳴ります",
+      "romaji": "narimasu",
+      "english": "to ring",
+      "bangla": "বেজে ওঠা"
+    },
+    {
+      "id": 30,
+      "jp": "あわてて",
+      "kanji": "慌てて",
+      "romaji": "awatete",
+      "english": "in a hurry",
+      "bangla": "তাড়াহুড়ো করে"
+    },
+    {
+      "id": 31,
+      "jp": "じゅんばんに",
+      "kanji": "順番に",
+      "romaji": "junban ni",
+      "english": "in order",
+      "bangla": "ক্রম অনুযায়ী"
+    },
+    {
+      "id": 32,
+      "jp": "できごと",
+      "kanji": "出来事",
+      "romaji": "dekigoto",
+      "english": "event, incident",
+      "bangla": "ঘটনা"
+    }
+  ]
+}

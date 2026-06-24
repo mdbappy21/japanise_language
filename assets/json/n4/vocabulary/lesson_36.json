@@ -1,0 +1,327 @@
+{
+  "id": 36,
+  "lesson": 36,
+  "title": "Lesson 36",
+  "words": [
+    {
+      "id": 1,
+      "jp": "あいます",
+      "kanji": "会います",
+      "romaji": "aimasu",
+      "english": "to encounter, meet",
+      "bangla": "সামনা-সামনি হওয়া, দুর্ঘটনার সম্মুখীন হওয়া"
+    },
+    {
+      "id": 2,
+      "jp": "ちょきんします",
+      "kanji": "貯金します",
+      "romaji": "chokin shimasu",
+      "english": "to save money",
+      "bangla": "জমা করা"
+    },
+    {
+      "id": 3,
+      "jp": "すぎます",
+      "kanji": "過ぎます",
+      "romaji": "sugimasu",
+      "english": "to pass, exceed",
+      "bangla": "অতিক্রম করা"
+    },
+    {
+      "id": 4,
+      "jp": "なれます",
+      "kanji": "慣れます",
+      "romaji": "naremasu",
+      "english": "to get used to",
+      "bangla": "অভ্যস্ত হওয়া"
+    },
+    {
+      "id": 5,
+      "jp": "くさります",
+      "kanji": "腐ります",
+      "romaji": "kusarimasu",
+      "english": "to rot",
+      "bangla": "পচে যাওয়া"
+    },
+    {
+      "id": 6,
+      "jp": "けんどう",
+      "kanji": "剣道",
+      "romaji": "kendou",
+      "english": "kendo",
+      "bangla": "কেনদো"
+    },
+    {
+      "id": 7,
+      "jp": "じゅうどう",
+      "kanji": "柔道",
+      "romaji": "juudou",
+      "english": "judo",
+      "bangla": "জুডো"
+    },
+    {
+      "id": 8,
+      "jp": "ラッシュ",
+      "kanji": "",
+      "romaji": "rasshu",
+      "english": "rush hour",
+      "bangla": "ভিড়ের সময়"
+    },
+    {
+      "id": 9,
+      "jp": "うちゅう",
+      "kanji": "宇宙",
+      "romaji": "uchuu",
+      "english": "space",
+      "bangla": "মহাশূন্য"
+    },
+    {
+      "id": 10,
+      "jp": "きょく",
+      "kanji": "曲",
+      "romaji": "kyoku",
+      "english": "music, tune",
+      "bangla": "সুর, গান"
+    },
+    {
+      "id": 11,
+      "jp": "まいしゅう",
+      "kanji": "毎週",
+      "romaji": "maishuu",
+      "english": "every week",
+      "bangla": "প্রতি সপ্তাহে"
+    },
+    {
+      "id": 12,
+      "jp": "まいつき",
+      "kanji": "毎月",
+      "romaji": "maitsuki",
+      "english": "every month",
+      "bangla": "প্রতি মাসে"
+    },
+    {
+      "id": 13,
+      "jp": "まいとし",
+      "kanji": "毎年",
+      "romaji": "maitoshi",
+      "english": "every year",
+      "bangla": "প্রতি বছর"
+    },
+    {
+      "id": 14,
+      "jp": "このごろ",
+      "kanji": "",
+      "romaji": "kono goro",
+      "english": "these days",
+      "bangla": "ইদানীং"
+    },
+    {
+      "id": 15,
+      "jp": "やっと",
+      "kanji": "",
+      "romaji": "yatto",
+      "english": "finally",
+      "bangla": "অবশেষে"
+    },
+    {
+      "id": 16,
+      "jp": "かなり",
+      "kanji": "",
+      "romaji": "kanari",
+      "english": "quite, fairly",
+      "bangla": "অনেক, বেশ"
+    },
+    {
+      "id": 17,
+      "jp": "かならず",
+      "kanji": "必ず",
+      "romaji": "kanarazu",
+      "english": "certainly",
+      "bangla": "অবশ্যই"
+    },
+    {
+      "id": 18,
+      "jp": "ぜったいに",
+      "kanji": "絶対に",
+      "romaji": "zettai ni",
+      "english": "absolutely",
+      "bangla": "যে করেই হোক"
+    },
+    {
+      "id": 19,
+      "jp": "じょうずに",
+      "kanji": "上手に",
+      "romaji": "jouzu ni",
+      "english": "skillfully",
+      "bangla": "দক্ষতার সাথে"
+    },
+    {
+      "id": 20,
+      "jp": "できるだけ",
+      "kanji": "出来るだけ",
+      "romaji": "dekiru dake",
+      "english": "as much as possible",
+      "bangla": "যতটা সম্ভব"
+    },
+    {
+      "id": 21,
+      "jp": "ほとんど",
+      "kanji": "",
+      "romaji": "hotondo",
+      "english": "almost",
+      "bangla": "প্রায়"
+    },
+    {
+      "id": 22,
+      "jp": "ショパン",
+      "kanji": "",
+      "romaji": "Shopan",
+      "english": "Chopin",
+      "bangla": "শোপাঁ"
+    },
+    {
+      "id": 23,
+      "jp": "おきゃくさま",
+      "kanji": "お客様",
+      "romaji": "okyakusama",
+      "english": "customer, guest",
+      "bangla": "অতিথি, গ্রাহক"
+    },
+    {
+      "id": 24,
+      "jp": "とくべつ",
+      "kanji": "特別",
+      "romaji": "tokubetsu",
+      "english": "special",
+      "bangla": "বিশেষ"
+    },
+    {
+      "id": 25,
+      "jp": "していらっしゃいます",
+      "kanji": "",
+      "romaji": "shite irasshaimasu",
+      "english": "are doing (honorific)",
+      "bangla": "করছেন (সম্মানসূচক)"
+    },
+    {
+      "id": 26,
+      "jp": "すいえい",
+      "kanji": "水泳",
+      "romaji": "suiei",
+      "english": "swimming",
+      "bangla": "সাঁতার"
+    },
+    {
+      "id": 27,
+      "jp": "ちがいます",
+      "kanji": "違います",
+      "romaji": "chigaimasu",
+      "english": "to be different",
+      "bangla": "ভিন্ন হওয়া"
+    },
+    {
+      "id": 28,
+      "jp": "つかっていらっしゃるんですね",
+      "kanji": "",
+      "romaji": "tsukatte irassharun desu ne",
+      "english": "You are using it, aren't you?",
+      "bangla": "আপনি এটি ব্যবহার করছেন, তাই না?"
+    },
+    {
+      "id": 29,
+      "jp": "チャレンジします",
+      "kanji": "",
+      "romaji": "charenji shimasu",
+      "english": "to challenge",
+      "bangla": "চ্যালেঞ্জ গ্রহণ করা"
+    },
+    {
+      "id": 30,
+      "jp": "きもち",
+      "kanji": "気持ち",
+      "romaji": "kimochi",
+      "english": "feeling",
+      "bangla": "অনুভূতি"
+    },
+    {
+      "id": 31,
+      "jp": "のりもの",
+      "kanji": "乗り物",
+      "romaji": "norimono",
+      "english": "vehicle",
+      "bangla": "যানবাহন"
+    },
+    {
+      "id": 32,
+      "jp": "せいき",
+      "kanji": "世紀",
+      "romaji": "seiki",
+      "english": "century",
+      "bangla": "শতাব্দী"
+    },
+    {
+      "id": 33,
+      "jp": "とおく",
+      "kanji": "遠く",
+      "romaji": "tooku",
+      "english": "far away",
+      "bangla": "দূরে"
+    },
+    {
+      "id": 34,
+      "jp": "めずらしい",
+      "kanji": "珍しい",
+      "romaji": "mezurashii",
+      "english": "rare",
+      "bangla": "বিরল"
+    },
+    {
+      "id": 35,
+      "jp": "きしゃ",
+      "kanji": "汽車",
+      "romaji": "kisha",
+      "english": "steam train",
+      "bangla": "বাষ্পচালিত ট্রেন"
+    },
+    {
+      "id": 36,
+      "jp": "きせん",
+      "kanji": "汽船",
+      "romaji": "kisen",
+      "english": "steamship",
+      "bangla": "বাষ্পচালিত জাহাজ"
+    },
+    {
+      "id": 37,
+      "jp": "おおぜいの",
+      "kanji": "大勢の",
+      "romaji": "oozei no",
+      "english": "many",
+      "bangla": "অনেক"
+    },
+    {
+      "id": 38,
+      "jp": "はこびます",
+      "kanji": "運びます",
+      "romaji": "hakobimasu",
+      "english": "to carry",
+      "bangla": "বহন করা"
+    },
+    {
+      "id": 39,
+      "jp": "りようします",
+      "kanji": "利用します",
+      "romaji": "riyou shimasu",
+      "english": "to use",
+      "bangla": "ব্যবহার করা"
+    },
+    {
+      "id": 40,
+      "jp": "じゆうに",
+      "kanji": "自由に",
+      "romaji": "jiyuu ni",
+      "english": "freely",
+      "bangla": "স্বাধীনভাবে"
+    }
+  ]
+}

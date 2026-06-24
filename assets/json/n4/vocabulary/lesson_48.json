@@ -1,0 +1,183 @@
+{
+  "id": 48,
+  "lesson": 48,
+  "title": "Lesson 48",
+  "words": [
+    {
+      "id": 1,
+      "jp": "おろします",
+      "kanji": "下ろします",
+      "romaji": "oroshimasu",
+      "english": "to lower, bring down",
+      "bangla": "নিচে নামানো"
+    },
+    {
+      "id": 2,
+      "jp": "とどけます",
+      "kanji": "届けます",
+      "romaji": "todokemasu",
+      "english": "to deliver",
+      "bangla": "পৌঁছানো"
+    },
+    {
+      "id": 3,
+      "jp": "せわをします",
+      "kanji": "世話をします",
+      "romaji": "sewa o shimasu",
+      "english": "to take care of",
+      "bangla": "যত্ন নেওয়া"
+    },
+    {
+      "id": 4,
+      "jp": "ろくおんします",
+      "kanji": "録音します",
+      "romaji": "rokuon shimasu",
+      "english": "to record",
+      "bangla": "রেকর্ড করা"
+    },
+    {
+      "id": 5,
+      "jp": "いや",
+      "kanji": "嫌",
+      "romaji": "iya",
+      "english": "unpleasant, disliked",
+      "bangla": "অপছন্দ"
+    },
+    {
+      "id": 6,
+      "jp": "じゅく",
+      "kanji": "塾",
+      "romaji": "juku",
+      "english": "cram school",
+      "bangla": "কোচিং সেন্টার"
+    },
+    {
+      "id": 7,
+      "jp": "せいと",
+      "kanji": "生徒",
+      "romaji": "seito",
+      "english": "student",
+      "bangla": "ছাত্র-ছাত্রী"
+    },
+    {
+      "id": 8,
+      "jp": "ファイル",
+      "kanji": "",
+      "romaji": "fairu",
+      "english": "file",
+      "bangla": "ফাইল"
+    },
+    {
+      "id": 9,
+      "jp": "じゆうに",
+      "kanji": "自由に",
+      "romaji": "jiyuu ni",
+      "english": "freely",
+      "bangla": "স্বাধীনভাবে"
+    },
+    {
+      "id": 10,
+      "jp": "～かん",
+      "kanji": "～間",
+      "romaji": "~kan",
+      "english": "for (duration)",
+      "bangla": "সময়কাল"
+    },
+    {
+      "id": 11,
+      "jp": "いいことですね",
+      "kanji": "",
+      "romaji": "ii koto desu ne",
+      "english": "That's good",
+      "bangla": "ভালো কথা"
+    },
+    {
+      "id": 12,
+      "jp": "おいそがしいですか",
+      "kanji": "お忙しいですか",
+      "romaji": "oisogashii desu ka",
+      "english": "Are you busy?",
+      "bangla": "আপনি কি ব্যস্ত?"
+    },
+    {
+      "id": 13,
+      "jp": "えいぎょう",
+      "kanji": "営業",
+      "romaji": "eigyou",
+      "english": "business hours",
+      "bangla": "ব্যবসার সময়"
+    },
+    {
+      "id": 14,
+      "jp": "それまでに",
+      "kanji": "",
+      "romaji": "sore made ni",
+      "english": "by then",
+      "bangla": "সেই সময়ের মধ্যে"
+    },
+    {
+      "id": 15,
+      "jp": "かまいません",
+      "kanji": "",
+      "romaji": "kamaimasen",
+      "english": "no problem",
+      "bangla": "অসুবিধা নেই"
+    },
+    {
+      "id": 16,
+      "jp": "たのしみます",
+      "kanji": "楽しみます",
+      "romaji": "tanoshimimasu",
+      "english": "to enjoy",
+      "bangla": "আনন্দ করা"
+    },
+    {
+      "id": 17,
+      "jp": "おや",
+      "kanji": "親",
+      "romaji": "oya",
+      "english": "parent",
+      "bangla": "পিতা-মাতা"
+    },
+    {
+      "id": 18,
+      "jp": "しょうがくせい",
+      "kanji": "小学生",
+      "romaji": "shougakusei",
+      "english": "elementary school student",
+      "bangla": "প্রাথমিক বিদ্যালয়ের শিক্ষার্থী"
+    },
+    {
+      "id": 19,
+      "jp": "～パーセント",
+      "kanji": "",
+      "romaji": "~paasento",
+      "english": "percent",
+      "bangla": "শতকরা"
+    },
+    {
+      "id": 20,
+      "jp": "そのつぎ",
+      "kanji": "その次",
+      "romaji": "sono tsugi",
+      "english": "after that",
+      "bangla": "তারপর"
+    },
+    {
+      "id": 21,
+      "jp": "しゅうじ",
+      "kanji": "習字",
+      "romaji": "shuuji",
+      "english": "calligraphy",
+      "bangla": "ক্যালিগ্রাফি"
+    },
+    {
+      "id": 22,
+      "jp": "ふつうの",
+      "kanji": "普通の",
+      "romaji": "futsuu no",
+      "english": "ordinary",
+      "bangla": "সাধারণ"
+    }
+  ]
+}

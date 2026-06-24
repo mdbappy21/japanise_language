@@ -1,0 +1,407 @@
+{
+  "id": 33,
+  "lesson": 33,
+  "title": "Lesson 33",
+  "words": [
+    {
+      "id": 1,
+      "jp": "にげます",
+      "kanji": "逃げます",
+      "romaji": "nigemasu",
+      "english": "to escape",
+      "bangla": "পালানো"
+    },
+    {
+      "id": 2,
+      "jp": "さわぎます",
+      "kanji": "騒ぎます",
+      "romaji": "sawagimasu",
+      "english": "to make noise",
+      "bangla": "গোলমাল করা"
+    },
+    {
+      "id": 3,
+      "jp": "あきらめます",
+      "kanji": "諦めます",
+      "romaji": "akiramemasu",
+      "english": "to give up",
+      "bangla": "হাল ছেড়ে দেওয়া"
+    },
+    {
+      "id": 4,
+      "jp": "なげます",
+      "kanji": "投げます",
+      "romaji": "nagemasu",
+      "english": "to throw",
+      "bangla": "ছোড়া"
+    },
+    {
+      "id": 5,
+      "jp": "まもります",
+      "kanji": "守ります",
+      "romaji": "mamorimasu",
+      "english": "to obey, protect",
+      "bangla": "রক্ষা করা, মেনে চলা"
+    },
+    {
+      "id": 6,
+      "jp": "はじまります",
+      "kanji": "始まります",
+      "romaji": "hajimarimasu",
+      "english": "to begin",
+      "bangla": "শুরু হওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "しゅっせきします",
+      "kanji": "出席します",
+      "romaji": "shusseki shimasu",
+      "english": "to attend",
+      "bangla": "উপস্থিত হওয়া"
+    },
+    {
+      "id": 8,
+      "jp": "つたえます",
+      "kanji": "伝えます",
+      "romaji": "tsutaemasu",
+      "english": "to convey, inform",
+      "bangla": "জানানো"
+    },
+    {
+      "id": 9,
+      "jp": "ちゅういします",
+      "kanji": "注意します",
+      "romaji": "chuui shimasu",
+      "english": "to be careful",
+      "bangla": "সতর্ক থাকা"
+    },
+    {
+      "id": 10,
+      "jp": "はずします",
+      "kanji": "外します",
+      "romaji": "hazushimasu",
+      "english": "to leave one's seat",
+      "bangla": "স্থান ত্যাগ করা"
+    },
+    {
+      "id": 11,
+      "jp": "もどります",
+      "kanji": "戻ります",
+      "romaji": "modorimasu",
+      "english": "to return",
+      "bangla": "ফিরে আসা"
+    },
+    {
+      "id": 12,
+      "jp": "あります",
+      "kanji": "",
+      "romaji": "arimasu",
+      "english": "to have (a phone call)",
+      "bangla": "আসা (টেলিফোন)"
+    },
+    {
+      "id": 13,
+      "jp": "リサイクルします",
+      "kanji": "",
+      "romaji": "risaikuru shimasu",
+      "english": "to recycle",
+      "bangla": "রিসাইকেল করা"
+    },
+    {
+      "id": 14,
+      "jp": "だめ",
+      "kanji": "",
+      "romaji": "dame",
+      "english": "not good, prohibited",
+      "bangla": "নিষিদ্ধ, ভালো নয়"
+    },
+    {
+      "id": 15,
+      "jp": "おなじ",
+      "kanji": "同じ",
+      "romaji": "onaji",
+      "english": "same",
+      "bangla": "একই"
+    },
+    {
+      "id": 16,
+      "jp": "けいさつ",
+      "kanji": "警察",
+      "romaji": "keisatsu",
+      "english": "police",
+      "bangla": "পুলিশ"
+    },
+    {
+      "id": 17,
+      "jp": "せき",
+      "kanji": "席",
+      "romaji": "seki",
+      "english": "seat",
+      "bangla": "আসন"
+    },
+    {
+      "id": 18,
+      "jp": "マーク",
+      "kanji": "",
+      "romaji": "maaku",
+      "english": "mark, symbol",
+      "bangla": "চিহ্ন"
+    },
+    {
+      "id": 19,
+      "jp": "ボール",
+      "kanji": "",
+      "romaji": "booru",
+      "english": "ball",
+      "bangla": "বল"
+    },
+    {
+      "id": 20,
+      "jp": "しめきり",
+      "kanji": "締め切り",
+      "romaji": "shimekiri",
+      "english": "deadline",
+      "bangla": "সময়সীমা"
+    },
+    {
+      "id": 21,
+      "jp": "きそく",
+      "kanji": "規則",
+      "romaji": "kisoku",
+      "english": "rule",
+      "bangla": "নিয়ম"
+    },
+    {
+      "id": 22,
+      "jp": "きけん",
+      "kanji": "危険",
+      "romaji": "kiken",
+      "english": "dangerous",
+      "bangla": "বিপজ্জনক"
+    },
+    {
+      "id": 23,
+      "jp": "しようきんし",
+      "kanji": "使用禁止",
+      "romaji": "shiyou kinshi",
+      "english": "use prohibited",
+      "bangla": "ব্যবহার নিষিদ্ধ"
+    },
+    {
+      "id": 24,
+      "jp": "たちいりきんし",
+      "kanji": "立入禁止",
+      "romaji": "tachiiri kinshi",
+      "english": "no entry",
+      "bangla": "প্রবেশ নিষেধ"
+    },
+    {
+      "id": 25,
+      "jp": "じょこう",
+      "kanji": "徐行",
+      "romaji": "jokou",
+      "english": "drive slowly",
+      "bangla": "ধীরে চলুন"
+    },
+    {
+      "id": 26,
+      "jp": "いりぐち",
+      "kanji": "入口",
+      "romaji": "iriguchi",
+      "english": "entrance",
+      "bangla": "প্রবেশ পথ"
+    },
+    {
+      "id": 27,
+      "jp": "でぐち",
+      "kanji": "出口",
+      "romaji": "deguchi",
+      "english": "exit",
+      "bangla": "বাহির পথ"
+    },
+    {
+      "id": 28,
+      "jp": "ひじょうぐち",
+      "kanji": "非常口",
+      "romaji": "hijouguchi",
+      "english": "emergency exit",
+      "bangla": "জরুরি বহির্গমন পথ"
+    },
+    {
+      "id": 29,
+      "jp": "むりょう",
+      "kanji": "無料",
+      "romaji": "muryou",
+      "english": "free of charge",
+      "bangla": "বিনামূল্যে"
+    },
+    {
+      "id": 30,
+      "jp": "わりびき",
+      "kanji": "割引",
+      "romaji": "waribiki",
+      "english": "discount",
+      "bangla": "ছাড়"
+    },
+    {
+      "id": 31,
+      "jp": "のみほうだい",
+      "kanji": "飲み放題",
+      "romaji": "nomihoudai",
+      "english": "all-you-can-drink",
+      "bangla": "যত খুশি পান করা যায়"
+    },
+    {
+      "id": 32,
+      "jp": "しようちゅう",
+      "kanji": "使用中",
+      "romaji": "shiyouchuu",
+      "english": "in use",
+      "bangla": "ব্যবহৃত হচ্ছে"
+    },
+    {
+      "id": 33,
+      "jp": "ぼしゅうちゅう",
+      "kanji": "募集中",
+      "romaji": "boshuuchuu",
+      "english": "recruiting now",
+      "bangla": "নিয়োগ চলছে"
+    },
+    {
+      "id": 34,
+      "jp": "～ちゅう",
+      "kanji": "～中",
+      "romaji": "~chuu",
+      "english": "in the middle of",
+      "bangla": "চলমান অবস্থায়"
+    },
+    {
+      "id": 35,
+      "jp": "どういう",
+      "kanji": "",
+      "romaji": "dou iu",
+      "english": "what kind of",
+      "bangla": "কেমন"
+    },
+    {
+      "id": 36,
+      "jp": "いくら～ても",
+      "kanji": "",
+      "romaji": "ikura ~ temo",
+      "english": "no matter how much",
+      "bangla": "যতই হোক না কেন"
+    },
+    {
+      "id": 37,
+      "jp": "もう",
+      "kanji": "",
+      "romaji": "mou",
+      "english": "already, more",
+      "bangla": "ইতিমধ্যে, আরও"
+    },
+    {
+      "id": 38,
+      "jp": "あと～",
+      "kanji": "",
+      "romaji": "ato",
+      "english": "remaining, after",
+      "bangla": "আর, পরে"
+    },
+    {
+      "id": 39,
+      "jp": "～ほど",
+      "kanji": "",
+      "romaji": "~hodo",
+      "english": "about, approximately",
+      "bangla": "প্রায়"
+    },
+    {
+      "id": 40,
+      "jp": "ちゅうしゃいはん",
+      "kanji": "駐車違反",
+      "romaji": "chuushaihan",
+      "english": "parking violation",
+      "bangla": "পার্কিং আইন লঙ্ঘন"
+    },
+    {
+      "id": 41,
+      "jp": "ばっきん",
+      "kanji": "罰金",
+      "romaji": "bakkin",
+      "english": "fine",
+      "bangla": "জরিমানা"
+    },
+    {
+      "id": 42,
+      "jp": "じしん",
+      "kanji": "地震",
+      "romaji": "jishin",
+      "english": "earthquake",
+      "bangla": "ভূমিকম্প"
+    },
+    {
+      "id": 43,
+      "jp": "おきます",
+      "kanji": "起きます",
+      "romaji": "okimasu",
+      "english": "to occur",
+      "bangla": "ঘটা"
+    },
+    {
+      "id": 44,
+      "jp": "たすけあいます",
+      "kanji": "助け合います",
+      "romaji": "tasukeaimasu",
+      "english": "to help each other",
+      "bangla": "একে অপরকে সাহায্য করা"
+    },
+    {
+      "id": 45,
+      "jp": "もともと",
+      "kanji": "",
+      "romaji": "motomoto",
+      "english": "originally",
+      "bangla": "মূলত"
+    },
+    {
+      "id": 46,
+      "jp": "かなしい",
+      "kanji": "悲しい",
+      "romaji": "kanashii",
+      "english": "sad",
+      "bangla": "দুঃখিত"
+    },
+    {
+      "id": 47,
+      "jp": "もっと",
+      "kanji": "",
+      "romaji": "motto",
+      "english": "more",
+      "bangla": "আরও"
+    },
+    {
+      "id": 48,
+      "jp": "あいさつ",
+      "kanji": "挨拶",
+      "romaji": "aisatsu",
+      "english": "greeting",
+      "bangla": "অভিবাদন"
+    },
+    {
+      "id": 49,
+      "jp": "あいて",
+      "kanji": "相手",
+      "romaji": "aite",
+      "english": "partner, opponent",
+      "bangla": "প্রতিপক্ষ, সঙ্গী"
+    },
+    {
+      "id": 50,
+      "jp": "きもち",
+      "kanji": "気持ち",
+      "romaji": "kimochi",
+      "english": "feeling",
+      "bangla": "অনুভূতি"
+    }
+  ]
+}

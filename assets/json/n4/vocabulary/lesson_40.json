@@ -1,0 +1,503 @@
+{
+  "id": 40,
+  "lesson": 40,
+  "title": "Lesson 40",
+  "words": [
+    {
+      "id": 1,
+      "jp": "かぞえます",
+      "kanji": "数えます",
+      "romaji": "kazoemasu",
+      "english": "to count",
+      "bangla": "গণনা করা"
+    },
+    {
+      "id": 2,
+      "jp": "はかります",
+      "kanji": "測ります",
+      "romaji": "hakarimasu",
+      "english": "to measure",
+      "bangla": "মাপা"
+    },
+    {
+      "id": 3,
+      "jp": "たしかめます",
+      "kanji": "確かめます",
+      "romaji": "tashikamemasu",
+      "english": "to confirm",
+      "bangla": "নিশ্চিত করা"
+    },
+    {
+      "id": 4,
+      "jp": "あいます",
+      "kanji": "合います",
+      "romaji": "aimasu",
+      "english": "to fit",
+      "bangla": "ফিট হওয়া"
+    },
+    {
+      "id": 5,
+      "jp": "しゅっぱつします",
+      "kanji": "出発します",
+      "romaji": "shuppatsu shimasu",
+      "english": "to depart",
+      "bangla": "যাত্রা শুরু করা"
+    },
+    {
+      "id": 6,
+      "jp": "とうちゃくします",
+      "kanji": "到着します",
+      "romaji": "touchaku shimasu",
+      "english": "to arrive",
+      "bangla": "পৌঁছানো"
+    },
+    {
+      "id": 7,
+      "jp": "よいます",
+      "kanji": "酔います",
+      "romaji": "yoimasu",
+      "english": "to get drunk",
+      "bangla": "মাতাল হওয়া"
+    },
+    {
+      "id": 8,
+      "jp": "うまくいきます",
+      "kanji": "",
+      "romaji": "umaku ikimasu",
+      "english": "to go well",
+      "bangla": "ভালোভাবে হওয়া"
+    },
+    {
+      "id": 9,
+      "jp": "でます",
+      "kanji": "出ます",
+      "romaji": "demasu",
+      "english": "to occur",
+      "bangla": "সমস্যা হওয়া"
+    },
+    {
+      "id": 10,
+      "jp": "そうだんします",
+      "kanji": "相談します",
+      "romaji": "soudan shimasu",
+      "english": "to consult",
+      "bangla": "পরামর্শ করা"
+    },
+    {
+      "id": 11,
+      "jp": "ひつよう",
+      "kanji": "必要",
+      "romaji": "hitsuyou",
+      "english": "necessary",
+      "bangla": "প্রয়োজনীয়"
+    },
+    {
+      "id": 12,
+      "jp": "てんきよほう",
+      "kanji": "天気予報",
+      "romaji": "tenki yohou",
+      "english": "weather forecast",
+      "bangla": "আবহাওয়ার পূর্বাভাস"
+    },
+    {
+      "id": 13,
+      "jp": "ぼうねんかい",
+      "kanji": "忘年会",
+      "romaji": "bounenkai",
+      "english": "year-end party",
+      "bangla": "বর্ষবিদায় অনুষ্ঠান"
+    },
+    {
+      "id": 14,
+      "jp": "しんねんかい",
+      "kanji": "新年会",
+      "romaji": "shinnenkai",
+      "english": "new year party",
+      "bangla": "নববর্ষ পার্টি"
+    },
+    {
+      "id": 15,
+      "jp": "にじかい",
+      "kanji": "二次会",
+      "romaji": "nijikai",
+      "english": "after-party",
+      "bangla": "দ্বিতীয় পার্টি"
+    },
+    {
+      "id": 16,
+      "jp": "はっぴょうかい",
+      "kanji": "発表会",
+      "romaji": "happyoukai",
+      "english": "presentation meeting",
+      "bangla": "উপস্থাপনা সভা"
+    },
+    {
+      "id": 17,
+      "jp": "たいかい",
+      "kanji": "大会",
+      "romaji": "taikai",
+      "english": "tournament",
+      "bangla": "সম্মেলন"
+    },
+    {
+      "id": 18,
+      "jp": "マラソン",
+      "kanji": "",
+      "romaji": "marason",
+      "english": "marathon",
+      "bangla": "ম্যারাথন"
+    },
+    {
+      "id": 19,
+      "jp": "コンテスト",
+      "kanji": "",
+      "romaji": "kontesuto",
+      "english": "contest",
+      "bangla": "প্রতিযোগিতা"
+    },
+    {
+      "id": 20,
+      "jp": "おもて",
+      "kanji": "表",
+      "romaji": "omote",
+      "english": "front side",
+      "bangla": "সামনের দিক"
+    },
+    {
+      "id": 21,
+      "jp": "うら",
+      "kanji": "裏",
+      "romaji": "ura",
+      "english": "back side",
+      "bangla": "পিছনের দিক"
+    },
+    {
+      "id": 22,
+      "jp": "まちがい",
+      "kanji": "間違い",
+      "romaji": "machigai",
+      "english": "mistake",
+      "bangla": "ভুল"
+    },
+    {
+      "id": 23,
+      "jp": "きず",
+      "kanji": "傷",
+      "romaji": "kizu",
+      "english": "wound",
+      "bangla": "আঘাত, ক্ষত"
+    },
+    {
+      "id": 24,
+      "jp": "ズボン",
+      "kanji": "",
+      "romaji": "zubon",
+      "english": "trousers",
+      "bangla": "প্যান্ট"
+    },
+    {
+      "id": 25,
+      "jp": "おとしより",
+      "kanji": "お年寄り",
+      "romaji": "otoshiyori",
+      "english": "elderly person",
+      "bangla": "বয়স্ক ব্যক্তি"
+    },
+    {
+      "id": 26,
+      "jp": "ながさ",
+      "kanji": "長さ",
+      "romaji": "nagasa",
+      "english": "length",
+      "bangla": "দৈর্ঘ্য"
+    },
+    {
+      "id": 27,
+      "jp": "おもさ",
+      "kanji": "重さ",
+      "romaji": "omosa",
+      "english": "weight",
+      "bangla": "ওজন"
+    },
+    {
+      "id": 28,
+      "jp": "たかさ",
+      "kanji": "高さ",
+      "romaji": "takasa",
+      "english": "height",
+      "bangla": "উচ্চতা"
+    },
+    {
+      "id": 29,
+      "jp": "おおきさ",
+      "kanji": "大きさ",
+      "romaji": "ookisa",
+      "english": "size",
+      "bangla": "আকার"
+    },
+    {
+      "id": 30,
+      "jp": "びん",
+      "kanji": "便",
+      "romaji": "bin",
+      "english": "flight number",
+      "bangla": "ফ্লাইট নম্বর"
+    },
+    {
+      "id": 31,
+      "jp": "こ",
+      "kanji": "個",
+      "romaji": "ko",
+      "english": "counter for small objects",
+      "bangla": "টি"
+    },
+    {
+      "id": 32,
+      "jp": "ほん",
+      "kanji": "本",
+      "romaji": "hon",
+      "english": "counter for long objects",
+      "bangla": "টি (লম্বা বস্তু)"
+    },
+    {
+      "id": 33,
+      "jp": "はい",
+      "kanji": "杯",
+      "romaji": "hai",
+      "english": "counter for cups",
+      "bangla": "কাপ, গ্লাস"
+    },
+    {
+      "id": 34,
+      "jp": "センチ",
+      "kanji": "",
+      "romaji": "senchi",
+      "english": "centimeter",
+      "bangla": "সেন্টিমিটার"
+    },
+    {
+      "id": 35,
+      "jp": "ミリ",
+      "kanji": "",
+      "romaji": "miri",
+      "english": "millimeter",
+      "bangla": "মিলিমিটার"
+    },
+    {
+      "id": 36,
+      "jp": "グラム",
+      "kanji": "",
+      "romaji": "guramu",
+      "english": "gram",
+      "bangla": "গ্রাম"
+    },
+    {
+      "id": 37,
+      "jp": "いじょう",
+      "kanji": "以上",
+      "romaji": "ijou",
+      "english": "more than",
+      "bangla": "অধিক"
+    },
+    {
+      "id": 38,
+      "jp": "いか",
+      "kanji": "以下",
+      "romaji": "ika",
+      "english": "less than or equal to",
+      "bangla": "নিচে, কম"
+    },
+    {
+      "id": 39,
+      "jp": "ながさき",
+      "kanji": "長崎",
+      "romaji": "Nagasaki",
+      "english": "Nagasaki",
+      "bangla": "নাগাসাকি"
+    },
+    {
+      "id": 40,
+      "jp": "せんだい",
+      "kanji": "仙台",
+      "romaji": "Sendai",
+      "english": "Sendai",
+      "bangla": "সেন্দাই"
+    },
+    {
+      "id": 41,
+      "jp": "JAL",
+      "kanji": "",
+      "romaji": "Japan Airlines",
+      "english": "Japan Airlines",
+      "bangla": "জাপান এয়ারলাইন"
+    },
+    {
+      "id": 42,
+      "jp": "たなばたまつり",
+      "kanji": "七夕祭り",
+      "romaji": "Tanabata Matsuri",
+      "english": "Tanabata Festival",
+      "bangla": "তানাবাতা উৎসব"
+    },
+    {
+      "id": 43,
+      "jp": "とうしょうぐう",
+      "kanji": "東照宮",
+      "romaji": "Toshogu",
+      "english": "Toshogu Shrine",
+      "bangla": "তোশোগু মন্দির"
+    },
+    {
+      "id": 44,
+      "jp": "どうでしょうか",
+      "kanji": "",
+      "romaji": "dou deshou ka",
+      "english": "How about it?",
+      "bangla": "এটা কেমন হবে?"
+    },
+    {
+      "id": 45,
+      "jp": "テスト",
+      "kanji": "",
+      "romaji": "tesuto",
+      "english": "test",
+      "bangla": "পরীক্ষা"
+    },
+    {
+      "id": 46,
+      "jp": "せいせき",
+      "kanji": "成績",
+      "romaji": "seiseki",
+      "english": "result, grades",
+      "bangla": "ফলাফল"
+    },
+    {
+      "id": 47,
+      "jp": "ところで",
+      "kanji": "",
+      "romaji": "tokorode",
+      "english": "by the way",
+      "bangla": "আচ্ছা, যাইহোক"
+    },
+    {
+      "id": 48,
+      "jp": "いらっしゃいます",
+      "kanji": "",
+      "romaji": "irasshaimasu",
+      "english": "to be, to come (honorific)",
+      "bangla": "স্বাগতম, উপস্থিত থাকা"
+    },
+    {
+      "id": 49,
+      "jp": "ようす",
+      "kanji": "様子",
+      "romaji": "yousu",
+      "english": "condition, situation",
+      "bangla": "অবস্থা"
+    },
+    {
+      "id": 50,
+      "jp": "じけん",
+      "kanji": "事件",
+      "romaji": "jiken",
+      "english": "incident, case",
+      "bangla": "ঘটনা"
+    },
+    {
+      "id": 51,
+      "jp": "オートバイ",
+      "kanji": "",
+      "romaji": "ootobai",
+      "english": "motorcycle",
+      "bangla": "মোটরসাইকেল"
+    },
+    {
+      "id": 52,
+      "jp": "ばくだん",
+      "kanji": "爆弾",
+      "romaji": "bakudan",
+      "english": "bomb",
+      "bangla": "বোমা"
+    },
+    {
+      "id": 53,
+      "jp": "つみます",
+      "kanji": "積みます",
+      "romaji": "tsumimasu",
+      "english": "to load",
+      "bangla": "বোঝাই করা"
+    },
+    {
+      "id": 54,
+      "jp": "うんてんしゅ",
+      "kanji": "運転手",
+      "romaji": "untenshu",
+      "english": "driver",
+      "bangla": "ড্রাইভার"
+    },
+    {
+      "id": 55,
+      "jp": "はなれた",
+      "kanji": "離れた",
+      "romaji": "hanareta",
+      "english": "distant",
+      "bangla": "দূরে অবস্থিত"
+    },
+    {
+      "id": 56,
+      "jp": "きゅうに",
+      "kanji": "急に",
+      "romaji": "kyuu ni",
+      "english": "suddenly",
+      "bangla": "হঠাৎ"
+    },
+    {
+      "id": 57,
+      "jp": "うごかします",
+      "kanji": "動かします",
+      "romaji": "ugokashimasu",
+      "english": "to move",
+      "bangla": "সরানো"
+    },
+    {
+      "id": 58,
+      "jp": "いっしょうけんめい",
+      "kanji": "一生懸命",
+      "romaji": "isshoukenmei",
+      "english": "with all one's effort",
+      "bangla": "প্রাণপণে"
+    },
+    {
+      "id": 59,
+      "jp": "はんにん",
+      "kanji": "犯人",
+      "romaji": "hannin",
+      "english": "criminal",
+      "bangla": "অপরাধী"
+    },
+    {
+      "id": 60,
+      "jp": "おとこ",
+      "kanji": "男",
+      "romaji": "otoko",
+      "english": "man",
+      "bangla": "পুরুষ"
+    },
+    {
+      "id": 61,
+      "jp": "てにいれます",
+      "kanji": "手に入れます",
+      "romaji": "te ni iremasu",
+      "english": "to obtain",
+      "bangla": "হাতে পাওয়া"
+    },
+    {
+      "id": 62,
+      "jp": "いまでも",
+      "kanji": "今でも",
+      "romaji": "ima demo",
+      "english": "even now",
+      "bangla": "এখনও"
+    }
+  ]
+}

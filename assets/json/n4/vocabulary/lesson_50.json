@@ -1,0 +1,271 @@
+{
+  "id": 50,
+  "lesson": 50,
+  "title": "Lesson 50",
+  "words": [
+    {
+      "id": 1,
+      "jp": "まいります",
+      "kanji": "参ります",
+      "romaji": "mairimasu",
+      "english": "to come, to go (humble)",
+      "bangla": "আসা, যাওয়া"
+    },
+    {
+      "id": 2,
+      "jp": "おります",
+      "kanji": "おります",
+      "romaji": "orimasu",
+      "english": "to be (humble)",
+      "bangla": "আছি"
+    },
+    {
+      "id": 3,
+      "jp": "いただきます",
+      "kanji": "頂きます",
+      "romaji": "itadakimasu",
+      "english": "to receive; to eat/drink (humble)",
+      "bangla": "গ্রহণ করা, খাওয়া"
+    },
+    {
+      "id": 4,
+      "jp": "もうします",
+      "kanji": "申します",
+      "romaji": "moushimasu",
+      "english": "to say (humble)",
+      "bangla": "বলা"
+    },
+    {
+      "id": 5,
+      "jp": "いたします",
+      "kanji": "致します",
+      "romaji": "itashimasu",
+      "english": "to do (humble)",
+      "bangla": "করা"
+    },
+    {
+      "id": 6,
+      "jp": "はいけんします",
+      "kanji": "拝見します",
+      "romaji": "haiken shimasu",
+      "english": "to see (humble)",
+      "bangla": "দেখা"
+    },
+    {
+      "id": 7,
+      "jp": "ぞんじます",
+      "kanji": "存じます",
+      "romaji": "zonjimasu",
+      "english": "to know (humble)",
+      "bangla": "জানা, চেনা"
+    },
+    {
+      "id": 8,
+      "jp": "うかがいます",
+      "kanji": "伺います",
+      "romaji": "ukagaimasu",
+      "english": "to ask, visit, hear (humble)",
+      "bangla": "জিজ্ঞাসা করা, শোনা, যাওয়া"
+    },
+    {
+      "id": 9,
+      "jp": "おめにかかります",
+      "kanji": "お目にかかります",
+      "romaji": "ome ni kakarimasu",
+      "english": "to meet (humble)",
+      "bangla": "সাক্ষাৎ করা"
+    },
+    {
+      "id": 10,
+      "jp": "いれます",
+      "kanji": "入れます",
+      "romaji": "iremasu",
+      "english": "to make, prepare, put in",
+      "bangla": "বানানো, ঢোকানো"
+    },
+    {
+      "id": 11,
+      "jp": "よういします",
+      "kanji": "用意します",
+      "romaji": "youi shimasu",
+      "english": "to prepare",
+      "bangla": "প্রস্তুত করা"
+    },
+    {
+      "id": 12,
+      "jp": "わたくし",
+      "kanji": "私",
+      "romaji": "watakushi",
+      "english": "I (formal)",
+      "bangla": "আমি"
+    },
+    {
+      "id": 13,
+      "jp": "ガイド",
+      "kanji": "",
+      "romaji": "gaido",
+      "english": "guide",
+      "bangla": "গাইড"
+    },
+    {
+      "id": 14,
+      "jp": "メールアドレス",
+      "kanji": "",
+      "romaji": "meeru adoresu",
+      "english": "email address",
+      "bangla": "ইমেইল ঠিকানা"
+    },
+    {
+      "id": 15,
+      "jp": "スケジュール",
+      "kanji": "",
+      "romaji": "sukejuuru",
+      "english": "schedule",
+      "bangla": "সূচি"
+    },
+    {
+      "id": 16,
+      "jp": "さらいしゅう",
+      "kanji": "再来週",
+      "romaji": "saraishuu",
+      "english": "the week after next",
+      "bangla": "আগামী সপ্তাহের পরের সপ্তাহ"
+    },
+    {
+      "id": 17,
+      "jp": "さらいげつ",
+      "kanji": "再来月",
+      "romaji": "saraigetsu",
+      "english": "the month after next",
+      "bangla": "আগামী মাসের পরের মাস"
+    },
+    {
+      "id": 18,
+      "jp": "さらいねん",
+      "kanji": "再来年",
+      "romaji": "sarainen",
+      "english": "the year after next",
+      "bangla": "আগামী বছরের পরের বছর"
+    },
+    {
+      "id": 19,
+      "jp": "はじめに",
+      "kanji": "初めに",
+      "romaji": "hajime ni",
+      "english": "first of all",
+      "bangla": "প্রথমে"
+    },
+    {
+      "id": 20,
+      "jp": "えどとうきょうはくぶつかん",
+      "kanji": "江戸東京博物館",
+      "romaji": "Edo Toukyou Hakubutsukan",
+      "english": "Edo-Tokyo Museum",
+      "bangla": "এদো টোকিও মিউজিয়াম"
+    },
+    {
+      "id": 21,
+      "jp": "きんちょうします",
+      "kanji": "緊張します",
+      "romaji": "kinchou shimasu",
+      "english": "to feel nervous",
+      "bangla": "নার্ভাস হওয়া"
+    },
+    {
+      "id": 22,
+      "jp": "しょうきん",
+      "kanji": "賞金",
+      "romaji": "shoukin",
+      "english": "prize money",
+      "bangla": "পুরস্কারের অর্থ"
+    },
+    {
+      "id": 23,
+      "jp": "きりん",
+      "kanji": "麒麟",
+      "romaji": "kirin",
+      "english": "giraffe",
+      "bangla": "জিরাফ"
+    },
+    {
+      "id": 24,
+      "jp": "ころ",
+      "kanji": "頃",
+      "romaji": "koro",
+      "english": "time, around",
+      "bangla": "সময়"
+    },
+    {
+      "id": 25,
+      "jp": "かないます",
+      "kanji": "叶います",
+      "romaji": "kanaimasu",
+      "english": "to come true",
+      "bangla": "বাস্তবে পরিণত হওয়া"
+    },
+    {
+      "id": 26,
+      "jp": "おうえんします",
+      "kanji": "応援します",
+      "romaji": "ouen shimasu",
+      "english": "to support, cheer",
+      "bangla": "সমর্থন করা"
+    },
+    {
+      "id": 27,
+      "jp": "こころから",
+      "kanji": "心から",
+      "romaji": "kokoro kara",
+      "english": "from the bottom of one's heart",
+      "bangla": "অন্তর থেকে"
+    },
+    {
+      "id": 28,
+      "jp": "かんしゃします",
+      "kanji": "感謝します",
+      "romaji": "kansha shimasu",
+      "english": "to thank, appreciate",
+      "bangla": "কৃতজ্ঞ হওয়া"
+    },
+    {
+      "id": 29,
+      "jp": "おれい",
+      "kanji": "お礼",
+      "romaji": "orei",
+      "english": "thanks, gratitude",
+      "bangla": "ধন্যবাদ"
+    },
+    {
+      "id": 30,
+      "jp": "おげんきでいらっしゃいますか",
+      "kanji": "お元気でいらっしゃいますか",
+      "romaji": "ogenki de irasshaimasu ka",
+      "english": "How are you?",
+      "bangla": "কেমন আছেন?"
+    },
+    {
+      "id": 31,
+      "jp": "めいわくをかけます",
+      "kanji": "迷惑をかけます",
+      "romaji": "meiwaku o kakemasu",
+      "english": "to cause trouble",
+      "bangla": "ঝামেলা সৃষ্টি করা"
+    },
+    {
+      "id": 32,
+      "jp": "いかします",
+      "kanji": "生かします",
+      "romaji": "ikashimasu",
+      "english": "to make use of",
+      "bangla": "কাজে লাগানো"
+    },
+    {
+      "id": 33,
+      "jp": "ミュンヘン",
+      "kanji": "",
+      "romaji": "Myunhen",
+      "english": "Munich",
+      "bangla": "মিউনিখ"
+    }
+  ]
+}

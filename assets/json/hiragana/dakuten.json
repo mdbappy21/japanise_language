@@ -1,0 +1,146 @@
+{
+  "title": "Hiragana Dakuten",
+  "type": "dakuten",
+  "letters": [
+    {
+      "id": 1,
+      "character": "が",
+      "romaji": "ga",
+      "bangla": "গা",
+      "svgFile": "12364.svg"
+    },
+    {
+      "id": 2,
+      "character": "ぎ",
+      "romaji": "gi",
+      "bangla": "গি",
+      "svgFile": "12366.svg"
+    },
+    {
+      "id": 3,
+      "character": "ぐ",
+      "romaji": "gu",
+      "bangla": "গু",
+      "svgFile": "12368.svg"
+    },
+    {
+      "id": 4,
+      "character": "げ",
+      "romaji": "ge",
+      "bangla": "গে",
+      "svgFile": "12370.svg"
+    },
+    {
+      "id": 5,
+      "character": "ご",
+      "romaji": "go",
+      "bangla": "গো",
+      "svgFile": "12372.svg"
+    },
+    {
+      "id": 6,
+      "character": "ざ",
+      "romaji": "za",
+      "bangla": "জা",
+      "svgFile": "12374.svg"
+    },
+    {
+      "id": 7,
+      "character": "じ",
+      "romaji": "ji",
+      "bangla": "জি",
+      "svgFile": "12376.svg"
+    },
+    {
+      "id": 8,
+      "character": "ず",
+      "romaji": "zu",
+      "bangla": "জু",
+      "svgFile": "12378.svg"
+    },
+    {
+      "id": 9,
+      "character": "ぜ",
+      "romaji": "ze",
+      "bangla": "জে",
+      "svgFile": "12380.svg"
+    },
+    {
+      "id": 10,
+      "character": "ぞ",
+      "romaji": "zo",
+      "bangla": "জো",
+      "svgFile": "12382.svg"
+    },
+    {
+      "id": 11,
+      "character": "だ",
+      "romaji": "da",
+      "bangla": "দা",
+      "svgFile": "12384.svg"
+    },
+    {
+      "id": 12,
+      "character": "ぢ",
+      "romaji": "ji",
+      "bangla": "জি",
+      "svgFile": "12386.svg"
+    },
+    {
+      "id": 13,
+      "character": "づ",
+      "romaji": "zu",
+      "bangla": "জু",
+      "svgFile": "12389.svg"
+    },
+    {
+      "id": 14,
+      "character": "で",
+      "romaji": "de",
+      "bangla": "দে",
+      "svgFile": "12391.svg"
+    },
+    {
+      "id": 15,
+      "character": "ど",
+      "romaji": "do",
+      "bangla": "দো",
+      "svgFile": "12393.svg"
+    },
+    {
+      "id": 16,
+      "character": "ば",
+      "romaji": "ba",
+      "bangla": "বা",
+      "svgFile": "12400.svg"
+    },
+    {
+      "id": 17,
+      "character": "び",
+      "romaji": "bi",
+      "bangla": "বি",
+      "svgFile": "12403.svg"
+    },
+    {
+      "id": 18,
+      "character": "ぶ",
+      "romaji": "bu",
+      "bangla": "বু",
+      "svgFile": "12406.svg"
+    },
+    {
+      "id": 19,
+      "character": "べ",
+      "romaji": "be",
+      "bangla": "বে",
+      "svgFile": "12409.svg"
+    },
+    {
+      "id": 20,
+      "character": "ぼ",
+      "romaji": "bo",
+      "bangla": "বো",
+      "svgFile": "12412.svg"
+    }
+  ]
+}

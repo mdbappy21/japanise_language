@@ -1,0 +1,41 @@
+{
+  "title": "Hiragana Handakuten",
+  "type": "handakuten",
+  "letters": [
+    {
+      "id": 1,
+      "character": "ぱ",
+      "romaji": "pa",
+      "bangla": "পা",
+      "svgFile": "12401.svg"
+    },
+    {
+      "id": 2,
+      "character": "ぴ",
+      "romaji": "pi",
+      "bangla": "পি",
+      "svgFile": "12404.svg"
+    },
+    {
+      "id": 3,
+      "character": "ぷ",
+      "romaji": "pu",
+      "bangla": "পু",
+      "svgFile": "12407.svg"
+    },
+    {
+      "id": 4,
+      "character": "ぺ",
+      "romaji": "pe",
+      "bangla": "পে",
+      "svgFile": "12410.svg"
+    },
+    {
+      "id": 5,
+      "character": "ぽ",
+      "romaji": "po",
+      "bangla": "পো",
+      "svgFile": "12413.svg"
+    }
+  ]
+}

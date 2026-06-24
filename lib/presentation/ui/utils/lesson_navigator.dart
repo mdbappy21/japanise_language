@@ -5,6 +5,7 @@ import 'package:japanise_language/data/model/level_model.dart';
 import 'package:japanise_language/presentation/state_holders/vocabulary_controller.dart';
 import 'package:japanise_language/presentation/state_holders/grammar_controller.dart';
 import 'package:japanise_language/presentation/ui/screens/grammar/grammar_lesson_screen.dart';
+import 'package:japanise_language/presentation/ui/screens/kana_screen.dart';
 
 import 'package:japanise_language/presentation/ui/screens/kanji/kanji_lesson_screen.dart';
 import 'package:japanise_language/presentation/ui/screens/vocabulary/vocabulary_lessons_screen.dart';
@@ -16,6 +17,14 @@ class LessonNavigator {
     final title = lesson.title.trim();
 
     switch (title) {
+      case 'হিরাগানা':
+        Get.to(() => const KanaScreen(alphabet: 'hiragana'));
+        break;
+
+      case 'কাতাকানা':
+        Get.to(() => const KanaScreen(alphabet: 'katakana'));
+        break;
+
       case 'কাঞ্জি':
         Get.to(() => KanjiLessonScreen(level: level.level));
         break;

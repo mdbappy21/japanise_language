@@ -1,6 +1,9 @@
 import 'package:get/get.dart';
+import 'package:japanise_language/data/services/kana_tts_service.dart';
+import 'package:japanise_language/data/utils/kana_repository.dart';
 import 'package:japanise_language/presentation/state_holders/grammar_controller.dart';
 import 'package:japanise_language/presentation/state_holders/home/splash_controller.dart';
+import 'package:japanise_language/presentation/state_holders/kana_controller.dart';
 import 'package:japanise_language/presentation/state_holders/kanji_detail_controller.dart';
 import 'package:japanise_language/presentation/state_holders/kanji_lesson_controller.dart';
 import 'package:japanise_language/presentation/state_holders/profile/profile_controller.dart';
@@ -34,6 +37,10 @@ class ControllerBinder extends Bindings {
     Get.lazyPut(() => GrammarRepository(Get.find<AssetService>()),fenix: true);
 
     Get.lazyPut(() => GrammarController(Get.find<GrammarRepository>()),fenix: true);
+
+    Get.lazyPut<KanaRepository>(() => KanaRepository(Get.find<AssetService>()),fenix: true);
+    Get.lazyPut<KanaController>(() => KanaController(Get.find<KanaRepository>()),fenix: true);
+    Get.lazyPut<KanaTtsService>(() => KanaTtsService(),fenix: true);
 
   }
 }

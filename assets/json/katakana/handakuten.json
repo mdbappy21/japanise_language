@@ -1,0 +1,41 @@
+{
+  "title": "Katakana Handakuten",
+  "type": "handakuten",
+  "letters": [
+    {
+      "id": 1,
+      "character": "パ",
+      "romaji": "pa",
+      "bangla": "পা",
+      "svgFile": "12497.svg"
+    },
+    {
+      "id": 2,
+      "character": "ピ",
+      "romaji": "pi",
+      "bangla": "পি",
+      "svgFile": "12500.svg"
+    },
+    {
+      "id": 3,
+      "character": "プ",
+      "romaji": "pu",
+      "bangla": "পু",
+      "svgFile": "12503.svg"
+    },
+    {
+      "id": 4,
+      "character": "ペ",
+      "romaji": "pe",
+      "bangla": "পে",
+      "svgFile": "12506.svg"
+    },
+    {
+      "id": 5,
+      "character": "ポ",
+      "romaji": "po",
+      "bangla": "পো",
+      "svgFile": "12509.svg"
+    }
+  ]
+}

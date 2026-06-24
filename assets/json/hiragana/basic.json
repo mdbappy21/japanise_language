@@ -1,0 +1,328 @@
+{
+  "title": "Hiragana",
+  "type": "basic",
+  "letters": [
+    {
+      "id": 1,
+      "character": "あ",
+      "romaji": "a",
+      "bangla": "অ",
+      "svgFile": "12354.svg"
+    },
+    {
+      "id": 2,
+      "character": "い",
+      "romaji": "i",
+      "bangla": "ই",
+      "svgFile": "12356.svg"
+    },
+    {
+      "id": 3,
+      "character": "う",
+      "romaji": "u",
+      "bangla": "উ",
+      "svgFile": "12358.svg"
+    },
+    {
+      "id": 4,
+      "character": "え",
+      "romaji": "e",
+      "bangla": "এ",
+      "svgFile": "12360.svg"
+    },
+    {
+      "id": 5,
+      "character": "お",
+      "romaji": "o",
+      "bangla": "ও",
+      "svgFile": "12362.svg"
+    },
+    {
+      "id": 6,
+      "character": "か",
+      "romaji": "ka",
+      "bangla": "কা",
+      "svgFile": "12363.svg"
+    },
+    {
+      "id": 7,
+      "character": "き",
+      "romaji": "ki",
+      "bangla": "কি",
+      "svgFile": "12365.svg"
+    },
+    {
+      "id": 8,
+      "character": "く",
+      "romaji": "ku",
+      "bangla": "কু",
+      "svgFile": "12367.svg"
+    },
+    {
+      "id": 9,
+      "character": "け",
+      "romaji": "ke",
+      "bangla": "কে",
+      "svgFile": "12369.svg"
+    },
+    {
+      "id": 10,
+      "character": "こ",
+      "romaji": "ko",
+      "bangla": "কো",
+      "svgFile": "12371.svg"
+    },
+    {
+      "id": 11,
+      "character": "さ",
+      "romaji": "sa",
+      "bangla": "সা",
+      "svgFile": "12373.svg"
+    },
+    {
+      "id": 12,
+      "character": "し",
+      "romaji": "shi",
+      "bangla": "শি",
+      "svgFile": "12375.svg"
+    },
+    {
+      "id": 13,
+      "character": "す",
+      "romaji": "su",
+      "bangla": "সু",
+      "svgFile": "12377.svg"
+    },
+    {
+      "id": 14,
+      "character": "せ",
+      "romaji": "se",
+      "bangla": "সে",
+      "svgFile": "12379.svg"
+    },
+    {
+      "id": 15,
+      "character": "そ",
+      "romaji": "so",
+      "bangla": "সো",
+      "svgFile": "12381.svg"
+    },
+    {
+      "id": 16,
+      "character": "た",
+      "romaji": "ta",
+      "bangla": "তা",
+      "svgFile": "12383.svg"
+    },
+    {
+      "id": 17,
+      "character": "ち",
+      "romaji": "chi",
+      "bangla": "চি",
+      "svgFile": "12385.svg"
+    },
+    {
+      "id": 18,
+      "character": "つ",
+      "romaji": "tsu",
+      "bangla": "ৎসু",
+      "svgFile": "12387.svg"
+    },
+    {
+      "id": 19,
+      "character": "て",
+      "romaji": "te",
+      "bangla": "তে",
+      "svgFile": "12390.svg"
+    },
+    {
+      "id": 20,
+      "character": "と",
+      "romaji": "to",
+      "bangla": "তো",
+      "svgFile": "12392.svg"
+    },
+    {
+      "id": 21,
+      "character": "な",
+      "romaji": "na",
+      "bangla": "না",
+      "svgFile": "12394.svg"
+    },
+    {
+      "id": 22,
+      "character": "に",
+      "romaji": "ni",
+      "bangla": "নি",
+      "svgFile": "12395.svg"
+    },
+    {
+      "id": 23,
+      "character": "ぬ",
+      "romaji": "nu",
+      "bangla": "নু",
+      "svgFile": "12396.svg"
+    },
+    {
+      "id": 24,
+      "character": "ね",
+      "romaji": "ne",
+      "bangla": "নে",
+      "svgFile": "12397.svg"
+    },
+    {
+      "id": 25,
+      "character": "の",
+      "romaji": "no",
+      "bangla": "নো",
+      "svgFile": "12398.svg"
+    },
+    {
+      "id": 26,
+      "character": "は",
+      "romaji": "ha",
+      "bangla": "হা",
+      "svgFile": "12399.svg"
+    },
+    {
+      "id": 27,
+      "character": "ひ",
+      "romaji": "hi",
+      "bangla": "হি",
+      "svgFile": "12402.svg"
+    },
+    {
+      "id": 28,
+      "character": "ふ",
+      "romaji": "fu",
+      "bangla": "ফু",
+      "svgFile": "12405.svg"
+    },
+    {
+      "id": 29,
+      "character": "へ",
+      "romaji": "he",
+      "bangla": "হে",
+      "svgFile": "12408.svg"
+    },
+    {
+      "id": 30,
+      "character": "ほ",
+      "romaji": "ho",
+      "bangla": "হো",
+      "svgFile": "12411.svg"
+    },
+    {
+      "id": 31,
+      "character": "ま",
+      "romaji": "ma",
+      "bangla": "মা",
+      "svgFile": "12414.svg"
+    },
+    {
+      "id": 32,
+      "character": "み",
+      "romaji": "mi",
+      "bangla": "মি",
+      "svgFile": "12415.svg"
+    },
+    {
+      "id": 33,
+      "character": "む",
+      "romaji": "mu",
+      "bangla": "মু",
+      "svgFile": "12416.svg"
+    },
+    {
+      "id": 34,
+      "character": "め",
+      "romaji": "me",
+      "bangla": "মে",
+      "svgFile": "12417.svg"
+    },
+    {
+      "id": 35,
+      "character": "も",
+      "romaji": "mo",
+      "bangla": "মো",
+      "svgFile": "12418.svg"
+    },
+    {
+      "id": 36,
+      "character": "や",
+      "romaji": "ya",
+      "bangla": "ইয়া",
+      "svgFile": "12420.svg"
+    },
+    {
+      "id": 37,
+      "character": "ゆ",
+      "romaji": "yu",
+      "bangla": "ইউ",
+      "svgFile": "12422.svg"
+    },
+    {
+      "id": 38,
+      "character": "よ",
+      "romaji": "yo",
+      "bangla": "ইয়ো",
+      "svgFile": "12424.svg"
+    },
+    {
+      "id": 39,
+      "character": "ら",
+      "romaji": "ra",
+      "bangla": "রা",
+      "svgFile": "12425.svg"
+    },
+    {
+      "id": 40,
+      "character": "り",
+      "romaji": "ri",
+      "bangla": "রি",
+      "svgFile": "12426.svg"
+    },
+    {
+      "id": 41,
+      "character": "る",
+      "romaji": "ru",
+      "bangla": "রু",
+      "svgFile": "12427.svg"
+    },
+    {
+      "id": 42,
+      "character": "れ",
+      "romaji": "re",
+      "bangla": "রে",
+      "svgFile": "12428.svg"
+    },
+    {
+      "id": 43,
+      "character": "ろ",
+      "romaji": "ro",
+      "bangla": "রো",
+      "svgFile": "12429.svg"
+    },
+    {
+      "id": 44,
+      "character": "わ",
+      "romaji": "wa",
+      "bangla": "ওয়া",
+      "svgFile": "12431.svg"
+    },
+    {
+      "id": 45,
+      "character": "を",
+      "romaji": "wo",
+      "bangla": "ও",
+      "svgFile": "12434.svg"
+    },
+    {
+      "id": 46,
+      "character": "ん",
+      "romaji": "n",
+      "bangla": "ন",
+      "svgFile": "12435.svg"
+    }
+  ]
+}

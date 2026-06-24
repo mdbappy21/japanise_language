@@ -1,0 +1,146 @@
+{
+  "title": "Katakana Dakuten",
+  "type": "dakuten",
+  "letters": [
+    {
+      "id": 1,
+      "character": "ガ",
+      "romaji": "ga",
+      "bangla": "গা",
+      "svgFile": "12460.svg"
+    },
+    {
+      "id": 2,
+      "character": "ギ",
+      "romaji": "gi",
+      "bangla": "গি",
+      "svgFile": "12462.svg"
+    },
+    {
+      "id": 3,
+      "character": "グ",
+      "romaji": "gu",
+      "bangla": "গু",
+      "svgFile": "12464.svg"
+    },
+    {
+      "id": 4,
+      "character": "ゲ",
+      "romaji": "ge",
+      "bangla": "গে",
+      "svgFile": "12466.svg"
+    },
+    {
+      "id": 5,
+      "character": "ゴ",
+      "romaji": "go",
+      "bangla": "গো",
+      "svgFile": "12468.svg"
+    },
+    {
+      "id": 6,
+      "character": "ザ",
+      "romaji": "za",
+      "bangla": "জা",
+      "svgFile": "12470.svg"
+    },
+    {
+      "id": 7,
+      "character": "ジ",
+      "romaji": "ji",
+      "bangla": "জি",
+      "svgFile": "12472.svg"
+    },
+    {
+      "id": 8,
+      "character": "ズ",
+      "romaji": "zu",
+      "bangla": "জু",
+      "svgFile": "12474.svg"
+    },
+    {
+      "id": 9,
+      "character": "ゼ",
+      "romaji": "ze",
+      "bangla": "জে",
+      "svgFile": "12476.svg"
+    },
+    {
+      "id": 10,
+      "character": "ゾ",
+      "romaji": "zo",
+      "bangla": "জো",
+      "svgFile": "12478.svg"
+    },
+    {
+      "id": 11,
+      "character": "ダ",
+      "romaji": "da",
+      "bangla": "দা",
+      "svgFile": "12480.svg"
+    },
+    {
+      "id": 12,
+      "character": "ヂ",
+      "romaji": "ji",
+      "bangla": "জি",
+      "svgFile": "12482.svg"
+    },
+    {
+      "id": 13,
+      "character": "ヅ",
+      "romaji": "zu",
+      "bangla": "জু",
+      "svgFile": "12485.svg"
+    },
+    {
+      "id": 14,
+      "character": "デ",
+      "romaji": "de",
+      "bangla": "দে",
+      "svgFile": "12487.svg"
+    },
+    {
+      "id": 15,
+      "character": "ド",
+      "romaji": "do",
+      "bangla": "দো",
+      "svgFile": "12489.svg"
+    },
+    {
+      "id": 16,
+      "character": "バ",
+      "romaji": "ba",
+      "bangla": "বা",
+      "svgFile": "12496.svg"
+    },
+    {
+      "id": 17,
+      "character": "ビ",
+      "romaji": "bi",
+      "bangla": "বি",
+      "svgFile": "12499.svg"
+    },
+    {
+      "id": 18,
+      "character": "ブ",
+      "romaji": "bu",
+      "bangla": "বু",
+      "svgFile": "124502.svg"
+    },
+    {
+      "id": 19,
+      "character": "ベ",
+      "romaji": "be",
+      "bangla": "বে",
+      "svgFile": "12505.svg"
+    },
+    {
+      "id": 20,
+      "character": "ボ",
+      "romaji": "bo",
+      "bangla": "বো",
+      "svgFile": "12508.svg"
+    }
+  ]
+}

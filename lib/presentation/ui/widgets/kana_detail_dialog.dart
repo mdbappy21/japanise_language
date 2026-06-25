@@ -1,11 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:get/get.dart';
 import 'package:japanise_language/data/model/letter/kana_letter_model.dart';
 import 'package:japanise_language/data/services/kana_svg_service.dart';
 import 'package:japanise_language/data/services/kana_tts_service.dart';
 import 'package:japanise_language/presentation/state_holders/kana_animation_controller.dart';
-import 'package:japanise_language/presentation/ui/widgets/kana_preview_widget.dart';
+import 'package:japanise_language/presentation/ui/widgets/kana_practice_widget.dart';
 import 'package:japanise_language/presentation/ui/widgets/kana_stroke_animation_widget.dart';
 
 enum KanaViewMode { preview, practice }
@@ -57,23 +56,17 @@ class _KanaDetailDialogState extends State<KanaDetailDialog> {
                 // Preview / Replay Animation
                 IconButton(
                   onPressed: () async {
-
                     setState(() {
                       currentMode = KanaViewMode.preview;
                     });
 
-                    final info =
-                    await Get.find<KanaSvgService>()
-                        .parseSvg(
+                    final info = await Get.find<KanaSvgService>().parseSvg(
                       'assets/strokes/'
-                          '${widget.alphabet}/'
-                          '${widget.letter.svgFile}',
+                      '${widget.alphabet}/'
+                      '${widget.letter.svgFile}',
                     );
 
-                    animation.startAnimation(
-                      strokeCount:
-                      info.strokeCount,
-                    );
+                    animation.startAnimation(strokeCount: info.strokeCount);
                   },
                   icon: const Icon(Icons.play_arrow),
                 ),
@@ -124,15 +117,16 @@ class _KanaDetailDialogState extends State<KanaDetailDialog> {
       ),
 
       child: KanaStrokeAnimationWidget(
-        assetPath:
-        'assets/strokes/${widget.alphabet}/${widget.letter.svgFile}',
+        assetPath: 'assets/strokes/${widget.alphabet}/${widget.letter.svgFile}',
       ),
     );
   }
 
   Widget _buildPracticeMode() {
+    final availableHeight = MediaQuery.sizeOf(context).height;
+
     return Container(
-      height: 250,
+      height: availableHeight < 650 ? 300 : 360,
       width: double.infinity,
 
       decoration: BoxDecoration(
@@ -140,8 +134,10 @@ class _KanaDetailDialogState extends State<KanaDetailDialog> {
         borderRadius: BorderRadius.circular(12),
       ),
 
-      child: const Center(
-        child: Text('Practice Mode', style: TextStyle(fontSize: 24)),
+      clipBehavior: Clip.antiAlias,
+      child: KanaPracticeWidget(
+        assetPath: 'assets/strokes/${widget.alphabet}/${widget.letter.svgFile}',
+        character: widget.letter.character,
       ),
     );
   }

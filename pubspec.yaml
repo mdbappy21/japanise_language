@@ -47,6 +47,7 @@ flutter:
     - assets/json/n5/kanji/
     - assets/json/n5/vocabulary/
     - assets/json/n5/grammar/
+    - assets/json/n5/verbs/
     - assets/json/alphabet/
     - assets/json/hiragana/
     - assets/json/katakana/

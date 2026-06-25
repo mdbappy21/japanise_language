@@ -35,4 +35,12 @@ class AppColors {
   static const Color icon = primary;
 
   static const Color disabledIcon = Colors.grey;
+
+
+  static const group1 = Color(0xFF0D6EFD); // Blue
+  static const group2 = Color(0xFF22C55E); // Green
+  static const group3 = Color(0xFFFF6B00); // Orange
+
+  static const bg = Color(0xFFF8FAFC);
+  static const card = Colors.white;
 }

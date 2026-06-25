@@ -8,6 +8,7 @@ import 'package:japanise_language/presentation/ui/screens/grammar/grammar_lesson
 import 'package:japanise_language/presentation/ui/screens/kana_screen.dart';
 
 import 'package:japanise_language/presentation/ui/screens/kanji/kanji_lesson_screen.dart';
+import 'package:japanise_language/presentation/ui/screens/verb_screen.dart';
 import 'package:japanise_language/presentation/ui/screens/vocabulary/vocabulary_lessons_screen.dart';
 
 class LessonNavigator {
@@ -40,7 +41,7 @@ class LessonNavigator {
         break;
 
       case 'গ্রুপ ভার্ব':
-        Get.snackbar('Coming Soon', 'Group Verb module is under development.');
+        Get.to(() => const VerbScreen());
         break;
 
       case 'লেসন মকটেস্ট':

@@ -37,7 +37,7 @@ class KanjiExpansionTile extends StatelessWidget {
 
           leading: CircleAvatar(
             radius: 24,
-            backgroundColor: AppColors.primary.withOpacity(.08),
+            backgroundColor: AppColors.primary.withAlpha(32),
             child: Text(
               kanji.kanji,
               style: const TextStyle(
@@ -143,32 +143,32 @@ class KanjiExpansionTile extends StatelessWidget {
 
             const SizedBox(height: 24),
 
-            Row(
-              children: [
-
-                Expanded(
-                  child: OutlinedButton.icon(
-                    onPressed: onPlay,
-                    icon: const Icon(Icons.play_circle_outline),
-                    label: const Text("Play"),
-                  ),
-                ),
-
-                const SizedBox(width: 12),
-
-                Expanded(
-                  child: ElevatedButton.icon(
-                    onPressed: onPractice,
-                    style: ElevatedButton.styleFrom(
-                      backgroundColor: AppColors.primary,
-                      foregroundColor: Colors.white,
-                    ),
-                    icon: const Icon(Icons.edit),
-                    label: const Text("Practice"),
-                  ),
-                ),
-              ],
-            ),
+            // Row(
+            //   children: [
+            //
+            //     Expanded(
+            //       child: OutlinedButton.icon(
+            //         onPressed: onPlay,
+            //         icon: const Icon(Icons.play_circle_outline),
+            //         label: const Text("Play"),
+            //       ),
+            //     ),
+            //
+            //     const SizedBox(width: 12),
+            //
+            //     Expanded(
+            //       child: ElevatedButton.icon(
+            //         onPressed: onPractice,
+            //         style: ElevatedButton.styleFrom(
+            //           backgroundColor: AppColors.primary,
+            //           foregroundColor: Colors.white,
+            //         ),
+            //         icon: const Icon(Icons.edit),
+            //         label: const Text("Practice"),
+            //       ),
+            //     ),
+            //   ],
+            // ),
           ],
         ),
       ),
@@ -257,7 +257,7 @@ class KanjiExpansionTile extends StatelessWidget {
 
         borderRadius: BorderRadius.circular(10),
 
-        border: Border(
+        border: const Border(
           left: BorderSide(
             color: AppColors.primary,
             width: 4,

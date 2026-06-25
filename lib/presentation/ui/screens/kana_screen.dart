@@ -75,7 +75,7 @@ class _KanaGroupSection extends StatelessWidget {
             crossAxisCount: 4,
             mainAxisSpacing: 12,
             crossAxisSpacing: 12,
-            childAspectRatio: .65,
+            childAspectRatio: .6,
           ),
 
           itemBuilder: (_, index) {

@@ -1,0 +1,166 @@
+{
+  "lessonId": 27,
+  "title": "Lesson 27",
+  "subtitle": "সম্ভাব্য রূপ (Potential Form) ও Contrast",
+  "totalRules": 5,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "Potential Verb (可能形)",
+      "shortMeaning": "কিছু করতে পারা",
+      "content": {
+        "meaning": "কোনো কাজ করার সক্ষমতা বা পারা বোঝাতে Verb-কে Potential Form-এ পরিবর্তন করা হয়।",
+        "structure": "Group 1: ～います → ～えます\nGroup 2: ～ます → ～られます\nGroup 3: します → できます\nきます → こられます",
+        "explanation": [
+          "Potential form কোনো কাজ করতে পারা বোঝায়।",
+          "Potential verb-এর আগে সাধারণত を এর পরিবর্তে が ব্যবহৃত হয়।",
+          "Verb-এর group অনুযায়ী রূপ পরিবর্তন হয়।"
+        ],
+        "notes": [
+          "Potential verb-এর আগে を এর পরিবর্তে が particle ব্যবহৃত হয়।"
+        ],
+        "forms": [
+          {
+            "name": "Group 1",
+            "pattern": "い → え + ます"
+          },
+          {
+            "name": "Example",
+            "pattern": "かえります → かえれます"
+          },
+          {
+            "name": "Example",
+            "pattern": "よみます → よめます"
+          },
+          {
+            "name": "Group 2",
+            "pattern": "ます → られます"
+          },
+          {
+            "name": "Example",
+            "pattern": "たべます → たべられます"
+          },
+          {
+            "name": "Example",
+            "pattern": "あげます → あげられます"
+          },
+          {
+            "name": "Group 3",
+            "pattern": "します → できます"
+          },
+          {
+            "name": "Example",
+            "pattern": "きます → こられます"
+          }
+        ],
+        "examples": [
+          {
+            "jp": "かんじがよめます。",
+            "romaji": "Kanji ga yomemasu.",
+            "bn": "আমি কানজি পড়তে পারি।"
+          },
+          {
+            "jp": "にほんごがはなせます。",
+            "romaji": "Nihongo ga hanasemasu.",
+            "bn": "আমি জাপানি বলতে পারি।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "～みえます・～きこえます",
+      "shortMeaning": "দেখা যায় / শোনা যায়",
+      "content": {
+        "meaning": "স্বাভাবিকভাবে দেখা যাওয়া বা শোনা যাওয়া বোঝায়।",
+        "structure": "Noun + が + みえます\nNoun + が + きこえます",
+        "explanation": [
+          "みえます = দেখা যায়।",
+          "きこえます = শোনা যায়।",
+          "এগুলোর আগে সর্বদা が particle ব্যবহৃত হয়।"
+        ],
+        "notes": [
+          "を particle ব্যবহৃত হয় না।"
+        ],
+        "examples": [
+          {
+            "jp": "やまのうえからうみがみえます。",
+            "romaji": "Yama no ue kara umi ga miemasu.",
+            "bn": "পাহাড়ের উপর থেকে সমুদ্র দেখা যায়।"
+          },
+          {
+            "jp": "テレビのおとがきこえます。",
+            "romaji": "Terebi no oto ga kikoemasu.",
+            "bn": "টেলিভিশনের শব্দ শোনা যায়।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "～できます",
+      "shortMeaning": "তৈরি হওয়া / সম্পন্ন হওয়া",
+      "content": {
+        "meaning": "কোনো কিছু তৈরি হওয়া বা সম্পন্ন হওয়া বোঝায়।",
+        "structure": "Noun + が + できます",
+        "explanation": [
+          "কোনো কিছু তৈরি হওয়া বা প্রতিষ্ঠিত হওয়া বোঝাতে ব্যবহৃত হয়।",
+          "できます-এর আগে が particle ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "えきのまえにおおきいスーパーができます。",
+            "romaji": "Eki no mae ni ookii suupaa ga dekimasu.",
+            "bn": "স্টেশনের সামনে একটি বড় সুপারমার্কেট তৈরি হবে।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "～しか ～ません",
+      "shortMeaning": "শুধুমাত্র",
+      "content": {
+        "meaning": "শুধুমাত্র অর্থ প্রকাশ করতে ব্যবহৃত হয়।",
+        "structure": "Noun + しか + Negative Verb",
+        "explanation": [
+          "しか ব্যবহৃত হলে বাক্যের Verb অবশ্যই Negative হবে।",
+          "Only অর্থ প্রকাশ করে।"
+        ],
+        "notes": [
+          "Positive sentence-এ しか ব্যবহার করা যায় না।"
+        ],
+        "examples": [
+          {
+            "jp": "にほんごしかできません。",
+            "romaji": "Nihongo shika dekimasen.",
+            "bn": "আমি শুধু জাপানি ভাষাই পারি।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "ruleTitle": "Noun は (Contrast)",
+      "shortMeaning": "তুলনা বা বৈপরীত্য",
+      "content": {
+        "meaning": "দুটি বিষয়ের মধ্যে Contrast বা বৈপরীত্য প্রকাশ করতে は ব্যবহৃত হয়।",
+        "structure": "Noun + は + Verb, Noun + は + Verb",
+        "explanation": [
+          "দুটি ভিন্ন বিষয় তুলনা করতে ব্যবহৃত হয়।",
+          "একটি কাজ হয় কিন্তু অন্যটি হয় না—এ ধরনের Contrast বোঝায়।"
+        ],
+        "notes": [
+          "でも, から, が ইত্যাদি particle-এর পরেও は ব্যবহার করা যায়।"
+        ],
+        "examples": [
+          {
+            "jp": "ワインはのみますが、ビールはのみません。",
+            "romaji": "Wain wa nomimasu ga, biiru wa nomimasen.",
+            "bn": "আমি ওয়াইন পান করি, কিন্তু বিয়ার পান করি না।"
+          }
+        ]
+      }
+    }
+  ]
+}

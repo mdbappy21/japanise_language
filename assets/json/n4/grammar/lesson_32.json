@@ -1,0 +1,136 @@
+{
+  "lessonId": 32,
+  "title": "Lesson 32",
+  "subtitle": "উপদেশ, সম্ভাবনা ও পরিমাণ",
+  "totalRules": 5,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "Vた + ほうがいいです / Vない + ほうがいいです",
+      "shortMeaning": "উপদেশ বা পরামর্শ",
+      "content": {
+        "meaning": "কোনো কাজ করা বা না করার পরামর্শ দিতে ব্যবহৃত হয়।",
+        "structure": "Verb (た Form) + ほうがいいです\nVerb (ない Form) + ほうがいいです",
+        "explanation": [
+          "た Form + ほうがいいです = কোনো কাজ করা ভালো।",
+          "ない Form + ほうがいいです = কোনো কাজ না করা ভালো।",
+          "এটি শক্তিশালী পরামর্শ বা উপদেশ প্রকাশ করে।"
+        ],
+        "examples": [
+          {
+            "jp": "まいにちうんどうしたほうがいいです。",
+            "romaji": "Mainichi undou shita hou ga ii desu.",
+            "bn": "প্রতিদিন ব্যায়াম করা ভালো।"
+          },
+          {
+            "jp": "たばこをすわないほうがいいです。",
+            "romaji": "Tabako o suwanai hou ga ii desu.",
+            "bn": "ধূমপান না করাই ভালো।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "～でしょう",
+      "shortMeaning": "সম্ভবত (উচ্চ সম্ভাবনা)",
+      "content": {
+        "meaning": "কোনো ঘটনা ঘটার সম্ভাবনা বেশি (প্রায় ৮০%) বোঝাতে ব্যবহৃত হয়।",
+        "structure": "Verb (Plain Form) + でしょう\nい-Adjective + でしょう\nな-Adjective + でしょう\nNoun + でしょう",
+        "explanation": [
+          "Verb ও い-Adjective-এর ক্ষেত্রে Plain Form ব্যবহৃত হয়।",
+          "な-Adjective ও Noun-এর ক্ষেত্রে だ বাদ দিয়ে でしょう যোগ হয়।",
+          "বাংলায় 'সম্ভবত', 'হবে' অর্থ প্রকাশ করে।"
+        ],
+        "examples": [
+          {
+            "jp": "あしたあめがふるでしょう。",
+            "romaji": "Ashita ame ga furu deshou.",
+            "bn": "আগামীকাল সম্ভবত বৃষ্টি হবে।"
+          },
+          {
+            "jp": "あしたがっこうへいかないでしょう。",
+            "romaji": "Ashita gakkou e ikanai deshou.",
+            "bn": "আগামীকাল সম্ভবত স্কুলে যাবে না।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "～かもしれません",
+      "shortMeaning": "হয়তো (কম সম্ভাবনা)",
+      "content": {
+        "meaning": "কোনো ঘটনা ঘটার সম্ভাবনা কম (প্রায় ২০%) বোঝাতে ব্যবহৃত হয়।",
+        "structure": "Verb (Plain Form) + かもしれません\nい-Adjective + かもしれません\nな-Adjective + かもしれません\nNoun + かもしれません",
+        "explanation": [
+          "Verb ও い-Adjective-এর Plain Form ব্যবহৃত হয়।",
+          "な-Adjective ও Noun-এর ক্ষেত্রে だ বাদ দিয়ে かもしれません যোগ হয়।",
+          "বাংলায় 'হয়তো', 'সম্ভবত' অর্থ প্রকাশ করে।"
+        ],
+        "examples": [
+          {
+            "jp": "あしたあめがふるかもしれません。",
+            "romaji": "Ashita ame ga furu kamo shiremasen.",
+            "bn": "আগামীকাল হয়তো বৃষ্টি হতে পারে।"
+          },
+          {
+            "jp": "あしたがっこうへいかないかもしれません。",
+            "romaji": "Ashita gakkou e ikanai kamo shiremasen.",
+            "bn": "আগামীকাল হয়তো স্কুলে যাবে না।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "Quantifier + で",
+      "shortMeaning": "দিয়ে / দ্বারা",
+      "content": {
+        "meaning": "সময়, সংখ্যা, মূল্য বা পরিমাণ বোঝাতে Quantifier-এর পরে で ব্যবহৃত হয়।",
+        "structure": "Time / Number / Amount + で",
+        "explanation": [
+          "কত সময়ে কোনো কাজ সম্পন্ন হয় তা বোঝাতে ব্যবহৃত হয়।",
+          "কত টাকা বা কত পরিমাণে কিছু কেনা যায় তাও বোঝায়।"
+        ],
+        "examples": [
+          {
+            "jp": "えきまで30ぷんでいけますか。",
+            "romaji": "Eki made sanjuppun de ikemasu ka.",
+            "bn": "স্টেশন পর্যন্ত ৩০ মিনিটে যাওয়া যায় কি?"
+          },
+          {
+            "jp": "3まんえんでパソコンがかえますか。",
+            "romaji": "Sanman en de pasokon ga kaemasu ka.",
+            "bn": "৩০,০০০ ইয়েনে কি কম্পিউটার কেনা যাবে?"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "ruleTitle": "なにか / どこか / だれか / いつか",
+      "shortMeaning": "অনির্দিষ্ট ব্যক্তি, স্থান বা সময়",
+      "content": {
+        "meaning": "অনির্দিষ্ট ব্যক্তি, স্থান, সময় বা বস্তু বোঝাতে ব্যবহৃত হয়।",
+        "structure": "なにか + Noun\nどこか + Place\nだれか + Person\nいつか + Time",
+        "explanation": [
+          "なにか = কিছু",
+          "どこか = কোথাও",
+          "だれか = কেউ",
+          "いつか = কোনো এক সময়"
+        ],
+        "notes": [
+          "এগুলো খুবই সাধারণ ও বহুল ব্যবহৃত Pattern।"
+        ],
+        "examples": [
+          {
+            "jp": "スキーにいきたいんですが、どこかいいところはありますか。",
+            "romaji": "Sukii ni ikitai n desu ga, dokoka ii tokoro wa arimasu ka.",
+            "bn": "আমি স্কি করতে যেতে চাই। কোথাও কি ভালো কোনো জায়গা আছে?"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import 'package:get/get.dart';
-import 'package:japanise_language/data/model/kanji_lesson_list_model.dart';
+import 'package:japanise_language/data/model/kanji/kanji_lesson_list_model.dart';
 import 'package:japanise_language/data/utils/kanji_repository.dart';
 
 class KanjiLessonController extends GetxController {

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:japanise_language/data/model/example_model.dart';
-import 'package:japanise_language/data/model/kanji_model.dart';
-import 'package:japanise_language/data/model/vocabulary_model.dart';
+import 'package:japanise_language/data/model/kanji/example_model.dart';
+import 'package:japanise_language/data/model/kanji/kanji_model.dart';
+import 'package:japanise_language/data/model/vocabulary/vocabulary_model.dart';
 import 'package:japanise_language/presentation/ui/utils/app_colors.dart';
 
 class KanjiExpansionTile extends StatelessWidget {

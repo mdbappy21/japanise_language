@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:japanise_language/data/model/vocabulary_word_model.dart';
+import 'package:japanise_language/data/model/vocabulary/vocabulary_word_model.dart';
 
 class VocabularyTable extends StatelessWidget {
   final List<VocabularyWordModel> words;

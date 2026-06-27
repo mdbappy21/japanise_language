@@ -1,0 +1,82 @@
+{
+  "week": 4,
+  "title": "Week 4",
+
+  "theme": "学校",
+  "themeEn": "School",
+  "themeBn": "বিদ্যালয়",
+
+  "jlptLevel": "N3",
+
+  "totalDays": 6,
+  "totalKanji": 48,
+
+  "days": [
+    {
+      "lessonId": 19,
+      "day": 1,
+      "title": "授業",
+      "titleEn": "Class",
+      "titleBn": "ক্লাস",
+      "kanjiStart": 455,
+      "kanjiEnd": 462,
+      "kanjiCount": 8,
+      "file": "day_01.json"
+    },
+    {
+      "lessonId": 20,
+      "day": 2,
+      "title": "図書館",
+      "titleEn": "Library",
+      "titleBn": "গ্রন্থাগার",
+      "kanjiStart": 463,
+      "kanjiEnd": 470,
+      "kanjiCount": 8,
+      "file": "day_02.json"
+    },
+    {
+      "lessonId": 21,
+      "day": 3,
+      "title": "試験",
+      "titleEn": "Examination",
+      "titleBn": "পরীক্ষা",
+      "kanjiStart": 471,
+      "kanjiEnd": 478,
+      "kanjiCount": 8,
+      "file": "day_03.json"
+    },
+    {
+      "lessonId": 22,
+      "day": 4,
+      "title": "作文",
+      "titleEn": "Composition",
+      "titleBn": "রচনা",
+      "kanjiStart": 479,
+      "kanjiEnd": 486,
+      "kanjiCount": 8,
+      "file": "day_04.json"
+    },
+    {
+      "lessonId": 23,
+      "day": 5,
+      "title": "新聞",
+      "titleEn": "Newspaper",
+      "titleBn": "সংবাদপত্র",
+      "kanjiStart": 487,
+      "kanjiEnd": 494,
+      "kanjiCount": 8,
+      "file": "day_05.json"
+    },
+    {
+      "lessonId": 24,
+      "day": 6,
+      "title": "旅行",
+      "titleEn": "Travel",
+      "titleBn": "ভ্রমণ",
+      "kanjiStart": 495,
+      "kanjiEnd": 502,
+      "kanjiCount": 8,
+      "file": "day_06.json"
+    }
+  ]
+}

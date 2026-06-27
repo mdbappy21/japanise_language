@@ -1,0 +1,79 @@
+{
+  "lessonId": 34,
+  "title": "Lesson 34",
+  "subtitle": "যেভাবে, পরে, দিয়ে / ছাড়া",
+  "totalRules": 3,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "Verb (た Form) + とおりに / Noun の + とおりに",
+      "shortMeaning": "যেভাবে / ঠিক সেইভাবে",
+      "content": {
+        "meaning": "কোনো কাজ বা ঘটনা যেভাবে বলা, লেখা বা দেখা হয়েছে ঠিক সেভাবেই করতে বা বলতে এই প্যাটার্ন ব্যবহার করা হয়।",
+        "structure": "Verb (た Form) + とおりに\nNoun + の + とおりに",
+        "explanation": [
+          "কোনো নির্দেশ হুবহু অনুসরণ করতে ব্যবহৃত হয়।",
+          "যেভাবে দেখেছেন বা শিখেছেন ঠিক সেভাবে করতে বলা হয়।",
+          "Noun এর পরে の যোগ করে とおりに বসে।"
+        ],
+        "examples": [
+          {
+            "jp": "わたしがやったとおりにやってください。",
+            "romaji": "Watashi ga yatta tōri ni yatte kudasai.",
+            "bn": "আমি যেভাবে করেছি ঠিক সেভাবে করুন।"
+          },
+          {
+            "jp": "みたとおりにはなしてください。",
+            "romaji": "Mita tōri ni hanashite kudasai.",
+            "bn": "যেভাবে দেখেছেন ঠিক সেভাবেই বলুন।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "Verb (た Form) + あとで / Noun の + あとで",
+      "shortMeaning": "… করার পরে",
+      "content": {
+        "meaning": "একটি কাজ সম্পন্ন হওয়ার পরে আরেকটি কাজ করা বোঝাতে ব্যবহৃত হয়।",
+        "structure": "Verb (た Form) + あとで\nNoun + の + あとで",
+        "explanation": [
+          "প্রথম কাজ সম্পূর্ণ শেষ হওয়ার পর দ্বিতীয় কাজ ঘটে।",
+          "Verb হলে た Form এবং Noun হলে の + あとで ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "あさごはんをたべたあとでがっこうへいきます。",
+            "romaji": "Asagohan o tabeta ato de gakkō e ikimasu.",
+            "bn": "সকালের নাস্তা খাওয়ার পরে স্কুলে যাব।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "Verb (て Form) + Verb / Verb (ない Form) + で + Verb",
+      "shortMeaning": "দিয়ে / ছাড়া",
+      "content": {
+        "meaning": "কোনো কাজ অন্য একটি বস্তু ব্যবহার করে করা হলে て Form এবং কোনো কিছু ব্যবহার না করে করলে ない Form + で ব্যবহৃত হয়।",
+        "structure": "Verb (て Form) + Verb\nVerb (ない Form) + で + Verb",
+        "explanation": [
+          "প্রথম ক্ষেত্রে কোনো মাধ্যম বা উপায় ব্যবহার করে কাজ করা বোঝায়।",
+          "দ্বিতীয় ক্ষেত্রে কোনো কিছু ব্যবহার না করে কাজ করা বোঝায়।"
+        ],
+        "examples": [
+          {
+            "jp": "しょうゆをつけてたべます。",
+            "romaji": "Shōyu o tsukete tabemasu.",
+            "bn": "সয়া সস লাগিয়ে খাব।"
+          },
+          {
+            "jp": "しょうゆをつけないでたべます。",
+            "romaji": "Shōyu o tsukenai de tabemasu.",
+            "bn": "সয়া সস না লাগিয়ে খাব।"
+          }
+        ]
+      }
+    }
+  ]
+}

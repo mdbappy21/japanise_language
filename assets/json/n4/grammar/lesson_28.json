@@ -1,0 +1,124 @@
+{
+  "lessonId": 28,
+  "title": "Lesson 28",
+  "subtitle": "একসাথে কাজ, অভ্যাস ও সময় প্রকাশ",
+  "totalRules": 5,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "Vます + ながら",
+      "shortMeaning": "একসাথে দুটি কাজ করা",
+      "content": {
+        "meaning": "একটি কাজ করতে করতে একই সময়ে আরেকটি কাজ করা বোঝাতে ব্যবহৃত হয়।",
+        "structure": "Verb (ます Stem) + ながら + Verb",
+        "explanation": [
+          "Verb-এর ます বাদ দিয়ে ながら যোগ করা হয়।",
+          "দুটি কাজ একই সময়ে সংঘটিত হয়।",
+          "মূল কাজটি সাধারণত বাক্যের শেষের Verb দ্বারা প্রকাশ করা হয়।"
+        ],
+        "notes": [
+          "ながら এর আগে Verb-এর ます বাদ দিয়ে ব্যবহার করতে হবে।"
+        ],
+        "examples": [
+          {
+            "jp": "おんがくをききながらべんきょうしません。",
+            "romaji": "Ongaku o kikinagara benkyou shimasen.",
+            "bn": "গান শুনতে শুনতে পড়াশোনা করি না।"
+          },
+          {
+            "jp": "テレビをみながらしょくじします。",
+            "romaji": "Terebi o minagara shokuji shimasu.",
+            "bn": "টিভি দেখতে দেখতে খাবার খাই।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "Vて + います",
+      "shortMeaning": "অভ্যাস বা চলমান কাজ",
+      "content": {
+        "meaning": "চলমান কাজ বা নিয়মিত অভ্যাস বোঝাতে ব্যবহৃত হয়।",
+        "structure": "Verb (て Form) + います",
+        "explanation": [
+          "বর্তমানে চলমান কাজ বোঝায়।",
+          "দৈনন্দিন অভ্যাস বোঝাতেও ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "まいにちにほんごをべんきょうしています。",
+            "romaji": "Mainichi Nihongo o benkyou shiteimasu.",
+            "bn": "আমি প্রতিদিন জাপানি ভাষা পড়ছি / পড়াশোনা করি।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "～し、～し、それに",
+      "shortMeaning": "একাধিক কারণ বা বৈশিষ্ট্য",
+      "content": {
+        "meaning": "একাধিক বৈশিষ্ট্য, কারণ বা তথ্য একসাথে প্রকাশ করতে ব্যবহৃত হয়।",
+        "structure": "Plain Form + し、Plain Form + し、それに + Sentence",
+        "explanation": [
+          "Verb, い-Adjective, な-Adjective ও Noun-এর পরে し ব্যবহৃত হয়।",
+          "একাধিক কারণ বা বৈশিষ্ট্য ধারাবাহিকভাবে প্রকাশ করা হয়।",
+          "আরও একটি অতিরিক্ত তথ্য যোগ করতে それに ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "やまださんはピアノもひけるし、うたもうたえるし、それにダンスができます。",
+            "romaji": "Yamada-san wa piano mo hikeru shi, uta mo utaeru shi, soreni dansu ga dekimasu.",
+            "bn": "ইয়ামাদা সান পিয়ানো বাজাতে পারেন, গানও গাইতে পারেন, তদুপরি নাচতেও পারেন।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "それで",
+      "shortMeaning": "সেজন্য / তাই",
+      "content": {
+        "meaning": "আগের বাক্যের স্বাভাবিক ফলাফল বা কারণের ভিত্তিতে পরবর্তী ঘটনা বোঝাতে ব্যবহৃত হয়।",
+        "structure": "Sentence 1。それで、Sentence 2。",
+        "explanation": [
+          "আগের ঘটনার ফলাফল প্রকাশ করে।",
+          "বাংলায় 'তাই', 'সেজন্য', 'ফলে' অর্থ প্রকাশ করে।"
+        ],
+        "examples": [
+          {
+            "jp": "しょうらいにほんへいきたいんです。それでいまからにほんごをべんきょうしています。",
+            "romaji": "Shourai Nihon e ikitai n desu. Sorede ima kara Nihongo o benkyou shiteimasu.",
+            "bn": "ভবিষ্যতে জাপান যেতে চাই। তাই এখন থেকেই জাপানি ভাষা পড়ছি।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "ruleTitle": "～ときは",
+      "shortMeaning": "যখন / তখন",
+      "content": {
+        "meaning": "কোন সময়ে বা কোন পরিস্থিতিতে কিছু ঘটে তা প্রকাশ করতে ব্যবহৃত হয়।",
+        "structure": "Verb (Plain Form) + とき\nい-Adjective + とき\nな-Adjective + な + とき\nNoun + の + とき",
+        "explanation": [
+          "কোন সময়ে কোনো কাজ ঘটে তা বোঝায়।",
+          "Verb, Adjective এবং Noun-এর সাথে ভিন্নভাবে যুক্ত হয়।"
+        ],
+        "notes": [
+          "Verb = Plain Form",
+          "い-Adjective = い 그대로",
+          "な-Adjective = な",
+          "Noun = の"
+        ],
+        "examples": [
+          {
+            "jp": "はなすときはおんがくをききません。",
+            "romaji": "Hanasu toki wa ongaku o kikimasen.",
+            "bn": "কথা বলার সময় গান শুনি না।"
+          }
+        ]
+      }
+    }
+  ]
+}

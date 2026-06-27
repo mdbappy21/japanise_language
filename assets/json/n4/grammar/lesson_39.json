@@ -1,0 +1,118 @@
+{
+  "lessonId": 39,
+  "title": "Lesson 39",
+  "subtitle": "Reason (て / ので) & During (途中で)",
+  "totalRules": 4,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "Reason using て-form / なくて / くて / で",
+      "shortMeaning": "কোনো কারণের ফলে অনুভূতি বা অবস্থা প্রকাশ",
+      "content": {
+        "meaning": "কোনো ঘটনা, অবস্থা বা কিছু হওয়া/না হওয়ার কারণে কোনো অনুভূতি বা ফলাফল প্রকাশ করতে এই Pattern ব্যবহার করা হয়।",
+        "structure": [
+          "Verb (て-form) + Result",
+          "Verb (ない-form → なくて) + Result",
+          "い-Adjective → くて + Result",
+          "な-Adjective → で + Result"
+        ],
+        "usedWith": [
+          "びっくりします (অবাক হওয়া)",
+          "あんしんします (স্বস্তি পাওয়া)",
+          "こまります (বিপদে পড়া)",
+          "さびしい (একাকী লাগা)",
+          "うれしい (খুশি হওয়া)",
+          "ざんねん (দুঃখজনক)"
+        ],
+        "explanation": [
+          "এই Pattern মূলত কোনো অনুভূতির কারণ প্রকাশ করে।",
+          "Verb, Adjective এবং Negative Verb—সব ক্ষেত্রেই ব্যবহার করা যায়।"
+        ],
+        "examples": [
+          {
+            "jp": "ニュースをきいて、びっくりします。",
+            "romaji": "Nyūsu o kiite, bikkuri shimasu.",
+            "bn": "খবর শুনে অবাক হয়েছি।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "Noun + で (Cause)",
+      "shortMeaning": "প্রাকৃতিক ঘটনা বা দুর্ঘটনার কারণে",
+      "content": {
+        "meaning": "কোনো প্রাকৃতিক দুর্যোগ, দুর্ঘটনা বা বিশেষ ঘটনার কারণে কিছু হলে Noun + で ব্যবহার করা হয়।",
+        "structure": "Noun + で + Result",
+        "usedWith": [
+          "じこ (দুর্ঘটনা)",
+          "じしん (ভূমিকম্প)",
+          "かじ (আগুন)",
+          "たいふう (টাইফুন)",
+          "つなみ (সুনামি)",
+          "かみなり (বজ্রপাত)",
+          "びょうき (অসুস্থতা)"
+        ],
+        "explanation": [
+          "কারণ হিসেবে কোনো Noun ব্যবহার করা হয়।",
+          "বিশেষ করে প্রাকৃতিক বা বাহ্যিক কারণ বোঝাতে ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "じこでじかんにおくれます。",
+            "romaji": "Jiko de jikan ni okuremasu.",
+            "bn": "দুর্ঘটনার কারণে সময়ে পৌঁছাতে দেরি হয়েছে।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "Plain Form + ので",
+      "shortMeaning": "কারণ / যেহেতু",
+      "content": {
+        "meaning": "ので কারণ বা যেহেতু বোঝাতে ব্যবহৃত হয়। এটি から-এর তুলনায় আরও ভদ্র ও নরম অভিব্যক্তি।",
+        "structure": [
+          "Verb (Plain Form) + ので",
+          "い-Adjective + ので",
+          "な-Adjective + な + ので",
+          "Noun + な + ので"
+        ],
+        "explanation": [
+          "কারণ বা যুক্তি বোঝাতে ব্যবহৃত হয়।",
+          "ভদ্র অনুরোধ বা ব্যাখ্যায় ので বেশি ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "にほんごがわからないので、えいごではなしていただけませんか。",
+            "romaji": "Nihongo ga wakaranai node, eigo de hanashite itadakemasen ka.",
+            "bn": "জাপানি ভাষা বুঝি না, তাই দয়া করে ইংরেজিতে কথা বলবেন কি?"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "～途中で (During / In the Middle of)",
+      "shortMeaning": "কোনো কাজ চলাকালীন সময়ে",
+      "content": {
+        "meaning": "কোনো কাজ চলাকালীন সময়ে অন্য কোনো ঘটনা ঘটলে ～途中で ব্যবহার করা হয়।",
+        "structure": [
+          "Verb (Dictionary Form) + 途中で",
+          "Noun + の + 途中で"
+        ],
+        "explanation": [
+          "কাজ সম্পূর্ণ হওয়ার আগে মাঝপথে অন্য কিছু ঘটলে এই Pattern ব্যবহৃত হয়।",
+          "Verb-এর ক্ষেত্রে Dictionary Form এবং Noun-এর ক্ষেত্রে の যোগ হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "じゅぎょうのとちゅうできぶんがわるくなりました。",
+            "romaji": "Jugyō no tochū de kibun ga waruku narimashita.",
+            "bn": "ক্লাস চলাকালীন সময়ে অসুস্থ হয়ে পড়েছিলাম।"
+          }
+        ]
+      }
+    }
+  ]
+}

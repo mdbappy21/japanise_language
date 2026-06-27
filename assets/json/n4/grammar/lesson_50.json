@@ -1,0 +1,71 @@
+{
+  "lessonId": 50,
+  "title": "Lesson 50",
+  "subtitle": "Humble Expressions (謙譲語)",
+  "totalRules": 2,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "お / ご + Verb (ます stem) + します",
+      "shortMeaning": "নিজের কাজ বিনয়ের সাথে প্রকাশ (Humble Form)",
+      "content": {
+        "meaning": "নিজের কাজকে আরও বিনয়ের (Humble) সাথে প্রকাশ করতে এই গঠন ব্যবহার করা হয়।",
+        "structure": [
+          "Group 1 & Group 2: お + Verb (ます stem) + します",
+          "Group 3: ご + Verb (します stem) + します"
+        ],
+        "explanation": [
+          "এটি Honorific নয়, Humble (謙譲語) Expression।",
+          "নিজের কাজকে নিচু করে এবং অপর ব্যক্তিকে সম্মান দেখিয়ে বলা হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "あにがくるまでおおくりします。",
+            "romaji": "Ani ga kuru made ookuri shimasu.",
+            "bn": "আমার বড় ভাই আসা পর্যন্ত আমি আপনাকে পৌঁছে দেব।"
+          },
+          {
+            "jp": "あしたのよていをごせつめいします。",
+            "romaji": "Ashita no yotei o gosetsumei shimasu.",
+            "bn": "আমি আগামীকালের পরিকল্পনা ব্যাখ্যা করব।"
+          }
+        ],
+        "notes": [
+          "みます, います-এর ক্ষেত্রে এই নিয়ম প্রযোজ্য নয়।",
+          "でんわします, やくそくします-এর মতো কিছু する-Verb-এর আগে お ব্যবহৃত হয়; ご ব্যবহৃত হয় না।"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "Common Humble (Group 3) Verbs",
+      "shortMeaning": "প্রচলিত Humble Verb",
+      "content": {
+        "meaning": "ব্যবসায়িক ও আনুষ্ঠানিক জাপানিতে বহুল ব্যবহৃত Humble Verb।",
+        "examples": [
+          {
+            "jp": "しょうかいします",
+            "romaji": "Shoukai shimasu",
+            "bn": "পরিচয় করিয়ে দিই"
+          },
+          {
+            "jp": "じょうたいします",
+            "romaji": "Joutai shimasu",
+            "bn": "অবস্থা জানাই"
+          },
+          {
+            "jp": "そうだんします",
+            "romaji": "Soudan shimasu",
+            "bn": "পরামর্শ করি"
+          },
+          {
+            "jp": "れんらくします",
+            "romaji": "Renraku shimasu",
+            "bn": "যোগাযোগ করি"
+          }
+        ],
+        "note": "এই ধরনের Verb-গুলো অফিস, ব্যবসা ও আনুষ্ঠানিক কথোপকথনে খুব বেশি ব্যবহৃত হয়।"
+      }
+    }
+  ]
+}

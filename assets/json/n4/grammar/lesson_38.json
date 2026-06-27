@@ -1,0 +1,138 @@
+{
+  "lessonId": 38,
+  "title": "Lesson 38",
+  "subtitle": "Nominalizer の & Expressing Feelings",
+  "totalRules": 6,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "の as a Nominalizer",
+      "shortMeaning": "ক্রিয়া বা বাক্যকে Noun-এ রূপান্তর করা",
+      "content": {
+        "meaning": "の একটি Nominalizer। এটি Verb, Adjective বা Clause-কে Noun-এর মতো ব্যবহার করতে সাহায্য করে। এর মাধ্যমে কোনো কাজ, ঘটনা বা অনুভূতি প্রকাশ করা হয়।",
+        "structure": [
+          "Verb (Plain Form) + の",
+          "い-Adjective + の",
+          "な-Adjective + な + の",
+          "Noun + な + の"
+        ],
+        "explanation": [
+          "の একটি বাক্যাংশকে Noun হিসেবে ব্যবহার করতে সাহায্য করে।",
+          "অনুভূতি, পছন্দ, জ্ঞান, ব্যাখ্যা ইত্যাদি প্রকাশে খুব বেশি ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "テニスをするの",
+            "romaji": "Tenisu o suru no",
+            "bn": "টেনিস খেলা (কাজটিকে Noun হিসেবে প্রকাশ করা)"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "Verb Dictionary Form + のは + Adjective + です",
+      "shortMeaning": "কোনো কাজ সম্পর্কে অনুভূতি প্রকাশ",
+      "content": {
+        "meaning": "কোনো কাজ করা কেমন (মজার, কঠিন, সহজ ইত্যাদি) তা প্রকাশ করতে ব্যবহৃত হয়।",
+        "structure": "Verb (Dictionary Form) + のは + Adjective + です",
+        "explanation": [
+          "সাধারণত むずかしい, やさしい, おもしろい, たのしい, たいへん ইত্যাদি Adjective ব্যবহৃত হয়।",
+          "কাজটিকে Noun বানিয়ে তার গুণ বর্ণনা করা হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "テニスをするのはおもしろいです。",
+            "romaji": "Tenisu o suru no wa omoshiroi desu.",
+            "bn": "টেনিস খেলতে মজার।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "Verb Dictionary Form + のが + Adjective + です",
+      "shortMeaning": "পছন্দ, অপছন্দ, দক্ষতা, গতি প্রকাশ",
+      "content": {
+        "meaning": "কোনো কাজ পছন্দ করা, অপছন্দ করা, ভালো পারা, খারাপ পারা, দ্রুত বা ধীরে করা বোঝাতে ব্যবহৃত হয়।",
+        "structure": "Verb (Dictionary Form) + のが + Adjective + です",
+        "explanation": [
+          "সাধারণত すき, きらい, じょうず, へた, はやい, おそい ইত্যাদি ব্যবহৃত হয়।",
+          "のが Pattern কাজের প্রতি ব্যক্তিগত অনুভূতি বা দক্ষতা প্রকাশ করে।"
+        ],
+        "examples": [
+          {
+            "jp": "わたしははなをそだてるのがすきです。",
+            "romaji": "Watashi wa hana o sodateru no ga suki desu.",
+            "bn": "আমি ফুল চাষ করতে পছন্দ করি।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "Verb Dictionary Form + のをわすれました",
+      "shortMeaning": "কিছু করতে ভুলে যাওয়া",
+      "content": {
+        "meaning": "কোনো কাজ করতে ভুলে গেলে এই Pattern ব্যবহার করা হয়।",
+        "structure": "Verb (Dictionary Form) + のを + わすれました",
+        "explanation": [
+          "の দ্বারা কাজটিকে Noun বানানো হয়।",
+          "এরপর を particle দিয়ে わすれました ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "くるまのまどをしめるのをわすれました。",
+            "romaji": "Kuruma no mado o shimeru no o wasuremashita.",
+            "bn": "গাড়ির জানালা বন্ধ করতে ভুলে গিয়েছিলাম।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "ruleTitle": "Verb Plain Form + のをしっていますか",
+      "shortMeaning": "কোনো তথ্য জানা আছে কি না",
+      "content": {
+        "meaning": "কেউ কোনো ঘটনা বা তথ্য জানে কি না তা জানতে প্রশ্ন করতে ব্যবহৃত হয়।",
+        "structure": "Sentence (Plain Form) + のをしっていますか",
+        "explanation": [
+          "ঘটনাটিকে の দিয়ে Noun বানিয়ে しっていますか যোগ করা হয়।",
+          "এটি তথ্য জানার প্রশ্ন।"
+        ],
+        "examples": [
+          {
+            "jp": "きむらさんにあかちゃんがうまれたのをしっていますか。",
+            "romaji": "Kimura-san ni akachan ga umareta no o shitteimasu ka.",
+            "bn": "কিমুরা সানের বাচ্চা জন্ম হয়েছে—এটা কি আপনি জানেন?"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "ruleTitle": "Verb / Adjective / Noun + のは N2です",
+      "shortMeaning": "কোনো বিষয়কে বিশেষভাবে জোর দেওয়া",
+      "content": {
+        "meaning": "কোন ব্যক্তি, স্থান, সময় বা বিষয়কে বিশেষভাবে জোর দিয়ে বোঝাতে এই Pattern ব্যবহৃত হয়।",
+        "structure": [
+          "Verb Plain Form + のは + Noun + です",
+          "い-Adjective + のは + Noun + です",
+          "な-Adjective + な + のは + Noun + です",
+          "Noun + な + のは + Noun + です"
+        ],
+        "explanation": [
+          "মূলত N2-এর উপর জোর দেওয়া হয়।",
+          "এটি একটি Emphasis Sentence Pattern।"
+        ],
+        "examples": [
+          {
+            "jp": "ちちがうまれたのはほっかいどうのちいさなむらです。",
+            "romaji": "Chichi ga umareta no wa Hokkaidō no chiisana mura desu.",
+            "bn": "আমার বাবা জন্মগ্রহণ করেছিলেন হোক্কাইদোর একটি ছোট গ্রামে।"
+          }
+        ]
+      }
+    }
+  ]
+}

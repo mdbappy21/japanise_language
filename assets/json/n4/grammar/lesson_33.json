@@ -1,0 +1,196 @@
+{
+  "lessonId": 33,
+  "title": "Lesson 33",
+  "subtitle": "আদেশ, নিষেধ ও উদ্ধৃতি",
+  "totalRules": 6,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "Imperative Form & Prohibitive Form",
+      "shortMeaning": "আদেশ ও নিষেধ",
+      "content": {
+        "meaning": "Imperative Form কাউকে জোর দিয়ে কোনো কাজ করতে বলার জন্য এবং Prohibitive Form কোনো কাজ করতে নিষেধ করার জন্য ব্যবহৃত হয়।",
+        "structure": "Imperative Form\nGroup 1: い → え\nGroup 2: ます → ろ\nGroup 3: します → しろ / きます → こい\n\nProhibitive Form\nDictionary Form + な",
+        "explanation": [
+          "Imperative Form সাধারণত আদেশ, নির্দেশ বা জরুরি অবস্থায় ব্যবহৃত হয়।",
+          "Prohibitive Form কোনো কাজ না করতে কঠোরভাবে নিষেধ করে।",
+          "あります・できます・わかります এর Imperative Form সাধারণত ব্যবহৃত হয় না।"
+        ],
+        "notes": [
+          "Group 1: ます-এর আগের い ধ্বনি え ধ্বনিতে পরিবর্তিত হয়।",
+          "Group 2: ます বাদ দিয়ে ろ যোগ হয়।",
+          "Group 3: します → しろ, きます → こい।",
+          "Prohibitive Form = Dictionary Form + な"
+        ],
+        "forms": [
+          {
+            "name": "Group 1",
+            "pattern": "かきます → かけ"
+          },
+          {
+            "name": "Group 1",
+            "pattern": "のみます → のめ"
+          },
+          {
+            "name": "Group 2",
+            "pattern": "たべます → たべろ"
+          },
+          {
+            "name": "Group 3",
+            "pattern": "します → しろ"
+          },
+          {
+            "name": "Group 3",
+            "pattern": "きます → こい"
+          },
+          {
+            "name": "Prohibitive",
+            "pattern": "かく → かくな"
+          },
+          {
+            "name": "Prohibitive",
+            "pattern": "たべる → たべるな"
+          },
+          {
+            "name": "Prohibitive",
+            "pattern": "する → するな"
+          },
+          {
+            "name": "Prohibitive",
+            "pattern": "くる → くるな"
+          }
+        ],
+        "examples": [
+          {
+            "jp": "はやくこい。",
+            "romaji": "Hayaku koi.",
+            "bn": "তাড়াতাড়ি আস।"
+          },
+          {
+            "jp": "ここでたばこをすうな。",
+            "romaji": "Koko de tabako o suu na.",
+            "bn": "এখানে ধূমপান করো না।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "Imperative / Prohibitive + よ",
+      "shortMeaning": "বন্ধুসুলভ আদেশ ও নিষেধ",
+      "content": {
+        "meaning": "বন্ধু বা সমবয়সীদের সঙ্গে Imperative ও Prohibitive Form-এর শেষে よ যোগ করে ব্যবহার করা হয়।",
+        "structure": "Imperative Form + よ\nProhibitive Form + よ",
+        "explanation": [
+          "বন্ধু বা পরিচিতদের মধ্যে ব্যবহৃত হয়।",
+          "শিক্ষক, পুলিশ বা বয়োজ্যেষ্ঠরা সাধারণ Imperative Form ব্যবহার করতে পারেন।"
+        ],
+        "examples": [
+          {
+            "jp": "あしたわたしのうちへこいよ。",
+            "romaji": "Ashita watashi no uchi e koi yo.",
+            "bn": "আগামীকাল আমার বাসায় আসিস।"
+          },
+          {
+            "jp": "たくさんおさけをのむなよ。",
+            "romaji": "Takusan osake o nomu na yo.",
+            "bn": "বেশি মদ খাস না।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "～とかいてあります / ～とよみます",
+      "shortMeaning": "কী লেখা আছে / কী পড়া হয়",
+      "content": {
+        "meaning": "কোনো লেখা কীভাবে লেখা আছে বা কীভাবে পড়া হয় তা জিজ্ঞাসা বা উত্তর দিতে ব্যবহৃত হয়।",
+        "structure": "… とかいてあります\n… とよみます",
+        "explanation": [
+          "とかいてあります = কী লেখা আছে।",
+          "とよみます = কীভাবে পড়া হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "あのかんじはなんとかいてありますか。",
+            "romaji": "Ano kanji wa nan to kaite arimasu ka.",
+            "bn": "ওই কানজিটিতে কী লেখা আছে?"
+          },
+          {
+            "jp": "そのもののなまえはなんとよみますか。",
+            "romaji": "Sono mono no namae wa nan to yomimasu ka.",
+            "bn": "ওই জিনিসটির নাম কীভাবে পড়া হয়?"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "X は Y といういみです",
+      "shortMeaning": "মানে হলো",
+      "content": {
+        "meaning": "কোনো শব্দ বা বাক্যের অর্থ ব্যাখ্যা করতে ব্যবহৃত হয়।",
+        "structure": "X は Y といういみです",
+        "explanation": [
+          "কোনো শব্দের অর্থ জিজ্ঞাসা বা ব্যাখ্যা করতে ব্যবহৃত হয়।",
+          "Y দ্বারা X-এর অর্থ প্রকাশ করা হয়।"
+        ],
+        "notes": [
+          "Verb ব্যবহার করলে Imperative বা Prohibitive Form-এর উদ্ধৃতি হিসেবেও と ব্যবহার করা যায়।"
+        ],
+        "examples": [
+          {
+            "jp": "たちいりきんしはどういういみですか。",
+            "romaji": "Tachiiri kinshi wa dou iu imi desu ka.",
+            "bn": "『立入禁止』-এর অর্থ কী?"
+          },
+          {
+            "jp": "たちいりきんしははいるなといういみです。",
+            "romaji": "Tachiiri kinshi wa hairu na to iu imi desu.",
+            "bn": "『立入禁止』 মানে হলো 'ভিতরে প্রবেশ করো না'।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "ruleTitle": "Sentence (Plain Form) + といっていました",
+      "shortMeaning": "বলেছিল",
+      "content": {
+        "meaning": "অন্য কারও বলা কথা পরোক্ষভাবে উদ্ধৃত করতে ব্যবহৃত হয়।",
+        "structure": "Sentence (Plain Form) + といっていました",
+        "explanation": [
+          "Reported Speech প্রকাশ করে।",
+          "কেউ আগে যা বলেছিল তা অন্যকে জানাতে ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "やまださんはあした5じにくるといっていました。",
+            "romaji": "Yamada-san wa ashita goji ni kuru to itteimashita.",
+            "bn": "ইয়ামাদা সান বলেছিলেন তিনি আগামীকাল পাঁচটায় আসবেন।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "ruleTitle": "Sentence (Plain Form) + とつたえていただけませんか",
+      "shortMeaning": "অনুগ্রহ করে বলে দেবেন",
+      "content": {
+        "meaning": "কাউকে অনুরোধ করে অন্য কারও কাছে কোনো বার্তা পৌঁছে দিতে বলা হয়।",
+        "structure": "Sentence (Plain Form) + とつたえていただけませんか",
+        "explanation": [
+          "খুবই ভদ্রভাবে বার্তা পৌঁছে দেওয়ার অনুরোধ প্রকাশ করে।",
+          "Business Japanese-এও বহুল ব্যবহৃত।"
+        ],
+        "examples": [
+          {
+            "jp": "やまださんにあとででんわをしてほしいとつたえていただけませんか。",
+            "romaji": "Yamada-san ni ato de denwa o shite hoshii to tsutaete itadakemasen ka.",
+            "bn": "অনুগ্রহ করে ইয়ামাদা সানকে বলবেন যেন পরে আমাকে ফোন করেন।"
+          }
+        ]
+      }
+    }
+  ]
+}

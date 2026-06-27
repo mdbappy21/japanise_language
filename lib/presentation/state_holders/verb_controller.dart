@@ -1,5 +1,5 @@
 import 'package:get/get.dart';
-import 'package:japanise_language/data/model/verb_model.dart';
+import 'package:japanise_language/data/model/verb/verb_model.dart';
 import 'package:japanise_language/data/utils/verb_repository.dart';
 
 class VerbController extends GetxController {

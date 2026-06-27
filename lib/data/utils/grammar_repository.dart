@@ -1,5 +1,5 @@
-import 'package:japanise_language/data/model/grammar_lesson_info_model.dart';
-import 'package:japanise_language/data/model/grammar_lesson_model.dart';
+import 'package:japanise_language/data/model/grammar/grammar_lesson_info_model.dart';
+import 'package:japanise_language/data/model/grammar/grammar_lesson_model.dart';
 import 'package:japanise_language/data/services/asset_service.dart';
 
 class GrammarRepository {

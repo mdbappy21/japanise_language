@@ -1,58 +1,82 @@
 {
-  "weekId": 2,
+  "week": 2,
   "title": "Week 2",
-  "subtitle": "Going Out (でかける②)",
-  "description": "Learn kanji commonly used while traveling, using public transportation, and moving around the city.",
-  "totalDays": 7,
+
+  "theme": "でかける②",
+  "themeEn": "Going Out ②",
+  "themeBn": "বাইরে যাওয়া ②",
+
+  "jlptLevel": "N3",
+
+  "totalDays": 6,
+  "totalKanji": 48,
+
   "days": [
     {
-      "id": 1,
-      "title": "Bus Stop",
-      "titleJp": "バス停",
-      "type": "study",
-      "file": "day_1.json"
+      "lessonId": 7,
+      "day": 1,
+      "title": "レストラン",
+      "titleEn": "Restaurant",
+      "titleBn": "রেস্টুরেন্ট",
+      "kanjiStart": 359,
+      "kanjiEnd": 366,
+      "kanjiCount": 8,
+      "file": "day_01.json"
     },
     {
-      "id": 2,
-      "title": "Taxi",
-      "titleJp": "タクシー",
-      "type": "study",
-      "file": "day_2.json"
+      "lessonId": 8,
+      "day": 2,
+      "title": "禁煙",
+      "titleEn": "No Smoking",
+      "titleBn": "ধূমপান নিষিদ্ধ",
+      "kanjiStart": 367,
+      "kanjiEnd": 374,
+      "kanjiCount": 8,
+      "file": "day_02.json"
     },
     {
-      "id": 3,
-      "title": "Airport",
-      "titleJp": "空港",
-      "type": "study",
-      "file": "day_3.json"
+      "lessonId": 9,
+      "day": 3,
+      "title": "観光地図",
+      "titleEn": "Sightseeing Map",
+      "titleBn": "দর্শনীয় স্থানের মানচিত্র",
+      "kanjiStart": 375,
+      "kanjiEnd": 382,
+      "kanjiCount": 8,
+      "file": "day_03.json"
     },
     {
-      "id": 4,
-      "title": "Travel",
-      "titleJp": "旅行",
-      "type": "study",
-      "file": "day_4.json"
+      "lessonId": 10,
+      "day": 4,
+      "title": "街の地図",
+      "titleEn": "City Map",
+      "titleBn": "শহরের মানচিত্র",
+      "kanjiStart": 383,
+      "kanjiEnd": 390,
+      "kanjiCount": 8,
+      "file": "day_04.json"
     },
     {
-      "id": 5,
-      "title": "Map",
-      "titleJp": "地図",
-      "type": "study",
-      "file": "day_5.json"
+      "lessonId": 11,
+      "day": 5,
+      "title": "病院",
+      "titleEn": "Hospital",
+      "titleBn": "হাসপাতাল",
+      "kanjiStart": 391,
+      "kanjiEnd": 398,
+      "kanjiCount": 8,
+      "file": "day_05.json"
     },
     {
-      "id": 6,
-      "title": "Direction",
-      "titleJp": "道案内",
-      "type": "study",
-      "file": "day_6.json"
-    },
-    {
-      "id": 7,
-      "title": "Weekly Review",
-      "titleJp": "実践問題",
-      "type": "practice",
-      "file": "day_7.json"
+      "lessonId": 12,
+      "day": 6,
+      "title": "困ったときは",
+      "titleEn": "When You Need Help",
+      "titleBn": "বিপদে পড়লে",
+      "kanjiStart": 399,
+      "kanjiEnd": 406,
+      "kanjiCount": 8,
+      "file": "day_06.json"
     }
   ]
 }

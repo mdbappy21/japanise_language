@@ -1,5 +1,5 @@
-import 'package:japanise_language/data/model/vocabulary_lesson_info.dart';
-import 'package:japanise_language/data/model/vocabulary_lesson_model.dart';
+import 'package:japanise_language/data/model/vocabulary/vocabulary_lesson_info.dart';
+import 'package:japanise_language/data/model/vocabulary/vocabulary_lesson_model.dart';
 import 'package:japanise_language/data/services/asset_service.dart';
 
 class VocabularyRepository {

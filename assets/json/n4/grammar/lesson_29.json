@@ -1,0 +1,188 @@
+{
+  "lessonId": 29,
+  "title": "Lesson 29",
+  "subtitle": "অকর্মক ক্রিয়া, সম্পন্ন কাজ ও অনির্দিষ্ট স্থান",
+  "totalRules": 7,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "Intransitive Verb (自動詞)",
+      "shortMeaning": "অটোমেটিকভাবে হওয়া কাজ",
+      "content": {
+        "meaning": "যে কাজ নিজে নিজে ঘটে, যেখানে কর্তা সরাসরি কাজটি করে না বা উল্লেখ থাকে না, তাকে Intransitive Verb বলে।",
+        "structure": "Noun + が / は + Intransitive Verb",
+        "explanation": [
+          "যখন কোনো বিষয় নির্দিষ্ট করা হয় না, তখন が particle ব্যবহৃত হয়।",
+          "কোনো নির্দিষ্ট বস্তু, ব্যক্তি বা স্থানকে Topic হিসেবে উল্লেখ করলে は particle ব্যবহৃত হয়।",
+          "Intransitive verb-এ সাধারণত Object থাকে না।"
+        ],
+        "notes": [
+          "অনির্দিষ্ট Subject হলে が ব্যবহার করুন।",
+          "নির্দিষ্ট বা Topic হলে は ব্যবহার করুন।"
+        ],
+        "examples": [
+          {
+            "jp": "でんきがついています。",
+            "romaji": "Denki ga tsuiteimasu.",
+            "bn": "বাতিটি জ্বলছে।"
+          },
+          {
+            "jp": "このでんきはついています。",
+            "romaji": "Kono denki wa tsuiteimasu.",
+            "bn": "এই বাতিটি জ্বলছে।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "Intransitive Verb + ています",
+      "shortMeaning": "কোনো ঘটনার বর্তমান অবস্থা",
+      "content": {
+        "meaning": "আগে কোনো ঘটনা ঘটেছে এবং তার ফলাফল এখনও বিদ্যমান আছে—এটি বোঝাতে ব্যবহৃত হয়।",
+        "structure": "Intransitive Verb (て Form) + います",
+        "explanation": [
+          "কাজটি ইতিমধ্যে সম্পন্ন হয়েছে।",
+          "বর্তমান অবস্থাটি এখনও বজায় রয়েছে।"
+        ],
+        "examples": [
+          {
+            "jp": "ドアがあけています。",
+            "romaji": "Doa ga aketeimasu.",
+            "bn": "দরজাটি খোলা আছে।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "Vてしまいました / Vてしまいます",
+      "shortMeaning": "সম্পূর্ণ করে ফেলা",
+      "content": {
+        "meaning": "কোনো কাজ সম্পূর্ণ করে ফেলা বা নির্দিষ্ট সময়ের মধ্যে শেষ করার অর্থ প্রকাশ করে।",
+        "structure": "Verb (て Form) + しまいました\nVerb (て Form) + しまいます",
+        "explanation": [
+          "しまいました = ইতিমধ্যে কাজ শেষ হয়ে গেছে।",
+          "しまいます = কাজটি সম্পূর্ণ করে ফেলব বা করে ফেলি।"
+        ],
+        "examples": [
+          {
+            "jp": "かんじのしゅくだいはもうやってしまいました。",
+            "romaji": "Kanji no shukudai wa mou yatte shimaimashita.",
+            "bn": "কানজির বাড়ির কাজ ইতিমধ্যে করে ফেলেছি।"
+          },
+          {
+            "jp": "ひるごはんまでにレポートをかいてしまいます。",
+            "romaji": "Hirugohan made ni repooto o kaite shimaimasu.",
+            "bn": "দুপুরের খাবারের আগে রিপোর্ট লিখে শেষ করব।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "Place に + 行きます / 来ます / 帰ります",
+      "shortMeaning": "কোন উদ্দেশ্যে যাওয়া",
+      "content": {
+        "meaning": "কোনো নির্দিষ্ট উদ্দেশ্যে কোনো স্থানে যাওয়া, আসা বা ফিরে আসা বোঝাতে ব্যবহৃত হয়।",
+        "structure": "Noun (Purpose) + に + 行きます / 来ます / 帰ります",
+        "explanation": [
+          "উদ্দেশ্য বোঝাতে へ এর পরিবর্তে に ব্যবহৃত হয়।",
+          "সাধারণত Verb-এর ます stem বা Noun ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "かいものにいきます。",
+            "romaji": "Kaimono ni ikimasu.",
+            "bn": "কেনাকাটা করতে যাব।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "ruleTitle": "それ・その・そう",
+      "shortMeaning": "এটা / সেটা / তাই",
+      "content": {
+        "meaning": "আগের কথার সাথে সম্পর্ক রেখে উত্তর বা প্রতিক্রিয়া জানাতে ব্যবহৃত হয়।",
+        "structure": "それ / その / そう",
+        "explanation": [
+          "それ = সেটা।",
+          "その = সেই / ওই।",
+          "そう = তাই / সেভাবে।"
+        ],
+        "examples": [
+          {
+            "jp": "どこかでさいふをおとしてしまったんですか。",
+            "romaji": "Dokoka de saifu o otoshite shimatta n desu ka.",
+            "bn": "আপনি কি কোথাও মানিব্যাগ হারিয়ে ফেলেছেন?"
+          },
+          {
+            "jp": "それはたいへんですね。",
+            "romaji": "Sore wa taihen desu ne.",
+            "bn": "সেটা তো খুবই দুঃখজনক।"
+          },
+          {
+            "jp": "そのすぐこうばんにいかないと。",
+            "romaji": "Sono sugu kouban ni ikanai to.",
+            "bn": "তাহলে এখনই পুলিশ বক্সে যেতে হবে।"
+          },
+          {
+            "jp": "そうします。",
+            "romaji": "Sou shimasu.",
+            "bn": "ঠিক আছে, তাই করব।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "ruleTitle": "ありました",
+      "shortMeaning": "পাওয়া গেছে",
+      "content": {
+        "meaning": "হারানো কোনো জিনিস খুঁজে পাওয়া গেলে উত্তর দিতে ব্যবহৃত হয়।",
+        "structure": "Noun + が + ありました",
+        "explanation": [
+          "কোনো হারানো বস্তু পাওয়া গেলে এই প্রকাশ ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "かばんはどこにありますか。",
+            "romaji": "Kaban wa doko ni arimasu ka.",
+            "bn": "ব্যাগ কোথায় আছে?"
+          },
+          {
+            "jp": "かばんがありましたよ。",
+            "romaji": "Kaban ga arimashita yo.",
+            "bn": "ব্যাগটি পাওয়া গেছে।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "ruleTitle": "どこかで / どこかに",
+      "shortMeaning": "কোথাও",
+      "content": {
+        "meaning": "অনির্দিষ্ট স্থান বোঝাতে どこかで এবং どこかに ব্যবহৃত হয়।",
+        "structure": "どこかで + Verb\nどこかに + Noun / Existence",
+        "explanation": [
+          "どこかで = কোথাও (কোনো কাজ সংঘটিত হওয়ার স্থান)।",
+          "どこかに = কোথাও (কোনো কিছুর অবস্থান)।"
+        ],
+        "examples": [
+          {
+            "jp": "どこかでさいふをなくしてしまいました。",
+            "romaji": "Dokoka de saifu o nakushite shimaimashita.",
+            "bn": "কোথাও মানিব্যাগ হারিয়ে ফেলেছি।"
+          },
+          {
+            "jp": "どこかにでんわがありますか。",
+            "romaji": "Dokoka ni denwa ga arimasu ka.",
+            "bn": "এখানে কোথাও কি টেলিফোন আছে?"
+          }
+        ]
+      }
+    }
+  ]
+}

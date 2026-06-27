@@ -1,6 +1,6 @@
 import 'package:get/get.dart';
-import 'package:japanise_language/data/model/grammar_lesson_info_model.dart';
-import 'package:japanise_language/data/model/grammar_lesson_model.dart';
+import 'package:japanise_language/data/model/grammar/grammar_lesson_info_model.dart';
+import 'package:japanise_language/data/model/grammar/grammar_lesson_model.dart';
 import 'package:japanise_language/data/utils/grammar_repository.dart';
 
 class GrammarController extends GetxController {

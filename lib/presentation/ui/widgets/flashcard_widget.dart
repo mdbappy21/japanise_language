@@ -1,6 +1,6 @@
 import 'package:flip_card/flip_card.dart';
 import 'package:flutter/material.dart';
-import 'package:japanise_language/data/model/vocabulary_word_model.dart';
+import 'package:japanise_language/data/model/vocabulary/vocabulary_word_model.dart';
 
 enum FlashFrontType { japanese, english, bangla }
 

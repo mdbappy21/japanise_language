@@ -1,0 +1,130 @@
+{
+  "lessonId": 40,
+  "title": "Lesson 40",
+  "subtitle": "Embedded Questions, Try Doing, Nominalization & Probability",
+  "totalRules": 5,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "Plain Form + か",
+      "shortMeaning": "Embedded Question (পরোক্ষ প্রশ্ন)",
+      "content": {
+        "meaning": "কোনো প্রশ্নকে অন্য একটি বাক্যের ভিতরে যুক্ত করতে Plain Form + か ব্যবহার করা হয়। এর মাধ্যমে একটি বাক্যের মধ্যে একাধিক প্রশ্ন বা তথ্য যুক্ত করা যায়।",
+        "structure": [
+          "Verb (Plain Form) + か",
+          "い-Adjective (Plain Form) + か",
+          "な-Adjective + か",
+          "Noun + か (だ বাদ যাবে)"
+        ],
+        "explanation": [
+          "এটি সরাসরি প্রশ্ন নয়, বরং প্রশ্নকে বাক্যের একটি অংশ হিসেবে ব্যবহার করে।",
+          "「だ」 noun-এর ক্ষেত্রে বাদ দিতে হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "ひじょうぐちはどこにあるか、たしかめておきます。",
+            "romaji": "Hijōguchi wa doko ni aru ka, tashikamete okimasu.",
+            "bn": "জরুরি বের হওয়ার পথ কোথায় আছে, আগে নিশ্চিত করে রাখব।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "Plain Form + かどうか",
+      "shortMeaning": "Whether / Whether or not",
+      "content": {
+        "meaning": "কোনো কিছু হবে কি হবে না, পারবে কি পারবে না—এ ধরনের অনিশ্চয়তা প্রকাশ করতে ～かどうか ব্যবহার করা হয়।",
+        "structure": [
+          "Verb (Plain Form) + かどうか",
+          "い-Adjective (Plain Form) + かどうか",
+          "な-Adjective + かどうか",
+          "Noun + かどうか (だ বাদ যাবে)"
+        ],
+        "explanation": [
+          "Whether বা না-না ধরনের অর্থ প্রকাশ করে।",
+          "হ্যাঁ/না ধরনের অনিশ্চিত বিষয় বোঝায়।"
+        ],
+        "examples": [
+          {
+            "jp": "ことしにほんへいけるかどうかわかりません。",
+            "romaji": "Kotoshi Nihon e ikeru ka dō ka wakarimasen.",
+            "bn": "এ বছর জাপানে যেতে পারব কি না জানি না।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "Verb て-form + みます",
+      "shortMeaning": "করে দেখা / চেষ্টা করে দেখা",
+      "content": {
+        "meaning": "কোনো কিছু করে দেখতে বা চেষ্টা করে দেখতে ～てみます ব্যবহার করা হয়।",
+        "structure": "Verb (て-form) + みます",
+        "explanation": [
+          "প্রথমবার কোনো কাজ চেষ্টা করে দেখা বোঝায়।",
+          "অভিজ্ঞতা নেওয়া বা পরীক্ষা করার অর্থও প্রকাশ করে।"
+        ],
+        "examples": [
+          {
+            "jp": "あたらしいシャツをきてみます。",
+            "romaji": "Atarashii shatsu o kite mimasu.",
+            "bn": "নতুন শার্টটি পরে দেখি।"
+          },
+          {
+            "jp": "もういちどれんらくしてみます。",
+            "romaji": "Mō ichido renraku shite mimasu.",
+            "bn": "আর একবার যোগাযোগ করে দেখি।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "い-Adjective → さ",
+      "shortMeaning": "Adjective থেকে Noun তৈরি",
+      "content": {
+        "meaning": "い-Adjective কে Noun-এ রূপান্তর করতে শেষের い বাদ দিয়ে さ যোগ করা হয়।",
+        "structure": "い-Adjective → さ",
+        "explanation": [
+          "গুণ বা বৈশিষ্ট্যকে Noun হিসেবে প্রকাশ করে।",
+          "ইংরেজির '-ness' এর মতো কাজ করে।"
+        ],
+        "examples": [
+          {
+            "jp": "たかい → たかさ",
+            "romaji": "Takai → Takasa",
+            "bn": "উঁচু → উচ্চতা"
+          },
+          {
+            "jp": "はやい → はやさ",
+            "romaji": "Hayai → Hayasa",
+            "bn": "দ্রুত → দ্রুততা"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "ruleTitle": "～でしょうか",
+      "shortMeaning": "ভদ্রভাবে সম্ভাবনা বা তথ্য জানতে চাওয়া",
+      "content": {
+        "meaning": "কোনো বিষয় সম্পর্কে ভদ্রভাবে কারো মতামত, সম্ভাবনা বা তথ্য জানতে ～でしょうか ব্যবহার করা হয়।",
+        "structure": [
+          "Sentence + でしょうか"
+        ],
+        "explanation": [
+          "「でしょう」 এর প্রশ্নবোধক রূপ।",
+          "অত্যন্ত ভদ্রভাবে প্রশ্ন করার জন্য ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "あしたあめがふるでしょうか。",
+            "romaji": "Ashita ame ga furu deshō ka.",
+            "bn": "আগামীকাল কি বৃষ্টি হওয়ার সম্ভাবনা আছে?"
+          }
+        ]
+      }
+    }
+  ]
+}

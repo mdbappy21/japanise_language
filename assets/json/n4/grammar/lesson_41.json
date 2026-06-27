@@ -1,0 +1,180 @@
+{
+  "lessonId": 41,
+  "title": "Lesson 41",
+  "subtitle": "Honorific Giving & Receiving Expressions",
+  "totalRules": 7,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "N1(person) に N2 を いただきます",
+      "shortMeaning": "সম্মানিত ব্যক্তির কাছ থেকে কিছু গ্রহণ করা",
+      "content": {
+        "meaning": "শিক্ষক, বস, বয়োজ্যেষ্ঠ বা সম্মানিত ব্যক্তির কাছ থেকে কিছু গ্রহণ করলে もらいます এর পরিবর্তে いただきます ব্যবহার করা হয়।",
+        "structure": "N1(person) に N2 を いただきます",
+        "explanation": [
+          "もらいます এর Honorific (Humble) রূপ হলো いただきます।",
+          "বয়োজ্যেষ্ঠ, শিক্ষক, বস বা সম্মানিত ব্যক্তির কাছ থেকে কিছু গ্রহণের ক্ষেত্রে ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "ともだちにほんをもらいました。",
+            "romaji": "Tomodachi ni hon o moraimashita.",
+            "bn": "বন্ধুর কাছ থেকে বই পেয়েছিলাম।"
+          },
+          {
+            "jp": "せんせいにほんをいただきました。",
+            "romaji": "Sensei ni hon o itadakimashita.",
+            "bn": "শিক্ষকের কাছ থেকে বই পেয়েছিলাম।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "わたしに N を くださいます",
+      "shortMeaning": "সম্মানিত ব্যক্তি আমাকে কিছু দেন",
+      "content": {
+        "meaning": "কেউ আমাকে কিছু দিয়েছে বোঝাতে くれます ব্যবহার করা হয়। কিন্তু শিক্ষক, বস বা সম্মানিত ব্যক্তি আমাকে কিছু দিলে くださいます ব্যবহার করা হয়।",
+        "structure": "N1(person) が わたしに N2 を くださいます",
+        "explanation": [
+          "くれます এর Honorific রূপ হলো くださいます।",
+          "যখন দাতা (giver) সম্মানিত ব্যক্তি হন তখন এটি ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "ともだちがわたしにおみやげをくれました。",
+            "romaji": "Tomodachi ga watashi ni omiyage o kuremashita.",
+            "bn": "বন্ধু আমাকে উপহার দিয়েছিল।"
+          },
+          {
+            "jp": "せんせいがわたしにおみやげをくださいました。",
+            "romaji": "Sensei ga watashi ni omiyage o kudasaimashita.",
+            "bn": "শিক্ষক আমাকে উপহার দিয়েছিলেন।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "N1 に N2 を やります",
+      "shortMeaning": "ছোট শিশু বা প্রাণীকে কিছু দেওয়া",
+      "content": {
+        "meaning": "বয়সে ছোট শিশু বা প্রাণীকে কিছু দিলে やります ব্যবহার করা হয়। বন্ধুদের ক্ষেত্রে あげます এবং সম্মানিত ব্যক্তিকে কিছু দিলে さしあげます ব্যবহার করা হয়।",
+        "structure": "N1 に N2 を やります",
+        "explanation": [
+          "ছোট শিশু, গাছ বা প্রাণীর জন্য やります ব্যবহৃত হয়।",
+          "সমবয়সীদের জন্য あげます।",
+          "সম্মানিত ব্যক্তির জন্য さしあげます।"
+        ],
+        "examples": [
+          {
+            "jp": "わたしはねこにえさをやりました。",
+            "romaji": "Watashi wa neko ni esa o yarimashita.",
+            "bn": "আমি বিড়ালকে খাবার দিয়েছিলাম।"
+          },
+          {
+            "jp": "わたしはともだちにおみやげをあげました。",
+            "romaji": "Watashi wa tomodachi ni omiyage o agemashita.",
+            "bn": "আমি বন্ধুকে উপহার দিয়েছিলাম।"
+          },
+          {
+            "jp": "わたしはせんせいにおみやげをさしあげました。",
+            "romaji": "Watashi wa sensei ni omiyage o sashiagemashita.",
+            "bn": "আমি শিক্ষককে উপহার দিয়েছিলাম।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "Verb て-form + いただきます",
+      "shortMeaning": "সম্মানিত ব্যক্তির কাছ থেকে কোনো কাজ পাওয়া",
+      "content": {
+        "meaning": "শিক্ষক, বস বা সম্মানিত ব্যক্তি আমার জন্য কোনো কাজ করলে বা আমাকে কোনো সাহায্য করলে বিনয়ের সাথে প্রকাশ করতে ব্যবহৃত হয়।",
+        "structure": "Verb (て-form) + いただきます",
+        "explanation": [
+          "てもらいます এর Humble রূপ।",
+          "উচ্চ মর্যাদাসম্পন্ন ব্যক্তির সহায়তা গ্রহণের ক্ষেত্রে ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "わたしはせんせいににほんごをおしえていただきました。",
+            "romaji": "Watashi wa sensei ni Nihongo o oshiete itadakimashita.",
+            "bn": "আমি শিক্ষকের কাছ থেকে জাপানি ভাষা শিখেছিলাম।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "ruleTitle": "Verb て-form + くださいます",
+      "shortMeaning": "সম্মানিত ব্যক্তি আমার জন্য কিছু করেন",
+      "content": {
+        "meaning": "সম্মানিত ব্যক্তি আমার জন্য কোনো কাজ করে দিলে てくれます এর পরিবর্তে てくださいます ব্যবহার করা হয়।",
+        "structure": "Verb (て-form) + くださいます",
+        "explanation": [
+          "てくれます এর Honorific রূপ।",
+          "যখন কর্তা সম্মানিত ব্যক্তি হন তখন ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "ぶちょうがわたしのレポートをなおしてくださいました。",
+            "romaji": "Buchō ga watashi no repōto o naoshite kudasaimashita.",
+            "bn": "বিভাগীয় প্রধান আমার রিপোর্টটি ঠিক করে দিয়েছিলেন।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "ruleTitle": "Verb て-form + やります",
+      "shortMeaning": "ছোট শিশু বা প্রাণীর জন্য কিছু করা",
+      "content": {
+        "meaning": "ছোট শিশু বা প্রাণীর জন্য কোনো কাজ করলে Verbて-form + やります ব্যবহার করা হয়।",
+        "structure": "Verb (て-form) + やります",
+        "explanation": [
+          "শিশু, প্রাণী বা গাছের জন্য কোনো কাজ করা বোঝায়।"
+        ],
+        "examples": [
+          {
+            "jp": "わたしはいぬにえさをかってやります。",
+            "romaji": "Watashi wa inu ni esa o katte yarimasu.",
+            "bn": "আমি কুকুরের জন্য খাবার কিনে দিই।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "ruleTitle": "Verb て-form + くださいませんか",
+      "shortMeaning": "অত্যন্ত ভদ্রভাবে অনুরোধ করা",
+      "content": {
+        "meaning": "কারো কাছে খুব ভদ্রভাবে কোনো অনুরোধ করতে くださいませんか ব্যবহার করা হয়। এটি てください অপেক্ষা বেশি ভদ্র এবং ていただけませんか অপেক্ষা কিছুটা কম ভদ্র।",
+        "structure": "Verb (て-form) + くださいませんか",
+        "explanation": [
+          "Politeness Level:",
+          "① Verbてください",
+          "② Verbてくださいませんか",
+          "③ Verbていただけませんか (সবচেয়ে ভদ্র)"
+        ],
+        "examples": [
+          {
+            "jp": "コピーきのつかいかたをおしえてください。",
+            "romaji": "Kopīki no tsukaikata o oshiete kudasai.",
+            "bn": "দয়া করে কপি মেশিনের ব্যবহার শেখান।"
+          },
+          {
+            "jp": "コピーきのつかいかたをおしえてくださいませんか。",
+            "romaji": "Kopīki no tsukaikata o oshiete kudasaimasen ka.",
+            "bn": "কপি মেশিনের ব্যবহারটি দয়া করে বলবেন কি?"
+          },
+          {
+            "jp": "コピーきのつかいかたをおしえていただけませんか。",
+            "romaji": "Kopīki no tsukaikata o oshiete itadakemasen ka.",
+            "bn": "অনুগ্রহ করে কপি মেশিনের ব্যবহারটি শেখাবেন কি?"
+          }
+        ]
+      }
+    }
+  ]
+}

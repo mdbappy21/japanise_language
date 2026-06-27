@@ -1,65 +1,82 @@
 {
-  "weekId": 1,
+  "week": 1,
   "title": "Week 1",
-  "subtitle": "Going Out (でかける①)",
-  "description": "Learn kanji commonly used when going out, such as transportation, roads, stations, and public signs.",
-  "totalDays": 7,
+
+  "theme": "でかける①",
+  "themeEn": "Going Out ①",
+  "themeBn": "বাইরে যাওয়া ①",
+
+  "jlptLevel": "N3",
+
+  "totalDays": 6,
+  "totalKanji": 50,
+
   "days": [
     {
-      "id": 1,
-      "title": "Parking Lot",
-      "titleJp": "駐車場",
-      "type": "study",
-      "locked": false,
-      "file": "day_1.json"
+      "lessonId": 1,
+      "day": 1,
+      "title": "駅",
+      "titleEn": "Train Station",
+      "titleBn": "রেলস্টেশন",
+      "kanjiStart": 301,
+      "kanjiEnd": 308,
+      "kanjiCount": 8,
+      "file": "day_01.json"
     },
     {
-      "id": 2,
-      "title": "Pedestrian Crossing",
-      "titleJp": "横断歩道",
-      "type": "study",
-      "locked": false,
-      "file": "day_2.json"
+      "lessonId": 2,
+      "day": 2,
+      "title": "切符",
+      "titleEn": "Train Ticket",
+      "titleBn": "ট্রেনের টিকিট",
+      "kanjiStart": 309,
+      "kanjiEnd": 316,
+      "kanjiCount": 8,
+      "file": "day_02.json"
     },
     {
-      "id": 3,
-      "title": "Signs",
-      "titleJp": "サイン",
-      "type": "study",
-      "locked": false,
-      "file": "day_3.json"
+      "lessonId": 3,
+      "day": 3,
+      "title": "電車",
+      "titleEn": "Train",
+      "titleBn": "ট্রেন",
+      "kanjiStart": 317,
+      "kanjiEnd": 324,
+      "kanjiCount": 8,
+      "file": "day_03.json"
     },
     {
-      "id": 4,
-      "title": "Station Platform",
-      "titleJp": "駅のホーム",
-      "type": "study",
-      "locked": false,
-      "file": "day_4.json"
+      "lessonId": 4,
+      "day": 4,
+      "title": "地下鉄",
+      "titleEn": "Subway",
+      "titleBn": "পাতাল রেল",
+      "kanjiStart": 325,
+      "kanjiEnd": 333,
+      "kanjiCount": 9,
+      "file": "day_04.json"
     },
     {
-      "id": 5,
-      "title": "Express Train",
-      "titleJp": "特急電車",
-      "type": "study",
-      "locked": false,
-      "file": "day_5.json"
+      "lessonId": 5,
+      "day": 5,
+      "title": "バス",
+      "titleEn": "Bus",
+      "titleBn": "বাস",
+      "kanjiStart": 334,
+      "kanjiEnd": 341,
+      "kanjiCount": 8,
+      "file": "day_05.json"
     },
     {
-      "id": 6,
-      "title": "Bus",
-      "titleJp": "バス",
-      "type": "study",
-      "locked": false,
-      "file": "day_6.json"
-    },
-    {
-      "id": 7,
-      "title": "Weekly Review",
-      "titleJp": "実践問題",
-      "type": "practice",
-      "locked": false,
-      "file": "day_7.json"
+      "lessonId": 6,
+      "day": 6,
+      "title": "タクシー",
+      "titleEn": "Taxi",
+      "titleBn": "ট্যাক্সি",
+      "kanjiStart": 342,
+      "kanjiEnd": 350,
+      "kanjiCount": 9,
+      "file": "day_06.json"
     }
   ]
 }

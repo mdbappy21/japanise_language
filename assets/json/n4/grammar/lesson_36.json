@@ -1,0 +1,143 @@
+{
+  "lessonId": 36,
+  "title": "Lesson 36",
+  "subtitle": "ように Expressions & Adverbial Modification",
+  "totalRules": 5,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "Verb Dictionary Form / Verb ない Form + ように + Verb",
+      "shortMeaning": "যাতে / যেন",
+      "content": {
+        "meaning": "একটি কাজ সম্পন্ন করার জন্য আরেকটি কাজ করা বা না করা বোঝাতে ～ように ব্যবহার করা হয়।",
+        "structure": [
+          "Verb (Dictionary Form) + ように + Verb",
+          "Verb (ない Form) + ように + Verb"
+        ],
+        "explanation": [
+          "কোনো লক্ষ্য অর্জনের উদ্দেশ্যে অন্য একটি কাজ করা বোঝায়।",
+          "যদি Verb Positive হয় এবং Potential Verb হয়, তাহলে Potential Dictionary Form + ように হবে।",
+          "Negative হলে Verb ない Form + ように ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "はやくおよげるようにまいにちれんしゅうしています。",
+            "romaji": "Hayaku oyogeru yō ni mainichi renshū shiteimasu.",
+            "bn": "তাড়াতাড়ি সাঁতার কাটতে পারার জন্য প্রতিদিন অনুশীলন করছি।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "Verb Dictionary Form + ようになります",
+      "shortMeaning": "সক্ষম হয়ে যাওয়া",
+      "content": {
+        "meaning": "কোনো কাজ করতে সক্ষম হয়ে যাওয়া বা কোনো নতুন অভ্যাস তৈরি হওয়া বোঝাতে ব্যবহৃত হয়।",
+        "structure": "Verb (Dictionary/Potential Dictionary Form) + ようになります",
+        "explanation": [
+          "Potential Verb Dictionary Form ব্যবহৃত হতে পারে।",
+          "কখনো কখনো সাধারণ Dictionary Form-ও ব্যবহৃত হয়।",
+          "দীর্ঘ অনুশীলনের পর কোনো দক্ষতা অর্জন বোঝায়।"
+        ],
+        "examples": [
+          {
+            "jp": "やっとじてんしゃにのれるようになりました。",
+            "romaji": "Yatto jitensha ni noreru yō ni narimashita.",
+            "bn": "অবশেষে সাইকেল চালাতে সক্ষম হয়েছি।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "Verb Dictionary Form / Verb ない Form + ようにします",
+      "shortMeaning": "চেষ্টা করা / অভ্যাস করা",
+      "content": {
+        "meaning": "কোনো অভ্যাস গড়ে তোলা বা কোনো কাজ করার চেষ্টা করা বোঝাতে ব্যবহৃত হয়।",
+        "structure": [
+          "Verb (Dictionary Form) + ようにします",
+          "Verb (ない Form) + ようにします"
+        ],
+        "explanation": [
+          "Positive Form → কোনো কাজ করার চেষ্টা বা অভ্যাস করা।",
+          "Negative Form → কোনো কাজ না করার চেষ্টা বা অভ্যাস করা।"
+        ],
+        "examples": [
+          {
+            "jp": "じょうずににほんごをべんきょうするようにしています。",
+            "romaji": "Jōzu ni Nihongo o benkyō suru yō ni shiteimasu.",
+            "bn": "ভালোভাবে জাপানি ভাষা শেখার চেষ্টা করছি।"
+          },
+          {
+            "jp": "たばこをすわないようにしています。",
+            "romaji": "Tabako o suwanai yō ni shiteimasu.",
+            "bn": "ধূমপান না করার চেষ্টা করছি।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "Verb Dictionary Form / Verb ない Form + ようにしてください",
+      "shortMeaning": "অনুগ্রহ করে চেষ্টা করুন",
+      "content": {
+        "meaning": "কাউকে কোনো অভ্যাস গড়ে তুলতে বা কোনো কাজ করার (বা না করার) অনুরোধ করতে ব্যবহৃত হয়।",
+        "structure": [
+          "Verb (Dictionary Form) + ようにしてください",
+          "Verb (ない Form) + ようにしてください"
+        ],
+        "explanation": [
+          "Positive Form → কোনো কাজ করার অনুরোধ।",
+          "Negative Form → কোনো কাজ না করার অনুরোধ।"
+        ],
+        "examples": [
+          {
+            "jp": "もっとやさいをたべるようにしてください。",
+            "romaji": "Motto yasai o taberu yō ni shite kudasai.",
+            "bn": "দয়া করে আরও বেশি শাকসবজি খাওয়ার চেষ্টা করুন।"
+          },
+          {
+            "jp": "たばこをすわないようにしてください。",
+            "romaji": "Tabako o suwanai yō ni shite kudasai.",
+            "bn": "দয়া করে ধূমপান না করার চেষ্টা করুন।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "ruleTitle": "Adjective → Adverb (い→く / な→に)",
+      "shortMeaning": "বিশেষণ দিয়ে Verb বা অন্য বিশেষণকে Modify করা",
+      "content": {
+        "meaning": "যখন কোনো Adjective অন্য একটি Verb বা Adjective-কে Modify করে তখন い-Adjective এবং な-Adjective এর রূপ পরিবর্তন হয়।",
+        "structure": [
+          "い-Adjective → い বাদ দিয়ে + く",
+          "な-Adjective → な বাদ দিয়ে + に"
+        ],
+        "explanation": [
+          "い-Adjective → く হয়ে Adverb হয়।",
+          "な-Adjective → に হয়ে Adverb হয়।",
+          "এভাবে Verb বা অন্য Adjective-কে Modify করা হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "はやい → はやく",
+            "romaji": "Hayai → Hayaku",
+            "bn": "দ্রুত"
+          },
+          {
+            "jp": "じょうずな → じょうずに",
+            "romaji": "Jōzu na → Jōzu ni",
+            "bn": "দক্ষভাবে"
+          },
+          {
+            "jp": "はやくじょうずにおちゃがたてられるようになりたいです。",
+            "romaji": "Hayaku jōzu ni ocha ga taterareru yō ni naritai desu.",
+            "bn": "আমি দ্রুত ও দক্ষভাবে চা বানাতে সক্ষম হতে চাই।"
+          }
+        ]
+      }
+    }
+  ]
+}

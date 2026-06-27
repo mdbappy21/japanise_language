@@ -1,0 +1,154 @@
+{
+  "lessonId": 49,
+  "title": "Lesson 49",
+  "subtitle": "Honorific Expressions (尊敬語) & Polite Requests",
+  "totalRules": 6,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "お + Verb (ます stem) + になります",
+      "shortMeaning": "সম্মানসূচক (Honorific) Verb",
+      "content": {
+        "meaning": "কোনো ব্যক্তির কাজকে সম্মানসূচকভাবে প্রকাশ করতে এই Honorific Pattern ব্যবহার করা হয়।",
+        "structure": [
+          "お + Verb (ます stem) + に なります"
+        ],
+        "explanation": [
+          "এটি Honorific (尊敬語) প্রকাশের একটি সাধারণ নিয়ম।",
+          "শ্রোতা বা সম্মানিত ব্যক্তির কাজ বোঝাতে ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "たべます → おたべになります。",
+            "romaji": "Tabemasu → Otabe ni narimasu.",
+            "bn": "সম্মানসূচকভাবে: আহার করেন।"
+          }
+        ],
+        "note": "みます, ねます ইত্যাদি কিছু Verb এই নিয়ম অনুসরণ করে না; এদের বিশেষ Honorific রূপ আছে।"
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "Honorific Verb Conjugation",
+      "shortMeaning": "বিশেষ Honorific Verb-এর রূপ",
+      "content": {
+        "meaning": "কিছু Honorific Verb সাধারণ Verb-এর মতো Conjugation হয় না।",
+        "structure": [
+          "いらっしゃいます → いらっしゃります",
+          "→ いらっしゃる",
+          "→ いらっしゃらない",
+          "→ いらっしゃった",
+          "→ いらっしゃらなかった"
+        ],
+        "explanation": [
+          "ます-এর আগে থাকা い-কে り ধরা হয় এবং সেখান থেকে বিভিন্ন রূপ গঠন করা হয়।"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "お / ご + Verb Stem + ください",
+      "shortMeaning": "অত্যন্ত ভদ্র অনুরোধ",
+      "content": {
+        "meaning": "কারো কাছে খুব ভদ্রভাবে কোনো কাজ করার অনুরোধ করতে ব্যবহৃত হয়।",
+        "structure": [
+          "Group 1 & 2: お + Verb (ます stem) + ください",
+          "Group 3: ご + Verb (します / きます stem) + ください"
+        ],
+        "examples": [
+          {
+            "jp": "どうぞおはいりください。",
+            "romaji": "Dōzo ohairi kudasai.",
+            "bn": "অনুগ্রহ করে ভিতরে আসুন।"
+          },
+          {
+            "jp": "わすれものにごちゅういください。",
+            "romaji": "Wasuremono ni gochūi kudasai.",
+            "bn": "অনুগ্রহ করে ভুলে যাওয়া জিনিসের প্রতি সতর্ক থাকুন।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "Verb (ます stem) + まして",
+      "shortMeaning": "ভদ্রভাবে কারণ বা অবস্থা প্রকাশ",
+      "content": {
+        "meaning": "ভদ্রভাবে কোনো অবস্থা, কারণ বা পরিস্থিতি প্রকাশ করতে Verb-এর ます stem-এর সাথে まして ব্যবহৃত হয়।",
+        "structure": [
+          "Verb (ます stem) + まして"
+        ],
+        "examples": [
+          {
+            "jp": "ハンスがゆうべねつをだしまして、けさもまださがらないんです。",
+            "romaji": "Hansu ga yūbe netsu o dashimashite, kesa mo mada sagaranain desu.",
+            "bn": "হান্সের গত রাতে জ্বর এসেছিল এবং আজ সকালেও তা কমেনি।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "ruleTitle": "～ますので",
+      "shortMeaning": "কারণ (আরও ভদ্রভাবে)",
+      "content": {
+        "meaning": "কোনো কারণ জানিয়ে ভদ্রভাবে অনুরোধ বা তথ্য প্রকাশ করতে ব্যবহৃত হয়। এটি Plain Form + ので-এর চেয়ে বেশি Polite।",
+        "structure": [
+          "Verb (ます form) + ので"
+        ],
+        "examples": [
+          {
+            "jp": "きょうはがっこうをやすませますので、せんせいによろしくおつたえください。",
+            "romaji": "Kyō wa gakkō o yasumasemasu node, sensei ni yoroshiku otsutae kudasai.",
+            "bn": "আজ স্কুলে যেতে পারব না, তাই দয়া করে শিক্ষকের কাছে আমার শুভেচ্ছা জানাবেন।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "ruleTitle": "お / ご Prefix",
+      "shortMeaning": "সম্মানসূচক Prefix",
+      "content": {
+        "meaning": "Japanese Origin শব্দের আগে お এবং Chinese Origin (Sino-Japanese) শব্দের আগে ご ব্যবহৃত হয়।",
+        "structure": [
+          "Japanese Origin → お",
+          "Chinese Origin → ご"
+        ],
+        "examples": {
+          "prefixO": {
+            "noun": [
+              "おくに",
+              "おなまえ",
+              "おしごと"
+            ],
+            "naAdjective": [
+              "おげんき",
+              "おじょうず",
+              "おひま"
+            ],
+            "iAdjective": [
+              "おわかい",
+              "おいそがしい"
+            ]
+          },
+          "prefixGo": {
+            "noun": [
+              "ごかぞく",
+              "ごいけん",
+              "ごりょこう"
+            ],
+            "naAdjective": [
+              "ごねっしん",
+              "ごしんせつ"
+            ],
+            "adverb": [
+              "ごじゆうに"
+            ]
+          }
+        },
+        "note": "এটি Honorific ও Polite Expression-এ খুবই গুরুত্বপূর্ণ।"
+      }
+    }
+  ]
+}

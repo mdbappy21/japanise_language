@@ -58,8 +58,7 @@ class GrammarLessonsScreen extends GetView<GrammarController> {
                   childAspectRatio: 1.15,
                 ),
                 itemBuilder: (context, index) {
-                  final lesson =
-                  controller.lessons[index];
+                  final lesson = controller.lessons[index];
 
                   return InkWell(
                     borderRadius:

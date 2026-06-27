@@ -1,6 +1,6 @@
 import 'package:get/get.dart';
-import 'package:japanise_language/data/model/vocabulary_lesson_info.dart';
-import 'package:japanise_language/data/model/vocabulary_lesson_model.dart';
+import 'package:japanise_language/data/model/vocabulary/vocabulary_lesson_info.dart';
+import 'package:japanise_language/data/model/vocabulary/vocabulary_lesson_model.dart';
 import 'package:japanise_language/data/utils/vocabulary_repository.dart';
 
 class VocabularyController extends GetxController {

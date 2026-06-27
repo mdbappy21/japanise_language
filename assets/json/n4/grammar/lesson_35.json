@@ -1,0 +1,176 @@
+{
+  "lessonId": 35,
+  "title": "Lesson 35",
+  "subtitle": "Conditional Expressions (ば・と・たら・なら)",
+  "totalRules": 6,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "Conditional Form (～ば)",
+      "shortMeaning": "যদি... তবে",
+      "content": {
+        "meaning": "কোনো কাজ বা অবস্থা শর্তসাপেক্ষ হলে Conditional Form (～ば) ব্যবহার করা হয়। অর্থাৎ, 'এটা হলে এটা হবে' ধরনের বাক্যে ব্যবহৃত হয়।",
+        "structure": "Verb → Conditional (ば)\nい-Adjective → ～ければ\nな-Adjective → ～なら\nNoun → ～なら",
+        "explanation": [
+          "Verb Group 1: い কলামের অক্ষর → え কলাম + ば",
+          "Verb Group 2: ます বাদ দিয়ে れば যোগ হবে।",
+          "Verb Group 3: します→すれば, きます→くれば",
+          "い-Adjective: い বাদ দিয়ে ければ যোগ হবে।",
+          "な-Adjective ও Noun এর পরে なら বসে।"
+        ],
+        "examples": [
+          {
+            "jp": "かきます → かけば",
+            "romaji": "Kakimasu → Kakeba",
+            "bn": "লিখলে"
+          },
+          {
+            "jp": "たべます → たべれば",
+            "romaji": "Tabemasu → Tabereba",
+            "bn": "খেলে"
+          },
+          {
+            "jp": "します → すれば",
+            "romaji": "Shimasu → Sureba",
+            "bn": "করলে"
+          },
+          {
+            "jp": "きます → くれば",
+            "romaji": "Kimasu → Kureba",
+            "bn": "আসলে"
+          },
+          {
+            "jp": "たかい → たかければ",
+            "romaji": "Takai → Takakereba",
+            "bn": "দামি হলে"
+          },
+          {
+            "jp": "きれいな → きれいなら",
+            "romaji": "Kirei na → Kirei nara",
+            "bn": "সুন্দর হলে"
+          },
+          {
+            "jp": "あめ → あめなら",
+            "romaji": "Ame → Ame nara",
+            "bn": "বৃষ্টি হলে"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "Dictionary Form + と",
+      "shortMeaning": "যখনই / করলে",
+      "content": {
+        "meaning": "স্বাভাবিক বা নিশ্চিত ফলাফল প্রকাশ করতে Dictionary Form + と ব্যবহার করা হয়।",
+        "structure": "Verb (Dictionary Form) + と + Result",
+        "explanation": [
+          "এটি Lesson 23-এর と Condition এর মতোই ব্যবহৃত হয়।",
+          "স্বাভাবিক ফলাফল বা নিয়ম বোঝাতে ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "ここをおすと、ドアがあきます。",
+            "romaji": "Koko o osu to, doa ga akimasu.",
+            "bn": "এখানে চাপ দিলে দরজা খুলবে।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "～たら",
+      "shortMeaning": "যদি / পরে",
+      "content": {
+        "meaning": "たら ব্যবহার করেও শর্ত প্রকাশ করা যায়।",
+        "structure": "Verb (た Form) + ら",
+        "explanation": [
+          "Lesson 25-এ শেখা たら এরই পুনরাবৃত্তি।",
+          "たら দিয়ে প্রশ্ন করলে Conditional Form দিয়েও উত্তর দেওয়া যায়।"
+        ],
+        "examples": [
+          {
+            "jp": "にほんへきたらぜひれんらくしてください。",
+            "romaji": "Nihon e kitara zehi renraku shite kudasai.",
+            "bn": "জাপানে এলে অবশ্যই যোগাযোগ করবেন।"
+          },
+          {
+            "jp": "にほんへくればあいにいきます。",
+            "romaji": "Nihon e kureba ai ni ikimasu.",
+            "bn": "জাপানে যদি আসি তাহলে দেখা করতে যাব।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "Interrogative + Conditional Form + いいですか",
+      "shortMeaning": "কী করলে ভালো হবে?",
+      "content": {
+        "meaning": "কোনো কাজ করার জন্য ভদ্রভাবে উপদেশ বা পরামর্শ চাইতে এই প্যাটার্ন ব্যবহার করা হয়।",
+        "structure": "Question Word + Verb (Conditional Form) + いいですか",
+        "explanation": [
+          "Lesson 26-এর ～たほうがいいですか এর মতো অর্থ প্রকাশ করে।",
+          "ভদ্রভাবে পরামর্শ চাইতে ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "ほんをかりたいんですが、どうすればいいですか。",
+            "romaji": "Hon o karitai n desu ga, dō sureba ii desu ka.",
+            "bn": "বই ধার করতে চাই। কী করলে ভালো হবে?"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "ruleTitle": "Noun + なら",
+      "shortMeaning": "যদি বিষয়টি হয়...",
+      "content": {
+        "meaning": "কোনো নির্দিষ্ট বিষয় নিয়ে প্রশ্নের উত্তরে 'সে ক্ষেত্রে' অর্থ প্রকাশ করতে Noun + なら ব্যবহৃত হয়।",
+        "structure": "Noun + なら",
+        "explanation": [
+          "প্রশ্নে উল্লেখিত বিষয় ধরে উত্তর দেওয়া হয়।",
+          "Sentence টি Conditional Sentence হয়ে যায়।"
+        ],
+        "examples": [
+          {
+            "jp": "おんせんにいきたいんですが、どこかいいですか。",
+            "romaji": "Onsen ni ikitai n desu ga, doko ka ii desu ka.",
+            "bn": "উষ্ণ প্রস্রবে যেতে চাই, কোথায় ভালো?"
+          },
+          {
+            "jp": "おんせんならはくばがいいです。",
+            "romaji": "Onsen nara Hakuba ga ii desu.",
+            "bn": "উষ্ণ প্রস্রবের জন্য হলে হাকুবা ভালো।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "ruleTitle": "～はありませんか",
+      "shortMeaning": "ভদ্রভাবে জিজ্ঞাসা করা",
+      "content": {
+        "meaning": "কোনো কিছু জানতে, উপদেশ বা পরামর্শ চাইতে আরও ভদ্রভাবে প্রশ্ন করার জন্য ～はありませんか ব্যবহৃত হয়।",
+        "structure": "Noun + はありませんか",
+        "explanation": [
+          "Negative question হলেও উত্তর はい / いいえ দিয়ে দেওয়া যায়।",
+          "খুব ভদ্রভাবে কিছু জানতে চাইলে ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "あしたりょこうへいきたいんですが、どこかいいところはありませんか。",
+            "romaji": "Ashita ryokō e ikitai n desu ga, doko ka ii tokoro wa arimasen ka.",
+            "bn": "আগামীকাল ভ্রমণে যেতে চাই। কোথাও ভালো জায়গা আছে কি?"
+          },
+          {
+            "jp": "はい、あります。",
+            "romaji": "Hai, arimasu.",
+            "bn": "হ্যাঁ, আছে।"
+          }
+        ]
+      }
+    }
+  ]
+}

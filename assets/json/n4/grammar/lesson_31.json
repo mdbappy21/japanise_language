@@ -1,0 +1,122 @@
+{
+  "lessonId": 31,
+  "title": "Lesson 31",
+  "subtitle": "ইচ্ছা, পরিকল্পনা ও সময়সূচি",
+  "totalRules": 4,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "Volitional Form (意向形)",
+      "shortMeaning": "চল... / চলুন...",
+      "content": {
+        "meaning": "কোনো কাজ করার প্রস্তাব, ইচ্ছা বা কাউকে উৎসাহিত করতে Volitional Form ব্যবহৃত হয়।",
+        "structure": "Group 1: い → お + う\nGroup 2: ます → よう\nGroup 3: します → しよう\nきます → こよう",
+        "explanation": [
+          "বন্ধু বা ছোটদের সঙ্গে 'চল...' অর্থে ব্যবহৃত হয়।",
+          "ভদ্রভাবে বলার জন্য সাধারণত ～ましょう ব্যবহৃত হয়।",
+          "Verb-এর Group অনুযায়ী Volitional Form পরিবর্তিত হয়।"
+        ],
+        "notes": [
+          "Group 1: ます-এর আগের 'い' ধ্বনি 'お' ধ্বনিতে পরিবর্তন হয়ে শেষে う যোগ হয়।",
+          "Group 2: ます বাদ দিয়ে よう যোগ হয়।",
+          "Group 3: します → しよう, きます → こよう।"
+        ],
+        "forms": [
+          {
+            "name": "Group 1",
+            "pattern": "かきます → かこう"
+          },
+          {
+            "name": "Group 2",
+            "pattern": "たべます → たべよう"
+          },
+          {
+            "name": "Group 3",
+            "pattern": "します → しよう"
+          },
+          {
+            "name": "Group 3",
+            "pattern": "きます → こよう"
+          }
+        ],
+        "examples": [
+          {
+            "jp": "いっしょにべんきょうしよう。",
+            "romaji": "Issho ni benkyou shiyou.",
+            "bn": "চল একসাথে পড়াশোনা করি।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "Volitional Form + と思っています",
+      "shortMeaning": "পরিকল্পনা বা ভাবছি",
+      "content": {
+        "meaning": "ভবিষ্যতে কোনো কাজ করার পরিকল্পনা বা ইচ্ছা প্রকাশ করতে ব্যবহৃত হয়।",
+        "structure": "Volitional Form + と思っています",
+        "explanation": [
+          "দীর্ঘমেয়াদী পরিকল্পনা বা সিদ্ধান্ত বোঝায়।",
+          "কথা বলার সময়কার চিন্তা বা পরিকল্পনা প্রকাশ করে।"
+        ],
+        "examples": [
+          {
+            "jp": "しゅうまつはうみへいこうとおもっています。",
+            "romaji": "Shuumatsu wa umi e ikou to omotteimasu.",
+            "bn": "সপ্তাহান্তে সমুদ্রে যাওয়ার পরিকল্পনা করছি।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "Dictionary Form + つもりです / ない Form + つもりです",
+      "shortMeaning": "ইচ্ছা বা সিদ্ধান্ত",
+      "content": {
+        "meaning": "কোনো কাজ করার বা না করার দৃঢ় ইচ্ছা বা সিদ্ধান্ত প্রকাশ করতে ব্যবহৃত হয়।",
+        "structure": "Verb (Dictionary Form) + つもりです\nVerb (ない Form) + つもりです",
+        "explanation": [
+          "Dictionary Form + つもりです = কাজ করার ইচ্ছা।",
+          "ない Form + つもりです = কাজ না করার ইচ্ছা।"
+        ],
+        "examples": [
+          {
+            "jp": "くにへかえるつもりです。",
+            "romaji": "Kuni e kaeru tsumori desu.",
+            "bn": "নিজের দেশে ফিরে যাওয়ার ইচ্ছা আছে।"
+          },
+          {
+            "jp": "あしたからたばこをすわないつもりです。",
+            "romaji": "Ashita kara tabako o suwanai tsumori desu.",
+            "bn": "আগামীকাল থেকে ধূমপান না করার সিদ্ধান্ত নিয়েছি।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "Dictionary Form + よていです / Noun の + よていです",
+      "shortMeaning": "পরিকল্পনা বা সময়সূচি",
+      "content": {
+        "meaning": "কোনো নির্ধারিত পরিকল্পনা, সময়সূচি বা শিডিউল বোঝাতে ব্যবহৃত হয়।",
+        "structure": "Verb (Dictionary Form) + よていです\nNoun + の + よていです",
+        "explanation": [
+          "আগে থেকেই নির্ধারিত পরিকল্পনা বোঝায়।",
+          "ভ্রমণ, অনুষ্ঠান, মিটিং ইত্যাদির সময়সূচি প্রকাশে ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "ひこうきは10じにつくよていです。",
+            "romaji": "Hikouki wa juuji ni tsuku yotei desu.",
+            "bn": "বিমানটি ১০টায় পৌঁছানোর কথা।"
+          },
+          {
+            "jp": "りょこうは1しゅうかんぐらいのよていです。",
+            "romaji": "Ryokou wa isshuukan gurai no yotei desu.",
+            "bn": "ভ্রমণটি প্রায় এক সপ্তাহের পরিকল্পনা।"
+          }
+        ]
+      }
+    }
+  ]
+}

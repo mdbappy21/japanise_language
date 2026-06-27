@@ -1,0 +1,123 @@
+{
+  "lessonId": 44,
+  "title": "Lesson 44",
+  "subtitle": "Too Much, Easy/Difficult, Making Changes, and Choosing",
+  "totalRules": 4,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "～すぎます (Too much / Excessive)",
+      "shortMeaning": "অতিরিক্ত হয়ে যাওয়া",
+      "content": {
+        "meaning": "কোনো কাজ, অবস্থা বা গুণ অতিরিক্ত হয়ে গেছে বা সীমা ছাড়িয়ে গেছে বোঝাতে ～すぎます ব্যবহার করা হয়।",
+        "structure": [
+          "Verb (ます-stem) + すぎます",
+          "い-Adjective (remove い) + すぎます",
+          "な-Adjective (remove な) + すぎます"
+        ],
+        "explanation": [
+          "কোনো কিছু অতিরিক্ত মাত্রায় হওয়া বোঝায়।",
+          "すぎます যুক্ত হওয়ার পরে এটি Group 2 Verb হিসেবে ব্যবহার করা হয়।",
+          "পরবর্তী Verb form-এ রূপান্তর করতে হলে Group 2 Verb-এর নিয়ম অনুসরণ করতে হবে।"
+        ],
+        "examples": [
+          {
+            "jp": "あさごはんをたべすぎる。",
+            "romaji": "Asagohan o tabesugiru.",
+            "bn": "সকালের খাবার অতিরিক্ত খেয়ে ফেলেছি।"
+          }
+        ],
+        "note": "～すぎます যুক্ত Verb সবসময় Group 2 Verb হিসেবে গণ্য হবে।"
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "～やすい / ～にくい",
+      "shortMeaning": "সহজ / কঠিন",
+      "content": {
+        "meaning": "কোনো কাজ করা সহজ বা কঠিন বোঝাতে ব্যবহৃত হয়।",
+        "structure": [
+          "Verb (ます-stem) + やすい",
+          "Verb (ます-stem) + にくい"
+        ],
+        "explanation": [
+          "～やすい = করা সহজ।",
+          "～にくい = করা কঠিন।",
+          "やすい এবং にくい উভয়ই い-Adjective।",
+          "এর পরে Verb বসলে い বাদ দিয়ে く করে বসবে।",
+          "এর পরে Adjective বসলে い বাদ দিয়ে くて হবে।"
+        ],
+        "examples": [
+          {
+            "jp": "あさごはんをたべやすいです。",
+            "romaji": "Asagohan o tabeyasui desu.",
+            "bn": "সকালের খাবার খাওয়া সহজ।"
+          },
+          {
+            "jp": "にほんごをべんきょうしやすいです。",
+            "romaji": "Nihongo o benkyō shiyasui desu.",
+            "bn": "জাপানি ভাষা পড়া সহজ।"
+          },
+          {
+            "jp": "このくすりはさとうをいれると、のみやすくなりますよ。",
+            "romaji": "Kono kusuri wa satō o ireru to, nomiyasuku narimasu yo.",
+            "bn": "এই ওষুধে চিনি মিশালে পান করা সহজ হয়ে যায়।"
+          },
+          {
+            "jp": "このコップはわれにくくてあんぜんですよ。",
+            "romaji": "Kono koppu wa warenikukute anzen desu yo.",
+            "bn": "এই গ্লাসটি সহজে ভাঙে না, তাই নিরাপদ।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "～にします (Make / Change into)",
+      "shortMeaning": "কোনো কিছু পরিবর্তন করা",
+      "content": {
+        "meaning": "কোনো বস্তু বা অবস্থা পরিবর্তন করা বা কোনো কিছু নির্দিষ্ট অবস্থায় নিয়ে যাওয়া বোঝাতে ব্যবহৃত হয়।",
+        "structure": [
+          "Noun を + い-Adjective (remove い) + く + します",
+          "Noun を + な-Adjective (remove な) + に + します",
+          "Noun を + Noun + に + します"
+        ],
+        "explanation": [
+          "～なります দ্বারা পরিবর্তন হয়ে যাওয়া বোঝায়।",
+          "～します দ্বারা নিজে পরিবর্তন করা বোঝায়।"
+        ],
+        "examples": [
+          {
+            "jp": "おとをおおきくします。",
+            "romaji": "Oto o ōkiku shimasu.",
+            "bn": "শব্দ বাড়াচ্ছি।"
+          },
+          {
+            "jp": "へやをきれいにします。",
+            "romaji": "Heya o kirei ni shimasu.",
+            "bn": "ঘর পরিষ্কার করছি।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "Noun にします",
+      "shortMeaning": "পছন্দ বা নির্বাচন করা",
+      "content": {
+        "meaning": "কোনো কিছু নির্বাচন করা, পছন্দ করা বা সিদ্ধান্ত নেওয়া বোঝাতে ব্যবহৃত হয়।",
+        "structure": "Noun + にします",
+        "explanation": [
+          "অর্ডার দেওয়া, নির্বাচন করা বা সিদ্ধান্ত জানানোর সময় খুব বেশি ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "へやはシングルにしますか、ツインにしますか。",
+            "romaji": "Heya wa shinguru ni shimasu ka, tsuin ni shimasu ka.",
+            "bn": "আপনি কি সিঙ্গেল রুম নেবেন, নাকি টুইন রুম?"
+          }
+        ]
+      }
+    }
+  ]
+}

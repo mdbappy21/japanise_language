@@ -1,4 +1,4 @@
-import 'package:japanise_language/data/model/verb_group_model.dart';
+import 'package:japanise_language/data/model/verb/verb_group_model.dart';
 import 'package:japanise_language/data/services/asset_service.dart';
 
 class VerbRepository {

@@ -1,0 +1,111 @@
+{
+  "lessonId": 42,
+  "title": "Lesson 42",
+  "subtitle": "Purpose, Usage, Minimum & Maximum, and によって",
+  "totalRules": 4,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "Verb Dictionary Form + ために / Noun の + ために",
+      "shortMeaning": "উদ্দেশ্যে / জন্য",
+      "content": {
+        "meaning": "ভবিষ্যতে কোনো লক্ষ্য বা উদ্দেশ্য পূরণের জন্য বর্তমানে কোনো কাজ করা বোঝাতে ために ব্যবহার করা হয়।",
+        "structure": [
+          "Verb (Dictionary Form) + ために",
+          "Noun + の + ために"
+        ],
+        "explanation": [
+          "কোনো নির্দিষ্ট লক্ষ্য অর্জনের উদ্দেশ্য প্রকাশ করে।",
+          "Verb হলে Dictionary Form ব্যবহার হয়।",
+          "Noun হলে の যোগ করে ために বসে।",
+          "ように এর সাথে অর্থ কাছাকাছি হলেও ように ধীরে ধীরে কোনো অবস্থায় পৌঁছানো বোঝায়, আর ために নির্দিষ্ট উদ্দেশ্য বোঝায়।",
+          "Potential Verb বা Negative Verb হলে সাধারণত ように ব্যবহৃত হয়।",
+          "なる ক্ষেত্রে ために এবং ように—উভয়ের আগেই Dictionary Form ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "じぶんのみせをもつために、ちょきんしています。",
+            "romaji": "Jibun no mise o motsu tame ni, chokin shiteimasu.",
+            "bn": "নিজের দোকান করার জন্য টাকা জমাচ্ছি।"
+          },
+          {
+            "jp": "じぶんのみせがもてるように、ちょきんしています。",
+            "romaji": "Jibun no mise ga moteru yō ni, chokin shiteimasu.",
+            "bn": "নিজের দোকান পেতে পারার জন্য টাকা জমাচ্ছি।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "Verb Dictionary Form + のに / Noun + に",
+      "shortMeaning": "কোনো কিছুর ব্যবহার বা উদ্দেশ্য",
+      "content": {
+        "meaning": "কোনো জিনিস কী কাজে ব্যবহৃত হয় বা কোনো কাজ সম্পন্ন করার জন্য উপযুক্ত তা বোঝাতে ব্যবহৃত হয়।",
+        "structure": [
+          "Verb (Dictionary Form) + のに",
+          "Noun + に"
+        ],
+        "explanation": [
+          "ব্যবহার, উদ্দেশ্য বা উপযোগিতা প্রকাশ করে।",
+          "প্রায়ই つかいます, いいです, べんりです, やくにたちます, じかんがかかります ইত্যাদির সাথে ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "このはさみははなをきるのにつかいます。",
+            "romaji": "Kono hasami wa hana o kiru no ni tsukaimasu.",
+            "bn": "এই কাঁচিটি ফুল কাটার জন্য ব্যবহার করা হয়।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "Quantifier + は / Quantifier + も",
+      "shortMeaning": "ন্যূনতম ও সর্বোচ্চ পরিমাণ",
+      "content": {
+        "meaning": "Quantifier + は দ্বারা কমপক্ষে (minimum) এবং Quantifier + も দ্বারা অন্তত/এত বেশি বা সর্বোচ্চ (emphasis on large amount) বোঝানো হয়।",
+        "structure": [
+          "Quantifier + は",
+          "Quantifier + も"
+        ],
+        "explanation": [
+          "～は → কমপক্ষে / অন্তত।",
+          "～も → অনেক বেশি / সর্বোচ্চ / প্রত্যাশার চেয়ে বেশি।"
+        ],
+        "examples": [
+          {
+            "jp": "わたしはボーナスのはんぶんはちょきんするつもりです。",
+            "romaji": "Watashi wa bōnasu no hanbun wa chokin suru tsumori desu.",
+            "bn": "আমি বোনাসের অন্তত অর্ধেক টাকা সঞ্চয় করার পরিকল্পনা করেছি।"
+          },
+          {
+            "jp": "えっ、はんぶんもちょきんするんですか。",
+            "romaji": "E, hanbun mo chokin surun desu ka?",
+            "bn": "কি! এতটা, অর্থাৎ অর্ধেকও সঞ্চয় করবেন?"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "Noun + によって",
+      "shortMeaning": "কার দ্বারা / আবিষ্কার বা উদ্ভাবন",
+      "content": {
+        "meaning": "কোনো কিছু কে আবিষ্কার করেছেন, উদ্ভাবন করেছেন, তৈরি করেছেন বা কোনো ঘটনার কর্তা বোঝাতে によって ব্যবহৃত হয়।",
+        "structure": "Person / Organization + によって",
+        "explanation": [
+          "Passive বাক্যের সাথে বেশি ব্যবহৃত হয়।",
+          "আবিষ্কার, উদ্ভাবন, সৃষ্টি বা নির্মাণকারীর পরিচয় দিতে ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "チキンラーメンは1998ねんにあんどうももふくさんによってはつめいされました。",
+            "romaji": "Chikin rāmen wa sen kyūhyaku kyūjū hachi nen ni Andō Momofuku-san ni yotte hatsumei saremashita.",
+            "bn": "চিকেন রামেন ১৯৯৮ সালে আন্দো মোমোফুকু দ্বারা উদ্ভাবিত হয়েছিল।"
+          }
+        ]
+      }
+    }
+  ]
+}

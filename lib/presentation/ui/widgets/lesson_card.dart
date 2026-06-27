@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:japanise_language/data/model/kanji_lesson_item_model.dart';
+import 'package:japanise_language/data/model/kanji/kanji_lesson_item_model.dart';
 import 'package:japanise_language/presentation/ui/utils/app_colors.dart';
 
 class LessonCard extends StatelessWidget {

@@ -7,8 +7,10 @@ import 'package:japanise_language/presentation/state_holders/grammar_controller.
 import 'package:japanise_language/presentation/state_holders/home/splash_controller.dart';
 import 'package:japanise_language/presentation/state_holders/kana_animation_controller.dart';
 import 'package:japanise_language/presentation/state_holders/kana_controller.dart';
+import 'package:japanise_language/presentation/state_holders/kanji_day_controller.dart';
 import 'package:japanise_language/presentation/state_holders/kanji_detail_controller.dart';
 import 'package:japanise_language/presentation/state_holders/kanji_lesson_controller.dart';
+import 'package:japanise_language/presentation/state_holders/kanji_week_controller.dart';
 import 'package:japanise_language/presentation/state_holders/profile/profile_controller.dart';
 import 'package:japanise_language/presentation/state_holders/verb_controller.dart';
 import 'package:japanise_language/presentation/state_holders/vocabulary_controller.dart';
@@ -29,10 +31,10 @@ class ControllerBinder extends Bindings {
 
 
     Get.lazyPut(() => KanjiRepository(Get.find()),fenix: true);
-
     Get.lazyPut(() => KanjiLessonController(Get.find()),fenix: true);
-
     Get.lazyPut(() => KanjiDetailController(Get.find()),fenix: true);
+    Get.lazyPut(() => KanjiWeekController(Get.find()));
+    Get.lazyPut(() => KanjiDayController(Get.find()));
 
     Get.lazyPut<VocabularyRepository>(() => VocabularyRepository((Get.find())),fenix: true);
 
@@ -49,6 +51,7 @@ class ControllerBinder extends Bindings {
     Get.lazyPut<KanaAnimationController>(() => KanaAnimationController(),fenix: true);
     Get.lazyPut(() => VerbRepository(Get.find()),fenix:true);
     Get.lazyPut(() => VerbController(Get.find()),fenix: true);
+
 
 
 

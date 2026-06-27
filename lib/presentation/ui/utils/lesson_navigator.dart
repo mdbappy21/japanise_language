@@ -8,6 +8,7 @@ import 'package:japanise_language/presentation/ui/screens/grammar/grammar_lesson
 import 'package:japanise_language/presentation/ui/screens/kana_screen.dart';
 
 import 'package:japanise_language/presentation/ui/screens/kanji/kanji_lesson_screen.dart';
+import 'package:japanise_language/presentation/ui/screens/kanji/kanji_week_screen.dart';
 import 'package:japanise_language/presentation/ui/screens/verb_screen.dart';
 import 'package:japanise_language/presentation/ui/screens/vocabulary/vocabulary_lessons_screen.dart';
 
@@ -27,7 +28,21 @@ class LessonNavigator {
         break;
 
       case 'কাঞ্জি':
-        Get.to(() => KanjiLessonScreen(level: level.level));
+        final currentLevel = level.level.toLowerCase();
+
+        if (currentLevel == 'n5' || currentLevel == 'n4') {
+          Get.to(
+                () => KanjiLessonScreen(
+              level: level.level,
+            ),
+          );
+        } else {
+          Get.to(
+                () => KanjiWeekScreen(
+              level: level.level,
+            ),
+          );
+        }
         break;
 
       case 'শব্দভাণ্ডার':

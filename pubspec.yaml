@@ -24,6 +24,8 @@ dependencies:
   flutter_svg: ^2.3.0
   path_parsing: ^1.1.0
   flutter_tts: ^4.2.5
+  flutter_dotenv: ^6.0.1
+  google_generative_ai: ^0.4.7
 
 dev_dependencies:
   flutter_test:
@@ -40,9 +42,17 @@ flutter:
     - assets/json/n1/
     - assets/json/n2/
     - assets/json/n3/
+    - assets/json/n3/kanji/
+    - assets/json/n3/kanji/week_1/
+    - assets/json/n3/kanji/week_2/
+    - assets/json/n3/kanji/week_3/
+    - assets/json/n3/kanji/week_4/
+    - assets/json/n3/kanji/week_5/
+    - assets/json/n3/kanji/week_6/
     - assets/json/n4/
     - assets/json/n4/kanji/
     - assets/json/n4/vocabulary/
+    - assets/json/n4/grammar/
     - assets/json/n5/
     - assets/json/n5/kanji/
     - assets/json/n5/vocabulary/
@@ -53,6 +63,7 @@ flutter:
     - assets/json/katakana/
     - assets/strokes/hiragana/
     - assets/strokes/katakana/
+    - .env
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:japanise_language/data/model/kanji_lesson_list_model.dart';
+import 'package:japanise_language/data/model/kanji/kanji_lesson_list_model.dart';
 import 'package:japanise_language/presentation/state_holders/kanji_lesson_controller.dart';
 import 'package:japanise_language/presentation/ui/screens/kanji/kanji_detail_screen.dart';
 import 'package:japanise_language/presentation/ui/widgets/custom_app_bar.dart';
@@ -96,11 +96,14 @@ class _KanjiLessonScreenState extends State<KanjiLessonScreen> {
                         isPremiumUser: false,
 
                         onTap: () {
-                          Get.to(
-                                () => KanjiDetailScreen(
-                              level: widget.level,
-                              lesson: lesson,
-                            ),
+                          Get.to(() =>
+                              KanjiDetailScreen(
+                                level: widget.level,
+                                title: lesson.title,
+                                file: lesson.file,
+                                kanjiCount: lesson.kanjiCount,
+
+                              ),
                           );
                         },
 

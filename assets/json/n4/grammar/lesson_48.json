@@ -1,0 +1,124 @@
+{
+  "lessonId": 48,
+  "title": "Lesson 48",
+  "subtitle": "Causative Form (～せます / ～させます)",
+  "totalRules": 4,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "Causative Form (～せます / ～させます)",
+      "shortMeaning": "করানো / করতে দেওয়া / বাধ্য করা",
+      "content": {
+        "meaning": "কর্তা অন্য কাউকে কোনো কাজ করতে বাধ্য করা, অনুমতি দেওয়া বা নিজের ইচ্ছামতো কোনো কাজ করানো বোঝাতে Causative Form ব্যবহৃত হয়।",
+        "structure": [
+          "Group 1: い-row → あ-row + せます",
+          "Group 2: ます বাদ দিয়ে + させます",
+          "Group 3: します → させます",
+          "Group 3: きます → こさせます"
+        ],
+        "conjugation": [
+          {
+            "group": "Group 1",
+            "example": "いきます → いかせます"
+          },
+          {
+            "group": "Group 2",
+            "example": "たべます → たべさせます"
+          },
+          {
+            "group": "Group 3",
+            "example": "します → させます"
+          },
+          {
+            "group": "Group 3",
+            "example": "きます → こさせます"
+          }
+        ],
+        "note": "Causative Form-এর সব Verb Group 2-এর মতো Conjugation হয়।",
+        "examples": [
+          {
+            "jp": "かかせます。",
+            "romaji": "Kakasemasu.",
+            "bn": "লিখতে দিই / লিখাই।"
+          },
+          {
+            "jp": "かかせる → かかせて → かかせない",
+            "romaji": "Kakaseru → Kakasete → Kakasenai",
+            "bn": "Causative Verb-এর অন্যান্য রূপ।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "N(Person) を + Causative Intransitive Verb",
+      "shortMeaning": "কাউকে কোথাও যেতে / চলতে / দাঁড়াতে ইত্যাদি বাধ্য বা অনুমতি দেওয়া",
+      "content": {
+        "meaning": "যদি Causative Verb Intransitive হয়, তাহলে Person-এর পরে を ব্যবহৃত হয়।",
+        "structure": [
+          "N(Person) を + Place へ / を + Causative Intransitive Verb"
+        ],
+        "note": [
+          "Person-এর পরে を",
+          "Place-এর পরে へ অথবা を (Verb অনুযায়ী)"
+        ],
+        "examples": [
+          {
+            "jp": "ぶちょうはミラさんをアメリカへしゅっちょうさせます。",
+            "romaji": "Buchō wa Mira-san o Amerika e shucchō sasemasu.",
+            "bn": "ম্যানেজার মিরাকে আমেরিকায় ব্যবসায়িক সফরে পাঠাচ্ছেন।"
+          },
+          {
+            "jp": "わたしはこどもにみちのみぎがわをあるかせます。",
+            "romaji": "Watashi wa kodomo ni michi no migigawa o arukasemasu.",
+            "bn": "আমি বাচ্চাদের রাস্তার ডান দিক দিয়ে হাঁটতে বলি।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "N1(Person) に N2(Object) を + Causative Transitive Verb",
+      "shortMeaning": "কাউকে কিছু করতে বাধ্য / অনুমতি দেওয়া",
+      "content": {
+        "meaning": "যদি Verb Transitive হয়, তাহলে Person-এর পরে に এবং Object-এর পরে を ব্যবহৃত হয়।",
+        "structure": [
+          "N1(Person) に",
+          "N2(Object) を",
+          "Causative Transitive Verb"
+        ],
+        "examples": [
+          {
+            "jp": "せんせいはせいとにじゆうにいけんをいわせました。",
+            "romaji": "Sensei wa seito ni jiyū ni iken o iwasemashita.",
+            "bn": "শিক্ষক ছাত্র-ছাত্রীদের স্বাধীনভাবে মতামত প্রকাশ করতে দিয়েছিলেন।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "Causative て-form + いただけませんか",
+      "shortMeaning": "খুব ভদ্রভাবে অনুমতি বা সহযোগিতা চাওয়া",
+      "content": {
+        "meaning": "কাউকে অত্যন্ত ভদ্রভাবে কোনো কাজ করতে দেওয়ার বা সহযোগিতা করার অনুরোধ করতে ব্যবহৃত হয়।",
+        "structure": [
+          "Causative Verb (て-form) + いただけませんか"
+        ],
+        "examples": [
+          {
+            "jp": "いいせんせいをしょうかいしていただけませんか。",
+            "romaji": "Ii sensei o shōkai shite itadakemasen ka.",
+            "bn": "দয়া করে একজন ভালো শিক্ষকের সঙ্গে পরিচয় করিয়ে দেবেন কি?"
+          },
+          {
+            "jp": "ともだちのけっこんしきがあるので、はやくかえらせていただけませんか。",
+            "romaji": "Tomodachi no kekkonshiki ga aru node, hayaku kaerasete itadakemasen ka.",
+            "bn": "বন্ধুর বিয়ে আছে, তাই দয়া করে আমাকে একটু তাড়াতাড়ি বাড়ি ফিরতে দেবেন কি?"
+          }
+        ],
+        "note": "এটি Lesson 26-এর ～ていただけませんか থেকে আরও নির্দিষ্ট, যেখানে নিজের কোনো কারণে অনুমতি চাওয়া হয়।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "lessonId": 37,
+  "title": "Lesson 37",
+  "subtitle": "Passive Voice & Material Expressions",
+  "totalRules": 5,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "Passive Verbs (受身形・うけみけい)",
+      "shortMeaning": "কোনো কাজ অন্যের দ্বারা সম্পন্ন হওয়া",
+      "content": {
+        "meaning": "যখন কর্তা নিজে কাজটি করে না, বরং অন্য ব্যক্তি বা বস্তুর দ্বারা কাজটি সম্পন্ন হয়, তখন Passive Verb ব্যবহার করা হয়।",
+        "structure": [
+          "Group 1: ます-এর আগে い→あ + れます",
+          "Group 2: ます বাদ দিয়ে + られます",
+          "Group 3: します → されます, きます → こられます"
+        ],
+        "explanation": [
+          "Passive Form-এ কর্তা কাজের প্রাপক হয়।",
+          "Group 1: শেষের い-ধ্বনি あ-ধ্বনিতে পরিবর্তন করে れます যোগ হয়।",
+          "Group 2: Potential Form-এর মতো られます যোগ হয়।",
+          "Group 3: する → される, くる → こられる।"
+        ],
+        "examples": [
+          {
+            "jp": "かきます → かかれます。",
+            "romaji": "Kakimasu → Kakaremasu.",
+            "bn": "লেখা হয়।"
+          },
+          {
+            "jp": "たべます → たべられます。",
+            "romaji": "Tabemasu → Taberaremasu.",
+            "bn": "খাওয়া হয়।"
+          },
+          {
+            "jp": "します → されます。",
+            "romaji": "Shimasu → Saremasu.",
+            "bn": "করা হয়।"
+          },
+          {
+            "jp": "きます → こられます。",
+            "romaji": "Kimasu → Koraremasu.",
+            "bn": "আসা হয়।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "N1(Person) は N2(Person) に Passive Verb",
+      "shortMeaning": "অন্যের দ্বারা কাজ হওয়া",
+      "content": {
+        "meaning": "কোনো ব্যক্তি অন্য একজনের দ্বারা কোনো কাজের শিকার হলে এই গঠন ব্যবহার করা হয়।",
+        "structure": "N1(Person) は N2(Person) に Passive Verb",
+        "explanation": [
+          "N1 = যার উপর কাজটি হয়েছে।",
+          "N2 = যে ব্যক্তি কাজটি করেছে।",
+          "Agent-এর পরে に particle ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "わたしはせんせいにほめられました。",
+            "romaji": "Watashi wa sensei ni homeraremashita.",
+            "bn": "আমি শিক্ষকের দ্বারা প্রশংসিত হয়েছিলাম।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "N1(Person) は N2(Person) に N3 を Passive Verb",
+      "shortMeaning": "নিজের কোনো জিনিস অন্যের দ্বারা ক্ষতিগ্রস্ত হওয়া",
+      "content": {
+        "meaning": "যখন N2-এর কারণে N1-এর কোনো বস্তু বা সম্পত্তির উপর কাজ হয়, তখন N3 দিয়ে সেই বস্তু বোঝানো হয়।",
+        "structure": "N1(Person) は N2(Person) に N3 を Passive Verb",
+        "explanation": [
+          "N1 = ক্ষতিগ্রস্ত ব্যক্তি।",
+          "N2 = যে ব্যক্তি কাজটি করেছে।",
+          "N3 = যে বস্তুটির উপর কাজ হয়েছে।"
+        ],
+        "examples": [
+          {
+            "jp": "わたしはいもうとにパソコンをこわされました。",
+            "romaji": "Watashi wa imōto ni pasokon o kowasaremashita.",
+            "bn": "আমার কম্পিউটারটি আমার ছোট বোনের দ্বারা ভেঙে গেছে।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "ruleTitle": "Passive with Tangible & Intangible Nouns",
+      "shortMeaning": "স্পর্শযোগ্য ও অস্পর্শযোগ্য Noun",
+      "content": {
+        "meaning": "Passive বাক্যে Tangible (স্পর্শযোগ্য) এবং Intangible (অস্পর্শযোগ্য) Noun-এর জন্য আলাদা particle ব্যবহৃত হয়।",
+        "structure": [
+          "Tangible Noun + が + Passive Verb",
+          "Intangible Noun + は + Passive Verb"
+        ],
+        "explanation": [
+          "Tangible Noun (স্পর্শ করা যায়) হলে が ব্যবহৃত হয়।",
+          "Intangible Noun (ধারণা, প্রযুক্তি, ইত্যাদি) হলে は ব্যবহৃত হয়।"
+        ],
+        "examples": [
+          {
+            "jp": "おおさかでてんらんかいがひらかれました。",
+            "romaji": "Ōsaka de tenrankai ga hirakaremashita.",
+            "bn": "ওসাকায় প্রদর্শনী অনুষ্ঠিত হয়েছিল।"
+          },
+          {
+            "jp": "でんわは19せいきにはつめいされました。",
+            "romaji": "Denwa wa jūkyū seiki ni hatsumei saremashita.",
+            "bn": "টেলিফোন উনিশ শতকে উদ্ভাবন করা হয়েছিল।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "ruleTitle": "N からつくります / N でつくります",
+      "shortMeaning": "কোন উপাদান দিয়ে তৈরি",
+      "content": {
+        "meaning": "কোনো বস্তু কোন উপাদান দিয়ে তৈরি হয়েছে তা বোঝাতে から অথবা で ব্যবহার করা হয়।",
+        "structure": [
+          "N + からつくります",
+          "N + でつくります"
+        ],
+        "explanation": [
+          "から → মূল উপাদান সম্পূর্ণ পরিবর্তিত হয়ে নতুন বস্তু তৈরি হলে।",
+          "で → মূল উপাদানের রূপ এখনও বোঝা গেলে।"
+        ],
+        "examples": [
+          {
+            "jp": "ビルはむぎからつくります。",
+            "romaji": "Bīru wa mugi kara tsukurimasu.",
+            "bn": "বিয়ার গম থেকে তৈরি করা হয়।"
+          },
+          {
+            "jp": "にほんのいえはきでつくります。",
+            "romaji": "Nihon no ie wa ki de tsukurimasu.",
+            "bn": "জাপানের বাড়ি কাঠ দিয়ে তৈরি করা হয়।"
+          }
+        ]
+      }
+    }
+  ]
+}

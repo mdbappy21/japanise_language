@@ -1,0 +1,98 @@
+{
+  "lessonId": 45,
+  "title": "Lesson 45",
+  "subtitle": "Alternative Condition (ばあいは) & Unexpected Result (のに)",
+  "totalRules": 2,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "～ばあいは (In case / If)",
+      "shortMeaning": "যদি এমন হয় / সে ক্ষেত্রে",
+      "content": {
+        "meaning": "কোনো পরিস্থিতি বা শর্ত ঘটলে তার বিকল্প ব্যবস্থা বা পরবর্তী করণীয় বোঝাতে ～ばあいは ব্যবহার করা হয়। এটি একটি Noun হিসেবে কাজ করে।",
+        "structure": [
+          "Verb (Dictionary Form) + ばあいは",
+          "Verb (ない Form) + ばあいは",
+          "Verb (た Form) + ばあいは",
+          "い-Adjective + ばあいは",
+          "な-Adjective + な + ばあいは",
+          "Noun + の + ばあいは"
+        ],
+        "explanation": [
+          "Sentence-এর মাঝখানে ব্যবহৃত হয়।",
+          "কোনো কাজ করতে পারা বা না পারার ক্ষেত্রে বিকল্প ব্যবস্থা বোঝায়।",
+          "বাংলায় অর্থ: 'যদি এমন হয়', 'সে ক্ষেত্রে', 'In case'."
+        ],
+        "examples": [
+          {
+            "jp": "かいぎにまにあわないばあいは、れんらくしてください。",
+            "romaji": "Kaigi ni maniawanai baai wa, renraku shite kudasai.",
+            "bn": "মিটিংয়ে সময়মতো আসতে না পারলে দয়া করে যোগাযোগ করবেন।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "～のに (Although / Even though)",
+      "shortMeaning": "যদিও / তবুও",
+      "content": {
+        "meaning": "কোনো কাজ বা অবস্থা থাকা সত্ত্বেও প্রত্যাশিত ফল না হওয়া বা বিপরীত ফল হওয়া বোঝাতে ～のに ব্যবহার করা হয়।",
+        "structure": [
+          "Verb (Plain Form) + のに",
+          "い-Adjective (Plain Form) + のに",
+          "な-Adjective + な + のに",
+          "Noun + な + のに"
+        ],
+        "explanation": [
+          "প্রথম অংশে একটি কাজ বা অবস্থা প্রকাশ করা হয়।",
+          "দ্বিতীয় অংশে প্রত্যাশার বিপরীত ফলাফল প্রকাশ করা হয়।",
+          "সাধারণত のに-এর পরের বাক্যের Verb Negative হয়, তবে সব সময় নয়।"
+        ],
+        "examples": [
+          {
+            "jp": "やくそくをしたのに、かのじょはきませんでした。",
+            "romaji": "Yakusoku o shita noni, kanojo wa kimasen deshita.",
+            "bn": "প্রতিশ্রুতি থাকা সত্ত্বেও সে আসেনি।"
+          }
+        ],
+        "notes": [
+          {
+            "title": "Note 1",
+            "content": [
+              "এই অর্থে ～が ব্যবহার করেও বাক্য গঠন করা যায়।",
+              "Verb ও Adjective-এর Plain Form-এর পরে が বসে।",
+              "Noun-এর ক্ষেত্রে সরাসরি Noun + が ব্যবহৃত হয়।"
+            ],
+            "examples": [
+              {
+                "jp": "よくべんきょうしたのに、しけんにごうかくしませんでした。",
+                "romaji": "Yoku benkyō shita noni, shiken ni gōkaku shimasen deshita.",
+                "bn": "অনেক পড়াশোনা করা সত্ত্বেও পরীক্ষায় পাশ করতে পারিনি।"
+              },
+              {
+                "jp": "よくべんきょうしましたが、しけんにごうかくしませんでした。",
+                "romaji": "Yoku benkyō shimashita ga, shiken ni gōkaku shimasen deshita.",
+                "bn": "অনেক পড়াশোনা করেছি, কিন্তু পরীক্ষায় পাশ করতে পারিনি।"
+              }
+            ]
+          },
+          {
+            "title": "Note 2",
+            "content": [
+              "Verb て-form + も দ্বারাও 'যদিও / হলেও' অর্থ প্রকাশ করা যায়।",
+              "এই ধরনের বাক্যে のに ব্যবহার করা যায় না।"
+            ],
+            "examples": [
+              {
+                "jp": "あしたあめがふってもサッカーをします。",
+                "romaji": "Ashita ame ga futte mo sakkā o shimasu.",
+                "bn": "আগামীকাল বৃষ্টি হলেও ফুটবল খেলব।"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

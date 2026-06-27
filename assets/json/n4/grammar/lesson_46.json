@@ -1,0 +1,112 @@
+{
+  "lessonId": 46,
+  "title": "Lesson 46",
+  "subtitle": "ところです・ばかりです・はずです",
+  "totalRules": 3,
+  "rules": [
+    {
+      "id": 1,
+      "ruleTitle": "～ところです (Just about to / In the middle of / Just finished)",
+      "shortMeaning": "ঠিক এখন / এইমাত্র / এখনই",
+      "content": {
+        "meaning": "কোন কাজ শুরু হওয়ার ঠিক আগে, চলাকালীন বা শেষ হওয়ার ঠিক পরের মুহূর্ত বোঝাতে ～ところです ব্যবহার করা হয়। সাধারণত বাক্যের শেষে বসে।",
+        "structure": [
+          "Verb (Dictionary Form) + ところです",
+          "Verb (て Form) + いる + ところです",
+          "Verb (た Form) + ところです"
+        ],
+        "explanation": [
+          "Dictionary Form + ところです → কাজটি এখনই শুরু হবে।",
+          "ている + ところです → কাজটি বর্তমানে চলছে।",
+          "た Form + ところです → কাজটি এইমাত্র শেষ হয়েছে।"
+        ],
+        "subRules": [
+          {
+            "title": "① Verb (Dictionary Form) + ところです",
+            "meaning": "এখনই কোনো কাজ শুরু করতে যাচ্ছি।",
+            "hint": "いまから、これから、ちょうど ইত্যাদি দিয়ে বাক্য শুরু হয়।",
+            "examples": [
+              {
+                "jp": "いまからにほんごをべんきょうするところです。",
+                "romaji": "Ima kara nihongo o benkyō suru tokoro desu.",
+                "bn": "এখন থেকে জাপানিজ ভাষা পড়তে যাচ্ছি।"
+              }
+            ]
+          },
+          {
+            "title": "② Verb (て Form) + いるところです",
+            "meaning": "কাজটি বর্তমানে চলছে।",
+            "hint": "いま দিয়ে বাক্য শুরু হয়।",
+            "examples": [
+              {
+                "jp": "いまあさごはんをたべているところです。",
+                "romaji": "Ima asagohan o tabete iru tokoro desu.",
+                "bn": "এখন সকালের খাবার খাচ্ছি।"
+              }
+            ]
+          },
+          {
+            "title": "③ Verb (た Form) + ところです",
+            "meaning": "এইমাত্র কাজটি শেষ হয়েছে।",
+            "hint": "たったいま দিয়ে বাক্য শুরু হয়।",
+            "examples": [
+              {
+                "jp": "たったいまうちへかえったところです。",
+                "romaji": "Tatta ima uchi e kaetta tokoro desu.",
+                "bn": "এইমাত্র বাড়িতে ফিরে এসেছি।"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "ruleTitle": "～ばかりです",
+      "shortMeaning": "এইমাত্র / সবে মাত্র",
+      "content": {
+        "meaning": "কোনো কাজ শেষ হওয়ার অল্প সময় পরে বা 'এইমাত্র' অর্থ প্রকাশ করতে ব্যবহৃত হয়।",
+        "structure": [
+          "Verb (た Form) + ばかりです"
+        ],
+        "explanation": [
+          "সাধারণত বাক্যের শেষে ব্যবহৃত হয়।",
+          "বাংলায় অর্থ: 'এইমাত্র', 'সবে মাত্র', 'Just did'."
+        ],
+        "examples": [
+          {
+            "jp": "さっきひるごはんをたべたばかりです。",
+            "romaji": "Sakki hirugohan o tabeta bakari desu.",
+            "bn": "সবে মাত্র দুপুরের খাবার খেলাম।"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "ruleTitle": "～はずです",
+      "shortMeaning": "মনে হয় / নিশ্চয়ই",
+      "content": {
+        "meaning": "দেখে, শুনে বা কোনো তথ্যের ভিত্তিতে যুক্তিসঙ্গত অনুমান বা প্রত্যাশা প্রকাশ করতে ～はずです ব্যবহার করা হয়।",
+        "structure": [
+          "Verb (Dictionary Form) + はずです",
+          "Verb (ない Form) + はずです",
+          "い-Adjective + はずです",
+          "な-Adjective + な + はずです",
+          "Noun + の + はずです"
+        ],
+        "explanation": [
+          "এটি অনুমান প্রকাশ করে।",
+          "বাংলায় অর্থ: 'মনে হয়', 'নিশ্চয়ই', 'Should be', 'Supposed to'."
+        ],
+        "examples": [
+          {
+            "jp": "やまださんはおさけをのむはずです。",
+            "romaji": "Yamada-san wa osake o nomu hazu desu.",
+            "bn": "ইয়ামাদা সাহেব মনে হয় মদ পান করেন।"
+          }
+        ]
+      }
+    }
+  ]
+}

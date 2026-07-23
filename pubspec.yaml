@@ -59,6 +59,7 @@ flutter:
     - assets/json/n5/grammar/
     - assets/json/n5/verbs/
     - assets/json/n5/lesson_mock_test/
+    - assets/json/n5/reading/
     - assets/json/alphabet/
     - assets/json/hiragana/
     - assets/json/katakana/

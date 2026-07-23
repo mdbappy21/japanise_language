@@ -11,6 +11,7 @@ import 'package:japanise_language/presentation/ui/screens/kana_screen.dart';
 import 'package:japanise_language/presentation/ui/screens/kanji/kanji_lesson_screen.dart';
 import 'package:japanise_language/presentation/ui/screens/kanji/kanji_week_screen.dart';
 import 'package:japanise_language/presentation/ui/screens/lesson_mock_test/lesson_mock_screen.dart';
+import 'package:japanise_language/presentation/ui/screens/reading/reading_screen.dart';
 import 'package:japanise_language/presentation/ui/screens/verb_screen.dart';
 import 'package:japanise_language/presentation/ui/screens/vocabulary/vocabulary_lessons_screen.dart';
 
@@ -33,17 +34,9 @@ class LessonNavigator {
         final currentLevel = level.level.toLowerCase();
 
         if (currentLevel == 'n5' || currentLevel == 'n4') {
-          Get.to(
-                () => KanjiLessonScreen(
-              level: level.level,
-            ),
-          );
+          Get.to(() => KanjiLessonScreen(level: level.level));
         } else {
-          Get.to(
-                () => KanjiWeekScreen(
-              level: level.level,
-            ),
-          );
+          Get.to(() => KanjiWeekScreen(level: level.level));
         }
         break;
 
@@ -68,7 +61,7 @@ class LessonNavigator {
         break;
 
       case 'Reading':
-        Get.snackbar('Coming Soon', 'Reading module is under development.');
+        Get.to(() => ReadingScreen(level: level.level.toLowerCase()));
         break;
 
       case 'Listening':

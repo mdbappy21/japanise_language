@@ -3,6 +3,7 @@ import 'package:japanise_language/data/services/kana_svg_service.dart';
 import 'package:japanise_language/data/services/kana_tts_service.dart';
 import 'package:japanise_language/data/utils/kana_repository.dart';
 import 'package:japanise_language/data/utils/lesson_mock_test_repository.dart';
+import 'package:japanise_language/data/utils/reading_repository.dart';
 import 'package:japanise_language/data/utils/verb_repository.dart';
 import 'package:japanise_language/presentation/state_holders/grammar_controller.dart';
 import 'package:japanise_language/presentation/state_holders/home/splash_controller.dart';
@@ -15,6 +16,7 @@ import 'package:japanise_language/presentation/state_holders/kanji_week_controll
 import 'package:japanise_language/presentation/state_holders/lesson_mock_controller.dart';
 import 'package:japanise_language/presentation/state_holders/mock_exam_controller.dart';
 import 'package:japanise_language/presentation/state_holders/profile/profile_controller.dart';
+import 'package:japanise_language/presentation/state_holders/reading_controller.dart';
 import 'package:japanise_language/presentation/state_holders/verb_controller.dart';
 import 'package:japanise_language/presentation/state_holders/vocabulary_controller.dart';
 import 'package:japanise_language/data/utils/grammar_repository.dart';
@@ -59,6 +61,9 @@ class ControllerBinder extends Bindings {
     Get.lazyPut<LessonMockTestRepository>(() => const LessonMockTestRepository(), fenix: true,);
     Get.lazyPut<LessonMockController>(() => LessonMockController(Get.find<LessonMockTestRepository>(),), fenix: true,);
     Get.lazyPut(() => MockExamController(), fenix: true);
+
+    Get.lazyPut<ReadingRepository>(() => ReadingRepository(), fenix: true,);
+    Get.lazyPut<ReadingController>(() => ReadingController(Get.find<ReadingRepository>(),),fenix: true,);
 
   }
 }

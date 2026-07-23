@@ -1,0 +1,318 @@
+{
+  "lessonId": 4,
+  "title": "4th Lesson (Mok test)",
+  "totalMarks": 65,
+  "overallPassMark": 30,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Vocabulary & Kanji",
+      "titleJapanese": "もじ・ごい・かんじ",
+      "timeLimit": 600,
+      "questionCount": 10,
+      "markPerQuestion": 2,
+      "passMark": 9,
+      "questions": [
+        {
+          "id": 1,
+          "question": "わたしは 6時に 起きます。",
+          "options": [
+            "おきます",
+            "ねます",
+            "はたらきます",
+            "やすみます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "question": "ぎんこうは 9時から 3時まで 働きます。",
+          "options": [
+            "はたらきます",
+            "おきます",
+            "ねます",
+            "やすみます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 3,
+          "question": "わたしは まいにち 勉強します。",
+          "options": [
+            "べんきょうします",
+            "おわります",
+            "はたらきます",
+            "おきます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 4,
+          "question": "今 何時ですか。",
+          "options": [
+            "いま",
+            "あさ",
+            "ひる",
+            "ばん"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 5,
+          "question": "わたしは 今日 べんきょうします。",
+          "options": [
+            "きょう",
+            "あした",
+            "きのう",
+            "けさ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 6,
+          "question": "（ ）は どこですか。",
+          "options": [
+            "ゆうびんきょく",
+            "デパート",
+            "ぎんこう",
+            "としょかん"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 7,
+          "question": "わたしは 12時に （ ）。",
+          "options": [
+            "ねます",
+            "おきます",
+            "はたらきます",
+            "やすみます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 8,
+          "question": "あしたは （ ）ですか。",
+          "options": [
+            "なんようび",
+            "なんにち",
+            "なんがつ",
+            "なんじ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 9,
+          "question": "ひるやすみは （ ）ですか。",
+          "options": [
+            "なんじ",
+            "なんぶん",
+            "いつ",
+            "どこ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 10,
+          "question": "わたしは （ ） 6じに おきます。",
+          "options": [
+            "まいあさ",
+            "まいばん",
+            "まいにち",
+            "きょう"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Grammar",
+      "titleJapanese": "ぶんぽう",
+      "timeLimit": 900,
+      "questionCount": 10,
+      "markPerQuestion": 3,
+      "passMark": 14,
+      "questions": [
+        {
+          "id": 11,
+          "question": "いま 7じ 10（ ）です。",
+          "options": [
+            "ぷん",
+            "ふん",
+            "ぶん",
+            "じ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 12,
+          "question": "わたしは 6じはん（ ）おきます。",
+          "options": [
+            "に",
+            "は",
+            "か",
+            "の"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 13,
+          "question": "ぎんこうは 9じ（ ）5じ（ ）です。",
+          "options": [
+            "から、まで",
+            "まで、から",
+            "に、は",
+            "は、に"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 14,
+          "question": "わたしは まいにち べんきょうし（ ）。",
+          "options": [
+            "ます",
+            "ません",
+            "ました",
+            "ませんでした"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 15,
+          "question": "きのう べんきょうし（ ）。",
+          "options": [
+            "ました",
+            "ます",
+            "ません",
+            "ませんでした"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 16,
+          "question": "わたしは ごぜん 4じ（ ）おきます。",
+          "options": [
+            "に",
+            "は",
+            "の",
+            "か"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 17,
+          "question": "あした 6じに おき（ ）。",
+          "options": [
+            "ます",
+            "ません",
+            "ました",
+            "ませんでした"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 18,
+          "question": "ぎんこうの やすみは どようび（ ）にちようびです。",
+          "options": [
+            "と",
+            "に",
+            "は",
+            "の"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 19,
+          "question": "Q: きのう べんきょうしましたか。\nA: はい、べんきょうし（ ）。",
+          "options": [
+            "ました",
+            "ます",
+            "ません",
+            "ませんでした"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 20,
+          "question": "Q: まいあさ なんじに おきますか。\nA: 6じ（ ）おきます。",
+          "options": [
+            "に",
+            "は",
+            "か",
+            "の"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Reading",
+      "titleJapanese": "どっかい",
+      "timeLimit": 600,
+      "questionCount": 3,
+      "markPerQuestion": 5,
+      "passMark": 7,
+      "passage": "わたしは まいあさ 6じに おきます。 9じから 5じまで はたらきます。 12じから 1じまで ひるやすみです。 きのうは べんきょうしませんでした。 ぎんこうの やすみは どようびと にちようびです。",
+      "questions": [
+        {
+          "id": 21,
+          "question": "わたしは なんじに おきますか。",
+          "options": [
+            "6じ",
+            "9じ",
+            "5じ",
+            "12じ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 22,
+          "question": "わたしは なんじから なんじまで はたらきますか。",
+          "options": [
+            "9じから 5じまで",
+            "12じから 1じまで",
+            "6じから 9じまで",
+            "5じから 12じまで"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 23,
+          "question": "ぎんこうの やすみは いつですか。",
+          "options": [
+            "どようびと にちようび",
+            "げつようびと かようび",
+            "すいようびと もくようび",
+            "きんようびと どようび"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    }
+  ]
+}

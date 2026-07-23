@@ -1,5 +1,5 @@
 {
-  "lessonId": 29,
+  "lessonId": 25,
   "title": "Day 01",
 
   "week": 5,
@@ -12,7 +12,7 @@
   "jlptLevel": "N3",
   "kanjis": [
     {
-      "id": 226,
+      "id": 505,
       "kanji": "礼",
       "meaning": "ধন্যবাদ, শিষ্টাচার, অভিবাদন",
       "meaningEn": "Thanks, Courtesy, Etiquette",
@@ -41,7 +41,7 @@
       ]
     },
     {
-      "id": 227,
+      "id": 506,
       "kanji": "伺",
       "meaning": "জিজ্ঞাসা করা, দেখা করতে যাওয়া (বিনয়ী)",
       "meaningEn": "Ask, Visit (Humble)",
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "id": 228,
+      "id": 507,
       "kanji": "遅",
       "meaning": "ধীর, দেরি হওয়া",
       "meaningEn": "Slow, Late",
@@ -109,7 +109,7 @@
       ]
     },
     {
-      "id": 229,
+      "id": 508,
       "kanji": "失",
       "meaning": "হারানো, ভুল করা",
       "meaningEn": "Lose, Mistake",
@@ -148,7 +148,7 @@
       ]
     },
     {
-      "id": 230,
+      "id": 509,
       "kanji": "汗",
       "meaning": "ঘাম",
       "meaningEn": "Sweat",
@@ -182,7 +182,7 @@
       ]
     },
     {
-      "id": 231,
+      "id": 510,
       "kanji": "念",
       "meaning": "অনুশোচনা, স্মরণ, চিন্তা",
       "meaningEn": "Regret, Thought, Remembrance",
@@ -216,7 +216,7 @@
       ]
     },
     {
-      "id": 232,
+      "id": 511,
       "kanji": "涙",
       "meaning": "অশ্রু, চোখের পানি",
       "meaningEn": "Tear",
@@ -250,7 +250,7 @@
       ]
     },
     {
-      "id": 233,
+      "id": 512,
       "kanji": "笑",
       "meaning": "হাসা, হাসি",
       "meaningEn": "Laugh, Smile",

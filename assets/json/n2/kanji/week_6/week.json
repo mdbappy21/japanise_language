@@ -1,0 +1,82 @@
+{
+  "week": 6,
+  "title": "Week 6",
+
+  "theme": "よむ",
+  "themeEn": "Reading",
+  "themeBn": "পড়া",
+
+  "jlptLevel": "N3",
+
+  "totalDays": 6,
+  "totalKanji": 48,
+
+  "days": [
+    {
+      "lessonId": 35,
+      "day": 1,
+      "title": "天気予報",
+      "titleEn": "The Weather Forecast",
+      "titleBn": "আবহাওয়ার পূর্বাভাস",
+      "kanjiStart": 281,
+      "kanjiEnd": 288,
+      "kanjiCount": 8,
+      "file": "day_01.json"
+    },
+    {
+      "lessonId": 36,
+      "day": 2,
+      "title": "求人広告",
+      "titleEn": "A Help-Wanted Ad",
+      "titleBn": "চাকরির বিজ্ঞাপন",
+      "kanjiStart": 289,
+      "kanjiEnd": 296,
+      "kanjiCount": 8,
+      "file": "day_02.json"
+    },
+    {
+      "lessonId": 37,
+      "day": 3,
+      "title": "スポーツ記事",
+      "titleEn": "A Sports Article",
+      "titleBn": "খেলাধুলার সংবাদ",
+      "kanjiStart": 297,
+      "kanjiEnd": 304,
+      "kanjiCount": 8,
+      "file": "day_03.json"
+    },
+    {
+      "lessonId": 38,
+      "day": 4,
+      "title": "経済",
+      "titleEn": "The Economy",
+      "titleBn": "অর্থনীতি",
+      "kanjiStart": 305,
+      "kanjiEnd": 312,
+      "kanjiCount": 8,
+      "file": "day_04.json"
+    },
+    {
+      "lessonId": 39,
+      "day": 5,
+      "title": "地球温暖化",
+      "titleEn": "Global Warming",
+      "titleBn": "বৈশ্বিক উষ্ণায়ন",
+      "kanjiStart": 313,
+      "kanjiEnd": 320,
+      "kanjiCount": 8,
+      "file": "day_05.json"
+    },
+    {
+      "lessonId": 40,
+      "day": 6,
+      "title": "政治",
+      "titleEn": "Politics",
+      "titleBn": "রাজনীতি",
+      "kanjiStart": 321,
+      "kanjiEnd": 328,
+      "kanjiCount": 8,
+      "file": "day_06.json"
+    }
+  ]
+}

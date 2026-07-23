@@ -1,5 +1,5 @@
 {
-  "lessonId": 27,
+  "lessonId": 24,
   "title": "Day 06",
 
   "week": 4,
@@ -13,7 +13,7 @@
 
   "kanjis": [
     {
-      "id": 211,
+      "id": 497,
       "kanji": "在",
       "meaning": "উপস্থিত থাকা, অবস্থান করা",
       "meaningEn": "Exist, Be Present",
@@ -57,7 +57,7 @@
       ]
     },
     {
-      "id": 212,
+      "id": 498,
       "kanji": "取",
       "meaning": "নেওয়া, গ্রহণ করা",
       "meaningEn": "Take, Receive",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "id": 213,
+      "id": 499,
       "kanji": "預",
       "meaning": "জমা রাখা, আমানত রাখা",
       "meaningEn": "Deposit, Entrust",
@@ -145,7 +145,7 @@
       ]
     },
     {
-      "id": 214,
+      "id": 500,
       "kanji": "衣",
       "meaning": "পোশাক",
       "meaningEn": "Clothing",
@@ -189,7 +189,7 @@
       ]
     },
     {
-      "id": 215,
+      "id": 501,
       "kanji": "参",
       "meaning": "অংশগ্রহণ করা, যাওয়া (বিনয়ী), আসা (বিনয়ী)",
       "meaningEn": "Participate, Go/Come (Humble)",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": 216,
+      "id": 502,
       "kanji": "達",
       "meaning": "পৌঁছানো, অগ্রগতি করা",
       "meaningEn": "Reach, Achieve",
@@ -277,7 +277,7 @@
       ]
     },
     {
-      "id": 217,
+      "id": 503,
       "kanji": "勤",
       "meaning": "কাজ করা, চাকরি করা",
       "meaningEn": "Work, Employment",
@@ -321,7 +321,7 @@
       ]
     },
     {
-      "id": 218,
+      "id": 504,
       "kanji": "帯",
       "meaning": "বেল্ট, বহন করা, অঞ্চল",
       "meaningEn": "Belt, Carry, Zone",

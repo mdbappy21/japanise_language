@@ -13,7 +13,7 @@
 
   "kanjis": [
     {
-      "id": 139,
+      "id": 432,
       "kanji": "材",
       "meaning": "উপাদান, উপকরণ",
       "meaningEn": "Material, Ingredient",
@@ -57,7 +57,7 @@
       ]
     },
     {
-      "id": 140,
+      "id": 433,
       "kanji": "卵",
       "meaning": "ডিম",
       "meaningEn": "Egg",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "id": 141,
+      "id": 434,
       "kanji": "乳",
       "meaning": "দুধ",
       "meaningEn": "Milk",
@@ -145,7 +145,7 @@
       ]
     },
     {
-      "id": 142,
+      "id": 435,
       "kanji": "粉",
       "meaning": "গুঁড়া, ময়দা",
       "meaningEn": "Powder, Flour",
@@ -189,7 +189,7 @@
       ]
     },
     {
-      "id": 143,
+      "id": 436,
       "kanji": "袋",
       "meaning": "ব্যাগ, থলে",
       "meaningEn": "Bag, Sack",
@@ -243,7 +243,7 @@
       ]
     },
     {
-      "id": 144,
+      "id": 437,
       "kanji": "混",
       "meaning": "মেশা, মিশ্রণ",
       "meaningEn": "Mix, Blend",
@@ -287,7 +287,7 @@
       ]
     },
     {
-      "id": 145,
+      "id": 438,
       "kanji": "焼",
       "meaning": "পোড়ানো, ভাজা",
       "meaningEn": "Bake, Grill",
@@ -331,7 +331,7 @@
       ]
     },
     {
-      "id": 146,
+      "id": 439,
       "kanji": "表",
       "meaning": "সামনের দিক, প্রকাশ",
       "meaningEn": "Surface, Front, Express",
@@ -385,7 +385,7 @@
       ]
     },
     {
-      "id": 147,
+      "id": 440,
       "kanji": "裏",
       "meaning": "পেছনের দিক, উল্টো দিক",
       "meaningEn": "Back, Reverse Side",

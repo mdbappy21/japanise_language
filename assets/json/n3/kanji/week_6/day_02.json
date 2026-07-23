@@ -1,5 +1,5 @@
 {
-  "lessonId": 37,
+  "lessonId": 32,
   "title": "Day 02",
 
   "week": 6,
@@ -13,7 +13,7 @@
 
   "kanjis": [
     {
-      "id": 289,
+      "id": 563,
       "kanji": "求",
       "meaning": "চাওয়া, দাবি করা, খোঁজা",
       "meaningEn": "Request, Seek, Demand",
@@ -57,7 +57,7 @@
       ]
     },
     {
-      "id": 290,
+      "id": 564,
       "kanji": "募",
       "meaning": "নিয়োগ করা, আহ্বান করা",
       "meaningEn": "Recruit, Invite",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "id": 291,
+      "id": 565,
       "kanji": "職",
       "meaning": "পেশা, চাকরি",
       "meaningEn": "Occupation, Job",
@@ -135,7 +135,7 @@
       ]
     },
     {
-      "id": 292,
+      "id": 566,
       "kanji": "容",
       "meaning": "বিষয়বস্তু, ধারণ করা",
       "meaningEn": "Contents, Contain",
@@ -169,7 +169,7 @@
       ]
     },
     {
-      "id": 293,
+      "id": 567,
       "kanji": "技",
       "meaning": "দক্ষতা, কৌশল, প্রযুক্তি",
       "meaningEn": "Skill, Technique, Technology",
@@ -203,7 +203,7 @@
       ]
     },
     {
-      "id": 294,
+      "id": 568,
       "kanji": "般",
       "meaning": "সাধারণ",
       "meaningEn": "General, Ordinary",
@@ -237,7 +237,7 @@
       ]
     },
     {
-      "id": 295,
+      "id": 569,
       "kanji": "務",
       "meaning": "দায়িত্ব, অফিসের কাজ",
       "meaningEn": "Duty, Office Work",
@@ -281,7 +281,7 @@
       ]
     },
     {
-      "id": 296,
+      "id": 570,
       "kanji": "課",
       "meaning": "বিভাগ, পাঠ",
       "meaningEn": "Section, Lesson",

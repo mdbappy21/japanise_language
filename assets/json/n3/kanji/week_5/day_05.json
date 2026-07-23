@@ -1,5 +1,5 @@
 {
-  "lessonId": 33,
+  "lessonId": 29,
   "title": "Day 05",
 
   "week": 5,
@@ -13,7 +13,7 @@
 
   "kanjis": [
     {
-      "id": 259,
+      "id": 538,
       "kanji": "痛",
       "meaning": "ব্যথা, ব্যথাযুক্ত",
       "meaningEn": "Pain, Painful",
@@ -52,7 +52,7 @@
       ]
     },
     {
-      "id": 260,
+      "id": 539,
       "kanji": "熱",
       "meaning": "জ্বর, তাপ, গরম",
       "meaningEn": "Heat, Fever, Hot",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "id": 261,
+      "id": 540,
       "kanji": "虫",
       "meaning": "পোকা, কীট",
       "meaningEn": "Insect, Bug",
@@ -125,7 +125,7 @@
       ]
     },
     {
-      "id": 262,
+      "id": 541,
       "kanji": "歯",
       "meaning": "দাঁত",
       "meaningEn": "Tooth, Teeth",
@@ -164,7 +164,7 @@
       ]
     },
     {
-      "id": 263,
+      "id": 542,
       "kanji": "治",
       "meaning": "চিকিৎসা করা, নিরাময় করা",
       "meaningEn": "Heal, Cure, Treat",
@@ -203,7 +203,7 @@
       ]
     },
     {
-      "id": 264,
+      "id": 543,
       "kanji": "汚",
       "meaning": "নোংরা, ময়লা",
       "meaningEn": "Dirty, Dirty/Stained",
@@ -237,7 +237,7 @@
       ]
     },
     {
-      "id": 265,
+      "id": 544,
       "kanji": "並",
       "meaning": "সারি, সারিবদ্ধ করা",
       "meaningEn": "Line Up, Arrange",
@@ -276,7 +276,7 @@
       ]
     },
     {
-      "id": 266,
+      "id": 545,
       "kanji": "他",
       "meaning": "অন্যান্য, অন্য",
       "meaningEn": "Other, Another",

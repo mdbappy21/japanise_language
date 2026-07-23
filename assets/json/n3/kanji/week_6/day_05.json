@@ -1,5 +1,5 @@
 {
-  "lessonId": 40,
+  "lessonId": 35,
   "title": "Day 05",
 
   "week": 6,
@@ -13,7 +13,7 @@
 
   "kanjis": [
     {
-      "id": 313,
+      "id": 587,
       "kanji": "化",
       "meaning": "পরিবর্তন, রূপান্তর",
       "meaningEn": "Change, Transform",
@@ -52,7 +52,7 @@
       ]
     },
     {
-      "id": 314,
+      "id": 588,
       "kanji": "比",
       "meaning": "তুলনা করা",
       "meaningEn": "Compare",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "id": 315,
+      "id": 589,
       "kanji": "原",
       "meaning": "উৎস, মূল, কাঁচামাল",
       "meaningEn": "Origin, Source, Raw Material",
@@ -115,7 +115,7 @@
       ]
     },
     {
-      "id": 316,
+      "id": 590,
       "kanji": "因",
       "meaning": "কারণ",
       "meaningEn": "Cause",
@@ -144,7 +144,7 @@
       ]
     },
     {
-      "id": 317,
+      "id": 591,
       "kanji": "際",
       "meaning": "আন্তর্জাতিক, সময়ে, উপলক্ষে",
       "meaningEn": "International, On the Occasion Of",
@@ -178,7 +178,7 @@
       ]
     },
     {
-      "id": 318,
+      "id": 592,
       "kanji": "議",
       "meaning": "আলোচনা, সভা",
       "meaningEn": "Discussion, Deliberation",
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "id": 319,
+      "id": 593,
       "kanji": "活",
       "meaning": "জীবন, কার্যকলাপ",
       "meaningEn": "Life, Activity",
@@ -246,7 +246,7 @@
       ]
     },
     {
-      "id": 320,
+      "id": 594,
       "kanji": "変",
       "meaning": "পরিবর্তন, বদলানো",
       "meaningEn": "Change",

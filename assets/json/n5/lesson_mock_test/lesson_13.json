@@ -1,0 +1,318 @@
+{
+  "lessonId": 13,
+  "title": "13th Lesson (Mock test)",
+  "totalMarks": 65,
+  "overallPassMark": 30,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Vocabulary & Kanji",
+      "titleJapanese": "もじ・ごい・かんじ",
+      "timeLimit": 600,
+      "questionCount": 10,
+      "markPerQuestion": 2,
+      "passMark": 9,
+      "questions": [
+        {
+          "id": 1,
+          "question": "わたしは じかんが ありますから、遊びます。",
+          "options": [
+            "あそびます",
+            "およぎます",
+            "つかれます",
+            "だします"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "question": "わたしは プールで 泳ぎます。",
+          "options": [
+            "あそびます",
+            "およぎます",
+            "はしります",
+            "あるきます"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 3,
+          "question": "わたしは まいにち 疲れます。",
+          "options": [
+            "つかれます",
+            "むかえます",
+            "あそびます",
+            "だします"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 4,
+          "question": "わたしは きっさてんに 入ります。",
+          "options": [
+            "はいります",
+            "でます",
+            "むかえます",
+            "だします"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 5,
+          "question": "わたしは うちを 出ます。",
+          "options": [
+            "はいります",
+            "でます",
+            "つかれます",
+            "およぎます"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 6,
+          "question": "わたしは きょうとへ （ ）します。",
+          "options": [
+            "けっこん",
+            "かいもの",
+            "しょくじ",
+            "さんぽ"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 7,
+          "question": "わたしは こうえんを （ ）します。",
+          "options": [
+            "さんぽ",
+            "しょくじ",
+            "かいもの",
+            "けっこん"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 8,
+          "question": "この まちは とても （ ）です。",
+          "options": [
+            "たいへんな",
+            "ひろい",
+            "さびしい",
+            "せまい"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 9,
+          "question": "おなかが （ ）。なにか たべたいです。",
+          "options": [
+            "すきました",
+            "いっぱいです",
+            "かわきました",
+            "いたい"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 10,
+          "question": "のどが （ ）。なにか のみたいです。",
+          "options": [
+            "かわきました",
+            "すきました",
+            "いっぱいです",
+            "いたい"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Grammar",
+      "titleJapanese": "ぶんぽう",
+      "timeLimit": 900,
+      "questionCount": 10,
+      "markPerQuestion": 3,
+      "passMark": 14,
+      "questions": [
+        {
+          "id": 11,
+          "question": "わたしは ともだち（ ） ほしいです。",
+          "options": [
+            "が",
+            "を",
+            "は",
+            "に"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 12,
+          "question": "いま なに（ ） いちばん ほしいですか。",
+          "options": [
+            "が",
+            "は",
+            "を",
+            "で"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 13,
+          "question": "わたしは おきなわ（ ） いきたいです。",
+          "options": [
+            "へ",
+            "を",
+            "が",
+            "で"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 14,
+          "question": "わたしは てんぷらを たべ（ ）。",
+          "options": [
+            "たいです",
+            "ます",
+            "ません",
+            "ました"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 15,
+          "question": "こうべ（ ） インドりょうりを たべ（ ） いきます。",
+          "options": [
+            "へ、に",
+            "に、へ",
+            "で、に",
+            "を、に"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 16,
+          "question": "わたしは こうべへ かいもの（ ） いきます。",
+          "options": [
+            "に",
+            "は",
+            "が",
+            "を"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 17,
+          "question": "わたしは 7じに うち（ ） でます。",
+          "options": [
+            "を",
+            "に",
+            "が",
+            "は"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 18,
+          "question": "あの きっさてん（ ） はいりましょう。",
+          "options": [
+            "に",
+            "を",
+            "が",
+            "は"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 19,
+          "question": "ふゆやすみは どこ（ ） いきましたか。",
+          "options": [
+            "か",
+            "に",
+            "を",
+            "は"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 20,
+          "question": "Q: （ ）は？\nA: ていしょくを おねがいします。",
+          "options": [
+            "ごちゅうもん",
+            "ごしゅじん",
+            "おなまえ",
+            "おしごと"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Reading",
+      "titleJapanese": "どっかい",
+      "timeLimit": 600,
+      "questionCount": 3,
+      "markPerQuestion": 5,
+      "passMark": 7,
+      "passage": "わたしは くるまが ほしいです。 わたしは こうべへ かいものに いきます。 それから、インドりょうりを たべたいです。 おなかが すきましたから、なにか たべたいです。 そして、のどが かわきましたから、なにか のみたいです。",
+      "questions": [
+        {
+          "id": 21,
+          "question": "わたしは なにが ほしいですか。",
+          "options": [
+            "くるまが ほしいです",
+            "ともだちが ほしいです",
+            "かのじょが ほしいです",
+            "おかねが ほしいです"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 22,
+          "question": "わたしは どこへ かいものに いきますか。",
+          "options": [
+            "こうべ",
+            "きょうと",
+            "おきなわ",
+            "デパート"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 23,
+          "question": "わたしは どうして なにか たべたいですか。",
+          "options": [
+            "おなかが すきましたから",
+            "のどが かわきましたから",
+            "じかんが ありませんから",
+            "ようじが ありますから"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    }
+  ]
+}

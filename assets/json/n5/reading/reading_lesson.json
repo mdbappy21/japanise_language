@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "Self Introduction",
+    "lessonFile": "lesson_01.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 2,
+    "title": "My Family",
+    "lessonFile": "lesson_02.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 3,
+    "title": "My School",
+    "lessonFile": "lesson_03.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 4,
+    "title": "Daily Routine",
+    "lessonFile": "lesson_04.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 5,
+    "title": "My House",
+    "lessonFile": "lesson_05.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 6,
+    "title": "Shopping",
+    "lessonFile": "lesson_06.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 7,
+    "title": "At the Restaurant",
+    "lessonFile": "lesson_07.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 8,
+    "title": "My Friend",
+    "lessonFile": "lesson_08.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 9,
+    "title": "Weather",
+    "lessonFile": "lesson_09.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 10,
+    "title": "Weekend",
+    "lessonFile": "lesson_10.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 11,
+    "title": "Birthday",
+    "lessonFile": "lesson_11.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 12,
+    "title": "At the Hospital",
+    "lessonFile": "lesson_12.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 13,
+    "title": "Going to the Park",
+    "lessonFile": "lesson_13.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 14,
+    "title": "At the Station",
+    "lessonFile": "lesson_14.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 15,
+    "title": "Transportation",
+    "lessonFile": "lesson_15.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 16,
+    "title": "My Hobby",
+    "lessonFile": "lesson_16.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 17,
+    "title": "A Holiday Trip",
+    "lessonFile": "lesson_17.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 18,
+    "title": "My Teacher",
+    "lessonFile": "lesson_18.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 19,
+    "title": "My Dream",
+    "lessonFile": "lesson_19.json",
+    "difficulty": "N5"
+  },
+  {
+    "id": 20,
+    "title": "A Day in Japan",
+    "lessonFile": "lesson_20.json",
+    "difficulty": "N5"
+  }
+]

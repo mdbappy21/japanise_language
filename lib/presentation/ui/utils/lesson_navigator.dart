@@ -1,6 +1,7 @@
 import 'package:get/get.dart';
 import 'package:japanise_language/data/model/lesson_type_model.dart';
 import 'package:japanise_language/data/model/level_model.dart';
+import 'package:japanise_language/presentation/state_holders/lesson_mock_controller.dart';
 
 import 'package:japanise_language/presentation/state_holders/vocabulary_controller.dart';
 import 'package:japanise_language/presentation/state_holders/grammar_controller.dart';
@@ -9,6 +10,7 @@ import 'package:japanise_language/presentation/ui/screens/kana_screen.dart';
 
 import 'package:japanise_language/presentation/ui/screens/kanji/kanji_lesson_screen.dart';
 import 'package:japanise_language/presentation/ui/screens/kanji/kanji_week_screen.dart';
+import 'package:japanise_language/presentation/ui/screens/lesson_mock_test/lesson_mock_screen.dart';
 import 'package:japanise_language/presentation/ui/screens/verb_screen.dart';
 import 'package:japanise_language/presentation/ui/screens/vocabulary/vocabulary_lessons_screen.dart';
 
@@ -60,7 +62,9 @@ class LessonNavigator {
         break;
 
       case 'লেসন মকটেস্ট':
-        Get.snackbar('Coming Soon', 'Lesson Mock Test module is under development.',);
+        final controller = Get.find<LessonMockController>();
+        controller.changeLevel(level.level.toLowerCase());
+        Get.to(() => const LessonMockScreen());
         break;
 
       case 'Reading':

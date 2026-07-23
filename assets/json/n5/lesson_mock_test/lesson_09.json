@@ -1,0 +1,318 @@
+{
+  "lessonId": 9,
+  "title": "9th Lesson (Mock test)",
+  "totalMarks": 65,
+  "overallPassMark": 30,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Vocabulary & Kanji",
+      "titleJapanese": "もじ・ごい・かんじ",
+      "timeLimit": 600,
+      "questionCount": 10,
+      "markPerQuestion": 2,
+      "passMark": 9,
+      "questions": [
+        {
+          "id": 1,
+          "question": "わたしは にほんごが 分かります。",
+          "options": [
+            "あります",
+            "わかります",
+            "います",
+            "できます"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "question": "わたしは サッカーが 好き です。",
+          "options": [
+            "じょうず",
+            "きらい",
+            "すき",
+            "へた"
+          ],
+          "correctAnswer": 2,
+          "explanation": ""
+        },
+        {
+          "id": 3,
+          "question": "わたしは にほんごが 上手 です。",
+          "options": [
+            "へた",
+            "すき",
+            "きらい",
+            "じょうず"
+          ],
+          "correctAnswer": 3,
+          "explanation": ""
+        },
+        {
+          "id": 4,
+          "question": "わたしは 時間 が ありません。",
+          "options": [
+            "じかん",
+            "ようじ",
+            "やくそく",
+            "おかね"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 5,
+          "question": "わたしの 子供 は 10さいです。",
+          "options": [
+            "おっと",
+            "つま",
+            "こども",
+            "はは"
+          ],
+          "correctAnswer": 2,
+          "explanation": ""
+        },
+        {
+          "id": 6,
+          "question": "わたしは イタリアの （ ）が すきです。",
+          "options": [
+            "スポーツ",
+            "りょうり",
+            "おんがく",
+            "え"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 7,
+          "question": "わたしは えいごが （ ） わかります。",
+          "options": [
+            "たくさん",
+            "とても",
+            "ぜんぜん",
+            "すこし"
+          ],
+          "correctAnswer": 3,
+          "explanation": ""
+        },
+        {
+          "id": 8,
+          "question": "おかねが （ ） ありません。",
+          "options": [
+            "たくさん",
+            "ぜんぜん",
+            "よく",
+            "だいたい"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 9,
+          "question": "きょうは （ ） かえります。",
+          "options": [
+            "よく",
+            "だいたい",
+            "はやく",
+            "たくさん"
+          ],
+          "correctAnswer": 2,
+          "explanation": ""
+        },
+        {
+          "id": 10,
+          "question": "（ ） あさ しんぶんを よみませんか。",
+          "options": [
+            "どうして",
+            "なに",
+            "どこ",
+            "だれ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Grammar",
+      "titleJapanese": "ぶんぽう",
+      "timeLimit": 900,
+      "questionCount": 10,
+      "markPerQuestion": 3,
+      "passMark": 14,
+      "questions": [
+        {
+          "id": 11,
+          "question": "わたしは にほんご（ ）わかります。",
+          "options": [
+            "を",
+            "に",
+            "は",
+            "が"
+          ],
+          "correctAnswer": 3,
+          "explanation": ""
+        },
+        {
+          "id": 12,
+          "question": "わたしは くるま（ ）あります。",
+          "options": [
+            "が",
+            "を",
+            "に",
+            "で"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 13,
+          "question": "わたしは イタリアりょうり（ ）すきです。",
+          "options": [
+            "を",
+            "が",
+            "は",
+            "に"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 14,
+          "question": "どんな スポーツ（ ）すきですか。",
+          "options": [
+            "を",
+            "の",
+            "が",
+            "に"
+          ],
+          "correctAnswer": 2,
+          "explanation": ""
+        },
+        {
+          "id": 15,
+          "question": "わたしは ともだち（ ）あいます。",
+          "options": [
+            "に",
+            "を",
+            "が",
+            "で"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 16,
+          "question": "わたしは えいごが よく（ ）。",
+          "options": [
+            "わかりません",
+            "わかります",
+            "あります",
+            "ありません"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 17,
+          "question": "えいごが あまり（ ）。",
+          "options": [
+            "わかります",
+            "あります",
+            "ありません",
+            "わかりません"
+          ],
+          "correctAnswer": 3,
+          "explanation": ""
+        },
+        {
+          "id": 18,
+          "question": "じかんが ありません（ ）、しんぶんを よみません。",
+          "options": [
+            "が",
+            "と",
+            "から",
+            "に"
+          ],
+          "correctAnswer": 2,
+          "explanation": ""
+        },
+        {
+          "id": 19,
+          "question": "Q:（ ）あさ しんぶんを よみませんか。\nA: じかんが ありませんから。",
+          "options": [
+            "どうして",
+            "なに",
+            "どこ",
+            "いつ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 20,
+          "question": "わたしは にほん（ ）すんでいます。",
+          "options": [
+            "を",
+            "に",
+            "が",
+            "は"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Reading",
+      "titleJapanese": "どっかい",
+      "timeLimit": 600,
+      "questionCount": 3,
+      "markPerQuestion": 5,
+      "passMark": 7,
+      "passage": "わたしは イタリアりょうりが すきです。 そして、にほんごが すこし わかります。 きょうは ようじが ありますから、はやく かえります。",
+      "questions": [
+        {
+          "id": 21,
+          "question": "わたしは どんな りょうりが すきですか。",
+          "options": [
+            "イタリアりょうり",
+            "にほんりょうり",
+            "どんなりょうり",
+            "おいしいりょうり"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 22,
+          "question": "わたしは にほんごが わかりますか。",
+          "options": [
+            "いいえ、ぜんぜん わかりません",
+            "はい、よく わかります",
+            "はい、すこし わかります",
+            "いいえ、あまり わかりません"
+          ],
+          "correctAnswer": 2,
+          "explanation": ""
+        },
+        {
+          "id": 23,
+          "question": "どうして はやく かえりますか。",
+          "options": [
+            "じかんが ありませんから",
+            "ようじが ありますから",
+            "おかねが ありませんから",
+            "にほんごが わかりますから"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        }
+      ]
+    }
+  ]
+}

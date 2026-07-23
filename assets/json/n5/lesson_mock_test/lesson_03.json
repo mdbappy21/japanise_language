@@ -1,0 +1,318 @@
+{
+  "lessonId": 3,
+  "title": "3rd Lesson (Mock test)",
+  "totalMarks": 65,
+  "overallPassMark": 30,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Vocabulary & Kanji",
+      "titleJapanese": "もじ・ごい・かんじ",
+      "timeLimit": 600,
+      "questionCount": 10,
+      "markPerQuestion": 2,
+      "passMark": 9,
+      "questions": [
+        {
+          "id": 1,
+          "question": "お国 は どちらですか。",
+          "options": [
+            "くに",
+            "かいしゃ",
+            "うち",
+            "へや"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "question": "やまださんは 会社 です。",
+          "options": [
+            "くに",
+            "かいしゃ",
+            "じむしょ",
+            "うけつけ"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 3,
+          "question": "カメラうりばは 何階 ですか。",
+          "options": [
+            "なんがい",
+            "なんかい",
+            "いっかい",
+            "ちか"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 4,
+          "question": "これは わたしの 部屋 です。",
+          "options": [
+            "へや",
+            "うち",
+            "きょうしつ",
+            "しょくどう"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 5,
+          "question": "その 靴 は いくらですか。",
+          "options": [
+            "くつ",
+            "かさ",
+            "とけい",
+            "かばん"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 6,
+          "question": "ここは （ ）です。",
+          "options": [
+            "じむしょ",
+            "かいしゃいん",
+            "いしゃ",
+            "せんせい"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 7,
+          "question": "エレベーターは （ ）です。",
+          "options": [
+            "あちら",
+            "だれ",
+            "なん",
+            "そう"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 8,
+          "question": "この とけいは いくら（ ）。",
+          "options": [
+            "ですか",
+            "は",
+            "の",
+            "も"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 9,
+          "question": "すみません、その ワインを（ ）。",
+          "options": [
+            "みせて ください",
+            "どうぞ",
+            "そうです",
+            "ちがいます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 10,
+          "question": "これは （ ）の コンピューターですか。",
+          "options": [
+            "どこ",
+            "だれ",
+            "なん",
+            "いつ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Grammar",
+      "titleJapanese": "ぶんぽう",
+      "timeLimit": 900,
+      "questionCount": 10,
+      "markPerQuestion": 3,
+      "passMark": 14,
+      "questions": [
+        {
+          "id": 11,
+          "question": "おてあらい（ ）あそこです。",
+          "options": [
+            "は",
+            "か",
+            "の",
+            "も"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 12,
+          "question": "でんわは 2かい（ ）。",
+          "options": [
+            "です",
+            "は",
+            "か",
+            "の"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 13,
+          "question": "やまださんは じむしょ（ ）。",
+          "options": [
+            "です",
+            "は",
+            "の",
+            "か"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 14,
+          "question": "おてあらいは （ ）ですか。",
+          "options": [
+            "どこ",
+            "だれ",
+            "なん",
+            "いつ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 15,
+          "question": "エレベーターは （ ）ですか。",
+          "options": [
+            "どちら",
+            "だれ",
+            "なん",
+            "いつ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 16,
+          "question": "がっこうは （ ）ですか。",
+          "options": [
+            "どこ",
+            "だれ",
+            "なん",
+            "いつ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 17,
+          "question": "かいしゃは （ ）ですか。",
+          "options": [
+            "どちら",
+            "だれ",
+            "なん",
+            "いつ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 18,
+          "question": "これは どこ（ ）コンピューターですか。",
+          "options": [
+            "の",
+            "は",
+            "か",
+            "も"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 19,
+          "question": "（ ）コンピューターですか。",
+          "options": [
+            "どこの",
+            "だれの",
+            "なんの",
+            "いつの"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 20,
+          "question": "にほん（ ）コンピューターです。",
+          "options": [
+            "の",
+            "は",
+            "か",
+            "も"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Reading",
+      "titleJapanese": "どっかい",
+      "timeLimit": 600,
+      "questionCount": 3,
+      "markPerQuestion": 5,
+      "passMark": 7,
+      "passage": "ここは IMCです。かいぎしつは 1かいです。うけつけも 1かいです。じむしょは 2かいです。やまださんは じむしょです。しょくどうは ちかです。",
+      "questions": [
+        {
+          "id": 21,
+          "question": "かいぎしつは どこですか。",
+          "options": [
+            "1かいです",
+            "2かいです",
+            "ちかです",
+            "3かいです"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 22,
+          "question": "やまださんは どこですか。",
+          "options": [
+            "じむしょです",
+            "かいぎしつです",
+            "うけつけです",
+            "しょくどうです"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 23,
+          "question": "しょくどうは どこですか。",
+          "options": [
+            "ちかです",
+            "1かいです",
+            "2かいです",
+            "3かいです"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    }
+  ]
+}

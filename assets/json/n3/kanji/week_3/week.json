@@ -19,7 +19,7 @@
       "titleEn": "Bank",
       "titleBn": "ব্যাংক",
       "kanjiStart": 407,
-      "kanjiEnd": 414,
+      "kanjiEnd": 415,
       "kanjiCount": 8,
       "file": "day_01.json"
     },
@@ -29,8 +29,8 @@
       "title": "郵便局",
       "titleEn": "Post Office",
       "titleBn": "ডাকঘর",
-      "kanjiStart": 415,
-      "kanjiEnd": 422,
+      "kanjiStart": 416,
+      "kanjiEnd": 423,
       "kanjiCount": 8,
       "file": "day_02.json"
     },
@@ -40,8 +40,8 @@
       "title": "引っ越し",
       "titleEn": "Moving House",
       "titleBn": "বাসা পরিবর্তন",
-      "kanjiStart": 423,
-      "kanjiEnd": 430,
+      "kanjiStart": 424,
+      "kanjiEnd": 431,
       "kanjiCount": 8,
       "file": "day_03.json"
     },
@@ -51,8 +51,8 @@
       "title": "電話",
       "titleEn": "Telephone",
       "titleBn": "টেলিফোন",
-      "kanjiStart": 431,
-      "kanjiEnd": 438,
+      "kanjiStart": 432,
+      "kanjiEnd": 440,
       "kanjiCount": 8,
       "file": "day_04.json"
     },
@@ -62,8 +62,8 @@
       "title": "洗濯",
       "titleEn": "Laundry",
       "titleBn": "কাপড় ধোয়া",
-      "kanjiStart": 439,
-      "kanjiEnd": 446,
+      "kanjiStart": 441,
+      "kanjiEnd": 448,
       "kanjiCount": 8,
       "file": "day_05.json"
     },
@@ -73,8 +73,8 @@
       "title": "掃除",
       "titleEn": "Cleaning",
       "titleBn": "পরিষ্কার-পরিচ্ছন্নতা",
-      "kanjiStart": 447,
-      "kanjiEnd": 454,
+      "kanjiStart": 448,
+      "kanjiEnd": 456,
       "kanjiCount": 8,
       "file": "day_06.json"
     }

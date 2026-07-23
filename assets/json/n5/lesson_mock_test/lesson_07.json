@@ -1,0 +1,318 @@
+{
+  "lessonId": 7,
+  "title": "7th Lesson (Mock test)",
+  "totalMarks": 65,
+  "overallPassMark": 30,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Vocabulary & Kanji",
+      "titleJapanese": "もじ・ごい・かんじ",
+      "timeLimit": 600,
+      "questionCount": 10,
+      "markPerQuestion": 2,
+      "passMark": 9,
+      "questions": [
+        {
+          "id": 1,
+          "question": "わたしは かみ を 切ります。",
+          "options": [
+            "きります",
+            "おくります",
+            "あげます",
+            "もらいます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "question": "わたしは ともだちに にもつを 送ります。",
+          "options": [
+            "おくります",
+            "きります",
+            "もらいます",
+            "かします"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 3,
+          "question": "わたしは 先生に ほんを 貸します。",
+          "options": [
+            "かします",
+            "あげます",
+            "ならいます",
+            "かけます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 4,
+          "question": "わたしは 先生に にほんごを 習います。",
+          "options": [
+            "ならいます",
+            "おしえます",
+            "かります",
+            "もらいます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 5,
+          "question": "わたしは 先生に 手紙 を かきます。",
+          "options": [
+            "てがみ",
+            "て",
+            "はな",
+            "かみ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 6,
+          "question": "わたしは （ ）で ごはんを たべます。",
+          "options": [
+            "はし",
+            "スプーン",
+            "フォーク",
+            "ナイフ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 7,
+          "question": "わたしは ともだちに （ ）を かします。",
+          "options": [
+            "おかね",
+            "にもつ",
+            "きっぷ",
+            "はな"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 8,
+          "question": "わたしは 先生に ほんを （ ）。",
+          "options": [
+            "もらいます",
+            "あげます",
+            "かします",
+            "おしえます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 9,
+          "question": "わたしは （ ）に えいごを ならいます。",
+          "options": [
+            "はは",
+            "ちち",
+            "おとうさん",
+            "おかあさん"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 10,
+          "question": "これは わたしの （ ）です。",
+          "options": [
+            "はは",
+            "ちち",
+            "おとうさん",
+            "おかあさん"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Grammar",
+      "titleJapanese": "ぶんぽう",
+      "timeLimit": 900,
+      "questionCount": 10,
+      "markPerQuestion": 3,
+      "passMark": 14,
+      "questions": [
+        {
+          "id": 11,
+          "question": "わたしは はし（ ）ごはんを たべます。",
+          "options": [
+            "で",
+            "を",
+            "に",
+            "は"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 12,
+          "question": "「ありがとう」は バングラご（ ）なんですか。",
+          "options": [
+            "で",
+            "を",
+            "に",
+            "は"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 13,
+          "question": "わたしは やまださん（ ）はなを あげました。",
+          "options": [
+            "に",
+            "で",
+            "を",
+            "は"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 14,
+          "question": "わたしは きむらさん（ ）はなを もらいました。",
+          "options": [
+            "に",
+            "で",
+            "を",
+            "は"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 15,
+          "question": "わたしは ぎんこう（ ）おかねを かりました。",
+          "options": [
+            "から",
+            "に",
+            "で",
+            "を"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 16,
+          "question": "（ ） にもつを おくりましたか。",
+          "options": [
+            "もう",
+            "まだ",
+            "これから",
+            "いつも"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 17,
+          "question": "A: もう にもつを おくりましたか。 B: はい、（ ）。",
+          "options": [
+            "おくりました",
+            "おくります",
+            "おくりません",
+            "おくりませんでした"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 18,
+          "question": "A: もう にもつを おくりましたか。 B: いいえ、（ ）。",
+          "options": [
+            "まだです",
+            "もうです",
+            "おくりませんでした",
+            "おくりません"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 19,
+          "question": "わたしは かいしゃ（ ）でんわを かけます。",
+          "options": [
+            "に",
+            "で",
+            "を",
+            "は"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 20,
+          "question": "「Thank you」は にほんごで （ ）ですか。",
+          "options": [
+            "なん",
+            "なに",
+            "どこ",
+            "だれ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Reading",
+      "titleJapanese": "どっかい",
+      "timeLimit": 600,
+      "questionCount": 3,
+      "markPerQuestion": 5,
+      "passMark": 7,
+      "passage": "わたしは きのう やまださんに はなを あげました。 やまださんは わたしに ほんを かしました。 わたしは きょう ぎんこうから おかねを かりました。",
+      "questions": [
+        {
+          "id": 21,
+          "question": "わたしは だれに はなを あげましたか。",
+          "options": [
+            "やまださんに",
+            "きむらさんに",
+            "先生に",
+            "ともだちに"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 22,
+          "question": "やまださんは わたしに なにを かしましたか。",
+          "options": [
+            "ほん",
+            "はな",
+            "おかね",
+            "にもつ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 23,
+          "question": "わたしは どこから おかねを かりましたか。",
+          "options": [
+            "ぎんこうから",
+            "かいしゃから",
+            "やまださんから",
+            "ともだちから"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    }
+  ]
+}

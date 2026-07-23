@@ -1,0 +1,318 @@
+{
+  "lessonId": 20,
+  "title": "20th Lesson (Mock test)",
+  "totalMarks": 65,
+  "overallPassMark": 30,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Vocabulary & Kanji",
+      "titleJapanese": "もじ・ごい・かんじ",
+      "timeLimit": 600,
+      "questionCount": 10,
+      "markPerQuestion": 2,
+      "passMark": 9,
+      "questions": [
+        {
+          "id": 1,
+          "question": "パソコンを 修理します。",
+          "options": [
+            "しゅうり",
+            "しらべ",
+            "なお",
+            "でんわ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "question": "日本の 言葉は おもしろいです。",
+          "options": [
+            "ことば",
+            "ぶっか",
+            "きもの",
+            "はじめ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 3,
+          "question": "日本の 物価は たかいです。",
+          "options": [
+            "ぶっか",
+            "ことば",
+            "きもの",
+            "おわり"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 4,
+          "question": "わたしは 着物を かいます。",
+          "options": [
+            "きもの",
+            "ことば",
+            "ぶっか",
+            "サラリーマン"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 5,
+          "question": "僕は サラリーマンです。",
+          "options": [
+            "ぼく",
+            "きみ",
+            "くん",
+            "うん"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 6,
+          "question": "日本へ いくとき、ビザが （ ）。",
+          "options": [
+            "いります",
+            "しらべます",
+            "なおします",
+            "しゅうりします"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 7,
+          "question": "わからない ことばを じしょで （ ）。",
+          "options": [
+            "しらべます",
+            "いります",
+            "なおします",
+            "でんわします"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 8,
+          "question": "パソコンが こわれましたから、（ ）。",
+          "options": [
+            "なおします",
+            "いります",
+            "しらべます",
+            "でんわします"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 9,
+          "question": "あした ともだちに （ ）します。",
+          "options": [
+            "でんわ",
+            "しゅうり",
+            "しらべ",
+            "なお"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 10,
+          "question": "きのうは （ ） ごはんを たべました。",
+          "options": [
+            "みんなで",
+            "はじめ",
+            "おわり",
+            "このあいだ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Grammar",
+      "titleJapanese": "ぶんぽう",
+      "timeLimit": 900,
+      "questionCount": 10,
+      "markPerQuestion": 3,
+      "passMark": 14,
+      "questions": [
+        {
+          "id": 11,
+          "question": "わたしは ごはんを （ ）。(Plain Form of たべます)",
+          "options": [
+            "たべる",
+            "たべた",
+            "たべない",
+            "たべなかった"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 12,
+          "question": "わたしは てがみを （ ）。(Plain Form of かきません)",
+          "options": [
+            "かかない",
+            "かく",
+            "かいた",
+            "かかなかった"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 13,
+          "question": "きのう わたしは テレビを （ ）。(Plain Form of みました)",
+          "options": [
+            "みた",
+            "みる",
+            "みない",
+            "みなかった"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 14,
+          "question": "わたしは ごはんを （ ）。(Plain Form of たべませんでした)",
+          "options": [
+            "たべなかった",
+            "たべる",
+            "たべた",
+            "たべない"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 15,
+          "question": "こんばん ひま？ うん、ひま（ ）。(Male response)",
+          "options": [
+            "だ",
+            "です",
+            "だった",
+            "じゃない"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 16,
+          "question": "こんばん ひま？ ううん、ひま（ ）。",
+          "options": [
+            "じゃない",
+            "だ",
+            "だった",
+            "じゃなかった"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 17,
+          "question": "じしょ、もっ（ ）？ (Plain Form of もっていますか)",
+          "options": [
+            "てる",
+            "て いる",
+            "て います",
+            "た"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 18,
+          "question": "その カレーライス おいしい？ うん、からい（ ） おいしい。",
+          "options": [
+            "けど",
+            "が",
+            "から",
+            "て"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 19,
+          "question": "あした きょうと （ ） いかない？ (Which particle is omitted in Plain Form?)",
+          "options": [
+            "へ (omitted / উহ্য থাকে)",
+            "で",
+            "に",
+            "から"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 20,
+          "question": "Q: コヒを（ ）？ A: うん、のむ。",
+          "options": [
+            "のむ",
+            "のむか",
+            "のみますか",
+            "のんだ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Reading",
+      "titleJapanese": "どっかい",
+      "timeLimit": 600,
+      "questionCount": 3,
+      "markPerQuestion": 5,
+      "passMark": 7,
+      "passage": "このあいだ、ともだちと きょうとへ いった。 みんなで ごはんを たべた。 きょうとは ぶっかが たかいけど、とても きれいだった。 ぼくは きものを かった。",
+      "questions": [
+        {
+          "id": 21,
+          "question": "ぼくは いつ きょうとへ いった？",
+          "options": [
+            "このあいだ",
+            "きのう",
+            "あした",
+            "はじめ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 22,
+          "question": "きょうとは どうだった？",
+          "options": [
+            "ぶっかが たかいけど、きれいだった",
+            "ぶっかが やすいけど、きれいだった",
+            "ぶっかが たかいけど、きれいじゃなかった",
+            "ぶっかが やすいけど、きれいじゃなかった"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 23,
+          "question": "ぼくは きょうとで なにを かった？",
+          "options": [
+            "きもの",
+            "ことば",
+            "ビザ",
+            "じしょ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    }
+  ]
+}

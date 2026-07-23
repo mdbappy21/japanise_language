@@ -1,0 +1,318 @@
+{
+  "lessonId": 2,
+  "title": "N5 Lesson 02 Mock Test",
+  "totalMarks": 65,
+  "overallPassMark": 30,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Vocabulary & Kanji",
+      "titleJapanese": "もじ・ごい・かんじ",
+      "timeLimit": 600,
+      "questionCount": 10,
+      "markPerQuestion": 2,
+      "passMark": 9,
+      "questions": [
+        {
+          "id": 1,
+          "question": "これは わたしの 本 です。",
+          "options": [
+            "ほん",
+            "じしょ",
+            "ざっし",
+            "ノート"
+          ],
+          "correctAnswer": 0,
+          "explanation": "『本』の読み方は「ほん」です。"
+        },
+        {
+          "id": 2,
+          "question": "あの 時計 は だれのですか。",
+          "options": [
+            "とけい",
+            "つくえ",
+            "いす",
+            "かぎ"
+          ],
+          "correctAnswer": 0,
+          "explanation": "『時計』の読み方は「とけい」です。"
+        },
+        {
+          "id": 3,
+          "question": "それは 何 ですか。",
+          "options": [
+            "なん",
+            "だれ",
+            "どこ",
+            "そう"
+          ],
+          "correctAnswer": 0,
+          "explanation": "『何』はこの文では「なん」と読みます。"
+        },
+        {
+          "id": 4,
+          "question": "これは わたしの 傘 です。",
+          "options": [
+            "かさ",
+            "かばん",
+            "めいし",
+            "ほん"
+          ],
+          "correctAnswer": 0,
+          "explanation": "『傘』の読み方は「かさ」です。"
+        },
+        {
+          "id": 5,
+          "question": "この 机 は わたしのです。",
+          "options": [
+            "いす",
+            "つくえ",
+            "とけい",
+            "かぎ"
+          ],
+          "correctAnswer": 1,
+          "explanation": "『机』の読み方は「つくえ」です。"
+        },
+        {
+          "id": 6,
+          "question": "A: それは ざっしですか。\nB: いいえ、（ ）。",
+          "options": [
+            "そうです",
+            "ちがいます",
+            "どうぞ",
+            "あのう"
+          ],
+          "correctAnswer": 1,
+          "explanation": "否定する返答なので「ちがいます」が正解です。"
+        },
+        {
+          "id": 7,
+          "question": "ほんの きもちです。（ ）。",
+          "options": [
+            "ちがいます",
+            "どうぞ",
+            "そう",
+            "なん"
+          ],
+          "correctAnswer": 1,
+          "explanation": "贈り物を渡す時は「どうぞ」を使います。"
+        },
+        {
+          "id": 8,
+          "question": "これは （ ）の ほんです。",
+          "options": [
+            "じどうしゃ",
+            "チョコレート",
+            "コーヒー",
+            "どうも"
+          ],
+          "correctAnswer": 0,
+          "explanation": "「じどうしゃのほん（車の本）」が自然な表現です。"
+        },
+        {
+          "id": 9,
+          "question": "（ ）、ありがとう ございます。",
+          "options": [
+            "どうも",
+            "どうぞ",
+            "あのう",
+            "そう"
+          ],
+          "correctAnswer": 0,
+          "explanation": "感謝を強める表現は「どうも ありがとうございます」です。"
+        },
+        {
+          "id": 10,
+          "question": "これは （ ）の かばんですか。",
+          "options": [
+            "だれ",
+            "なん",
+            "これ",
+            "あの"
+          ],
+          "correctAnswer": 0,
+          "explanation": "持ち主を尋ねるので「だれ」が正解です。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Grammar",
+      "titleJapanese": "ぶんぽう",
+      "timeLimit": 900,
+      "questionCount": 10,
+      "markPerQuestion": 3,
+      "passMark": 14,
+      "questions": [
+        {
+          "id": 11,
+          "question": "（ ）は じしょ です。",
+          "options": [
+            "これ",
+            "この",
+            "その",
+            "あの"
+          ],
+          "correctAnswer": 0,
+          "explanation": "「これ」は単独で『これ is dictionary』という意味になります。"
+        },
+        {
+          "id": 12,
+          "question": "（ ）ほんは わたしのです。",
+          "options": [
+            "これ",
+            "それ",
+            "あれ",
+            "この"
+          ],
+          "correctAnswer": 3,
+          "explanation": "名詞の前には連体詞「この」を使います。"
+        },
+        {
+          "id": 13,
+          "question": "あれは だれ（ ）かばんですか。",
+          "options": [
+            "の",
+            "は",
+            "か",
+            "も"
+          ],
+          "correctAnswer": 0,
+          "explanation": "所有を表す助詞は「の」です。"
+        },
+        {
+          "id": 14,
+          "question": "A: それは テレホンカードですか。\nB: はい、（ ）。",
+          "options": [
+            "ちがいます",
+            "そうです",
+            "そうじゃありません",
+            "いいえ"
+          ],
+          "correctAnswer": 1,
+          "explanation": "肯定の返答は「はい、そうです」です。"
+        },
+        {
+          "id": 15,
+          "question": "これは ［9］ですか、［7］（ ）。",
+          "options": [
+            "か",
+            "は",
+            "の",
+            "も"
+          ],
+          "correctAnswer": 0,
+          "explanation": "二つの選択肢を並べる場合は助詞「か」を使います。"
+        },
+        {
+          "id": 16,
+          "question": "この かばんは あなたのです（ ）。",
+          "options": [
+            "か",
+            "は",
+            "の",
+            "も"
+          ],
+          "correctAnswer": 0,
+          "explanation": "疑問文なので文末は「か」です。"
+        },
+        {
+          "id": 17,
+          "question": "あのかたは どなた（ ）。",
+          "options": [
+            "ですか",
+            "か",
+            "の",
+            "は"
+          ],
+          "correctAnswer": 0,
+          "explanation": "丁寧な疑問文は「どなたですか」です。"
+        },
+        {
+          "id": 18,
+          "question": "ミラさんは IMC（ ）しゃいんですか。",
+          "options": [
+            "も",
+            "の",
+            "は",
+            "か"
+          ],
+          "correctAnswer": 1,
+          "explanation": "所属を表す助詞は「の」です。"
+        },
+        {
+          "id": 19,
+          "question": "A: このかさは あなたのですか。\nB: いいえ、わたしの（ ）。",
+          "options": [
+            "そうです",
+            "じゃありません",
+            "です",
+            "ちがいます"
+          ],
+          "correctAnswer": 1,
+          "explanation": "所有を否定するので「じゃありません」が正解です。"
+        },
+        {
+          "id": 20,
+          "question": "A: これから おせわに なります。\nB: こちらこそ （ ）。",
+          "options": [
+            "どうぞ",
+            "ありがとう",
+            "よろしく",
+            "どうも"
+          ],
+          "correctAnswer": 2,
+          "explanation": "定番の挨拶は「こちらこそ よろしく おねがいします」です。"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Reading",
+      "titleJapanese": "どっかい",
+      "timeLimit": 600,
+      "questionCount": 3,
+      "markPerQuestion": 5,
+      "passMark": 7,
+      "passage": "これは わたしの かばんです。この ほんは わたしのです。コンピューターの ほんです。あの じしょも わたしのです。その えんぴつは わたしの じゃありません。ミラさんの です。あれは さとさんの かさです。",
+      "questions": [
+        {
+          "id": 21,
+          "question": "コンピューターの ほんは だれのですか。",
+          "options": [
+            "わたしの です",
+            "ミラさんの です",
+            "さとさんの です",
+            "あなたの です"
+          ],
+          "correctAnswer": 0,
+          "explanation": "本文に「この ほんは わたしのです。コンピューターの ほんです。」とあるので、コンピューターの本は『わたしの』です。"
+        },
+        {
+          "id": 22,
+          "question": "えんぴつは だれのですか。",
+          "options": [
+            "わたしの です",
+            "さとさんの です",
+            "ミラさんの です",
+            "だれの じゃありません"
+          ],
+          "correctAnswer": 2,
+          "explanation": "本文に「その えんぴつは わたしの じゃありません。ミラさんの です。」と書かれています。"
+        },
+        {
+          "id": 23,
+          "question": "あれは だれの かさですか。",
+          "options": [
+            "わたしの です",
+            "ミラさんの です",
+            "さとさんの です",
+            "あなたの です"
+          ],
+          "correctAnswer": 2,
+          "explanation": "本文の最後に「あれは さとさんの かさです。」とあります。"
+        }
+      ]
+    }
+  ]
+}

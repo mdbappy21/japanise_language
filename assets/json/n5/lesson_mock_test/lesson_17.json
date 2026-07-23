@@ -1,0 +1,318 @@
+{
+  "lessonId": 17,
+  "title": "17th Lesson (Mock test)",
+  "totalMarks": 65,
+  "overallPassMark": 30,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Vocabulary & Kanji",
+      "titleJapanese": "もじ・ごい・かんじ",
+      "timeLimit": 600,
+      "questionCount": 10,
+      "markPerQuestion": 2,
+      "passMark": 9,
+      "questions": [
+        {
+          "id": 1,
+          "question": "わたしは かんじを 覚えます。",
+          "options": [
+            "おぼえます",
+            "わすれます",
+            "なくします",
+            "はらいます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "question": "かさを 忘れないで ください。",
+          "options": [
+            "わすれ",
+            "おぼえ",
+            "なくし",
+            "はらい"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 3,
+          "question": "わたしは レポートを 出します。",
+          "options": [
+            "だします",
+            "はらいます",
+            "かえします",
+            "でかけます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 4,
+          "question": "わたしは おかねを 払います。",
+          "options": [
+            "はらいます",
+            "だします",
+            "かえします",
+            "ぬぎます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 5,
+          "question": "わたしは ほんを 返します。",
+          "options": [
+            "かえします",
+            "だします",
+            "はらいます",
+            "ぬぎます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 6,
+          "question": "わたしは まいにち おふろに （ ）。",
+          "options": [
+            "はいります",
+            "のみます",
+            "しんぱいします",
+            "ざんぎょうします"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 7,
+          "question": "わたしは （ ）ですから、しんぱいしないで ください。",
+          "options": [
+            "げんき",
+            "たいせつ",
+            "だいじょうぶ",
+            "あぶない"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 8,
+          "question": "わたしは かぜを ひきましたから、（ ）を のみます。",
+          "options": [
+            "くすり",
+            "びょうき",
+            "ねつ",
+            "ほけんしょう"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 9,
+          "question": "これは （ ）な もんだいです。",
+          "options": [
+            "たいせつ",
+            "だいじょうぶ",
+            "あぶない",
+            "きんえん"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 10,
+          "question": "こたえを かいて ください。（ ）",
+          "options": [
+            "こたえ",
+            "もんだい",
+            "ねつ",
+            "かぜ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Grammar",
+      "titleJapanese": "ぶんぽう",
+      "timeLimit": 900,
+      "questionCount": 10,
+      "markPerQuestion": 3,
+      "passMark": 14,
+      "questions": [
+        {
+          "id": 11,
+          "question": "ここで しゃしんを とら（ ）で ください。",
+          "options": [
+            "ない",
+            "なく",
+            "なければ",
+            "なくて"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 12,
+          "question": "くすりを のま（ ） なりません。",
+          "options": [
+            "なければ",
+            "ない",
+            "なく",
+            "なくて"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 13,
+          "question": "あした こ（ ）も いいです。",
+          "options": [
+            "なく",
+            "ない",
+            "なければ",
+            "なくて"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 14,
+          "question": "にもつ（ ） ここに おかないで ください。",
+          "options": [
+            "は",
+            "を",
+            "が",
+            "に"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 15,
+          "question": "レポートは きんようび（ ） だして ください。",
+          "options": [
+            "までに",
+            "まで",
+            "から",
+            "に"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 16,
+          "question": "しんぱいし（ ）で ください。",
+          "options": [
+            "ない",
+            "なく",
+            "なければ",
+            "なくて"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 17,
+          "question": "こどもも おかねを はらわ（ ） なりませんか。",
+          "options": [
+            "なければ",
+            "ない",
+            "なく",
+            "なくて"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 18,
+          "question": "なまえを かか（ ）も いいです。",
+          "options": [
+            "なく",
+            "ない",
+            "なければ",
+            "なくて"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 19,
+          "question": "ざんぎょうし（ ） なりません。",
+          "options": [
+            "なければ",
+            "ない",
+            "なく",
+            "なくて"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 20,
+          "question": "ここに はいら（ ）で ください。",
+          "options": [
+            "ない",
+            "なく",
+            "なければ",
+            "なくて"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Reading",
+      "titleJapanese": "どっかい",
+      "timeLimit": 600,
+      "questionCount": 3,
+      "markPerQuestion": 5,
+      "passMark": 7,
+      "passage": "わたしは かぜを ひきました。 ねつが あります。 ですから、きょうは かいしゃへ いきません。 くすりを のまなければ なりません。 おふろに はいらないで ください。 げんきですから、しんぱいしないで ください。",
+      "questions": [
+        {
+          "id": 21,
+          "question": "わたしは どうしましたか。",
+          "options": [
+            "かぜを ひきました",
+            "びょうきです",
+            "げんきです",
+            "だいじょうぶです"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 22,
+          "question": "わたしは なにを しなければ なりませんか。",
+          "options": [
+            "くすりを のまなければ なりません",
+            "おふろに はいらなければ なりません",
+            "かいしゃへ いかなければ なりません",
+            "しんぱいしなければ なりません"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 23,
+          "question": "わたしは なにを してはいけませんか。",
+          "options": [
+            "おふろに はいらないで ください",
+            "くすりを のまないで ください",
+            "かいしゃへ いかないで ください",
+            "しんぱいしないで ください"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    }
+  ]
+}

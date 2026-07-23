@@ -1,5 +1,5 @@
 {
-  "lessonId": 41,
+  "lessonId": 36,
   "title": "Day 06",
 
   "week": 6,
@@ -13,7 +13,7 @@
 
   "kanjis": [
     {
-      "id": 321,
+      "id": 595,
       "kanji": "政",
       "meaning": "রাজনীতি, সরকার পরিচালনা",
       "meaningEn": "Politics, Government",
@@ -47,7 +47,7 @@
       ]
     },
     {
-      "id": 322,
+      "id": 596,
       "kanji": "府",
       "meaning": "সরকার, প্রশাসন",
       "meaningEn": "Government, Administration",
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "id": 323,
+      "id": 597,
       "kanji": "改",
       "meaning": "সংশোধন করা, পরিবর্তন করা",
       "meaningEn": "Revise, Reform",
@@ -120,7 +120,7 @@
       ]
     },
     {
-      "id": 324,
+      "id": 598,
       "kanji": "否",
       "meaning": "অস্বীকার করা, না",
       "meaningEn": "Negation, Denial",
@@ -149,7 +149,7 @@
       ]
     },
     {
-      "id": 325,
+      "id": 599,
       "kanji": "的",
       "meaning": "ধরনের, -সংক্রান্ত, -মূলক",
       "meaningEn": "Typical, -al, -ic",
@@ -188,7 +188,7 @@
       ]
     },
     {
-      "id": 326,
+      "id": 600,
       "kanji": "実",
       "meaning": "বাস্তব, সত্য, ফল",
       "meaningEn": "Reality, Truth, Fruit",
@@ -227,7 +227,7 @@
       ]
     },
     {
-      "id": 327,
+      "id": 601,
       "kanji": "欠",
       "meaning": "অভাব, ঘাটতি",
       "meaningEn": "Lack, Defect",
@@ -266,7 +266,7 @@
       ]
     },
     {
-      "id": 328,
+      "id": 602,
       "kanji": "専",
       "meaning": "বিশেষজ্ঞ, বিশেষায়িত",
       "meaningEn": "Specialized, Expert",

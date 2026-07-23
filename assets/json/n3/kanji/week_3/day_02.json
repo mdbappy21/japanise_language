@@ -1,5 +1,5 @@
 {
-  "lessonId": 15,
+  "lessonId": 14,
   "title": "Day 02",
 
   "week": 3,
@@ -13,7 +13,7 @@
 
   "kanjis": [
     {
-      "id": 123,
+      "id": 416,
       "kanji": "費",
       "meaning": "ব্যয়, খরচ",
       "meaningEn": "Expense, Cost",
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "id": 124,
+      "id": 417,
       "kanji": "期",
       "meaning": "সময়কাল, নির্দিষ্ট সময়",
       "meaningEn": "Period, Term",
@@ -111,7 +111,7 @@
       ]
     },
     {
-      "id": 125,
+      "id": 418,
       "kanji": "限",
       "meaning": "সীমা, সীমাবদ্ধ করা",
       "meaningEn": "Limit, Restrict",
@@ -160,7 +160,7 @@
       ]
     },
     {
-      "id": 126,
+      "id": 419,
       "kanji": "製",
       "meaning": "তৈরি করা, নির্মিত",
       "meaningEn": "Manufactured, Made",
@@ -204,7 +204,7 @@
       ]
     },
     {
-      "id": 127,
+      "id": 420,
       "kanji": "造",
       "meaning": "তৈরি করা, নির্মাণ করা",
       "meaningEn": "Make, Manufacture",
@@ -248,7 +248,7 @@
       ]
     },
     {
-      "id": 128,
+      "id": 421,
       "kanji": "賞",
       "meaning": "পুরস্কার",
       "meaningEn": "Prize, Award",
@@ -297,7 +297,7 @@
       ]
     },
     {
-      "id": 129,
+      "id": 422,
       "kanji": "法",
       "meaning": "পদ্ধতি, আইন",
       "meaningEn": "Method, Law",
@@ -341,7 +341,7 @@
       ]
     },
     {
-      "id": 130,
+      "id": 423,
       "kanji": "温",
       "meaning": "উষ্ণ, তাপমাত্রা",
       "meaningEn": "Warm, Temperature",

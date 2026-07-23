@@ -2,6 +2,7 @@ import 'package:get/get.dart';
 import 'package:japanise_language/data/services/kana_svg_service.dart';
 import 'package:japanise_language/data/services/kana_tts_service.dart';
 import 'package:japanise_language/data/utils/kana_repository.dart';
+import 'package:japanise_language/data/utils/lesson_mock_test_repository.dart';
 import 'package:japanise_language/data/utils/verb_repository.dart';
 import 'package:japanise_language/presentation/state_holders/grammar_controller.dart';
 import 'package:japanise_language/presentation/state_holders/home/splash_controller.dart';
@@ -11,6 +12,8 @@ import 'package:japanise_language/presentation/state_holders/kanji_day_controlle
 import 'package:japanise_language/presentation/state_holders/kanji_detail_controller.dart';
 import 'package:japanise_language/presentation/state_holders/kanji_lesson_controller.dart';
 import 'package:japanise_language/presentation/state_holders/kanji_week_controller.dart';
+import 'package:japanise_language/presentation/state_holders/lesson_mock_controller.dart';
+import 'package:japanise_language/presentation/state_holders/mock_exam_controller.dart';
 import 'package:japanise_language/presentation/state_holders/profile/profile_controller.dart';
 import 'package:japanise_language/presentation/state_holders/verb_controller.dart';
 import 'package:japanise_language/presentation/state_holders/vocabulary_controller.dart';
@@ -33,8 +36,8 @@ class ControllerBinder extends Bindings {
     Get.lazyPut(() => KanjiRepository(Get.find()),fenix: true);
     Get.lazyPut(() => KanjiLessonController(Get.find()),fenix: true);
     Get.lazyPut(() => KanjiDetailController(Get.find()),fenix: true);
-    Get.lazyPut(() => KanjiWeekController(Get.find()));
-    Get.lazyPut(() => KanjiDayController(Get.find()));
+    Get.lazyPut(() => KanjiWeekController(Get.find()),fenix: true);
+    Get.lazyPut(() => KanjiDayController(Get.find()),fenix: true);
 
     Get.lazyPut<VocabularyRepository>(() => VocabularyRepository((Get.find())),fenix: true);
 
@@ -53,7 +56,9 @@ class ControllerBinder extends Bindings {
     Get.lazyPut(() => VerbController(Get.find()),fenix: true);
 
 
-
+    Get.lazyPut<LessonMockTestRepository>(() => const LessonMockTestRepository(), fenix: true,);
+    Get.lazyPut<LessonMockController>(() => LessonMockController(Get.find<LessonMockTestRepository>(),), fenix: true,);
+    Get.lazyPut(() => MockExamController(), fenix: true);
 
   }
 }

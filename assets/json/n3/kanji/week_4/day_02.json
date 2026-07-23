@@ -13,7 +13,7 @@
 
   "kanjis": [
     {
-      "id": 179,
+      "id": 465,
       "kanji": "告",
       "meaning": "জানানো, ঘোষণা করা",
       "meaningEn": "Inform, Announce",
@@ -57,7 +57,7 @@
       ]
     },
     {
-      "id": 180,
+      "id": 466,
       "kanji": "利",
       "meaning": "উপকার, সুবিধা",
       "meaningEn": "Benefit, Advantage",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "id": 181,
+      "id": 467,
       "kanji": "割",
       "meaning": "ভাগ করা, ভাঙা, ছাড়",
       "meaningEn": "Divide, Break, Discount",
@@ -150,7 +150,7 @@
       ]
     },
     {
-      "id": 182,
+      "id": 468,
       "kanji": "倍",
       "meaning": "গুণ, দ্বিগুণ",
       "meaningEn": "Double, Times",
@@ -194,7 +194,7 @@
       ]
     },
     {
-      "id": 183,
+      "id": 469,
       "kanji": "値",
       "meaning": "দাম, মূল্য",
       "meaningEn": "Price, Value",
@@ -238,7 +238,7 @@
       ]
     },
     {
-      "id": 184,
+      "id": 470,
       "kanji": "商",
       "meaning": "ব্যবসা, পণ্য",
       "meaningEn": "Commerce, Goods",
@@ -282,7 +282,7 @@
       ]
     },
     {
-      "id": 185,
+      "id": 471,
       "kanji": "支",
       "meaning": "শাখা, সমর্থন",
       "meaningEn": "Branch, Support",
@@ -326,7 +326,7 @@
       ]
     },
     {
-      "id": 186,
+      "id": 472,
       "kanji": "払",
       "meaning": "পরিশোধ করা",
       "meaningEn": "Pay",

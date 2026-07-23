@@ -1,5 +1,5 @@
 {
-  "lessonId": 39,
+  "lessonId": 34,
   "title": "Day 04",
 
   "week": 6,
@@ -13,7 +13,7 @@
 
   "kanjis": [
     {
-      "id": 305,
+      "id": 579,
       "kanji": "戦",
       "meaning": "যুদ্ধ, লড়াই করা",
       "meaningEn": "War, Fight",
@@ -52,7 +52,7 @@
       ]
     },
     {
-      "id": 306,
+      "id": 580,
       "kanji": "経",
       "meaning": "অভিজ্ঞতা, পরিচালনা",
       "meaningEn": "Experience, Manage",
@@ -91,7 +91,7 @@
       ]
     },
     {
-      "id": 307,
+      "id": 581,
       "kanji": "済",
       "meaning": "শেষ হওয়া, অর্থনীতি",
       "meaningEn": "Finish, Economy",
@@ -125,7 +125,7 @@
       ]
     },
     {
-      "id": 308,
+      "id": 582,
       "kanji": "成",
       "meaning": "বৃদ্ধি, সম্পন্ন হওয়া",
       "meaningEn": "Growth, Complete",
@@ -159,7 +159,7 @@
       ]
     },
     {
-      "id": 309,
+      "id": 583,
       "kanji": "貿",
       "meaning": "বাণিজ্য",
       "meaningEn": "Trade",
@@ -188,7 +188,7 @@
       ]
     },
     {
-      "id": 310,
+      "id": 584,
       "kanji": "易",
       "meaning": "সহজ",
       "meaningEn": "Easy, Simple",
@@ -222,7 +222,7 @@
       ]
     },
     {
-      "id": 311,
+      "id": 585,
       "kanji": "輸",
       "meaning": "পরিবহন, আমদানি-রপ্তানি",
       "meaningEn": "Transport, Import, Export",
@@ -261,7 +261,7 @@
       ]
     },
     {
-      "id": 312,
+      "id": 586,
       "kanji": "相",
       "meaning": "পারস্পরিক, সঙ্গী, প্রতিপক্ষ",
       "meaningEn": "Mutual, Partner, Opponent",

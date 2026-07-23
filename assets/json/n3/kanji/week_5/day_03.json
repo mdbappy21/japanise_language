@@ -1,5 +1,5 @@
 {
-  "lessonId": 31,
+  "lessonId": 27,
   "title": "Day 03",
 
   "week": 5,
@@ -12,7 +12,7 @@
   "jlptLevel": "N3",
   "kanjis": [
     {
-      "id": 242,
+      "id": 521,
       "kanji": "練",
       "meaning": "অনুশীলন করা, প্রশিক্ষণ",
       "meaningEn": "Practice, Train",
@@ -41,7 +41,7 @@
       ]
     },
     {
-      "id": 243,
+      "id": 522,
       "kanji": "最",
       "meaning": "সবচেয়ে, সর্বাধিক",
       "meaningEn": "Most, Extreme",
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "id": 244,
+      "id": 523,
       "kanji": "適",
       "meaning": "উপযুক্ত, যথাযথ",
       "meaningEn": "Suitable, Appropriate",
@@ -119,7 +119,7 @@
       ]
     },
     {
-      "id": 245,
+      "id": 524,
       "kanji": "選",
       "meaning": "নির্বাচন করা",
       "meaningEn": "Choose, Select",
@@ -158,7 +158,7 @@
       ]
     },
     {
-      "id": 246,
+      "id": 525,
       "kanji": "違",
       "meaning": "ভিন্ন হওয়া, ভুল হওয়া",
       "meaningEn": "Different, Wrong",
@@ -197,7 +197,7 @@
       ]
     },
     {
-      "id": 247,
+      "id": 526,
       "kanji": "直",
       "meaning": "সোজা, ঠিক করা",
       "meaningEn": "Straight, Repair",
@@ -241,7 +241,7 @@
       ]
     },
     {
-      "id": 248,
+      "id": 527,
       "kanji": "復",
       "meaning": "পুনরায়, পুনরুদ্ধার",
       "meaningEn": "Restore, Recover, Repeat",
@@ -280,7 +280,7 @@
       ]
     },
     {
-      "id": 249,
+      "id": 528,
       "kanji": "辞",
       "meaning": "পদত্যাগ করা, শব্দ",
       "meaningEn": "Resign, Word",
@@ -314,7 +314,7 @@
       ]
     },
     {
-      "id": 250,
+      "id": 529,
       "kanji": "宿",
       "meaning": "থাকা, আবাস, হোমওয়ার্ক",
       "meaningEn": "Lodging, Stay, Homework",

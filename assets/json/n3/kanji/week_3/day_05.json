@@ -13,7 +13,7 @@
 
   "kanjis": [
     {
-      "id": 148,
+      "id": 441,
       "kanji": "留",
       "meaning": "থাকা, রেখে দেওয়া",
       "meaningEn": "Stay, Leave, Retain",
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "id": 149,
+      "id": 442,
       "kanji": "守",
       "meaning": "রক্ষা করা, মেনে চলা",
       "meaningEn": "Protect, Keep, Obey",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "id": 150,
+      "id": 443,
       "kanji": "濃",
       "meaning": "গাঢ়, ঘন",
       "meaningEn": "Dark, Thick, Dense",
@@ -150,7 +150,7 @@
       ]
     },
     {
-      "id": 151,
+      "id": 444,
       "kanji": "薄",
       "meaning": "পাতলা, হালকা",
       "meaningEn": "Thin, Light, Weak",
@@ -194,7 +194,7 @@
       ]
     },
     {
-      "id": 152,
+      "id": 445,
       "kanji": "部",
       "meaning": "অংশ, বিভাগ",
       "meaningEn": "Part, Section, Department",
@@ -243,7 +243,7 @@
       ]
     },
     {
-      "id": 153,
+      "id": 446,
       "kanji": "数",
       "meaning": "সংখ্যা, গণনা করা",
       "meaningEn": "Number, Count",
@@ -292,7 +292,7 @@
       ]
     },
     {
-      "id": 154,
+      "id": 447,
       "kanji": "件",
       "meaning": "বিষয়, ঘটনা",
       "meaningEn": "Matter, Case, Subject",
@@ -336,7 +336,7 @@
       ]
     },
     {
-      "id": 155,
+      "id": 448,
       "kanji": "再",
       "meaning": "আবার, পুনরায়",
       "meaningEn": "Again, Re-, Repeat",

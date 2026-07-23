@@ -1,0 +1,318 @@
+{
+  "lessonId": 19,
+  "title": "19th Lesson (Mock test)",
+  "totalMarks": 65,
+  "overallPassMark": 30,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Vocabulary & Kanji",
+      "titleJapanese": "もじ・ごい・かんじ",
+      "timeLimit": 600,
+      "questionCount": 10,
+      "markPerQuestion": 2,
+      "passMark": 9,
+      "questions": [
+        {
+          "id": 1,
+          "question": "わたしは 山に のぼりました。",
+          "options": [
+            "やま",
+            "うみ",
+            "ホテル",
+            "かわ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "question": "わたしは ホテルに 止まります。",
+          "options": [
+            "とまります",
+            "のぼります",
+            "なります",
+            "します"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 3,
+          "question": "わたしは まいにち 練習します。",
+          "options": [
+            "れんしゅう",
+            "そうじ",
+            "せんたく",
+            "うんてん"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 4,
+          "question": "きょうは 強い かぜが ふいて います。",
+          "options": [
+            "よわい",
+            "つよい",
+            "ねむい",
+            "わるい"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 5,
+          "question": "わたしは いま ちょうしが 悪いです。",
+          "options": [
+            "いい",
+            "わるい",
+            "つよい",
+            "よわい"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 6,
+          "question": "わたしは きのう くるまを （ ）。",
+          "options": [
+            "うんてんしました",
+            "そうじしました",
+            "せんたくしました",
+            "れんしゅうしました"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 7,
+          "question": "だんだん さむく （ ）。",
+          "options": [
+            "なります",
+            "します",
+            "います",
+            "あります"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 8,
+          "question": "わたしは （ ）を した ことが あります。",
+          "options": [
+            "ダイエット",
+            "ケーキ",
+            "ゴルフ",
+            "パチンコ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 9,
+          "question": "（ ）、わたしは げんきです。",
+          "options": [
+            "おかげさまで",
+            "かんぱい",
+            "じつは",
+            "しかし"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 10,
+          "question": "わたしは 1（ ）も すもうを みた ことが ありません。",
+          "options": [
+            "ど",
+            "かい",
+            "にち",
+            "じ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Grammar",
+      "titleJapanese": "ぶんぽう",
+      "timeLimit": 900,
+      "questionCount": 10,
+      "markPerQuestion": 3,
+      "passMark": 14,
+      "questions": [
+        {
+          "id": 11,
+          "question": "わたしは うまに のっ（ ） ことが あります。",
+          "options": [
+            "た",
+            "て",
+            "だ",
+            "ない"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 12,
+          "question": "すもうを み（ ） ことが あります。",
+          "options": [
+            "た",
+            "て",
+            "だ",
+            "ない"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 13,
+          "question": "わたしは スキーを し（ ） ことが あります。",
+          "options": [
+            "た",
+            "て",
+            "だ",
+            "ない"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 14,
+          "question": "にちようびは テニスを し（ ）、えいがを み（ ） します。",
+          "options": [
+            "たり、たり",
+            "て、て",
+            "だり、だり",
+            "ない、ない"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 15,
+          "question": "やすみの ひは テニスを し（ ）、さんぽに いっ（ ） します。",
+          "options": [
+            "たり、たり",
+            "て、て",
+            "だり、だり",
+            "ない、ない"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 16,
+          "question": "これから だんだん あつく（ ）。",
+          "options": [
+            "なります",
+            "します",
+            "います",
+            "あります"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 17,
+          "question": "にほんごが じょうず（ ） なります。",
+          "options": [
+            "に",
+            "く",
+            "で",
+            "を"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 18,
+          "question": "テレザちゃんは いしゃ（ ） なりたいです。",
+          "options": [
+            "に",
+            "く",
+            "で",
+            "を"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 19,
+          "question": "25さい（ ） なります。",
+          "options": [
+            "に",
+            "く",
+            "で",
+            "を"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 20,
+          "question": "Q: さむく なりましたね。 A: （ ）。",
+          "options": [
+            "そうですね",
+            "そうですか",
+            "そうしましょう",
+            "そうじゃありません"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Reading",
+      "titleJapanese": "どっかい",
+      "timeLimit": 600,
+      "questionCount": 3,
+      "markPerQuestion": 5,
+      "passMark": 7,
+      "passage": "わたしは ほっかいどうへ いった ことが あります。 ほっかいどうで うまに のったり、おいしい たべものを たべたり しました。 とても たのしかったです。 わたしは また ほっかいどうへ いきたいです。 これから だんだん さむく なりますから、かぜを ひかないように して ください。",
+      "questions": [
+        {
+          "id": 21,
+          "question": "わたしは どこへ いった ことが ありますか。",
+          "options": [
+            "ほっかいどう",
+            "おおさか",
+            "とうきょう",
+            "きょうと"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 22,
+          "question": "わたしは ほっかいどうで なにを しましたか。",
+          "options": [
+            "うまに のったり、おいしい たべものを たべたり しました",
+            "うまに のったり、えいがを みたり しました",
+            "スキーを したり、おいしい たべものを たべたり しました",
+            "スキーを したり、えいがを みたり しました"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 23,
+          "question": "これから てんきは どう なりますか。",
+          "options": [
+            "だんだん さむく なります",
+            "だんだん あつく なります",
+            "だんだん あたたかく なります",
+            "だんだん すずしく なります"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    }
+  ]
+}

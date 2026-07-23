@@ -1,0 +1,318 @@
+{
+  "lessonId": 5,
+  "title": "5th Lesson (Mock test)",
+  "totalMarks": 65,
+  "overallPassMark": 30,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Vocabulary & Kanji",
+      "titleJapanese": "もじ・ごい・かんじ",
+      "timeLimit": 600,
+      "questionCount": 10,
+      "markPerQuestion": 2,
+      "passMark": 9,
+      "questions": [
+        {
+          "id": 1,
+          "question": "わたしは きょうとへ 行きます。",
+          "options": [
+            "きます",
+            "いきます",
+            "かえります",
+            "あるいて"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "question": "わたしは にほんへ 来ます。",
+          "options": [
+            "いきます",
+            "かえります",
+            "きます",
+            "します"
+          ],
+          "correctAnswer": 2,
+          "explanation": ""
+        },
+        {
+          "id": 3,
+          "question": "わたしは バスで 学校 へ いきます。",
+          "options": [
+            "がっこう",
+            "えき",
+            "かいしゃ",
+            "スーパー"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 4,
+          "question": "わたしは 駅 から あるいて かえりました。",
+          "options": [
+            "バス",
+            "ふね",
+            "くに",
+            "えき"
+          ],
+          "correctAnswer": 3,
+          "explanation": ""
+        },
+        {
+          "id": 5,
+          "question": "電車 で いきます。",
+          "options": [
+            "でんしゃ",
+            "じてんしゃ",
+            "ひこうき",
+            "ちかてつ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 6,
+          "question": "うちへ （ ）。",
+          "options": [
+            "いきます",
+            "かえります",
+            "きます",
+            "あるいて"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 7,
+          "question": "（ ） ひろしまへ いきます。",
+          "options": [
+            "らいしゅう",
+            "きょねん",
+            "せんしゅう",
+            "ことし"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 8,
+          "question": "わたしは （ ）と がっこうへ いきます。",
+          "options": [
+            "かぞく",
+            "ひと",
+            "ともだち",
+            "かれ"
+          ],
+          "correctAnswer": 2,
+          "explanation": ""
+        },
+        {
+          "id": 9,
+          "question": "（ ） にほんへ きました。",
+          "options": [
+            "ひとりで",
+            "みんなで",
+            "かぞく",
+            "ともだち"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 10,
+          "question": "きょうは 5日（ ）です。",
+          "options": [
+            "いつか",
+            "みっか",
+            "よっか",
+            "なのか"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Grammar",
+      "titleJapanese": "ぶんぽう",
+      "timeLimit": 900,
+      "questionCount": 10,
+      "markPerQuestion": 3,
+      "passMark": 14,
+      "questions": [
+        {
+          "id": 11,
+          "question": "きょうと（ ）いきます。",
+          "options": [
+            "へ",
+            "で",
+            "に",
+            "も"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 12,
+          "question": "うち（ ）かえります。",
+          "options": [
+            "へ",
+            "に",
+            "で",
+            "も"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 13,
+          "question": "わたしは どこ（ ）いきません。",
+          "options": [
+            "か",
+            "も",
+            "へ",
+            "で"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 14,
+          "question": "なに（ ）たべませんでした。",
+          "options": [
+            "を",
+            "が",
+            "は",
+            "も"
+          ],
+          "correctAnswer": 3,
+          "explanation": ""
+        },
+        {
+          "id": 15,
+          "question": "だれも （ ）。",
+          "options": [
+            "います",
+            "いません",
+            "いますか",
+            "いました"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 16,
+          "question": "わたしは バス（ ）がっこうへ いきます。",
+          "options": [
+            "に",
+            "へ",
+            "で",
+            "と"
+          ],
+          "correctAnswer": 2,
+          "explanation": ""
+        },
+        {
+          "id": 17,
+          "question": "えきから （ ） かえりました。",
+          "options": [
+            "あるいてで",
+            "あるいて",
+            "あるいてに",
+            "あるいてへ"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 18,
+          "question": "かぞく（ ）にほんへ きました。",
+          "options": [
+            "に",
+            "へ",
+            "で",
+            "と"
+          ],
+          "correctAnswer": 3,
+          "explanation": ""
+        },
+        {
+          "id": 19,
+          "question": "（ ） にほんへ きましたか。",
+          "options": [
+            "いつ",
+            "なん",
+            "どこ",
+            "だれ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 20,
+          "question": "からだによくないです（ ）。",
+          "options": [
+            "よ",
+            "か",
+            "ね",
+            "は"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Reading",
+      "titleJapanese": "どっかい",
+      "timeLimit": 600,
+      "questionCount": 3,
+      "markPerQuestion": 5,
+      "passMark": 7,
+      "passage": "わたしは らいしゅう ともだちと きょうとへ いきます。 しんかんせんで いきます。 きょねん ひとりで にほんへ きました。",
+      "questions": [
+        {
+          "id": 21,
+          "question": "わたしは だれと きょうとへ いきますか。",
+          "options": [
+            "ひとりで",
+            "ともだちと",
+            "かぞくと",
+            "かれと"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 22,
+          "question": "なんで きょうとへ いきますか。",
+          "options": [
+            "バスで",
+            "あるいて",
+            "しんかんせんで",
+            "ふねで"
+          ],
+          "correctAnswer": 2,
+          "explanation": ""
+        },
+        {
+          "id": 23,
+          "question": "いつ にほんへ きましたか。",
+          "options": [
+            "らいしゅう",
+            "きょねん",
+            "ことし",
+            "こんげつ"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        }
+      ]
+    }
+  ]
+}

@@ -18,8 +18,8 @@
       "title": "授業",
       "titleEn": "Class",
       "titleBn": "ক্লাস",
-      "kanjiStart": 455,
-      "kanjiEnd": 462,
+      "kanjiStart": 457,
+      "kanjiEnd": 464,
       "kanjiCount": 8,
       "file": "day_01.json"
     },
@@ -29,8 +29,8 @@
       "title": "図書館",
       "titleEn": "Library",
       "titleBn": "গ্রন্থাগার",
-      "kanjiStart": 463,
-      "kanjiEnd": 470,
+      "kanjiStart": 465,
+      "kanjiEnd": 472,
       "kanjiCount": 8,
       "file": "day_02.json"
     },
@@ -40,8 +40,8 @@
       "title": "試験",
       "titleEn": "Examination",
       "titleBn": "পরীক্ষা",
-      "kanjiStart": 471,
-      "kanjiEnd": 478,
+      "kanjiStart": 473,
+      "kanjiEnd": 480,
       "kanjiCount": 8,
       "file": "day_03.json"
     },
@@ -51,8 +51,8 @@
       "title": "作文",
       "titleEn": "Composition",
       "titleBn": "রচনা",
-      "kanjiStart": 479,
-      "kanjiEnd": 486,
+      "kanjiStart": 481,
+      "kanjiEnd": 488,
       "kanjiCount": 8,
       "file": "day_04.json"
     },
@@ -62,8 +62,8 @@
       "title": "新聞",
       "titleEn": "Newspaper",
       "titleBn": "সংবাদপত্র",
-      "kanjiStart": 487,
-      "kanjiEnd": 494,
+      "kanjiStart": 489,
+      "kanjiEnd": 496,
       "kanjiCount": 8,
       "file": "day_05.json"
     },
@@ -73,8 +73,8 @@
       "title": "旅行",
       "titleEn": "Travel",
       "titleBn": "ভ্রমণ",
-      "kanjiStart": 495,
-      "kanjiEnd": 502,
+      "kanjiStart": 497,
+      "kanjiEnd": 504,
       "kanjiCount": 8,
       "file": "day_06.json"
     }

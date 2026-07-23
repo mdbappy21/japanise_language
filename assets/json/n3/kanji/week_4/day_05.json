@@ -1,5 +1,5 @@
 {
-  "lessonId": 26,
+  "lessonId": 23,
   "title": "Day 05",
 
   "week": 4,
@@ -13,7 +13,7 @@
 
   "kanjis": [
     {
-      "id": 203,
+      "id": 489,
       "kanji": "届",
       "meaning": "পৌঁছানো, পৌঁছে দেওয়া",
       "meaningEn": "Deliver, Reach",
@@ -57,7 +57,7 @@
       ]
     },
     {
-      "id": 204,
+      "id": 490,
       "kanji": "宅",
       "meaning": "বাড়ি",
       "meaningEn": "Home, House",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "id": 205,
+      "id": 491,
       "kanji": "配",
       "meaning": "বিতরণ, ডেলিভারি",
       "meaningEn": "Distribute, Delivery",
@@ -150,7 +150,7 @@
       ]
     },
     {
-      "id": 206,
+      "id": 492,
       "kanji": "希",
       "meaning": "আশা",
       "meaningEn": "Hope",
@@ -189,7 +189,7 @@
       ]
     },
     {
-      "id": 207,
+      "id": 493,
       "kanji": "望",
       "meaning": "আশা করা, প্রত্যাশা করা",
       "meaningEn": "Hope, Wish",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": 208,
+      "id": 494,
       "kanji": "荷",
       "meaning": "মালপত্র, বোঝা",
       "meaningEn": "Luggage, Goods",
@@ -282,7 +282,7 @@
       ]
     },
     {
-      "id": 209,
+      "id": 495,
       "kanji": "換",
       "meaning": "বিনিময় করা, পরিবর্তন করা",
       "meaningEn": "Exchange, Replace",
@@ -326,7 +326,7 @@
       ]
     },
     {
-      "id": 210,
+      "id": 496,
       "kanji": "額",
       "meaning": "পরিমাণ, অর্থের অঙ্ক",
       "meaningEn": "Amount, Sum",

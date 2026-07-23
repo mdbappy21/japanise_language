@@ -1,0 +1,318 @@
+{
+  "lessonId": 24,
+  "title": "24th Lesson (Mock test)",
+  "totalMarks": 65,
+  "overallPassMark": 30,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Vocabulary & Kanji",
+      "titleJapanese": "もじ・ごい・かんじ",
+      "timeLimit": 600,
+      "questionCount": 10,
+      "markPerQuestion": 2,
+      "passMark": 9,
+      "questions": [
+        {
+          "id": 1,
+          "question": "わたしは 先生に 京都を 案内して もらいました。",
+          "options": [
+            "あんない",
+            "しょうかい",
+            "せつめい",
+            "うんてん"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "question": "わたしは 友達を 駅まで 送ります。",
+          "options": [
+            "おくります",
+            "いれます",
+            "つれます",
+            "くれます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 3,
+          "question": "母は わたしに セーターを 送って くれました。",
+          "options": [
+            "おくって",
+            "いれて",
+            "つれて",
+            "くれて"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 4,
+          "question": "わたしは 妹を 動物園へ 連れて 行きます。",
+          "options": [
+            "つれて",
+            "いれて",
+            "おくって",
+            "くれて"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 5,
+          "question": "友達が コーヒーを 入れて くれました。",
+          "options": [
+            "いれて",
+            "つれて",
+            "おくって",
+            "くれて"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 6,
+          "question": "わたしは 山田さんに 病院の 道を （ ）しました。",
+          "options": [
+            "せつめい",
+            "あんない",
+            "しょうかい",
+            "じゅんび"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 7,
+          "question": "わたしの （ ）は 80さいです。",
+          "options": [
+            "おじいさん",
+            "おにいさん",
+            "おとうと",
+            "おじさん"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 8,
+          "question": "山田さんは わたしに 時計を （ ）。",
+          "options": [
+            "くれました",
+            "あげました",
+            "もらいました",
+            "かしました"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 9,
+          "question": "わたしは 佐藤さんに 木村さんを （ ）しました。",
+          "options": [
+            "しょうかい",
+            "あんない",
+            "せつめい",
+            "けんがく"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 10,
+          "question": "ここで お茶を （ ）も いいですか。",
+          "options": [
+            "いれて",
+            "つれて",
+            "おくって",
+            "くれて"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Grammar",
+      "titleJapanese": "ぶんぽう",
+      "timeLimit": 900,
+      "questionCount": 10,
+      "markPerQuestion": 3,
+      "passMark": 14,
+      "questions": [
+        {
+          "id": 11,
+          "question": "山田さんは わたし（ ）花を くれました。",
+          "options": [
+            "に",
+            "は",
+            "を",
+            "で"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 12,
+          "question": "わたしは 佐藤さんに 傘を 貸して（ ）。",
+          "options": [
+            "あげました",
+            "くれました",
+            "もらいました",
+            "きました"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 13,
+          "question": "母（ ）わたしに セーターを 送って くれました。",
+          "options": [
+            "が",
+            "を",
+            "に",
+            "で"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 14,
+          "question": "わたしは 山田さんに 辞書を 貸して（ ）。",
+          "options": [
+            "もらいました",
+            "くれました",
+            "あげました",
+            "いきました"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 15,
+          "question": "太郎君は わたしに 英語を 教えて（ ）。",
+          "options": [
+            "くれました",
+            "もらいました",
+            "あげました",
+            "いきました"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 16,
+          "question": "わたしは おじいさんに 道を 案内して（ ）。",
+          "options": [
+            "あげました",
+            "もらいました",
+            "くれました",
+            "きました"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 17,
+          "question": "鈴木さんが パソコンを 直して（ ）。",
+          "options": [
+            "くれました",
+            "もらいました",
+            "あげました",
+            "しました"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 18,
+          "question": "わたしは 友達（ ）引っ越しを 手伝って もらいました。",
+          "options": [
+            "に",
+            "を",
+            "が",
+            "で"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 19,
+          "question": "だれ（ ）引っ越しを 手伝って くれましたか。",
+          "options": [
+            "が",
+            "を",
+            "は",
+            "に"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 20,
+          "question": "すみませんが、この漢字の 読み方を 教えて（ ）。",
+          "options": [
+            "くれませんか",
+            "もらいませんか",
+            "あげませんか",
+            "いけませんか"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Reading",
+      "titleJapanese": "どっかい",
+      "timeLimit": 600,
+      "questionCount": 3,
+      "markPerQuestion": 5,
+      "passMark": 7,
+      "passage": "わたしは きのう 引っ越しを しました。 山田さんと 佐藤さんが 手伝って くれました。 山田さんは 車で 荷物を 送って くれました。 佐藤さんは わたしに 昼ごはんを 作って くれました。 わたしは ２人に お茶を 入れて あげました。 とても うれしかったです。",
+      "questions": [
+        {
+          "id": 21,
+          "question": "だれが 引っ越しを 手伝って くれましたか。",
+          "options": [
+            "山田さんと 佐藤さん",
+            "山田さん だけ",
+            "わたし",
+            "おじいさん"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 22,
+          "question": "佐藤さんは 何を して くれましたか。",
+          "options": [
+            "昼ごはんを 作って くれました",
+            "荷物を 送って くれました",
+            "お茶を 入れて くれました",
+            "引っ越しを しました"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 23,
+          "question": "わたしは ２人に 何を して あげましたか。",
+          "options": [
+            "お茶を 入れて あげました",
+            "昼ごはんを 作って あげました",
+            "荷物を 送って あげました",
+            "手伝って あげました"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    }
+  ]
+}

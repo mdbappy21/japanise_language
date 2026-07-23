@@ -1,0 +1,318 @@
+{
+  "lessonId": 23,
+  "title": "23rd Lesson (Mock test)",
+  "totalMarks": 65,
+  "overallPassMark": 30,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Vocabulary & Kanji",
+      "titleJapanese": "もじ・ごい・かんじ",
+      "timeLimit": 600,
+      "questionCount": 10,
+      "markPerQuestion": 2,
+      "passMark": 9,
+      "questions": [
+        {
+          "id": 1,
+          "question": "わからない とき、せんせいに 聞きます。",
+          "options": [
+            "ききます",
+            "ひきます",
+            "ひらきます",
+            "いきます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "question": "まいあさ この みちを 歩きます。",
+          "options": [
+            "あるきます",
+            "はしります",
+            "わたります",
+            "まがります"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 3,
+          "question": "あの はしを 渡って ください。",
+          "options": [
+            "わたって",
+            "あるいて",
+            "まがって",
+            "さわって"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 4,
+          "question": "この ドアに 触らないで ください。",
+          "options": [
+            "さわらない",
+            "まわさない",
+            "おさない",
+            "ひかない"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 5,
+          "question": "時計が うごきません。こしょうです。",
+          "options": [
+            "とけい",
+            "きかい",
+            "じかん",
+            "じこく"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 6,
+          "question": "この （ ）は こしょうです。",
+          "options": [
+            "きかい",
+            "じかん",
+            "つまみ",
+            "おつり"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 7,
+          "question": "つぎの かどを みぎへ （ ） ください。",
+          "options": [
+            "まがって",
+            "わたって",
+            "さわって",
+            "あるいて"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 8,
+          "question": "（ ）が あかですから、とまって ください。",
+          "options": [
+            "しんごう",
+            "はし",
+            "みち",
+            "こうさてん"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 9,
+          "question": "ここの つまみを （ ）、おとが おおきく なります。",
+          "options": [
+            "まわすと",
+            "さわると",
+            "おすと",
+            "ひくと"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 10,
+          "question": "あそこに （ ）が ありますから、くるまを とめましょう。",
+          "options": [
+            "ちゅうしゃじょう",
+            "しんごう",
+            "かど",
+            "はし"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Grammar",
+      "titleJapanese": "ぶんぽう",
+      "timeLimit": 900,
+      "questionCount": 10,
+      "markPerQuestion": 3,
+      "passMark": 14,
+      "questions": [
+        {
+          "id": 11,
+          "question": "としょかんで ほんを （ ） とき、カードが いります。",
+          "options": [
+            "かりる",
+            "かりた",
+            "かりない",
+            "かりて"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 12,
+          "question": "パソコンの つかいかたが （ ） とき、わたしに きいて ください。",
+          "options": [
+            "わからない",
+            "わからなかった",
+            "わかる",
+            "わかって"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 13,
+          "question": "からだの ちょうしが （ ） とき、くすりを のみます。",
+          "options": [
+            "わるい",
+            "わるかった",
+            "わるくない",
+            "わるくて"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 14,
+          "question": "（ ） とき、うちへ あそびに きませんか。",
+          "options": [
+            "ひまな",
+            "ひまの",
+            "ひまだ",
+            "ひまに"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 15,
+          "question": "こども（ ） とき、よく この かわで およぎました。",
+          "options": [
+            "の",
+            "な",
+            "に",
+            "だ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 16,
+          "question": "この ボタンを （ ） と、おつりが でます。",
+          "options": [
+            "おす",
+            "おした",
+            "おして",
+            "おさない"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 17,
+          "question": "これを （ ） と、おとが おおきく なります。",
+          "options": [
+            "まわす",
+            "まわして",
+            "まわした",
+            "まわさない"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 18,
+          "question": "みぎへ （ ） と、ゆうびんきょくが あります。",
+          "options": [
+            "まがる",
+            "まがって",
+            "まがった",
+            "まがらない"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 19,
+          "question": "はし（ ） わたります。",
+          "options": [
+            "を",
+            "が",
+            "に",
+            "で"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 20,
+          "question": "まいあさ こうえん（ ） さんぽします。",
+          "options": [
+            "を",
+            "が",
+            "に",
+            "で"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Reading",
+      "titleJapanese": "どっかい",
+      "timeLimit": 600,
+      "questionCount": 3,
+      "markPerQuestion": 5,
+      "passMark": 7,
+      "passage": "こどもの とき、わたしは よく この かわで およぎました。 かわの ちかくに おてらが あります。 みちを まっすぐ いく と、はしが あります。 はしを わたる と、ひだりに おてらが あります。 おてらの まえに おおきい きが あります。",
+      "questions": [
+        {
+          "id": 21,
+          "question": "わたしは こどもの とき、なにを しましたか。",
+          "options": [
+            "かわで およぎました",
+            "おてらへ いきました",
+            "はしを わたりました",
+            "みちを あるきました"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 22,
+          "question": "はしは どこに ありますか。",
+          "options": [
+            "みちを まっすぐ いく と、あります",
+            "おてらの なかに あります",
+            "ひだりに あります",
+            "かわの なかに あります"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 23,
+          "question": "おてらは どこに ありますか。",
+          "options": [
+            "はしを わたる と、ひだりに あります",
+            "はしを わたる と、みぎに あります",
+            "みちを まっすぐ いく と、あります",
+            "はしを わたる まえに あります"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    }
+  ]
+}

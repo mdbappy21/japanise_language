@@ -1,5 +1,5 @@
 {
-  "lessonId": 30,
+  "lessonId": 26,
   "week": 5,
   "day": 2,
   "title": "Day 02",
@@ -10,7 +10,7 @@
 
   "kanjis": [
     {
-      "id": 234,
+      "id": 513,
       "kanji": "調",
       "meaning": "পরীক্ষা করা, অবস্থা, সুর",
       "meaningEn": "Investigate, Condition, Tone",
@@ -49,7 +49,7 @@
       ]
     },
     {
-      "id": 235,
+      "id": 514,
       "kanji": "査",
       "meaning": "তদন্ত, অনুসন্ধান",
       "meaningEn": "Investigation, Inspection",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "id": 236,
+      "id": 515,
       "kanji": "移",
       "meaning": "সরানো, স্থানান্তর করা",
       "meaningEn": "Move, Transfer",
@@ -117,7 +117,7 @@
       ]
     },
     {
-      "id": 237,
+      "id": 516,
       "kanji": "難",
       "meaning": "কঠিন, সমস্যা",
       "meaningEn": "Difficult, Hard",
@@ -156,7 +156,7 @@
       ]
     },
     {
-      "id": 238,
+      "id": 517,
       "kanji": "簡",
       "meaning": "সহজ, সরল",
       "meaningEn": "Simple, Easy",
@@ -185,7 +185,7 @@
       ]
     },
     {
-      "id": 239,
+      "id": 518,
       "kanji": "単",
       "meaning": "একক, ইউনিট, একা",
       "meaningEn": "Unit, Single",
@@ -219,7 +219,7 @@
       ]
     },
     {
-      "id": 240,
+      "id": 519,
       "kanji": "感",
       "meaning": "অনুভব করা, অনুভূতি",
       "meaningEn": "Feel, Emotion",
@@ -253,7 +253,7 @@
       ]
     },
     {
-      "id": 241,
+      "id": 520,
       "kanji": "想",
       "meaning": "ভাবা, ধারণা, অনুভূতি",
       "meaningEn": "Think, Impression, Imagination",

@@ -1,0 +1,318 @@
+{
+  "lessonId": 18,
+  "title": "18th Lesson (Mock test)",
+  "totalMarks": 65,
+  "overallPassMark": 30,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Vocabulary & Kanji",
+      "titleJapanese": "もじ・ごい・かんじ",
+      "timeLimit": 600,
+      "questionCount": 10,
+      "markPerQuestion": 2,
+      "passMark": 9,
+      "questions": [
+        {
+          "id": 1,
+          "question": "わたしは くるまを 運転します。",
+          "options": [
+            "うんてん",
+            "けんがく",
+            "よやく",
+            "けっこん"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "question": "わたしは どうぶつえんを 見学します。",
+          "options": [
+            "けんがく",
+            "うんてん",
+            "さんぽ",
+            "かいもの"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 3,
+          "question": "わたしは ホテルを 予約します。",
+          "options": [
+            "よやく",
+            "けんがく",
+            "うんてん",
+            "けっこん"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 4,
+          "question": "わたしの 趣味は えいがです。",
+          "options": [
+            "しゅみ",
+            "にっき",
+            "げんきん",
+            "ピピアノ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 5,
+          "question": "わたしは まいにち 日記を かきます。",
+          "options": [
+            "にっき",
+            "しゅみ",
+            "かちょう",
+            "ぶちょう"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 6,
+          "question": "わたしは ピピアノを （ ）。",
+          "options": [
+            "ひきます",
+            "うたいます",
+            "あらいます",
+            "あつめます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 7,
+          "question": "わたしは うたを （ ）。",
+          "options": [
+            "うたいます",
+            "ひきます",
+            "すてます",
+            "かえます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 8,
+          "question": "わたしは きってを （ ）。",
+          "options": [
+            "あつめます",
+            "すてます",
+            "あらいます",
+            "うたいます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 9,
+          "question": "わたしは ごみを （ ）。",
+          "options": [
+            "すてます",
+            "あつめます",
+            "かえます",
+            "ひきます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 10,
+          "question": "わたしは おかねを （ ）。",
+          "options": [
+            "かえます",
+            "すてます",
+            "あらいます",
+            "あつめます"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Grammar",
+      "titleJapanese": "ぶんぽう",
+      "timeLimit": 900,
+      "questionCount": 10,
+      "markPerQuestion": 3,
+      "passMark": 14,
+      "questions": [
+        {
+          "id": 11,
+          "question": "わたしは かんじを よむ こと（ ） できます。",
+          "options": [
+            "が",
+            "を",
+            "は",
+            "に"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 12,
+          "question": "わたしの しゅみは えいがを みる こと（ ）。",
+          "options": [
+            "です",
+            "ます",
+            "します",
+            "あります"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 13,
+          "question": "にほんへ （ ） まえに、にほんごを べんきょうしました。",
+          "options": [
+            "くる",
+            "きます",
+            "きて",
+            "こない"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 14,
+          "question": "しょくじ（ ） まえに、てを あらいます。",
+          "options": [
+            "の",
+            "を",
+            "が",
+            "は"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 15,
+          "question": "たなかさんは 1じかん（ ）でかけました。",
+          "options": [
+            "まえに",
+            "の まえに",
+            "あとで",
+            "から"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 16,
+          "question": "にほんでは （ ） うまを みる ことが できません。",
+          "options": [
+            "なかなか",
+            "ぜひ",
+            "とても",
+            "あまり"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 17,
+          "question": "（ ） あそびに きて ください。",
+          "options": [
+            "ぜひ",
+            "なかなか",
+            "とても",
+            "あまり"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 18,
+          "question": "ミラさんは にほんご（ ） できます。",
+          "options": [
+            "が",
+            "を",
+            "は",
+            "に"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 19,
+          "question": "カード（ ） はらう ことが できます。",
+          "options": [
+            "で",
+            "を",
+            "は",
+            "に"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 20,
+          "question": "ゆきが たくさん ふりましたから、ことしは スキー（ ） できます。",
+          "options": [
+            "が",
+            "を",
+            "は",
+            "に"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Reading",
+      "titleJapanese": "どっかい",
+      "timeLimit": 600,
+      "questionCount": 3,
+      "markPerQuestion": 5,
+      "passMark": 7,
+      "passage": "わたしの しゅみは しゃしんを とる ことです。 そして、えいがを みる ことも すきです。 わたしは にほんへ くる まえに、カメラを かいました。 わたしは なかなか うまを みる ことが できませんから、ぜひ ぼくじょうへ いきたいです。",
+      "questions": [
+        {
+          "id": 21,
+          "question": "わたしの しゅみは なんですか。",
+          "options": [
+            "しゃしんを とる ことです",
+            "えいがを みる ことです",
+            "カメラを かう ことです",
+            "うまを みる ことです"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 22,
+          "question": "わたしは いつ カメラを かいましたか。",
+          "options": [
+            "にほんへ くる まえに",
+            "にほんへ きて から",
+            "ぼくじょうへ いく まえに",
+            "ぼくじょうへ いって から"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 23,
+          "question": "わたしは どうして ぼくじょうへ いきたいですか。",
+          "options": [
+            "うまを みたい ですから",
+            "しゃしんを とりたい ですから",
+            "えいがを みたい ですから",
+            "カメラを かいたい ですから"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    }
+  ]
+}

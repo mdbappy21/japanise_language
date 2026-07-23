@@ -13,7 +13,7 @@
 
   "kanjis": [
     {
-      "id": 131,
+      "id": 424,
       "kanji": "販",
       "meaning": "বিক্রি করা",
       "meaningEn": "Sell",
@@ -57,7 +57,7 @@
       ]
     },
     {
-      "id": 132,
+      "id": 425,
       "kanji": "機",
       "meaning": "যন্ত্র, সুযোগ",
       "meaningEn": "Machine, Opportunity",
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "id": 133,
+      "id": 426,
       "kanji": "増",
       "meaning": "বাড়া, বৃদ্ধি",
       "meaningEn": "Increase",
@@ -150,7 +150,7 @@
       ]
     },
     {
-      "id": 134,
+      "id": 427,
       "kanji": "減",
       "meaning": "কমা, হ্রাস",
       "meaningEn": "Decrease",
@@ -194,7 +194,7 @@
       ]
     },
     {
-      "id": 135,
+      "id": 428,
       "kanji": "量",
       "meaning": "পরিমাণ",
       "meaningEn": "Quantity, Amount",
@@ -243,7 +243,7 @@
       ]
     },
     {
-      "id": 136,
+      "id": 429,
       "kanji": "氷",
       "meaning": "বরফ",
       "meaningEn": "Ice",
@@ -287,7 +287,7 @@
       ]
     },
     {
-      "id": 137,
+      "id": 430,
       "kanji": "返",
       "meaning": "ফিরিয়ে দেওয়া",
       "meaningEn": "Return",
@@ -331,7 +331,7 @@
       ]
     },
     {
-      "id": 138,
+      "id": 431,
       "kanji": "湯",
       "meaning": "গরম পানি",
       "meaningEn": "Hot Water",

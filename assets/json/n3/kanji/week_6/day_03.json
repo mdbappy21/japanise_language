@@ -1,5 +1,5 @@
 {
-  "lessonId": 38,
+  "lessonId": 33,
   "title": "Day 03",
 
   "week": 6,
@@ -13,7 +13,7 @@
 
   "kanjis": [
     {
-      "id": 297,
+      "id": 571,
       "kanji": "球",
       "meaning": "বল, গোলক",
       "meaningEn": "Ball, Sphere",
@@ -52,7 +52,7 @@
       ]
     },
     {
-      "id": 298,
+      "id": 572,
       "kanji": "決",
       "meaning": "সিদ্ধান্ত নেওয়া, নির্ধারণ করা",
       "meaningEn": "Decide, Determine",
@@ -96,7 +96,7 @@
       ]
     },
     {
-      "id": 299,
+      "id": 573,
       "kanji": "勝",
       "meaning": "জয়, বিজয়ী হওয়া",
       "meaningEn": "Win, Victory",
@@ -135,7 +135,7 @@
       ]
     },
     {
-      "id": 300,
+      "id": 574,
       "kanji": "対",
       "meaning": "বনাম, বিপরীত",
       "meaningEn": "Versus, Opposite",
@@ -169,7 +169,7 @@
       ]
     },
     {
-      "id": 301,
+      "id": 575,
       "kanji": "流",
       "meaning": "প্রবাহিত হওয়া",
       "meaningEn": "Flow",
@@ -203,7 +203,7 @@
       ]
     },
     {
-      "id": 302,
+      "id": 576,
       "kanji": "負",
       "meaning": "হারা, পরাজিত হওয়া",
       "meaningEn": "Lose",
@@ -237,7 +237,7 @@
       ]
     },
     {
-      "id": 303,
+      "id": 577,
       "kanji": "投",
       "meaning": "নিক্ষেপ করা",
       "meaningEn": "Throw",
@@ -271,7 +271,7 @@
       ]
     },
     {
-      "id": 304,
+      "id": 578,
       "kanji": "果",
       "meaning": "ফল, ফলাফল",
       "meaningEn": "Fruit, Result",

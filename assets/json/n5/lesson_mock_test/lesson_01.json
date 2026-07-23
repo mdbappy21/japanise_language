@@ -1,0 +1,268 @@
+{
+  "lessonId": 1,
+  "title": "N5 Lesson 01 Mock Test",
+  "totalMarks": 65,
+  "overallPassMark": 30,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Vocabulary & Kanji",
+      "titleJapanese": "もじ・ごい・かんじ",
+      "timeLimit": 600,
+      "questionCount": 10,
+      "markPerQuestion": 2,
+      "passMark": 9,
+      "questions": [
+        {
+          "id": 1,
+          "question": "私 は エンジニア です。",
+          "options": [
+            "わたし",
+            "あなた",
+            "だれ",
+            "ひと"
+          ],
+          "correctAnswer": 0,
+          "explanation": "『私』の読み方は「わたし」です。"
+        },
+        {
+          "id": 2,
+          "question": "やまださんは 先生 です。",
+          "options": [
+            "がくせい",
+            "せんせい",
+            "いしゃ",
+            "しゃいん"
+          ],
+          "correctAnswer": 1,
+          "explanation": "『先生』の読み方は「せんせい」です。"
+        },
+        {
+          "id": 3,
+          "question": "ミラさんは 学生 じゃありません。",
+          "options": [
+            "だいがく",
+            "びょういん",
+            "がくせい",
+            "ぎんこういん"
+          ],
+          "correctAnswer": 2,
+          "explanation": "『学生』の読み方は「がくせい」です。"
+        },
+        {
+          "id": 4,
+          "question": "あの 人 は だれですか。",
+          "options": [
+            "じん",
+            "ひと",
+            "かた",
+            "にほん"
+          ],
+          "correctAnswer": 1,
+          "explanation": "『人』の一般的な読み方は「ひと」です。"
+        },
+        {
+          "id": 5,
+          "question": "わたしは 日本 から きました。",
+          "options": [
+            "にほん",
+            "アメリカ",
+            "インド",
+            "ちゅうごく"
+          ],
+          "correctAnswer": 0,
+          "explanation": "『日本』は「にほん」と読みます。"
+        },
+        {
+          "id": 6,
+          "question": "サントスさんは （ ）です。",
+          "options": [
+            "いしゃ",
+            "びょういん",
+            "かいしゃいん",
+            "アメリカ"
+          ],
+          "correctAnswer": 2,
+          "explanation": "文脈から正解は「かいしゃいん」です。"
+        },
+        {
+          "id": 7,
+          "question": "あなたは （ ）ですか。",
+          "options": [
+            "なんさい",
+            "おなまえ",
+            "だれ",
+            "どこ"
+          ],
+          "correctAnswer": 0,
+          "explanation": "年齢を尋ねる表現は「なんさい」です。"
+        },
+        {
+          "id": 8,
+          "question": "あのかたは （ ）ですか。",
+          "options": [
+            "なんさい",
+            "どなた",
+            "どれ",
+            "はい"
+          ],
+          "correctAnswer": 1,
+          "explanation": "「どなた」は「だれ」の丁寧な表現です。"
+        },
+        {
+          "id": 9,
+          "question": "わたしは ＩＭＣの （ ）です。",
+          "options": [
+            "しゃいん",
+            "いしゃ",
+            "ぎんこういん",
+            "きょうし"
+          ],
+          "correctAnswer": 0,
+          "explanation": "IMCの社員なので「しゃいん」が正解です。"
+        },
+        {
+          "id": 10,
+          "question": "（ ）、わたしは がくせいです。",
+          "options": [
+            "いいえ",
+            "はい",
+            "どうぞ",
+            "はじめまして"
+          ],
+          "correctAnswer": 1,
+          "explanation": "肯定の返答なので「はい」です。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Grammar",
+      "titleJapanese": "ぶんぽう",
+      "timeLimit": 900,
+      "questionCount": 10,
+      "markPerQuestion": 3,
+      "passMark": 14,
+      "questions": [
+        {
+          "id": 11,
+          "question": "わたし（ ）マイクミラです。",
+          "options": ["も", "は", "の", "か"],
+          "correctAnswer": 1,
+          "explanation": "主題を表す助詞「は」を使います。"
+        },
+        {
+          "id": 12,
+          "question": "わたしは がくせい（ ）。",
+          "options": ["です", "は", "か", "の"],
+          "correctAnswer": 0,
+          "explanation": "丁寧な断定は「です」です。"
+        },
+        {
+          "id": 13,
+          "question": "わたしは がくせい（ ）。",
+          "options": ["じゃありません", "ですか", "は", "も"],
+          "correctAnswer": 0,
+          "explanation": "否定形は「じゃありません」です。"
+        },
+        {
+          "id": 14,
+          "question": "あなたは がくせい です（ ）。",
+          "options": ["か", "は", "の", "も"],
+          "correctAnswer": 0,
+          "explanation": "疑問文なので「か」を使います。"
+        },
+        {
+          "id": 15,
+          "question": "わたしは がくせいです。あなた（ ）がくせいです。",
+          "options": ["は", "も", "の", "か"],
+          "correctAnswer": 1,
+          "explanation": "「〜も」は「also」の意味です。"
+        },
+        {
+          "id": 16,
+          "question": "わたしは だいがく（ ）がくせいです。",
+          "options": ["は", "か", "も", "の"],
+          "correctAnswer": 3,
+          "explanation": "所属を表すので「の」です。"
+        },
+        {
+          "id": 17,
+          "question": "ミラ（ ）は アメリカじんです。",
+          "options": ["じん", "さん", "くん", "ちゃん"],
+          "correctAnswer": 1,
+          "explanation": "名前には敬称「さん」を付けます。"
+        },
+        {
+          "id": 18,
+          "question": "ミラさんは IMC（ ）しゃいんです。",
+          "options": ["は", "の", "も", "か"],
+          "correctAnswer": 1,
+          "explanation": "会社の所属を表すので「の」です。"
+        },
+        {
+          "id": 19,
+          "question": "Q: あなたは がくせい ですか。 Ans: いいえ、わたしは がくせい（ ）。",
+          "options": ["です", "じゃありません", "でした", "か"],
+          "correctAnswer": 1,
+          "explanation": "否定の返答なので「じゃありません」です。"
+        },
+        {
+          "id": 20,
+          "question": "わたしは がくせい（ ）。",
+          "options": ["です", "でした", "じゃありません", "じゃありませんでした"],
+          "correctAnswer": 3,
+          "explanation": "過去否定形は「じゃありませんでした」です。"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Reading",
+      "titleJapanese": "どっかい",
+      "timeLimit": 600,
+      "questionCount": 3,
+      "markPerQuestion": 5,
+      "passMark": 7,
+      "passage": "はじめまして。わたしは マイクミラです。アメリカから きました。わたしは かいしゃいんです。IMCの しゃいんです。やまださんも かいしゃいんです。どうぞ よろしく おねがいします。",
+      "questions": [
+        {
+          "id": 21,
+          "question": "マイクミラさんは どこから きましたか。",
+          "options": [
+            "アメリカ",
+            "にほん",
+            "インド",
+            "ちゅうごく"
+          ],
+          "correctAnswer": 0,
+          "explanation": "本文に「アメリカから きました」と書かれています。"
+        },
+        {
+          "id": 22,
+          "question": "マイクミラさんは （ ）です。",
+          "options": [
+            "いしゃ",
+            "がくせい",
+            "ぎんこういん",
+            "かいしゃいん"
+          ],
+          "correctAnswer": 3,
+          "explanation": "本文に「わたしは かいしゃいんです」とあります。"
+        },
+        {
+          "id": 23,
+          "question": "やまださんは がくせいですか。",
+          "options": [
+            "はい、がくせいです",
+            "いいえ、かいしゃいんです",
+            "いいえ、いしゃです",
+            "はい、しゃいんです"
+          ],
+          "correctAnswer": 1,
+          "explanation": "本文では「やまださんも かいしゃいんです」と説明されています。"
+        }
+      ]
+    }
+  ]
+}

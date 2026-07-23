@@ -1,5 +1,5 @@
 {
-  "lessonId": 36,
+  "lessonId": 31,
   "title": "Day 01",
 
   "week": 6,
@@ -12,7 +12,7 @@
   "jlptLevel": "N3",
   "kanjis": [
     {
-      "id": 281,
+      "id": 555,
       "kanji": "報",
       "meaning": "প্রতিবেদন, সংবাদ, রিপোর্ট",
       "meaningEn": "Report, Inform, News",
@@ -46,7 +46,7 @@
       ]
     },
     {
-      "id": 282,
+      "id": 556,
       "kanji": "晴",
       "meaning": "পরিষ্কার আকাশ, রৌদ্রোজ্জ্বল",
       "meaningEn": "Sunny, Clear Weather",
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "id": 283,
+      "id": 557,
       "kanji": "雲",
       "meaning": "মেঘ",
       "meaningEn": "Cloud",
@@ -109,7 +109,7 @@
       ]
     },
     {
-      "id": 284,
+      "id": 558,
       "kanji": "吹",
       "meaning": "ফুঁ দেওয়া, (বাতাস) বওয়া",
       "meaningEn": "Blow",
@@ -138,7 +138,7 @@
       ]
     },
     {
-      "id": 285,
+      "id": 559,
       "kanji": "暖",
       "meaning": "উষ্ণ, গরম",
       "meaningEn": "Warm",
@@ -172,7 +172,7 @@
       ]
     },
     {
-      "id": 286,
+      "id": 560,
       "kanji": "雪",
       "meaning": "তুষার, বরফ",
       "meaningEn": "Snow",
@@ -201,7 +201,7 @@
       ]
     },
     {
-      "id": 287,
+      "id": 561,
       "kanji": "震",
       "meaning": "কম্পন, ভূমিকম্প",
       "meaningEn": "Shake, Earthquake",
@@ -235,7 +235,7 @@
       ]
     },
     {
-      "id": 288,
+      "id": 562,
       "kanji": "波",
       "meaning": "তরঙ্গ, ঢেউ",
       "meaningEn": "Wave",

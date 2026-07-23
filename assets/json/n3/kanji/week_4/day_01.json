@@ -13,7 +13,7 @@
 
   "kanjis": [
     {
-      "id": 171,
+      "id": 457,
       "kanji": "砂",
       "meaning": "বালি",
       "meaningEn": "Sand",
@@ -57,7 +57,7 @@
       ]
     },
     {
-      "id": 172,
+      "id": 458,
       "kanji": "塩",
       "meaning": "লবণ",
       "meaningEn": "Salt",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "id": 173,
+      "id": 459,
       "kanji": "油",
       "meaning": "তেল",
       "meaningEn": "Oil",
@@ -150,7 +150,7 @@
       ]
     },
     {
-      "id": 174,
+      "id": 460,
       "kanji": "緑",
       "meaning": "সবুজ",
       "meaningEn": "Green",
@@ -194,7 +194,7 @@
       ]
     },
     {
-      "id": 175,
+      "id": 461,
       "kanji": "紅",
       "meaning": "লাল, গাঢ় লাল",
       "meaningEn": "Crimson, Deep Red",
@@ -238,7 +238,7 @@
       ]
     },
     {
-      "id": 176,
+      "id": 462,
       "kanji": "冊",
       "meaning": "বই গণনার কাউন্টার",
       "meaningEn": "Counter for Books",
@@ -282,7 +282,7 @@
       ]
     },
     {
-      "id": 177,
+      "id": 463,
       "kanji": "個",
       "meaning": "সাধারণ বস্তুর কাউন্টার",
       "meaningEn": "Counter for General Objects",
@@ -326,7 +326,7 @@
       ]
     },
     {
-      "id": 178,
+      "id": 464,
       "kanji": "枚",
       "meaning": "পাতলা জিনিসের কাউন্টার",
       "meaningEn": "Counter for Flat Objects",

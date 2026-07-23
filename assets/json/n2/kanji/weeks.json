@@ -1,0 +1,69 @@
+{
+  "jlptLevel": "N3",
+  "totalWeeks": 6,
+  "totalLessons": 36,
+  "totalKanji": 328,
+  "practiceDays": 6,
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Week 1",
+      "theme": "でかける①",
+      "themeEn": "Going Out ①",
+      "themeBn": "বাইরে যাওয়া ①",
+      "lessonCount": 6,
+      "kanjiCount": 50,
+      "file": "week_1/week.json"
+    },
+    {
+      "week": 2,
+      "title": "Week 2",
+      "theme": "でかける②",
+      "themeEn": "Going Out ②",
+      "themeBn": "বাইরে যাওয়া ②",
+      "lessonCount": 6,
+      "kanjiCount": 48,
+      "file": "week_2/week.json"
+    },
+    {
+      "week": 3,
+      "title": "Week 3",
+      "theme": "生活",
+      "themeEn": "Daily Life",
+      "themeBn": "দৈনন্দিন জীবন",
+      "lessonCount": 6,
+      "kanjiCount": 48,
+      "file": "week_3/week.json"
+    },
+    {
+      "week": 4,
+      "title": "Week 4",
+      "theme": "学校",
+      "themeEn": "School",
+      "themeBn": "বিদ্যালয়",
+      "lessonCount": 6,
+      "kanjiCount": 48,
+      "file": "week_4/week.json"
+    },
+    {
+      "week": 5,
+      "title": "Week 5",
+      "theme": "書く",
+      "themeEn": "Writing",
+      "themeBn": "লেখা",
+      "lessonCount": 6,
+      "kanjiCount": 49,
+      "file": "week_5/week.json"
+    },
+    {
+      "week": 6,
+      "title": "Week 6",
+      "theme": "よむ",
+      "themeEn": "Reading",
+      "themeBn": "পড়া",
+      "lessonCount": 6,
+      "kanjiCount": 48,
+      "file": "week_6/week.json"
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "lessonId": 12,
+  "title": "12th Lesson (Mock test)",
+  "totalMarks": 65,
+  "overallPassMark": 30,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Vocabulary & Kanji",
+      "titleJapanese": "もじ・ごい・かんじ",
+      "timeLimit": 600,
+      "questionCount": 10,
+      "markPerQuestion": 2,
+      "passMark": 9,
+      "questions": [
+        {
+          "id": 1,
+          "question": "きのうは 雨 でした。",
+          "options": [
+            "あめ",
+            "ゆき",
+            "くもり",
+            "はれ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 2,
+          "question": "日本の 夏 は あついです。",
+          "options": [
+            "なつ",
+            "はる",
+            "あき",
+            "ふゆ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 3,
+          "question": "わたしは 海 が すきです。",
+          "options": [
+            "くうこう",
+            "うみ",
+            "ホテル",
+            "やま"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 4,
+          "question": "これは 軽い かばんです。",
+          "options": [
+            "おもい",
+            "かるい",
+            "はやい",
+            "おそい"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 5,
+          "question": "今年 の ふゆは さむいです。",
+          "options": [
+            "きょねん",
+            "ことし",
+            "らいねん",
+            "まいねん"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 6,
+          "question": "きのうの しけんは （ ） じゃありませんでした。",
+          "options": [
+            "かんたんな",
+            "かんたん",
+            "ちかい",
+            "とおい"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 7,
+          "question": "この カレーは とても （ ）です。",
+          "options": [
+            "あまい",
+            "からい",
+            "おもい",
+            "かるい"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 8,
+          "question": "日本は （ ）が おおいです。",
+          "options": [
+            "ひと",
+            "きせつ",
+            "てんき",
+            "おまつり"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 9,
+          "question": "（ ）の ほうが すきです。",
+          "options": [
+            "コーヒー",
+            "ずっと",
+            "はじめて",
+            "ただいま"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 10,
+          "question": "わたしは ほんと えいがと （ ） すきです。",
+          "options": [
+            "どちらも",
+            "ずっと",
+            "はじめて",
+            "でも"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Grammar",
+      "titleJapanese": "ぶんぽう",
+      "timeLimit": 900,
+      "questionCount": 10,
+      "markPerQuestion": 3,
+      "passMark": 14,
+      "questions": [
+        {
+          "id": 11,
+          "question": "きのうは あめ（ ）。",
+          "options": [
+            "です",
+            "でした",
+            "じゃありません",
+            "じゃありませんでした"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 12,
+          "question": "きのうの パーティーは あまり たのしく（ ）。",
+          "options": [
+            "ないです",
+            "かったです",
+            "なかったです",
+            "ありませんでした"
+          ],
+          "correctAnswer": 2,
+          "explanation": ""
+        },
+        {
+          "id": 13,
+          "question": "にほんは バングラデシュ（ ） おおきいです。",
+          "options": [
+            "より",
+            "のほうが",
+            "がいちばん",
+            "と"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 14,
+          "question": "こうちゃと コーヒー（ ） どちらが すきですか。",
+          "options": [
+            "と",
+            "が",
+            "は",
+            "に"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 15,
+          "question": "コーヒー（ ） ほうが すきです。",
+          "options": [
+            "より",
+            "の",
+            "が",
+            "に"
+          ],
+          "correctAnswer": 1,
+          "explanation": ""
+        },
+        {
+          "id": 16,
+          "question": "なつと ふゆと （ ）が すきですか。",
+          "options": [
+            "どちら",
+            "なに",
+            "いつ",
+            "だれ"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 17,
+          "question": "にほんりょうりで なに（ ） いちばん おいしいですか。",
+          "options": [
+            "が",
+            "は",
+            "を",
+            "に"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 18,
+          "question": "てんぷらが いちばん おいしい（ ）。",
+          "options": [
+            "です",
+            "でした",
+            "します",
+            "しました"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 19,
+          "question": "1ねんで いつが いちばん さむい（ ）。",
+          "options": [
+            "ですか",
+            "ますか",
+            "でしたか",
+            "ましたか"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 20,
+          "question": "ちちが いちばん せが たか（ ）。",
+          "options": [
+            "い",
+            "です",
+            "かったです",
+            "いです"
+          ],
+          "correctAnswer": 3,
+          "explanation": ""
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Reading",
+      "titleJapanese": "どっかい",
+      "timeLimit": 600,
+      "questionCount": 3,
+      "markPerQuestion": 5,
+      "passMark": 7,
+      "passage": "きのうは あめでした。 とても さむかったです。 わたしは うちで コーヒーと こうちゃを のみました。 コーヒーと こうちゃと どちらが すきですか。 わたしは コーヒーの ほうが すきです。 1ねんで 2がつが いちばん さむいです。",
+      "questions": [
+        {
+          "id": 21,
+          "question": "きのうの てんきは どうでしたか。",
+          "options": [
+            "あめで さむかったです",
+            "ゆきで さむかったです",
+            "あめで あつかったです",
+            "ゆきで あつかったです"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 22,
+          "question": "わたしは なにが すきですか。",
+          "options": [
+            "コーヒー",
+            "こうちゃ",
+            "どちらも すきです",
+            "どちらも すきじゃありません"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        },
+        {
+          "id": 23,
+          "question": "いつが いちばん さむいですか。",
+          "options": [
+            "2がつ",
+            "1がつ",
+            "1ねん",
+            "きのう"
+          ],
+          "correctAnswer": 0,
+          "explanation": ""
+        }
+      ]
+    }
+  ]
+}

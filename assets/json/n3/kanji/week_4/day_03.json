@@ -1,5 +1,5 @@
 {
-  "lessonId": 24,
+  "lessonId": 21,
   "title": "Day 03",
 
   "week": 4,
@@ -13,7 +13,7 @@
 
   "kanjis": [
     {
-      "id": 187,
+      "id": 473,
       "kanji": "米",
       "meaning": "আমেরিকা, চাল",
       "meaningEn": "United States, Rice",
@@ -57,7 +57,7 @@
       ]
     },
     {
-      "id": 188,
+      "id": 474,
       "kanji": "級",
       "meaning": "স্তর, গ্রেড",
       "meaningEn": "Grade, Level",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "id": 189,
+      "id": 475,
       "kanji": "残",
       "meaning": "অবশিষ্ট থাকা",
       "meaningEn": "Remain, Left Over",
@@ -145,7 +145,7 @@
       ]
     },
     {
-      "id": 190,
+      "id": 476,
       "kanji": "型",
       "meaning": "ধরন, মডেল",
       "meaningEn": "Type, Model",
@@ -189,7 +189,7 @@
       ]
     },
     {
-      "id": 191,
+      "id": 477,
       "kanji": "税",
       "meaning": "কর",
       "meaningEn": "Tax",
@@ -233,7 +233,7 @@
       ]
     },
     {
-      "id": 192,
+      "id": 478,
       "kanji": "込",
       "meaning": "অন্তর্ভুক্ত করা, ভিড় হওয়া",
       "meaningEn": "Include, Be Crowded",
@@ -277,7 +277,7 @@
       ]
     },
     {
-      "id": 193,
+      "id": 479,
       "kanji": "価",
       "meaning": "মূল্য",
       "meaningEn": "Value, Price",
@@ -321,7 +321,7 @@
       ]
     },
     {
-      "id": 194,
+      "id": 480,
       "kanji": "格",
       "meaning": "মান, স্তর",
       "meaningEn": "Standard, Rank",

@@ -1,0 +1,82 @@
+{
+  "week": 3,
+  "title": "Week 3",
+
+  "theme": "生活",
+  "themeEn": "Daily Life",
+  "themeBn": "দৈনন্দিন জীবন",
+
+  "jlptLevel": "N3",
+
+  "totalDays": 6,
+  "totalKanji": 48,
+
+  "days": [
+    {
+      "lessonId": 13,
+      "day": 1,
+      "title": "銀行",
+      "titleEn": "Bank",
+      "titleBn": "ব্যাংক",
+      "kanjiStart": 407,
+      "kanjiEnd": 414,
+      "kanjiCount": 8,
+      "file": "day_01.json"
+    },
+    {
+      "lessonId": 14,
+      "day": 2,
+      "title": "郵便局",
+      "titleEn": "Post Office",
+      "titleBn": "ডাকঘর",
+      "kanjiStart": 415,
+      "kanjiEnd": 422,
+      "kanjiCount": 8,
+      "file": "day_02.json"
+    },
+    {
+      "lessonId": 15,
+      "day": 3,
+      "title": "引っ越し",
+      "titleEn": "Moving House",
+      "titleBn": "বাসা পরিবর্তন",
+      "kanjiStart": 423,
+      "kanjiEnd": 430,
+      "kanjiCount": 8,
+      "file": "day_03.json"
+    },
+    {
+      "lessonId": 16,
+      "day": 4,
+      "title": "電話",
+      "titleEn": "Telephone",
+      "titleBn": "টেলিফোন",
+      "kanjiStart": 431,
+      "kanjiEnd": 438,
+      "kanjiCount": 8,
+      "file": "day_04.json"
+    },
+    {
+      "lessonId": 17,
+      "day": 5,
+      "title": "洗濯",
+      "titleEn": "Laundry",
+      "titleBn": "কাপড় ধোয়া",
+      "kanjiStart": 439,
+      "kanjiEnd": 446,
+      "kanjiCount": 8,
+      "file": "day_05.json"
+    },
+    {
+      "lessonId": 18,
+      "day": 6,
+      "title": "掃除",
+      "titleEn": "Cleaning",
+      "titleBn": "পরিষ্কার-পরিচ্ছন্নতা",
+      "kanjiStart": 447,
+      "kanjiEnd": 454,
+      "kanjiCount": 8,
+      "file": "day_06.json"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": 81,
+    "title": "Epistemology of Artificial Consciousness",
+    "lessonFile": "lesson_01.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 82,
+    "title": "The Demise of Universal Welfare State Models",
+    "lessonFile": "lesson_02.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 83,
+    "title": "Cognitive Bias and Algorithmic Echo Chambers",
+    "lessonFile": "lesson_03.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 84,
+    "title": "Bioethics in Human Genome Editing",
+    "lessonFile": "lesson_04.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 85,
+    "title": "Monetary Policy Paradox in Degrowth Economics",
+    "lessonFile": "lesson_05.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 86,
+    "title": "Ontology of Cultural Heritage Preservation",
+    "lessonFile": "lesson_06.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 87,
+    "title": "Geopolitical Shift and Energy Sovereignty",
+    "lessonFile": "lesson_07.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 88,
+    "title": "Psycholinguistics of Language Extinction",
+    "lessonFile": "lesson_08.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 89,
+    "title": "Labor Alienation in Platform Capitalism",
+    "lessonFile": "lesson_09.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 90,
+    "title": "Philosophical Underpinnings of Environmental Law",
+    "lessonFile": "lesson_10.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 91,
+    "title": "The Dilemma of Surveillance Realism",
+    "lessonFile": "lesson_11.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 92,
+    "title": "Socioeconomic Stratification in Higher Education",
+    "lessonFile": "lesson_12.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 93,
+    "title": "Anthropocene Theory and Geological Time",
+    "lessonFile": "lesson_13.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 94,
+    "title": "Urbanization and the Loss of Spatial Common Property",
+    "lessonFile": "lesson_14.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 95,
+    "title": "Digital Panopticism and Self-Censorship",
+    "lessonFile": "lesson_15.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 96,
+    "title": "Ethical Limits of Autonomous Weapon Systems",
+    "lessonFile": "lesson_16.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 97,
+    "title": "Sociolinguistic Evolution of Gendered Language",
+    "lessonFile": "lesson_17.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 98,
+    "title": "Paradox of Choice in Post-Industrial Society",
+    "lessonFile": "lesson_18.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 99,
+    "title": "Resource Nationalism and Global Value Chains",
+    "lessonFile": "lesson_19.json",
+    "difficulty": "N1"
+  },
+  {
+    "id": 100,
+    "title": "Existential Risk and Intergenerational Justice",
+    "lessonFile": "lesson_20.json",
+    "difficulty": "N1"
+  }
+]

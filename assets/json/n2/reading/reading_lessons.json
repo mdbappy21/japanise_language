@@ -1,0 +1,122 @@
+[
+  {
+    "id": 61,
+    "title": "Information Society and Media Literacy",
+    "lessonFile": "lesson_01.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 62,
+    "title": "Declining Birthrate and Economic Sustainability",
+    "lessonFile": "lesson_02.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 63,
+    "title": "Work-Style Reform and Productivity Improvement",
+    "lessonFile": "lesson_03.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 64,
+    "title": "Artificial Intelligence and Human Creativity",
+    "lessonFile": "lesson_04.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 65,
+    "title": "Environmental Protection vs Economic Growth",
+    "lessonFile": "lesson_05.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 66,
+    "title": "Traditional Culture Preservation and Modernization",
+    "lessonFile": "lesson_06.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 67,
+    "title": "Food Self-Sufficiency and Global Supply Chains",
+    "lessonFile": "lesson_07.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 68,
+    "title": "Aging Population and Social Welfare Reform",
+    "lessonFile": "lesson_08.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 69,
+    "title": "Over-Tourism and Sustainable Tourism Development",
+    "lessonFile": "lesson_09.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 70,
+    "title": "Lifelong Learning in a Rapidly Changing Society",
+    "lessonFile": "lesson_10.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 71,
+    "title": "The Diversity of Non-Verbal Communication",
+    "lessonFile": "lesson_11.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 72,
+    "title": "Cashless Society and Privacy Concerns",
+    "lessonFile": "lesson_12.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 73,
+    "title": "Disaster Mitigation and Community Resilience",
+    "lessonFile": "lesson_13.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 74,
+    "title": "Globalization and Preservation of Dialects",
+    "lessonFile": "lesson_14.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 75,
+    "title": "Work-Life Balance and Psychological Well-being",
+    "lessonFile": "lesson_15.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 76,
+    "title": "Renewable Energy Transition and Technical Challenges",
+    "lessonFile": "lesson_16.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 77,
+    "title": "E-Commerce Impact on Traditional Retail",
+    "lessonFile": "lesson_17.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 78,
+    "title": "Regional Revitalization and Migration Dynamics",
+    "lessonFile": "lesson_18.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 79,
+    "title": "Multicultural Coexistence and Social Integration",
+    "lessonFile": "lesson_19.json",
+    "difficulty": "N2"
+  },
+  {
+    "id": 80,
+    "title": "Role of Ethics in Scientific and Technological Progress",
+    "lessonFile": "lesson_20.json",
+    "difficulty": "N2"
+  }
+]

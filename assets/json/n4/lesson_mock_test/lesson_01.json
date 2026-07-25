@@ -1,0 +1,318 @@
+{
+  "lessonId": 26,
+  "title": "N4 Lesson 26 Mock Test",
+  "totalMarks": 65,
+  "overallPassMark": 30,
+  "sections": [
+    {
+      "id": 1,
+      "title": "Vocabulary & Kanji",
+      "titleJapanese": "もじ・ごい・かんじ",
+      "timeLimit": 600,
+      "questionCount": 10,
+      "markPerQuestion": 2,
+      "passMark": 9,
+      "questions": [
+        {
+          "id": 1,
+          "question": "わたしは かばんを 探します。",
+          "options": [
+            "さがします",
+            "みます",
+            "ひろいます",
+            "やります"
+          ],
+          "correctAnswer": 0,
+          "explanation": "『探します』の読み方は「さがします」です。"
+        },
+        {
+          "id": 2,
+          "question": "じかんに 遅れます。",
+          "options": [
+            "まにあいます",
+            "おくれます",
+            "つきます",
+            "でます"
+          ],
+          "correctAnswer": 1,
+          "explanation": "『遅れます』の読み方は「おくれます」です。"
+        },
+        {
+          "id": 3,
+          "question": "わたしは 財布を なくしました。",
+          "options": [
+            "さいふ",
+            "ごみ",
+            "びん",
+            "かん"
+          ],
+          "correctAnswer": 0,
+          "explanation": "『財布』の読み方は「さいふ」です。"
+        },
+        {
+          "id": 4,
+          "question": "今度の ぼんおどりは いつですか。",
+          "options": [
+            "こんど",
+            "ちょくせつ",
+            "へいじつ",
+            "ずいぶん"
+          ],
+          "correctAnswer": 0,
+          "explanation": "『今度』の読み方は「こんど」です。"
+        },
+        {
+          "id": 5,
+          "question": "あしたは 運動会が あります。",
+          "options": [
+            "うんどうかい",
+            "こっかいぎじどう",
+            "ぼんおどり",
+            "ボランティア"
+          ],
+          "correctAnswer": 0,
+          "explanation": "『運動会』の読み方は「うんどうかい」です。"
+        },
+        {
+          "id": 6,
+          "question": "あした （ ）を だします。",
+          "options": [
+            "ごみ",
+            "さいふ",
+            "ばしょ",
+            "よこ"
+          ],
+          "correctAnswer": 0,
+          "explanation": "「ごみを だします」で「ごみを捨てる・出す」という意味になります。"
+        },
+        {
+          "id": 7,
+          "question": "じかんに （ ）。",
+          "options": [
+            "まにあいます",
+            "ひろいます",
+            "やります",
+            "さがします"
+          ],
+          "correctAnswer": 0,
+          "explanation": "「じかんに まにあいます」で「時間に間に合う」という意味になります。"
+        },
+        {
+          "id": 8,
+          "question": "先生に （ ）します。",
+          "options": [
+            "れんらく",
+            "ボランティア",
+            "フリーマーケット",
+            "うちゅう"
+          ],
+          "correctAnswer": 0,
+          "explanation": "「れんらくします」で「連絡する」という意味になります。"
+        },
+        {
+          "id": 9,
+          "question": "（ ）が わるいですから、かえります。",
+          "options": [
+            "きぶん",
+            "さいふ",
+            "ばしょ",
+            "よこ"
+          ],
+          "correctAnswer": 0,
+          "explanation": "「きぶんが わるい」で「気分が悪い（体調が悪い）」という意味になります。"
+        },
+        {
+          "id": 10,
+          "question": "この パソコンは （ ） つかう ことが できます。",
+          "options": [
+            "どこでも",
+            "だれでも",
+            "いつでも",
+            "なんでも"
+          ],
+          "correctAnswer": 0,
+          "explanation": "文脈に合う「どこでも（Anywhere）」が正解です。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Grammar",
+      "titleJapanese": "ぶんぽう",
+      "timeLimit": 900,
+      "questionCount": 10,
+      "markPerQuestion": 3,
+      "passMark": 14,
+      "questions": [
+        {
+          "id": 11,
+          "question": "あめが ふって いる（ ）か。",
+          "options": [
+            "んです",
+            "なんです",
+            "じゃないんです",
+            "だったんです"
+          ],
+          "correctAnswer": 0,
+          "explanation": "動詞の普通形（て形＋いる）の後には「んです」がつきます。"
+        },
+        {
+          "id": 12,
+          "question": "わたしは びょうき（ ）。",
+          "options": [
+            "なんです",
+            "んです",
+            "じゃないんです",
+            "だったんです"
+          ],
+          "correctAnswer": 0,
+          "explanation": "名詞の現在肯定形の後には「なんです」がつきます。"
+        },
+        {
+          "id": 13,
+          "question": "先生、にほんごを おしえ（ ） いただけませんか。",
+          "options": [
+            "て",
+            "た",
+            "ない",
+            "ます"
+          ],
+          "correctAnswer": 0,
+          "explanation": "丁寧な依頼表現は「〜て いただけませんか」を使います。"
+        },
+        {
+          "id": 14,
+          "question": "どの バスに のっ（ ） いいですか。",
+          "options": [
+            "たら",
+            "て",
+            "た",
+            "ない"
+          ],
+          "correctAnswer": 0,
+          "explanation": "アドバイスや指示を求める表現は「〜たら いいですか」を使います。"
+        },
+        {
+          "id": 15,
+          "question": "Q: カラオケに よく いきますか。\nA: いいえ。カラオケ（ ） すきじゃないんです。",
+          "options": [
+            "は",
+            "が",
+            "を",
+            "に"
+          ],
+          "correctAnswer": 0,
+          "explanation": "とりたて（強調・対比）の助詞「は」を使います。"
+        },
+        {
+          "id": 16,
+          "question": "どうして おくれた（ ）か。",
+          "options": [
+            "んです",
+            "なんです",
+            "の asked",
+            "します"
+          ],
+          "correctAnswer": 0,
+          "explanation": "理由を尋ねる「どうして〜んですか」の形にします。"
+        },
+        {
+          "id": 17,
+          "question": "どこで くるまを かっ（ ） いいですか。",
+          "options": [
+            "たら",
+            "て",
+            "と",
+            "ば"
+          ],
+          "correctAnswer": 0,
+          "explanation": "アドバイスを求める「〜たら いいですか」の形です。「買った（た形）＋ら」になります。"
+        },
+        {
+          "id": 18,
+          "question": "どこから かった（ ）か。",
+          "options": [
+            "んです",
+            "なんです",
+            "します",
+            "あります"
+          ],
+          "correctAnswer": 0,
+          "explanation": "動詞た形の後には「んです」がつきます。"
+        },
+        {
+          "id": 19,
+          "question": "ちょっと てつだっ（ ） いただけませんか。",
+          "options": [
+            "て",
+            "た",
+            "ない",
+            "ます"
+          ],
+          "correctAnswer": 0,
+          "explanation": "丁寧な依頼「〜て いただけませんか」を使います。"
+        },
+        {
+          "id": 20,
+          "question": "この かばんは とても おおきい（ ）。",
+          "options": [
+            "んです",
+            "なんです",
+            "だんです",
+            "です"
+          ],
+          "correctAnswer": 0,
+          "explanation": "イ形容詞の普通形の後には直接「んです」がつきます。"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Reading",
+      "titleJapanese": "どっかい",
+      "timeLimit": 600,
+      "questionCount": 3,
+      "markPerQuestion": 5,
+      "passMark": 7,
+      "passage": "わたしは きのう さいふを なくしたんです。 どこで さがしたら いいですか。 交番(こうばん)で きいて ください。 きょうは きぶんが わるいんです。 どうしてですか。 さいふが ないんです。 ですから、はやく かえっても いいですか。",
+      "questions": [
+        {
+          "id": 21,
+          "question": "わたしは どうしたんですか。",
+          "options": [
+            "さいふを なくしたんです",
+            "かばんを なくしたんです",
+            "ごみを だしたんです",
+            "くるまを かったんです"
+          ],
+          "correctAnswer": 0,
+          "explanation": "本文に「きのう さいふを なくしたんです」とあります。"
+        },
+        {
+          "id": 22,
+          "question": "わたしは どう したら いいですか。",
+          "options": [
+            "こうばんで きいたら いいです",
+            "さいふを さがしたら いいです",
+            "はやく かえったら いいです",
+            "せんせいに きいたら いいです"
+          ],
+          "correctAnswer": 0,
+          "explanation": "本文に「交番(こうばん)で きいて ください」とアドバイスされています。"
+        },
+        {
+          "id": 23,
+          "question": "わたしは きょう はやく かえります。どうしてですか。",
+          "options": [
+            "きぶんが わるいんです",
+            "きぶんが いいんです",
+            "うんどうかいが あるんです",
+            "ボランティアを するんです"
+          ],
+          "correctAnswer": 0,
+          "explanation": "本文に「きょうは きぶんが わるいんです」と書かれています。"
+        }
+      ]
+    }
+  ]
+}

@@ -40,8 +40,11 @@ flutter:
   assets:
     - assets/images/
     - assets/json/n1/
+    - assets/json/n1/reading/
     - assets/json/n2/
+    - assets/json/n2/reading/
     - assets/json/n3/
+    - assets/json/n3/reading/
     - assets/json/n3/kanji/
     - assets/json/n3/kanji/week_1/
     - assets/json/n3/kanji/week_2/
@@ -53,6 +56,8 @@ flutter:
     - assets/json/n4/kanji/
     - assets/json/n4/vocabulary/
     - assets/json/n4/grammar/
+    - assets/json/n4/lesson_mock_test/
+    - assets/json/n4/reading/
     - assets/json/n5/
     - assets/json/n5/kanji/
     - assets/json/n5/vocabulary/

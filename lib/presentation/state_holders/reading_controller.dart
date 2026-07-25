@@ -77,6 +77,5 @@ class ReadingController extends GetxController {
   /// Clear loaded lesson
   void clearLesson() {
     lesson = null;
-    update();
   }
 }

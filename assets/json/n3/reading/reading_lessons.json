@@ -1,0 +1,122 @@
+[
+  {
+    "id": 41,
+    "title": "Remote Work and Changing Workstyles",
+    "lessonFile": "lesson_01.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 42,
+    "title": "Environmental Issues and Plastic Waste Reduction",
+    "lessonFile": "lesson_02.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 43,
+    "title": "Traditional Crafts and Modern Technology",
+    "lessonFile": "lesson_03.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 44,
+    "title": "AI and the Future of Society",
+    "lessonFile": "lesson_04.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 45,
+    "title": "Food Loss and Sustainable Consumption",
+    "lessonFile": "lesson_05.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 46,
+    "title": "The Charm and Culture of Japanese Green Tea",
+    "lessonFile": "lesson_06.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 47,
+    "title": "Health Awareness and Urban Exercise Habits",
+    "lessonFile": "lesson_07.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 48,
+    "title": "Over-Tourism and Local Community Solutions",
+    "lessonFile": "lesson_08.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 49,
+    "title": "Intergenerational Communication in Aging Society",
+    "lessonFile": "lesson_09.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 50,
+    "title": "The Evolution of Public Libraries",
+    "lessonFile": "lesson_10.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 51,
+    "title": "Disaster Preparedness and Community Support",
+    "lessonFile": "lesson_11.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 52,
+    "title": "Work-Life Balance and Time Management",
+    "lessonFile": "lesson_12.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 53,
+    "title": "Cashless Payments and Financial Habits",
+    "lessonFile": "lesson_13.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 54,
+    "title": "Preservation of Dialects and Local Identity",
+    "lessonFile": "lesson_14.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 55,
+    "title": "Mental Health in Modern Society",
+    "lessonFile": "lesson_15.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 56,
+    "title": "Shared Houses and New Community Living",
+    "lessonFile": "lesson_16.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 57,
+    "title": "E-Commerce and the Transformation of Retail Stores",
+    "lessonFile": "lesson_17.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 58,
+    "title": "Lifelong Learning and Adult Education",
+    "lessonFile": "lesson_18.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 59,
+    "title": "Regional Revitalization and Rural Migration",
+    "lessonFile": "lesson_19.json",
+    "difficulty": "N3"
+  },
+  {
+    "id": 60,
+    "title": "Cross-Cultural Understanding and True Symbiosis",
+    "lessonFile": "lesson_20.json",
+    "difficulty": "N3"
+  }
+]

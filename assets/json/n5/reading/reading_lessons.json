@@ -13,109 +13,109 @@
   },
   {
     "id": 3,
-    "title": "My School",
+    "title": "Daily Routine",
     "lessonFile": "lesson_03.json",
     "difficulty": "N5"
   },
   {
     "id": 4,
-    "title": "Daily Routine",
+    "title": "My Room",
     "lessonFile": "lesson_04.json",
     "difficulty": "N5"
   },
   {
     "id": 5,
-    "title": "My House",
+    "title": "Shopping at the Supermarket",
     "lessonFile": "lesson_05.json",
     "difficulty": "N5"
   },
   {
     "id": 6,
-    "title": "Shopping",
+    "title": "My Favorite Food",
     "lessonFile": "lesson_06.json",
     "difficulty": "N5"
   },
   {
     "id": 7,
-    "title": "At the Restaurant",
+    "title": "Sunday Evening",
     "lessonFile": "lesson_07.json",
     "difficulty": "N5"
   },
   {
     "id": 8,
-    "title": "My Friend",
+    "title": "A Trip to Kyoto",
     "lessonFile": "lesson_08.json",
     "difficulty": "N5"
   },
   {
     "id": 9,
-    "title": "Weather",
+    "title": "The Four Seasons of Japan",
     "lessonFile": "lesson_09.json",
     "difficulty": "N5"
   },
   {
     "id": 10,
-    "title": "Weekend",
+    "title": "My Pet Dog",
     "lessonFile": "lesson_10.json",
     "difficulty": "N5"
   },
   {
     "id": 11,
-    "title": "Birthday",
+    "title": "Japanese Language School",
     "lessonFile": "lesson_11.json",
     "difficulty": "N5"
   },
   {
     "id": 12,
-    "title": "At the Hospital",
+    "title": "A Day at the Hospital",
     "lessonFile": "lesson_12.json",
     "difficulty": "N5"
   },
   {
     "id": 13,
-    "title": "Going to the Park",
+    "title": "My Favorite Hobby",
     "lessonFile": "lesson_13.json",
     "difficulty": "N5"
   },
   {
     "id": 14,
-    "title": "At the Station",
+    "title": "A Birthday Present",
     "lessonFile": "lesson_14.json",
     "difficulty": "N5"
   },
   {
     "id": 15,
-    "title": "Transportation",
+    "title": "Convenience Stores in Japan",
     "lessonFile": "lesson_15.json",
     "difficulty": "N5"
   },
   {
     "id": 16,
-    "title": "My Hobby",
+    "title": "Riding the Train",
     "lessonFile": "lesson_16.json",
     "difficulty": "N5"
   },
   {
     "id": 17,
-    "title": "A Holiday Trip",
+    "title": "Going to the Library",
     "lessonFile": "lesson_17.json",
     "difficulty": "N5"
   },
   {
     "id": 18,
-    "title": "My Teacher",
+    "title": "Part-time Job Experience",
     "lessonFile": "lesson_18.json",
     "difficulty": "N5"
   },
   {
     "id": 19,
-    "title": "My Dream",
+    "title": "My Hometown",
     "lessonFile": "lesson_19.json",
     "difficulty": "N5"
   },
   {
     "id": 20,
-    "title": "A Day in Japan",
+    "title": "Future Dreams",
     "lessonFile": "lesson_20.json",
     "difficulty": "N5"
   }

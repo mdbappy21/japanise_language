@@ -1,4 +1,8 @@
 import 'package:get/get.dart';
+import 'package:japanise_language/chatbot/controllers/chatbot_controller.dart';
+import 'package:japanise_language/chatbot/repositories/chatbot_repository.dart';
+import 'package:japanise_language/chatbot/services/gemini_service.dart';
+import 'package:japanise_language/chatbot/services/gemini_service_implementation.dart';
 import 'package:japanise_language/data/services/kana_svg_service.dart';
 import 'package:japanise_language/data/services/kana_tts_service.dart';
 import 'package:japanise_language/data/utils/kana_repository.dart';
@@ -64,6 +68,12 @@ class ControllerBinder extends Bindings {
 
     Get.lazyPut<ReadingRepository>(() => ReadingRepository(), fenix: true,);
     Get.lazyPut<ReadingController>(() => ReadingController(Get.find<ReadingRepository>(),),fenix: true,);
+
+    Get.lazyPut<GeminiService>(() => GeminiServiceImpl(),fenix: true);
+
+    Get.lazyPut(() => ChatbotRepository(geminiService: Get.find<GeminiService>(),),fenix: true);
+
+    Get.lazyPut(() => ChatbotController(repository: Get.find<ChatbotRepository>(),),fenix: true);
 
   }
 }

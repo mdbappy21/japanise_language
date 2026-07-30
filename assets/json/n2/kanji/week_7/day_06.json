@@ -1,0 +1,327 @@
+{
+  "lessonId": 78,
+  "title": "Day 06",
+  "week": 7,
+  "day": 6,
+  "theme": "気象情報",
+  "themeEn": "Weather Information",
+  "themeBn": "আবহাওয়ার তথ্য",
+  "kanjis": [
+    {
+      "id": 1164,
+      "kanji": "率",
+      "meaning": "হার, অনুপাত",
+      "meaningEn": "Rate, Ratio, Proportion",
+      "kunyomi": "ひき・いる",
+      "onyomi": "リツ、ソツ",
+      "mnemonic": "নির্দিষ্ট পরিমাণে কোন কিছু পরিমাপ বা গণনার হার।",
+      "note": "হার/অনুপাত (率), সম্ভাবনা (確率), সত্যবাদী/সরল (率直), সুদের হার (利率), বা দক্ষতা/কার্যকারিতা (能率) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "率",
+          "reading": "りつ",
+          "meaning": "হার/অনুপাত / Rate, Ratio"
+        },
+        {
+          "word": "確率",
+          "reading": "かくりつ",
+          "meaning": "সম্ভাবনা / Probability"
+        },
+        {
+          "word": "率直",
+          "reading": "そっちょく",
+          "meaning": "খোলামেলা/স্বচ্ছ / Frankness, Candor"
+        },
+        {
+          "word": "利率",
+          "reading": "りりつ",
+          "meaning": "সুদের হার / Interest rate"
+        },
+        {
+          "word": "能率",
+          "reading": "のうりつ",
+          "meaning": "দক্ষতা/কার্যক্ষমতা / Efficiency"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "降水確率は２０％です。",
+          "reading": "こうすいかくりつ は にじゅっぱーせんと です。",
+          "bn": "বৃষ্টির সম্ভাবনা ২০%।"
+        }
+      ]
+    },
+    {
+      "id": 1165,
+      "kanji": "宇",
+      "meaning": "মহাকাশ, বিশ্ব",
+      "meaningEn": "Universe, House, Space",
+      "kunyomi": "",
+      "onyomi": "ウ",
+      "mnemonic": "ছাদের নিচে থাকা অসীম বিশাল স্থান বা মহাকাশ।",
+      "note": "মহাজগত/মহাকাশ (宇宙) বা স্থান নাম উৎসুনোমিয়া (宇都宮) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "宇宙",
+          "reading": "うちゅう",
+          "meaning": "মহাকাশ/মহাবিশ্ব / Universe, Outer space"
+        },
+        {
+          "word": "宇都宮",
+          "reading": "うつのみや",
+          "meaning": "উৎসুনোমিয়া (স্থানের নাম) / Utsunomiya"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "宇宙飛行士になりたい。",
+          "reading": "うちゅうひこうし に なりたい。",
+          "bn": "আমি মহাকাশচারী হতে চাই।"
+        }
+      ]
+    },
+    {
+      "id": 1166,
+      "kanji": "戸",
+      "meaning": "দরজা, বাড়ি",
+      "meaningEn": "Door, House",
+      "kunyomi": "と",
+      "onyomi": "コ",
+      "mnemonic": "এক পাল্লাওয়ালা কাঠের দরজা বা বাড়ির প্রবেশপথ।",
+      "note": "বাড়ি গণনার একক (~戸), দরজা (戸), স্থান নাম মিটো (水戸), একতলা একক বাড়ি (一戸建て), বা ঝড়ের দরজা (雨戸) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "~戸",
+          "reading": "こ",
+          "meaning": "বাড়ি গণনার একক / Counter for houses"
+        },
+        {
+          "word": "戸",
+          "reading": "と",
+          "meaning": "দরজা / Door"
+        },
+        {
+          "word": "水戸",
+          "reading": "みと",
+          "meaning": "মিটো (স্থানের নাম) / Mito"
+        },
+        {
+          "word": "一戸建て",
+          "reading": "いっこだて",
+          "meaning": "একক বাড়ি / Detached house"
+        },
+        {
+          "word": "雨戸",
+          "reading": "あまど",
+          "meaning": "ঝড়-বৃষ্টির কাঠের সাটার / Sliding storm door"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "台風の前に雨戸を閉める。",
+          "reading": "たいふう の まえ に あまど を しめる。",
+          "bn": "ঘূর্ণিঝড়ের আগে ঝড়ের সাটার বন্ধ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1167,
+      "kanji": "晴",
+      "meaning": "রোদ, পরিষ্কার আকাশ",
+      "meaningEn": "Clear sky, Fine weather",
+      "kunyomi": "は・れる、は・れ",
+      "onyomi": "セイ",
+      "mnemonic": "সূর্যের আলো নীল আকাশকে পরিষ্কার ও উজ্জ্বল করে তোলা।",
+      "note": "সুন্দর আবহাওয়া (晴天), রোদ উঠা (晴れる), চমৎকার আবহাওয়া (快晴), বা অসাধারণ (素晴らしい) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "晴天",
+          "reading": "せいてん",
+          "meaning": "সুন্দর পরিষ্কার আকাশ / Fine weather, Clear sky"
+        },
+        {
+          "word": "晴れる",
+          "reading": "はれる",
+          "meaning": "রোদ উঠা/আকাশ পরিষ্কার হওয়া / Be sunny"
+        },
+        {
+          "word": "快晴",
+          "reading": "かいせい",
+          "meaning": "মেঘমুক্ত রোদ উজ্জ্বল আবহাওয়া / Good weather"
+        },
+        {
+          "word": "素晴らしい",
+          "reading": "すばらしい",
+          "meaning": "অসাধারণ/চমৎকার / Wonderful, Magnificent"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "午後は晴れるでしょう。",
+          "reading": "ごご は はれる でしょう。",
+          "bn": "বিকালে আকাশ পরিষ্কার থাকবে।"
+        }
+      ]
+    },
+    {
+      "id": 1168,
+      "kanji": "曇",
+      "meaning": "মেঘলা, অন্ধকার",
+      "meaningEn": "Cloudy, Get cloudy",
+      "kunyomi": "くも・る、くも・り",
+      "onyomi": "ドン",
+      "mnemonic": "সূর্যের মুখ মেঘ দিয়ে ঢেকে যাওয়া বা আবছা হওয়া।",
+      "note": "মেঘলা আবহাওয়া (曇り) বা মেঘলা হওয়া/ঝাপসা হওয়া (曇る) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "曇り",
+          "reading": "くもり",
+          "meaning": "মেঘলা আবহাওয়া / Cloudy weather"
+        },
+        {
+          "word": "曇る",
+          "reading": "くもる",
+          "meaning": "মেঘলা হওয়া / Become cloudy"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "今日は一日中曇りだ。",
+          "reading": "きょう は いちにちじゅう くもり だ。",
+          "bn": "আজ সারাদিন মেঘলা।"
+        }
+      ]
+    },
+    {
+      "id": 1169,
+      "kanji": "雪",
+      "meaning": "তুষার, বরফ",
+      "meaningEn": "Snow",
+      "kunyomi": "ゆき",
+      "onyomi": "セツ",
+      "mnemonic": "আকাশ বা মেঘ থেকে ঝরে পড়া ঠাণ্ডা সাদা তুষারকণা।",
+      "note": "জমা তুষার (積雪), বরফ/তুষার (雪), তুষারঝড় (吹雪), বা ভারী তুষারপাত (大雪) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "積雪",
+          "reading": "せきせつ",
+          "meaning": "তুষার জমা / Accumulation of snow"
+        },
+        {
+          "word": "雪",
+          "reading": "ゆき",
+          "meaning": "তুষার / Snow"
+        },
+        {
+          "word": "吹雪",
+          "reading": "ふぶき",
+          "meaning": "তুষারঝড় / Snowstorm"
+        },
+        {
+          "word": "大雪",
+          "reading": "おおゆき",
+          "meaning": "ভারী তুষারপাত / Heavy snow"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "山に雪が積もる。",
+          "reading": "やま に ゆき が つもる。",
+          "bn": "পাহাড়ে বরফ জমছে।"
+        }
+      ]
+    },
+    {
+      "id": 1170,
+      "kanji": "恵",
+      "meaning": "আশীর্বাদ, অনুগ্রহ, দয়া",
+      "meaningEn": "Blessing, Favor, Benefit",
+      "kunyomi": "めぐ・む",
+      "onyomi": "ケイ、エ",
+      "mnemonic": "মন থেকে প্রাপ্ত কোনো বিশেষ উপকার বা করুণা।",
+      "note": "জ্ঞান/বুদ্ধি (知恵), সমৃদ্ধ/আশীর্বাদপুষ্ট হওয়া (恵まれる), বা উপকার/আশীর্বাদ (恩恵) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "知恵",
+          "reading": "ちえ",
+          "meaning": "জ্ঞান/বুদ্ধি / Wisdom"
+        },
+        {
+          "word": "恵まれる",
+          "reading": "めぐまれる",
+          "meaning": "আশীর্বাদপুষ্ট হওয়া / Be blessed with"
+        },
+        {
+          "word": "恩恵",
+          "reading": "おんけい",
+          "meaning": "সুবিধা/আশীর্বাদ / Benefits"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "晴天に恵まれました。",
+          "reading": "せいてん に めぐまれました。",
+          "bn": "সুন্দর আবহাওয়ার আশীর্বাদ পাওয়া গেছে।"
+        }
+      ]
+    },
+    {
+      "id": 1171,
+      "kanji": "陽",
+      "meaning": "সূর্য, উজ্জ্বলতা, ইতিবাচক",
+      "meaningEn": "Sun, Positive, Male principle",
+      "kunyomi": "",
+      "onyomi": "ヨウ",
+      "mnemonic": "পাহাড়ের যে পাশে সূর্যের আলো সরাসরি পড়ে আলোকময় থাকে।",
+      "note": "সূর্য (太陽) বা উষ্ণ আবহাওয়া/প্রফুল্লতা (陽気) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "太陽",
+          "reading": "たいよう",
+          "meaning": "সূর্য / The sun"
+        },
+        {
+          "word": "陽気",
+          "reading": "ようき",
+          "meaning": "উষ্ণ আবহাওয়া / প্রফুল্লতা / Weather, Cheerful"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "春のような陽気だ。",
+          "reading": "はる の ような ようき だ。",
+          "bn": "বসন্তের মতো উষ্ণ আবহাওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1172,
+      "kanji": "雲",
+      "meaning": "মেঘ",
+      "meaningEn": "Cloud",
+      "kunyomi": "くも",
+      "onyomi": "ウン",
+      "mnemonic": "বৃষ্টির জল জমে আকাশে ভাসমান মেঘ তৈরি হওয়া।",
+      "note": "মেঘ (雲) বা বৃষ্টির মেঘ (雨雲) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "雲",
+          "reading": "くも",
+          "meaning": "মেঘ / Clouds"
+        },
+        {
+          "word": "雨雲",
+          "reading": "あまぐも",
+          "meaning": "বৃষ্টির মেঘ / Rain clouds"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "空に黒い雲が広がる。",
+          "reading": "そら に くろい くも が ひろがる。",
+          "bn": "আকাশে কালো মেঘ ছড়িয়ে পড়ছে।"
+        }
+      ]
+    }
+  ]
+}

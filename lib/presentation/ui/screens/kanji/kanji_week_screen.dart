@@ -64,12 +64,7 @@ class _KanjiWeekScreenState
               return KanjiWeekCard(
                 week: week,
                 onTap: () {
-                  Get.to(
-                        () => KanjiDayScreen(
-                      level: widget.level,
-                      weekFolder: "week_${week.week}",
-                    ),
-                  );
+                  Get.to(() => KanjiDayScreen(level: widget.level, weekFolder: "week_${week.week}"));
                 },
               );
             },

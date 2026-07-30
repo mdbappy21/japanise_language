@@ -1,82 +1,78 @@
 {
   "week": 5,
   "title": "Week 5",
-
-  "theme": "書く",
-  "themeEn": "Writing",
-  "themeBn": "লেখা",
-
-  "jlptLevel": "N3",
-
+  "theme": "つかう② (Use 2)",
+  "themeEn": "Use 2",
+  "themeBn": "ব্যবহার ২",
+  "jlptLevel": "N2",
   "totalDays": 6,
-  "totalKanji": 49,
-
+  "totalKanji": 78,
   "days": [
     {
-      "lessonId": 29,
+      "lessonId": 61,
       "day": 1,
-      "title": "メールを送る",
-      "titleEn": "Sending E-mail (Texting)",
-      "titleBn": "ই-মেইল পাঠানো",
-      "kanjiStart": 226,
-      "kanjiEnd": 233,
-      "kanjiCount": 8,
-      "file": "day_01.json"
+      "title": "器具",
+      "titleEn": "Utensils / Appliances",
+      "titleBn": "যন্ত্রপাতি ও সরঞ্জাম",
+      "kanjiStart": 942,
+      "kanjiEnd": 954,
+      "kanjiCount": 13,
+      "file": "week_5/day_01.json"
     },
     {
-      "lessonId": 30,
+      "lessonId": 62,
       "day": 2,
-      "title": "アンケート",
-      "titleEn": "A Questionnaire",
-      "titleBn": "প্রশ্নাবলী (সার্ভে)",
-      "kanjiStart": 234,
-      "kanjiEnd": 241,
-      "kanjiCount": 8,
-      "file": "day_02.json"
+      "title": "材料",
+      "titleEn": "Materials / Ingredients",
+      "titleBn": "উপাদান ও উপকরণ",
+      "kanjiStart": 955,
+      "kanjiEnd": 967,
+      "kanjiCount": 13,
+      "file": "week_5/day_02.json"
     },
     {
-      "lessonId": 31,
+      "lessonId": 63,
       "day": 3,
-      "title": "日本語クラス",
-      "titleEn": "A Japanese Class",
-      "titleBn": "জাপানি ভাষার ক্লাস",
-      "kanjiStart": 242,
-      "kanjiEnd": 250,
-      "kanjiCount": 9,
-      "file": "day_03.json"
+      "title": "状態",
+      "titleEn": "State / Condition",
+      "titleBn": "অবস্থা ও পরিস্থিতি",
+      "kanjiStart": 968,
+      "kanjiEnd": 980,
+      "kanjiCount": 13,
+      "file": "week_5/day_03.json"
     },
     {
-      "lessonId": 32,
+      "lessonId": 64,
       "day": 4,
-      "title": "作文",
-      "titleEn": "Composition",
-      "titleBn": "রচনা",
-      "kanjiStart": 251,
-      "kanjiEnd": 258,
-      "kanjiCount": 8,
-      "file": "day_04.json"
+      "title": "性質",
+      "titleEn": "Nature / Property",
+      "titleBn": "বৈশিষ্ট্য ও প্রকৃতি",
+      "kanjiStart": 981,
+      "kanjiEnd": 993,
+      "kanjiCount": 13,
+      "file": "week_5/day_04.json"
     },
     {
-      "lessonId": 33,
+      "lessonId": 65,
       "day": 5,
-      "title": "問診票―歯科で",
-      "titleEn": "Dental Patient Registration Sheet",
-      "titleBn": "দাঁতের চিকিৎসার নিবন্ধন ফর্ম",
-      "kanjiStart": 259,
-      "kanjiEnd": 266,
-      "kanjiCount": 8,
-      "file": "day_05.json"
+      "title": "食品",
+      "titleEn": "Food",
+      "titleBn": "খাবার / খাদ্যদ্রব্য",
+      "kanjiStart": 994,
+      "kanjiEnd": 1006,
+      "kanjiCount": 13,
+      "file": "week_5/day_05.json"
     },
     {
-      "lessonId": 34,
+      "lessonId": 66,
       "day": 6,
-      "title": "問診票―健康診断",
-      "titleEn": "Medical Checkup Questionnaire",
-      "titleBn": "স্বাস্থ্য পরীক্ষার প্রশ্নপত্র",
-      "kanjiStart": 267,
-      "kanjiEnd": 274,
-      "kanjiCount": 8,
-      "file": "day_06.json"
+      "title": "インターホン・パソコン",
+      "titleEn": "Intercom, Personal Computers",
+      "titleBn": "ইন্টারকম ও পার্সোনাল কম্পিউটার",
+      "kanjiStart": 1007,
+      "kanjiEnd": 1019,
+      "kanjiCount": 13,
+      "file": "week_5/day_06.json"
     }
   ]
 }

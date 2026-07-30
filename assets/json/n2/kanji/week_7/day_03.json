@@ -1,0 +1,487 @@
+{
+  "lessonId": 75,
+  "title": "Day 03",
+  "week": 7,
+  "day": 3,
+  "theme": "メニュー・成分表示",
+  "themeEn": "Menus & Ingredient Labels",
+  "themeBn": "মেনু ও উপাদানের বিবরণ",
+  "kanjis": [
+    {
+      "id": 1124,
+      "kanji": "貝",
+      "meaning": "ঝিনুক, শামুক",
+      "meaningEn": "Shell, Shellfish",
+      "kunyomi": "かい",
+      "onyomi": "",
+      "mnemonic": "সমুদ্রের তলে থাকা খোলসযুক্ত ঝিনুক।",
+      "note": "ঝিনুক/শামুক (貝) বা খোলস/শামুকের খোল (貝がら) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "貝",
+          "reading": "かい",
+          "meaning": "ঝিনুক / Shell, Shellfish"
+        },
+        {
+          "word": "貝がら",
+          "reading": "かいがら",
+          "meaning": "ঝিনুকের খোলস / Shell"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "あさり貝の酒蒸し。",
+          "reading": "あさりがい の さかむし。",
+          "bn": "অ্যাসারি ক্লাদের রাইস ওয়াইন দিয়ে ভাপানো পদ।"
+        }
+      ]
+    },
+    {
+      "id": 1125,
+      "kanji": "酒",
+      "meaning": "মদ, অ্যালকোহল",
+      "meaningEn": "Alcohol, Liquor, Sake",
+      "kunyomi": "さけ、さか",
+      "onyomi": "シュ",
+      "mnemonic": "পাত্রে রাখা ফার্মেন্টেড ড্রিংক বা অ্যালকোহল।",
+      "note": "মদের দোকান (酒屋), জাপানি ইজাকায়া পাব (居酒屋), বা অ্যালকোহল/মদ (酒) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "酒屋",
+          "reading": "さかや",
+          "meaning": "মদের দোকান / Liquor store"
+        },
+        {
+          "word": "居酒屋",
+          "reading": "いざかや",
+          "meaning": "জাপানি পাব / Japanese pub"
+        },
+        {
+          "word": "酒",
+          "reading": "さけ",
+          "meaning": "অ্যালকোহল / Liquor, Sake"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "あさり貝の酒蒸し。",
+          "reading": "あさりがい の さかむし。",
+          "bn": "অ্যাসারি ক্লাদের সাকে-বাষ্পে সেদ্ধ।"
+        }
+      ]
+    },
+    {
+      "id": 1126,
+      "kanji": "蒸",
+      "meaning": "ভাপানো, বাষ্প হওয়া",
+      "meaningEn": "Steam, Evaporate",
+      "kunyomi": "む・す",
+      "onyomi": "ジョウ",
+      "mnemonic": "আগুনের তাপে পানির বাষ্পে খাবার সেদ্ধ করা।",
+      "note": "বাষ্পীভবন (蒸発), সেদ্ধ করা/ভাপানো (蒸す), জলীয় বাষ্প (水蒸気), বা ভ্যাপসা গরম (蒸し暑い) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "蒸発",
+          "reading": "じょうはつ",
+          "meaning": "বাষ্পীভবন / Evaporation"
+        },
+        {
+          "word": "蒸す",
+          "reading": "むす",
+          "meaning": "ভাপানো / Steam"
+        },
+        {
+          "word": "水蒸気",
+          "reading": "すいじょうき",
+          "meaning": "জলীয় বাষ্প / Water vapor, Steam"
+        },
+        {
+          "word": "蒸し暑い",
+          "reading": "むしあつい",
+          "meaning": "ভ্যাপসা গরম / Humid, Sultry"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "あさり貝の酒蒸しはおいしい。",
+          "reading": "あさりがい の さかむし は おいしい。",
+          "bn": "সাকে দিয়ে ভাপানো অ্যাসারি ক্লাম অত্যন্ত সুস্বাদু।"
+        }
+      ]
+    },
+    {
+      "id": 1127,
+      "kanji": "干",
+      "meaning": "শুকানো",
+      "meaningEn": "Dry, Hang",
+      "kunyomi": "ほ・す、ひ・る",
+      "onyomi": "カン",
+      "mnemonic": "রোদে ঝুলিয়ে শুকানোর জন্য দেয়া স্ট্যান্ড।",
+      "note": "শুকানো/ঝুলানো (干す) বা শুঁটকি/শুষ্ক খাবার (干物) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "干す",
+          "reading": "ほす",
+          "meaning": "শুকানো / Hang, Dry"
+        },
+        {
+          "word": "干物",
+          "reading": "ひもの",
+          "meaning": "শুঁটকি/শুষ্ক খাবার / Dried food"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "さばの一夜干し。",
+          "reading": "さば の いちやぼし。",
+          "bn": "ম্যাকারেল মাছের এক রাত রোদে শুকানো শুঁটকি।"
+        }
+      ]
+    },
+    {
+      "id": 1128,
+      "kanji": "竹",
+      "meaning": "বাঁশ",
+      "meaningEn": "Bamboo",
+      "kunyomi": "たけ",
+      "onyomi": "",
+      "mnemonic": "সোজা বেড়ে ওঠা দুটো বাঁশের ডাল。表",
+      "note": "বাঁশ (竹) বা বাঁশের কোড়ল (竹の子) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "竹",
+          "reading": "たけ",
+          "meaning": "বাঁশ / Bamboo"
+        },
+        {
+          "word": "竹の子",
+          "reading": "たけのこ",
+          "meaning": "বাঁশের কোড়ল / Bamboo shoot"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "竹の子ご飯を食べましょう。",
+          "reading": "たけのこごはん を たべましょう。",
+          "bn": "চলুন বাঁশের কোড়ল দিয়ে রান্না ভাত খাই。"
+        }
+      ]
+    },
+    {
+      "id": 1129,
+      "kanji": "卵",
+      "meaning": "ডিম",
+      "meaningEn": "Egg",
+      "kunyomi": "たまご",
+      "onyomi": "ラン",
+      "mnemonic": "ডিমের ভেতরে থাকা কুসুম ও জীবনের সূচনা。表",
+      "note": "ডিমের কুসুম (卵黄) বা ডিম (卵) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "卵黄",
+          "reading": "らんおう",
+          "meaning": "ডিমের কুসুম / Yolk"
+        },
+        {
+          "word": "卵",
+          "reading": "たまご",
+          "meaning": "ডিম / Egg"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "温泉卵を追加する。",
+          "reading": "おんせんたまご を ついか する。",
+          "bn": "হট স্প্রিং হাফ-বয়েলড ডিম যোগ করুন。"
+        }
+      ]
+    },
+    {
+      "id": 1130,
+      "kanji": "根",
+      "meaning": "মূল, শিকড়",
+      "meaningEn": "Root",
+      "kunyomi": "ね",
+      "onyomi": "コン",
+      "mnemonic": "গাছের মূল যা মাটির ভেতরে গেঁথে থাকে。表",
+      "note": "জাপানি মূলা (大根), শিকড়/মূল (根), বা চাল/ছাদ (屋根) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "大根",
+          "reading": "だいこん",
+          "meaning": "জাপানি মূলা / Japanese white radish"
+        },
+        {
+          "word": "根",
+          "reading": "ね",
+          "meaning": "শিকড় / Root"
+        },
+        {
+          "word": "屋根",
+          "reading": "やね",
+          "meaning": "ছাদ / Roof"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "大根おろしを添える。",
+          "reading": "だいこんおろし を そえる。",
+          "bn": "কুচি করা মূলা সাথে পরিবেশন করুন。"
+        }
+      ]
+    },
+    {
+      "id": 1131,
+      "kanji": "材",
+      "meaning": "উপাদান, কাঁচামাল",
+      "meaningEn": "Ingredient, Material",
+      "kunyomi": "",
+      "onyomi": "ザイ",
+      "mnemonic": "কাঠ দিয়ে তৈরি প্রয়োজনীয় কাঁচামাল বা উপকরণ。表",
+      "note": "উপাদান (材料), উপাদানের বৈশিষ্ট্য (材質), কাঁচামাল (原材料), বা শিক্ষা উপকরণ (教材) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "材料",
+          "reading": "ざいりょう",
+          "meaning": "উপাদান / Ingredients, Materials"
+        },
+        {
+          "word": "材質",
+          "reading": "ざいしつ",
+          "meaning": "উপাদানের ধরন / Material properties"
+        },
+        {
+          "word": "原材料",
+          "reading": "げんざいりょう",
+          "meaning": "কাঁচামাল / Raw materials"
+        },
+        {
+          "word": "教材",
+          "reading": "きょうざい",
+          "meaning": "শিক্ষা উপকরণ / Teaching materials"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "原材料名：魚肉、植物性油脂。",
+          "reading": "げんざいりょうめい：ぎょにく、しょくぶつせいゆし。",
+          "bn": "কাঁচামালের নাম: মাছের মাংস, উদ্ভিজ্জ তেল ও চর্বি。"
+        }
+      ]
+    },
+    {
+      "id": 1132,
+      "kanji": "植",
+      "meaning": "গাছ লাগানো, উদ্ভিদ",
+      "meaningEn": "Plant, Grow",
+      "kunyomi": "う・える",
+      "onyomi": "ショク",
+      "mnemonic": "মাটিতে শক্ত করে চারা গাছ রোপণ করা。表",
+      "note": "উদ্ভিদ/গাছপালা (植物), টবের গাছ (植木), রোপণ করা/বোনা (植える), বা ধান রোপণ (田植え) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "植物",
+          "reading": "しょくぶつ",
+          "meaning": "উদ্ভিদ / Plant"
+        },
+        {
+          "word": "植木",
+          "reading": "うえき",
+          "meaning": "টবের গাছ / Potted plants, Garden shrubs"
+        },
+        {
+          "word": "植える",
+          "reading": "うえる",
+          "meaning": "গাছ লাগানো / Plant, Grow"
+        },
+        {
+          "word": "田植え",
+          "reading": "たうえ",
+          "meaning": "ধান রোপণ / Rice planting"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "植物性油脂を使用。",
+          "reading": "しょくぶつせいゆし を しよう。",
+          "bn": "উদ্ভিজ্জ তেল ও চর্বি ব্যবহৃত。"
+        }
+      ]
+    },
+    {
+      "id": 1133,
+      "kanji": "砂",
+      "meaning": "বালু, চিনি",
+      "meaningEn": "Sand, Sugar",
+      "kunyomi": "すな",
+      "onyomi": "サ",
+      "mnemonic": "পাথরের ছোট ছোট কণা বা বালু。表",
+      "note": "চিনি (砂糖), বালু (砂), বা মরুভূমি (砂漠) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "砂糖",
+          "reading": "さとう",
+          "meaning": "চিনি / Sugar"
+        },
+        {
+          "word": "砂",
+          "reading": "すな",
+          "meaning": "বালু / Sand"
+        },
+        {
+          "word": "砂漠",
+          "reading": "さばく",
+          "meaning": "মরুভূমি / Desert"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "食塩、砂糖。",
+          "reading": "しょくえん、さとう。",
+          "bn": "লবণ, চিনি。"
+        }
+      ]
+    },
+    {
+      "id": 1134,
+      "kanji": "乳",
+      "meaning": "দুধ, বুকের দুধ",
+      "meaningEn": "Milk, Breasts",
+      "kunyomi": "ちち",
+      "onyomi": "ニュウ",
+      "mnemonic": "সন্তানের পুষ্টির জন্য মায়ের দুধ。表",
+      "note": "গরুর দুধ (牛乳), দুগ্ধজাত পণ্য (乳製品), শিশু (乳児), বা দুধ (乳) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "牛乳",
+          "reading": "ぎゅうにゅう",
+          "meaning": "গরুর দুধ / Cow's milk"
+        },
+        {
+          "word": "乳製品",
+          "reading": "にゅうせいひん",
+          "meaning": "দুগ্ধজাত পণ্য / Dairy products"
+        },
+        {
+          "word": "乳児",
+          "reading": "にゅうじ",
+          "meaning": "শিশু (১ বছরের কম) / A baby"
+        },
+        {
+          "word": "乳",
+          "reading": "ちち",
+          "meaning": "দুধ / Milk"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "原材料の一部に乳成分を含む。",
+          "reading": "げんざいりょう の いちぶ に にゅうせいぶん を ふくむ。",
+          "bn": "উপাদানের একটি অংশে দুগ্ধজাত উপাদান রয়েছে。"
+        }
+      ]
+    },
+    {
+      "id": 1135,
+      "kanji": "含",
+      "meaning": "অন্তর্ভুক্ত থাকা, থাকা",
+      "meaningEn": "Include, Contain",
+      "kunyomi": "ふく・む、ふく・める",
+      "onyomi": "ガン",
+      "mnemonic": "মুখে বা ভেতরে কোনো কিছু ধরে রাখা বা ধারণ করা。表",
+      "note": "অন্তর্ভুক্ত থাকা (含む) বা অন্তর্ভুক্ত করা (含める) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "含む",
+          "reading": "ふくむ",
+          "meaning": "অন্তর্ভুক্ত থাকা / Be included, Contain"
+        },
+        {
+          "word": "含める",
+          "reading": "ふくめる",
+          "meaning": "অন্তর্ভুক্ত করা / Include"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "小麦、卵、大豆を含む。",
+          "reading": "こむぎ、たまご、だいず を ふくむ。",
+          "bn": "গম, ডিম ও সয়াবিন অন্তর্ভুক্ত রয়েছে。"
+        }
+      ]
+    },
+    {
+      "id": 1136,
+      "kanji": "炭",
+      "meaning": "কয়লা, অঙ্গার",
+      "meaningEn": "Charcoal, Coal, Carbon",
+      "kunyomi": "すみ",
+      "onyomi": "タン",
+      "mnemonic": "পাহাড় বা কাঠ থেকে তৈরি কালো অঙ্গার。表",
+      "note": "কার্বোহাইড্রেট (炭水化物), পাথর কয়লা (石炭), বা কাঠকয়লা (炭) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "炭水化物",
+          "reading": "たんすいかぶつ",
+          "meaning": "কার্বোহাইড্রেট / Carbohydrate"
+        },
+        {
+          "word": "石炭",
+          "reading": "せきたん",
+          "meaning": "পাথর কয়লা / Coal"
+        },
+        {
+          "word": "炭",
+          "reading": "すみ",
+          "meaning": "কাঠকয়লা / Charcoal"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "炭水化物：11.2g",
+          "reading": "たんすいかぶつ：じゅういち てん に グラム",
+          "bn": "কার্বোহাইড্রেট: ১১.২ গ্রাম。"
+        }
+      ]
+    },
+    {
+      "id": 1137,
+      "kanji": "脂",
+      "meaning": "চর্বি, তেল",
+      "meaningEn": "Fat, Grease, Lipids",
+      "kunyomi": "あぶら",
+      "onyomi": "シ",
+      "mnemonic": "মাংসের শরীরের সাথে লেগে থাকা চর্বির স্তর。表",
+      "note": "শরীরের মেদ/চর্বি (脂肪), চর্বি ও তেল (油脂), স্নেহপদার্থ/লিপিড (脂質), বা চর্বি (脂) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "脂肪",
+          "reading": "しぼう",
+          "meaning": "শরীরের চর্বি / Fat, Grease"
+        },
+        {
+          "word": "油脂",
+          "reading": "ゆし",
+          "meaning": "তেল ও চর্বি / Fats and oils"
+        },
+        {
+          "word": "脂質",
+          "reading": "ししつ",
+          "meaning": "স্নেহপদার্থ (লিপিড) / Lipids, Fats"
+        },
+        {
+          "word": "脂",
+          "reading": "あぶら",
+          "meaning": "চর্বি / Fat, Lard"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "脂質：5.7g",
+          "reading": "ししつ：ご てん なな グラム",
+          "bn": "স্নেহপদার্থ (লিপিড): ৫.৭ গ্রাম。"
+        }
+      ]
+    }
+  ]
+}

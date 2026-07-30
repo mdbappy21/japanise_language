@@ -26,6 +26,10 @@ dependencies:
   flutter_tts: ^4.2.5
   flutter_dotenv: ^6.0.1
   google_generative_ai: ^0.4.7
+  flutter_markdown_plus: ^1.0.12
+  uuid: ^4.6.0
+  intl: ^0.20.3
+  connectivity_plus: ^7.3.1
 
 dev_dependencies:
   flutter_test:
@@ -42,6 +46,14 @@ flutter:
     - assets/json/n1/
     - assets/json/n1/reading/
     - assets/json/n2/
+    - assets/json/n2/kanji/
+    - assets/json/n2/kanji/week_1/
+    - assets/json/n2/kanji/week_2/
+    - assets/json/n2/kanji/week_3/
+    - assets/json/n2/kanji/week_4/
+    - assets/json/n2/kanji/week_5/
+    - assets/json/n2/kanji/week_6/
+    - assets/json/n2/kanji/week_7/
     - assets/json/n2/reading/
     - assets/json/n3/
     - assets/json/n3/reading/

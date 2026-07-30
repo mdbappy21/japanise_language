@@ -1,0 +1,482 @@
+{
+  "lessonId": 73,
+  "title": "Day 01",
+  "week": 7,
+  "day": 1,
+  "theme": "料理・調理",
+  "themeEn": "Cooking & Food Preparation",
+  "themeBn": "রান্না ও খাদ্য প্রস্তুতি",
+  "kanjis": [
+    {
+      "id": 1096,
+      "kanji": "料",
+      "meaning": "ফি, উপকরণ",
+      "meaningEn": "Fee, Material, Ingredient",
+      "kunyomi": "",
+      "onyomi": "リョウ",
+      "mnemonic": "চাল মেপে রান্নার উপাদান ও খরচ হিসাব করা।",
+      "note": "রান্না (料理), ফি/চার্জ (料金), বা কাঁচামাল (材料) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "料理",
+          "reading": "りょうり",
+          "meaning": "রান্না / Cooking, Cuisine"
+        },
+        {
+          "word": "料金",
+          "reading": "りょうきん",
+          "meaning": "ফি / Fee, Charge"
+        },
+        {
+          "word": "材料",
+          "reading": "ざいりょう",
+          "meaning": "উপাদান / Ingredients, Materials"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "美味しい料理を作る。",
+          "reading": "おいしい りょうり を つくる。",
+          "bn": "সুস্বাদু খাবার রান্না করা।"
+        }
+      ]
+    },
+    {
+      "id": 1097,
+      "kanji": "理",
+      "meaning": "যুক্তি, কারণ, ব্যবস্থা",
+      "meaningEn": "Reason, Logic, Truth",
+      "kunyomi": "",
+      "onyomi": "リ",
+      "mnemonic": "রত্ন বা পাথর কেটে নিখুঁত নিয়মে সাজানো।",
+      "note": "রান্না (料理), ভূগোল (地理), বা কারণ/যুক্তি (理由) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "料理",
+          "reading": "りょうり",
+          "meaning": "রান্না / Cooking, Cuisine"
+        },
+        {
+          "word": "地理",
+          "reading": "ちり",
+          "meaning": "ভূগোল / Geography"
+        },
+        {
+          "word": "理由",
+          "reading": "りゆう",
+          "meaning": "কারণ / Reason"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "遅刻した理由を説明する。",
+          "reading": "ちこく した りゆう を せつめい する。",
+          "bn": "দেরি হওয়ার কারণ ব্যাখ্যা করা।"
+        }
+      ]
+    },
+    {
+      "id": 1098,
+      "kanji": "反",
+      "meaning": "বিরোধী, বিপরীত",
+      "meaningEn": "Anti-, Opposite, Repeat",
+      "kunyomi": "そ・る",
+      "onyomi": "ハン、タン",
+      "mnemonic": "হাত দিয়ে কোনো কিছুকে উল্টে দেয়া বা বাধা দেয়া।",
+      "note": "বিপরীত/উল্টো (反対), প্রতিফলন (反射), বা বিরোধী (反省) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "反対",
+          "reading": "はんたい",
+          "meaning": "বিপরীত / Opposition, Opposite"
+        },
+        {
+          "word": "反射",
+          "reading": "はんしゃ",
+          "meaning": "প্রতিফলন / Reflection"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "彼の意見に反対する。",
+          "reading": "かれ の いけん に はんたい する。",
+          "bn": "তার মতের বিরোধিতা করা।"
+        }
+      ]
+    },
+    {
+      "id": 1099,
+      "kanji": "飯",
+      "meaning": "ভাত, খাবার",
+      "meaningEn": "Meal, Cooked rice",
+      "kunyomi": "めし",
+      "onyomi": "ハン",
+      "mnemonic": "খাবার (食) যা উল্টে-পাল্টে (反) পাত্রে রান্না করা ভাত।",
+      "note": "সকালের নাস্তা (朝ご飯), দুপুরের খাবার (昼ご飯), বা রাতের খাবার (晩ご飯) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "ご飯",
+          "reading": "ごはん",
+          "meaning": "ভাত / Cooked rice, Meal"
+        },
+        {
+          "word": "朝ご飯",
+          "reading": "あさごはん",
+          "meaning": "সকালের নাস্তা / Breakfast"
+        },
+        {
+          "word": "晩ご飯",
+          "reading": "ばんごはん",
+          "meaning": "রাতের খাবার / Dinner"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "一緒にご飯を食べましょう。",
+          "reading": "いっしょ に ごはん を たべましょう。",
+          "bn": "একসাথে খাবার খাই চলুন।"
+        }
+      ]
+    },
+    {
+      "id": 1100,
+      "kanji": "牛",
+      "meaning": "গরু",
+      "meaningEn": "Cow, Bull, Beef",
+      "kunyomi": "うし",
+      "onyomi": "ギュウ",
+      "mnemonic": "শিং এবং মুখসহ গরুর আকৃতি।",
+      "note": "গরুর মাংস (牛肉), গরুর দুধ (牛乳), বা গরু (牛) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "牛",
+          "reading": "うし",
+          "meaning": "গরু / Cow"
+        },
+        {
+          "word": "牛肉",
+          "reading": "ぎゅうにく",
+          "meaning": "গরুর মাংস / Beef"
+        },
+        {
+          "word": "牛乳",
+          "reading": "ぎゅうにゅう",
+          "meaning": "গরুর দুধ / Cow's milk"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "毎朝牛乳を飲む。",
+          "reading": "まいあさ ぎゅうにゅう を のむ。",
+          "bn": "প্রতি সকালে গরুর দুধ খাই।"
+        }
+      ]
+    },
+    {
+      "id": 1101,
+      "kanji": "豚",
+      "meaning": "শূকর",
+      "meaningEn": "Pig, Pork",
+      "kunyomi": "ぶた",
+      "onyomi": "トン",
+      "mnemonic": "মাংসল শরীরের মোটা শূকর।",
+      "note": "শূকরের মাংস (豚肉) বা শূকর (豚) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "豚",
+          "reading": "ぶた",
+          "meaning": "শূকর / Pig"
+        },
+        {
+          "word": "豚肉",
+          "reading": "ぶたにく",
+          "meaning": "শূকরের মাংস / Pork"
+        },
+        {
+          "word": "トンカツ",
+          "reading": "とんかつ",
+          "meaning": "পোর্ক কাটলেট / Pork cutlet"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "豚肉を使った料理を作ります。",
+          "reading": "ぶたにく を つかった りょうり を つくります。",
+          "bn": "পোর্ক ব্যবহার করে রান্না তৈরি করছি।"
+        }
+      ]
+    },
+    {
+      "id": 1102,
+      "kanji": "鳥",
+      "meaning": "পাখি",
+      "meaningEn": "Bird, Chicken",
+      "kunyomi": "とり",
+      "onyomi": "チョウ",
+      "mnemonic": "ডানা ও পালকসহ পাখির ছবি।",
+      "note": "পাখি/মুরগি (鳥), মুরগির মাংস (鳥肉), বা বুনো পাখি (野鳥) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "小鳥",
+          "reading": "ことり",
+          "meaning": "ছোট পাখি / Small bird"
+        },
+        {
+          "word": "鳥肉",
+          "reading": "とりにく",
+          "meaning": "মুরগির মাংস / Chicken meat"
+        },
+        {
+          "word": "焼き鳥",
+          "reading": "やきとり",
+          "meaning": "গ্রিল করা মুরগির মাংস / Grilled chicken skewers"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "居酒屋で焼き鳥を注文する。",
+          "reading": "いざかや で やきとり を ちゅうもん する。",
+          "bn": "ইজাকায়াতে ইয়াকিতোরি অর্ডার করা।"
+        }
+      ]
+    },
+    {
+      "id": 1103,
+      "kanji": "肉",
+      "meaning": "মাংস",
+      "meaningEn": "Meat, Flesh",
+      "kunyomi": "",
+      "onyomi": "ニク",
+      "mnemonic": "কাটা মাংসের ভেতরের আঁশ বা শিরা।",
+      "note": "মাংস (肉), গরুর মাংস (牛肉), বা পেশী (筋肉) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "肉",
+          "reading": "にく",
+          "meaning": "মাংস / Meat"
+        },
+        {
+          "word": "牛肉",
+          "reading": "ぎゅうにく",
+          "meaning": "গরুর মাংস / Beef"
+        },
+        {
+          "word": "筋肉",
+          "reading": "きんにく",
+          "meaning": "পেশী / Muscle"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "スーパーで肉を買う。",
+          "reading": "すーぱー で にく を かう。",
+          "bn": "সুপারশপ থেকে মাংস কেনা।"
+        }
+      ]
+    },
+    {
+      "id": 1104,
+      "kanji": "魚",
+      "meaning": "মাছ",
+      "meaningEn": "Fish",
+      "kunyomi": "さかな、うお",
+      "onyomi": "ギョ",
+      "mnemonic": "মাথার অংশ, আইশ ও লেজসহ আস্ত মাছ।",
+      "note": "মাছ (魚), তাজা মাছ (鮮魚), বা মৎস্যশিল্প (漁業) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "魚",
+          "reading": "さかな",
+          "meaning": "মাছ / Fish"
+        },
+        {
+          "word": "金魚",
+          "reading": "きんぎょ",
+          "meaning": "গোল্ডফিশ / Goldfish"
+        },
+        {
+          "word": "人魚",
+          "reading": "にんぎょ",
+          "meaning": "জলপরী / Mermaid"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "新鮮な魚を焼いて食べる。",
+          "reading": "しんせん な さかな を やいて たべる。",
+          "bn": "তাজা মাছ গ্রিল করে খাওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1105,
+      "kanji": "味",
+      "meaning": "স্বাদ",
+      "meaningEn": "Taste, Flavor",
+      "kunyomi": "あじ、あじ・わる",
+      "onyomi": "ミ",
+      "mnemonic": "মুখে দিয়ে স্বাদের মিষ্টি বা তিতা অনুভব করা।",
+      "note": "স্বাদ (味), সিজনিং/মশলা (調味料), বা অর্থ/আবহ (意味) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "味",
+          "reading": "あじ",
+          "meaning": "স্বাদ / Taste"
+        },
+        {
+          "word": "意味",
+          "reading": "いみ",
+          "meaning": "অর্থ / Meaning"
+        },
+        {
+          "word": "調味料",
+          "reading": "ちょうみりょう",
+          "meaning": "মশলা/সিজনিং / Seasoning"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "このスープはいい味がする。",
+          "reading": "この すーぷ は いい あじ が する。",
+          "bn": "এই সুপটির স্বাদ দারুণ।"
+        }
+      ]
+    },
+    {
+      "id": 1106,
+      "kanji": "和",
+      "meaning": "জাপানি, শান্তি, মেলবন্ধন",
+      "meaningEn": "Japanese style, Harmony, Peace",
+      "kunyomi": "やわ・らぐ、なご・む",
+      "onyomi": "ワ",
+      "mnemonic": "সবাই মিলে শস্যের মাধ্যমে মুখে হাসি ফুটিয়ে শান্তিতে থাকা।",
+      "note": "জাপানি খাবার (和食), শান্তিপূর্ণ (平和), বা জাপানি পোশাক (和服) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "和食",
+          "reading": "わしょく",
+          "meaning": "জাপানি খাবার / Japanese food"
+        },
+        {
+          "word": "平和",
+          "reading": "へいわ",
+          "meaning": "শান্তি / Peace"
+        },
+        {
+          "word": "和服",
+          "reading": "わふく",
+          "meaning": "জাপানি ঐতিহ্যবাহী পোশাক / Japanese clothes"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "健康のために和食を食べる。",
+          "reading": "けんこう の ため に わしょく を たべる。",
+          "bn": "স্বাস্থ্যের জন্য জাপানি খাবার খাই।"
+        }
+      ]
+    },
+    {
+      "id": 1107,
+      "kanji": "洋",
+      "meaning": "পশ্চিমা, মহাসাগর",
+      "meaningEn": "Ocean, Western style",
+      "kunyomi": "",
+      "onyomi": "ヨウ",
+      "mnemonic": "বিশাল সাগরের ওপর দিয়ে আসা পশ্চিমা সংস্কৃতি।",
+      "note": "পশ্চিমা খাবার (洋食), পশ্চিমা পোশাক (洋服), বা মহাসাগর (西洋) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "洋食",
+          "reading": "ようしょく",
+          "meaning": "পশ্চিমা খাবার / Western food"
+        },
+        {
+          "word": "洋服",
+          "reading": "ようふく",
+          "meaning": "পশ্চিমা পোশাক / Western clothes"
+        },
+        {
+          "word": "西洋",
+          "reading": "せいよう",
+          "meaning": "পশ্চিমা বিশ্ব / The West"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "今日の昼は洋食にしよう。",
+          "reading": "きょう の ひる は ようしょく に しよう。",
+          "bn": "আজকের দুপুরের খাবারে পশ্চিমা খাবার খাওয়া যাক।"
+        }
+      ]
+    },
+    {
+      "id": 1108,
+      "kanji": "茶",
+      "meaning": "চা",
+      "meaningEn": "Tea",
+      "kunyomi": "",
+      "onyomi": "チャ、サ",
+      "mnemonic": "গাছের সবুজ পাতা দিয়ে তৈরি সুস্বাদু পানীয় চা।",
+      "note": "সবুজ চা (緑茶), চা (お茶), বা কফিশপ (喫茶店) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "お茶",
+          "reading": "おちゃ",
+          "meaning": "চা / Tea, Green tea"
+        },
+        {
+          "word": "紅茶",
+          "reading": "こうちゃ",
+          "meaning": "ব্ল্যাক টি / Black tea"
+        },
+        {
+          "word": "喫茶店",
+          "reading": "きっさてん",
+          "meaning": "কফিশপ/ক্যাফে / Coffee shop"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "食後にお茶を飲む。",
+          "reading": "しょくご に おちゃ を のむ。",
+          "bn": "খাবারের পরে চা খাওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1109,
+      "kanji": "酒",
+      "meaning": "মদ, সাকে",
+      "meaningEn": "Alcohol, Sake",
+      "kunyomi": "さけ、さか",
+      "onyomi": "シュ",
+      "mnemonic": "পাত্রে রাখা ফারমেন্ট করা অ্যালকোহল।",
+      "note": "মদের দোকান (酒屋), পাব (居酒屋), বা মদ (日本酒) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "お酒",
+          "reading": "おさけ",
+          "meaning": "মদ/অ্যালকোহল / Alcohol, Sake"
+        },
+        {
+          "word": "居酒屋",
+          "reading": "いざかや",
+          "meaning": "জাপানি পাব / Japanese pub"
+        },
+        {
+          "word": "日本酒",
+          "reading": "にほんしゅ",
+          "meaning": "জাপানি চালের মদ / Japanese sake"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "お酒を飲みすぎないでください。",
+          "reading": "おさけ を のみすぎないで ください。",
+          "bn": "অতিরিক্ত মদ পান করবেন না।"
+        }
+      ]
+    }
+  ]
+}

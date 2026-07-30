@@ -1,0 +1,477 @@
+{
+  "lessonId": 76,
+  "title": "Day 04",
+  "week": 7,
+  "day": 4,
+  "theme": "受験案内",
+  "themeEn": "Entrance Examination Information",
+  "themeBn": "ভর্তি পরীক্ষার নির্দেশিকা",
+  "kanjis": [
+    {
+      "id": 1138,
+      "kanji": "筒",
+      "meaning": "পাইপ, চোঙা, বোতল",
+      "meaningEn": "Pipe, Tube, Cylinder",
+      "kunyomi": "つつ",
+      "onyomi": "トウ",
+      "mnemonic": "বাঁশের তৈরি গোল ফাপা পাইপ বা টিউব।",
+      "note": "খাম (封筒), পানির বোতল (水筒), বা পাইপ/টিউব (筒) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "封筒",
+          "reading": "ふうとう",
+          "meaning": "খাম / Envelope"
+        },
+        {
+          "word": "水筒",
+          "reading": "すいとう",
+          "meaning": "পানির বোতল / Water bottle, Canteen"
+        },
+        {
+          "word": "筒",
+          "reading": "つつ",
+          "meaning": "পাইপ/টিউব / Pipe, Tube"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "返信用封筒を用意する。",
+          "reading": "へんしんよう ふうとう を ようい する。",
+          "bn": "উত্তর পাঠানোর খাম প্রস্তুত রাখুন।"
+        }
+      ]
+    },
+    {
+      "id": 1139,
+      "kanji": "卒",
+      "meaning": "গ্র্যাজুয়েশন, শেষ করা",
+      "meaningEn": "Graduation",
+      "kunyomi": "",
+      "onyomi": "ソツ",
+      "mnemonic": "পোশাক পরিহিত গ্র্যাজুয়েট শিক্ষার্থী।",
+      "note": "গ্র্যাজুয়েশন (卒業) বা গ্র্যাজুয়েশন সনদ (卒業証明書) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "卒業",
+          "reading": "そつぎょう",
+          "meaning": "গ্র্যাজুয়েশন / Graduation"
+        },
+        {
+          "word": "卒業証明書",
+          "reading": "そつぎょうしょうめいしょ",
+          "meaning": "গ্র্যাজুয়েশন সনদ / Diploma, Graduation certificate"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "卒業証明書を提出してください。",
+          "reading": "そつぎょうしょうめいしょ を ていしゅつ してください。",
+          "bn": "গ্র্যাজুয়েশন সনদ জমা দিন।"
+        }
+      ]
+    },
+    {
+      "id": 1140,
+      "kanji": "績",
+      "meaning": "ফলাফল, অর্জন",
+      "meaningEn": "Results, Record, Achievement",
+      "kunyomi": "",
+      "onyomi": "セキ",
+      "mnemonic": "সুতা বুনে অর্জিত সাফল্য ও কাজের ফলাফল।",
+      "note": "ফলাফল/রেজাল্ট (成績), বাস্তব অর্জন (実績), বা ব্যবসায়িক অর্জন (業績) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "成績",
+          "reading": "せいせき",
+          "meaning": "ফলাফল/গ্রেড / Results, Grades, Record"
+        },
+        {
+          "word": "実績",
+          "reading": "じっせき",
+          "meaning": "বাস্তব সাফল্য / Actual results, Achievement"
+        },
+        {
+          "word": "業績",
+          "reading": "ぎょうせき",
+          "meaning": "ব্যবসায়িক অর্জন / Business results, Achievement"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "成績証明書を添付する。",
+          "reading": "せいせきしょうめいしょ を てんぷ する。",
+          "bn": "মার্কশিট/একাডেমিক ট্রান্সক্রিপ্ট সংযুক্ত করুন।"
+        }
+      ]
+    },
+    {
+      "id": 1141,
+      "kanji": "論",
+      "meaning": "তর্ক, আলোচনা, থিসিস",
+      "meaningEn": "Thesis, Discussion, Debate",
+      "kunyomi": "",
+      "onyomi": "ロン",
+      "mnemonic": "কথার মাধ্যমে যুক্তি দিয়ে আলোচনা বা প্রবন্ধ লেখা।",
+      "note": "থিসিস/প্রবন্ধ (論文), উপসংহার (結論), বিতর্ক/আলোচনা (議論), বা আলোচনা করা (論じる) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "論文",
+          "reading": "ろんぶん",
+          "meaning": "থিসিস/প্রবন্ধ / Thesis, Treatise"
+        },
+        {
+          "word": "結論",
+          "reading": "けつろん",
+          "meaning": "উপসংহার / Conclusion"
+        },
+        {
+          "word": "議論",
+          "reading": "ぎろん",
+          "meaning": "বিতর্ক/আলোচনা / Argument, Discussion"
+        },
+        {
+          "word": "論じる",
+          "reading": "ろんじる",
+          "meaning": "আলোচনা করা / Discuss, Debate"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "卒業論文を提出する。",
+          "reading": "そつぎょうろんぶん を ていしゅつ する。",
+          "bn": "গ্র্যাজুয়েশন থিসিস জমা দেওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1142,
+      "kanji": "志",
+      "meaning": "আকাঙ্ক্ষা, ইচ্ছা, লক্ষ্য",
+      "meaningEn": "Wish, Desire, Will, Ambition",
+      "kunyomi": "こころざ・す",
+      "onyomi": "シ",
+      "mnemonic": "মনের ভেতরের সুনির্দিষ্ট লক্ষ্য বা ইচ্ছা।",
+      "note": "আকাঙ্ক্ষা/আবেদন (志望), ইচ্ছা/সংকল্প (意志) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "志望",
+          "reading": "しぼう",
+          "meaning": "আকাঙ্ক্ষা/পছন্দ / Wish, Desire, Choice"
+        },
+        {
+          "word": "意志",
+          "reading": "いし",
+          "meaning": "ইচ্ছাশক্তি / Will, Volition"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "志望動機を書く。",
+          "reading": "しぼうどうき を かく。",
+          "bn": "আবেদনের কারণ (Statement of Purpose) লেখা।"
+        }
+      ]
+    },
+    {
+      "id": 1143,
+      "kanji": "述",
+      "meaning": "বর্ণনা করা, বলা",
+      "meaningEn": "Describe, State, Mention",
+      "kunyomi": "のべ・る",
+      "onyomi": "ジュツ",
+      "mnemonic": "পথে চলতে চলতে নিজের বক্তব্য বর্ণনা করা।",
+      "note": "বর্ণনা (記述), পূর্বে উল্লেখিত (前述), মৌখিক বক্তব্য (口述), বা ব্যক্ত করা (述べる) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "記述",
+          "reading": "きじゅつ",
+          "meaning": "বর্ণনা/বিবরণ / Description"
+        },
+        {
+          "word": "前述",
+          "reading": "ぜんじゅつ",
+          "meaning": "পূর্বে উল্লেখিত / Aforementioned"
+        },
+        {
+          "word": "口述",
+          "reading": "こうじゅつ",
+          "meaning": "মৌখিক বক্তব্য / Verbal statement"
+        },
+        {
+          "word": "述べる",
+          "reading": "のべる",
+          "meaning": "ব্যক্ত করা/বলা / State, Mention"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "理由を詳しく述べる。",
+          "reading": "りゆう を くわしく のべる。",
+          "bn": "কারণ বিস্তারিত বর্ণনা করা।"
+        }
+      ]
+    },
+    {
+      "id": 1144,
+      "kanji": "構",
+      "meaning": "গঠন, প্রাঙ্গণ, কেয়ার করা",
+      "meaningEn": "Campus, Structure, Care about",
+      "kunyomi": "かま・う",
+      "onyomi": "コウ",
+      "mnemonic": "কাঠের কাঠামো দিয়ে সুন্দর অবকাঠামো তৈরি করা।",
+      "note": "চত্বর/প্রাঙ্গণ (構内), গঠন/কাঠামো (構成), বা গ্রাহ্য করা/পরোয়া করা (構う) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "構内",
+          "reading": "こうない",
+          "meaning": "প্রাঙ্গণ/ক্যাম্পাস / Campus, Grounds"
+        },
+        {
+          "word": "構成",
+          "reading": "こうせい",
+          "meaning": "গঠন/কাঠামো / Composition, Organization"
+        },
+        {
+          "word": "構う",
+          "reading": "かまう",
+          "meaning": "পরোয়া করা/গ্রাহ্য করা / Mind, Care about"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "研究計画書を構成する。",
+          "reading": "けんきゅうけいかくしょ を こうせい する。",
+          "bn": "গবেষণা পরিকল্পনা সাজানো/গঠন করা।"
+        }
+      ]
+    },
+    {
+      "id": 1145,
+      "kanji": "遅",
+      "meaning": "দেরি, ধীর",
+      "meaningEn": "Late, Slow",
+      "kunyomi": "おそ・い、おく・れる",
+      "onyomi": "チ",
+      "mnemonic": "ধীরে চলার কারণে পৌঁছাতে দেরি হওয়া।",
+      "note": "দেরি/বিলম্ব (遅刻), ধীরগতির (遅い), বা দেরি হওয়া (遅れる) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "遅刻",
+          "reading": "ちこく",
+          "meaning": "দেরি/বিলম্ব / Tardiness, Being late"
+        },
+        {
+          "word": "遅い",
+          "reading": "おそい",
+          "meaning": "ধীর/দেরি / Slow, Late"
+        },
+        {
+          "word": "遅れる",
+          "reading": "おくれる",
+          "meaning": "দেরি করা / Be late"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "30分以上の遅刻は認めません。",
+          "reading": "さんじゅっぷん いじょう の ちこく は みとめません。",
+          "bn": "৩০ মিনিটের বেশি দেরি গ্রহণযোগ্য নয়।"
+        }
+      ]
+    },
+    {
+      "id": 1146,
+      "kanji": "仮",
+      "meaning": "সাময়িক, অস্থায়ী",
+      "meaningEn": "Temporary, Provisional, Assumption",
+      "kunyomi": "かり",
+      "onyomi": "カ",
+      "mnemonic": "মানুষের তৈরি সাময়িক বা অস্থায়ী অবস্থা।",
+      "note": "অস্থায়ী (仮), ধারণা/অনুমান (仮定), বা জাপানি বর্ণমালা (仮名) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "仮名",
+          "reading": "かな",
+          "meaning": "কানা বর্ণমালা / Japanese syllabary"
+        },
+        {
+          "word": "仮定",
+          "reading": "かてい",
+          "meaning": "অনুমান/ধারণা / Assumption, Hypothesis"
+        },
+        {
+          "word": "仮",
+          "reading": "かり",
+          "meaning": "অস্থায়ী/সাময়িক / Temporary, Provisional"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "仮受験票を発行する。",
+          "reading": "かりじゅけんひょう を はっこう する。",
+          "bn": "অস্থায়ী প্রবেশপত্র ইস্যু করা।"
+        }
+      ]
+    },
+    {
+      "id": 1147,
+      "kanji": "机",
+      "meaning": "ডেস্ক, পড়ার টেবিল",
+      "meaningEn": "Desk",
+      "kunyomi": "つくえ",
+      "onyomi": "",
+      "mnemonic": "কাঠের তৈরি ছোট পড়ার টেবিল বা ডেস্ক।",
+      "note": "ডেস্ক/টেবিল (机) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "机",
+          "reading": "つくえ",
+          "meaning": "ডেস্ক / Desk"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "受験票を机の上に置いてください。",
+          "reading": "じゅけんひょう を つくえ の うえ に おいて ください。",
+          "bn": "প্রবেশপত্রটি টেবিলের ওপর রাখুন।"
+        }
+      ]
+    },
+    {
+      "id": 1148,
+      "kanji": "冊",
+      "meaning": "বই গণনার একক, পুস্তিকা",
+      "meaningEn": "Counter for books, Booklet",
+      "kunyomi": "",
+      "onyomi": "サツ",
+      "mnemonic": "একসাথে বাঁধা বইয়ের পৃষ্ঠাগুলো।",
+      "note": "বই গণনার একক (~冊) বা পুস্তিকা/প্যামফ্লেট (冊子) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "~冊",
+          "reading": "さつ",
+          "meaning": "বইয়ের সংখ্যা গণনা / Counter for books"
+        },
+        {
+          "word": "冊子",
+          "reading": "さっし",
+          "meaning": "পুস্তিকা / Booklet, Pamphlet"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "この冊子は持ち帰ってはいけません。",
+          "reading": "この さっし は もちかえって は いけません。",
+          "bn": "এই পুস্তিকাটি সাথে করে নিয়ে যাওয়া যাবে না।"
+        }
+      ]
+    },
+    {
+      "id": 1149,
+      "kanji": "採",
+      "meaning": "সংগ্রহ করা, গ্রেড দেওয়া, গ্রহণ করা",
+      "meaningEn": "Gather, Grade, Adopt",
+      "kunyomi": "と・る",
+      "onyomi": "サイ",
+      "mnemonic": "হাত দিয়ে জিনিস বেছে বেছে নেওয়া বা মূল্যায়ন করা।",
+      "note": "খাতা মূল্যায়ন/গ্রেডিং (採点), সংগ্রাহক/সংগ্রহ (採集), নিয়োগ/গ্রহণ (採用), বা বেছে নেওয়া (採る) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "採点",
+          "reading": "さいてん",
+          "meaning": "খাতা মূল্যায়ন/গ্রেডিং / Grading, Marking"
+        },
+        {
+          "word": "採集",
+          "reading": "さいしゅう",
+          "meaning": "সংগ্রহ করা / Gathering, Collecting"
+        },
+        {
+          "word": "採用",
+          "reading": "さいよう",
+          "meaning": "নিয়োগ/গ্রহণ / Adoption, Employment"
+        },
+        {
+          "word": "採る",
+          "reading": "とる",
+          "meaning": "সংগ্রহ করা/গ্রহণ করা / Adopt, Gather"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "薄いと採点されません。",
+          "reading": "うすい と さいてん されません。",
+          "bn": "লেখা হালকা হলে মূল্যায়ন/নম্বর দেয়া হবে না।"
+        }
+      ]
+    },
+    {
+      "id": 1150,
+      "kanji": "濃",
+      "meaning": "ঘন, গাড়",
+      "meaningEn": "Concentrated, Dark, Dense",
+      "kunyomi": "こ・い",
+      "onyomi": "ノウ",
+      "mnemonic": "পানিতে উপাদানের পরিমাণ বেশি থাকার কারণে তরল ঘন হয়ে যাওয়া।",
+      "note": "ঘনত্ব (濃度) বা গাড়/ঘন (濃い) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "濃度",
+          "reading": "のうど",
+          "meaning": "ঘনত্ব / Concentration, Density"
+        },
+        {
+          "word": "濃い",
+          "reading": "こい",
+          "meaning": "গাড়/ঘন / Concentrated, Dark"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "濃い鉛筆でマークします。",
+          "reading": "こい えんぴつ で まーく します。",
+          "bn": "গাড় পেন্সিল দিয়ে বৃত্ত ভরাট করুন।"
+        }
+      ]
+    },
+    {
+      "id": 1151,
+      "kanji": "筆",
+      "meaning": "পেন্সিল, কলম, লেখক",
+      "meaningEn": "Pencil, Writing brush, Writer",
+      "kunyomi": "ふで",
+      "onyomi": "ヒツ",
+      "mnemonic": "বাঁশের তৈরি তুলি বা লেখার পেন্সিল।",
+      "note": "পেন্সিল (鉛筆), লেখক (筆者), নোট নেওয়া (筆記), বা তুলি (筆) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "鉛筆",
+          "reading": "えんぴつ",
+          "meaning": "পেন্সিল / Pencil"
+        },
+        {
+          "word": "筆者",
+          "reading": "ひっしゃ",
+          "meaning": "লেখক / Writer, Author"
+        },
+        {
+          "word": "筆記",
+          "reading": "ひっき",
+          "meaning": "লিখিত রূপ/নোট নেওয়া / Writing, Copying"
+        },
+        {
+          "word": "筆",
+          "reading": "ふで",
+          "meaning": "লেখার তুলি / Writing brush"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "HBやB等の濃い鉛筆を使用する。",
+          "reading": "えいちびー や びー とう の こい えんぴつ を しよう する。",
+          "bn": "HB বা B এর মতো গাড় পেন্সিল ব্যবহার করুন।"
+        }
+      ]
+    }
+  ]
+}

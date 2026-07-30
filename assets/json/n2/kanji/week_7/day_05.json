@@ -1,0 +1,419 @@
+{
+  "lessonId": 77,
+  "title": "Day 05",
+  "week": 7,
+  "day": 5,
+  "theme": "交通情報",
+  "themeEn": "Traffic Information",
+  "themeBn": "যোগাযোগ ও ট্রাফিক তথ্য",
+  "kanjis": [
+    {
+      "id": 1152,
+      "kanji": "航",
+      "meaning": "উড্ডয়ন, জলযাত্রা",
+      "meaningEn": "Fly, Navigate, Sail",
+      "kunyomi": "",
+      "onyomi": "コウ",
+      "mnemonic": "জাহাজ বা বিমান নিয়ে আকাশে বা পানিতে পথ চলা।",
+      "note": "বিমান চলাচল (航空), ফ্লাইট বাতিল (欠航), বা জাহাজ/বিমান পরিচালনা (運航) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "航空",
+          "reading": "こうくう",
+          "meaning": "বিমান চলাচল / Aviation, Flying"
+        },
+        {
+          "word": "欠航",
+          "reading": "けっこう",
+          "meaning": "ফ্লাইট/জাহাজ বাতিল / Suspension of service"
+        },
+        {
+          "word": "運航",
+          "reading": "うんこう",
+          "meaning": "নৌ বা আকাশযান পরিচালনা / Operation"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "悪天候のため欠航する。",
+          "reading": "あくてんこう の ため けっこう する。",
+          "bn": "খারাপ আবহাওয়ার কারণে সার্ভিস বাতিল।"
+        }
+      ]
+    },
+    {
+      "id": 1153,
+      "kanji": "陸",
+      "meaning": "স্থলভাগ, ডাঙা",
+      "meaningEn": "Land, Shore",
+      "kunyomi": "",
+      "onyomi": "リク",
+      "mnemonic": "পানির সমান্তরালে থাকা উঁচু মাটির স্থলভাগ।",
+      "note": "অবতরণ (着陸), মহাদেশ (大陸), বা স্থলপথ/ডাঙা (陸上) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "着陸",
+          "reading": "ちゃくりく",
+          "meaning": "ল্যান্ডিং/অবতরণ / Landing, Touchdown"
+        },
+        {
+          "word": "大陸",
+          "reading": "たいりく",
+          "meaning": "মহাদেশ / Continent"
+        },
+        {
+          "word": "陸上",
+          "reading": "りくじょう",
+          "meaning": "স্থলভাগ / On the land"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "飛行機が無事着陸した。",
+          "reading": "ひこうき が ぶじ ちゃくりく した。",
+          "bn": "বিমানটি নিরাপদে অবতরণ করেছে।"
+        }
+      ]
+    },
+    {
+      "id": 1154,
+      "kanji": "損",
+      "meaning": "ক্ষতি, লোকসান",
+      "meaningEn": "Loss, Damage, Disadvantage",
+      "kunyomi": "そこ・なう、そこ・ねる",
+      "onyomi": "ソン",
+      "mnemonic": "হাত থেকে জিনিস পড়ে ভেঙে লোকসান বা ক্ষতি হওয়া।",
+      "note": "ক্ষতি/আঘাত (損傷), ক্ষয়ক্ষতি (損害), লোকসান (損), বা লাভ-ক্ষতি (損益) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "損傷",
+          "reading": "そんしょう",
+          "meaning": "ক্ষতি/আঘাত / Damage, Injury"
+        },
+        {
+          "word": "損害",
+          "reading": "そんがい",
+          "meaning": "ক্ষয়ক্ষতি / Damage, Loss"
+        },
+        {
+          "word": "損益",
+          "reading": "そんえき",
+          "meaning": "লাভ-ক্ষতি / Profit and loss"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "ドア損傷のため点検する。",
+          "reading": "どあ そんしょう の ため てんけん する。",
+          "bn": "দরজার ক্ষতির কারণে পরীক্ষা করা।"
+        }
+      ]
+    },
+    {
+      "id": 1155,
+      "kanji": "候",
+      "meaning": "আবহাওয়া, ঋতু",
+      "meaningEn": "Climate, Weather, Season",
+      "kunyomi": "",
+      "onyomi": "コウ",
+      "mnemonic": "সময়ের সাথে সাথে মানুষের আশপাশের আবহাওয়া পরিবর্তন হওয়া।",
+      "note": "জলবায়ু (気候) বা আবহাওয়া (天候) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "気候",
+          "reading": "きこう",
+          "meaning": "জলবায়ু / Climate"
+        },
+        {
+          "word": "天候",
+          "reading": "てんこう",
+          "meaning": "আবহাওয়া / Weather"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "悪天候のため船が出ない。",
+          "reading": "あくてんこう の ため ふね が でない。",
+          "bn": "খারাপ আবহাওয়ার কারণে জাহাজ ছাড়ছে না।"
+        }
+      ]
+    },
+    {
+      "id": 1156,
+      "kanji": "船",
+      "meaning": "জাহাজ, নৌকা",
+      "meaningEn": "Ship, Boat",
+      "kunyomi": "ふね、ふな",
+      "onyomi": "セン",
+      "mnemonic": "পানিতে ভেসে থাকা দাঁড় ও পালতোলা নৌকা/জাহাজ।",
+      "note": "বেলুন (風船), জাহাজ নির্মাণ (造船), বা জাহাজে পাঠানো ডাক (船便) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "風船",
+          "reading": "ふうせん",
+          "meaning": "বেলুন / Balloon"
+        },
+        {
+          "word": "造船",
+          "reading": "ぞうせん",
+          "meaning": "জাহাজ নির্মাণ / Shipbuilding"
+        },
+        {
+          "word": "船便",
+          "reading": "ふなびん",
+          "meaning": "জাহাজ ডাক / Sea mail, Surface mail"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "高速船で島へ向かう。",
+          "reading": "こうそくせん で しま へ むかう。",
+          "bn": "হাই-স্পিড বোট দিয়ে দ্বীপে যাওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1157,
+      "kanji": "丸",
+      "meaning": "গোল, বৃত্ত, জাহাজের নামের প্রত্যয়",
+      "meaningEn": "Circle, Round, Spherical",
+      "kunyomi": "まる、まる・い、まる・める",
+      "onyomi": "ガン",
+      "mnemonic": "কোণ ছাড়া সম্পূর্ণ গোল বৃত্তের ছবি।",
+      "note": "বৃত্ত/গোল (丸), গোলাকার (丸い), বা জাহাজের নামের শেষে (~丸) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "丸",
+          "reading": "まる",
+          "meaning": "বৃত্ত/গোল / Circle"
+        },
+        {
+          "word": "丸い",
+          "reading": "まるい",
+          "meaning": "গোলাকার / Round, Circular"
+        },
+        {
+          "word": "~丸",
+          "reading": "まる",
+          "meaning": "জাহাজের নামের অংশ / Suffix for ship names"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "かもめ丸が欠航になった。",
+          "reading": "かもめまる が けっこう に なった。",
+          "bn": "কামাল মারু (জাহাজ) চলাচল বাতিল হয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 1158,
+      "kanji": "混",
+      "meaning": "মিশ্রণ, ভিড়, বিশৃঙ্খলা",
+      "meaningEn": "Mix, Blend, Crowd",
+      "kunyomi": "ま・じる、ま・ざる、ま・ぜる",
+      "onyomi": "コン",
+      "mnemonic": "পানির সাথে অন্যান্য তরল বা জিনিস মিশে এক হয়ে যাওয়া।",
+      "note": "ভিড়/জটলা (混雑), মেশানো (かき混ぜる), বা মিশ্রিত হওয়া (混じる) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "混雑",
+          "reading": "こんざつ",
+          "meaning": "ভিড়/জটলা / Confusion, Congestion"
+        },
+        {
+          "word": "かき混ぜる",
+          "reading": "かきまぜる",
+          "meaning": "ঘেঁটে মেশানো / Stir, Mix"
+        },
+        {
+          "word": "混じる",
+          "reading": "まじる",
+          "meaning": "মিশে যাওয়া / Be mixed"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "車内が混雑している。",
+          "reading": "しゃない が こんざつ している。",
+          "bn": "গাড়ির ভেতরের অংশ ভিড়ে ঠাসা।"
+        }
+      ]
+    },
+    {
+      "id": 1159,
+      "kanji": "想",
+      "meaning": "চিন্তা, কল্পনা, ধারণা",
+      "meaningEn": "Thought, Idea, Mind",
+      "kunyomi": "",
+      "onyomi": "ソウ、ソ",
+      "mnemonic": "মন দিয়ে দৃশ্যপট কল্পনা করা বা ভাবা।",
+      "note": "পূর্বাভাস/অনুমান (予想), কল্পনা (想像), অনুভূতি/মতামত (感想), বা আদর্শ (理想) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "予想",
+          "reading": "よそう",
+          "meaning": "পূর্বাভাস/অনুমান / Expectation, Forecast"
+        },
+        {
+          "word": "想像",
+          "reading": "そうぞう",
+          "meaning": "কল্পনা / Imagination, Guess"
+        },
+        {
+          "word": "感想",
+          "reading": "かんそう",
+          "meaning": "মতামত/অনুভূতি / Impressions, Thoughts"
+        },
+        {
+          "word": "理想",
+          "reading": "りそう",
+          "meaning": "আদর্শ / Ideal"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "混雑が予想されます。",
+          "reading": "こんざつ が よそう されます。",
+          "bn": "ভিড় হওয়ার সম্ভাবনা রয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 1160,
+      "kanji": "故",
+      "meaning": "ঘটনা, পুরনো, মৃত",
+      "meaningEn": "Accident, Reason, Late (deceased)",
+      "kunyomi": "ゆえ",
+      "onyomi": "コ",
+      "mnemonic": "অতীতে ঘটে যাওয়া কোনো বিশেষ দুর্ঘটনা বা ঘটনা।",
+      "note": "দুর্ঘটনা (事故), হোমটাউন/জন্মস্থান (故郷), বা যান্ত্রিক ত্রুটি (故障) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "事故",
+          "reading": "じこ",
+          "meaning": "দুর্ঘটনা / Accident"
+        },
+        {
+          "word": "故郷",
+          "reading": "ふるさと / こきょう",
+          "meaning": "গ্রামের বাড়ি/জন্মস্থান / Hometown"
+        },
+        {
+          "word": "故障",
+          "reading": "こしょう",
+          "meaning": "যান্ত্রিক ত্রুটি / Breakdown, Failure"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "人身事故が発生した。",
+          "reading": "じんしんじこ が はっせい した。",
+          "bn": "মানুষের প্রাণহানির দুর্ঘটনা ঘটেছে।"
+        }
+      ]
+    },
+    {
+      "id": 1161,
+      "kanji": "乱",
+      "meaning": "বিশৃঙ্খলা, এলোমেলো",
+      "meaningEn": "Disorder, Riot, Chaos",
+      "kunyomi": "みだ・れる、みだ・す",
+      "onyomi": "ラン",
+      "mnemonic": "সুতা পেঁচিয়ে বা সুশৃঙ্খল অবস্থা নষ্ট হয়ে বিশৃঙ্খলা তৈরি হওয়া।",
+      "note": "বিশৃঙ্খলা/বিভ্রান্তি (混乱), এলোমেলো হওয়া (乱れる), বা উগ্র/রুক্ষ (乱暴) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "混乱",
+          "reading": "こんらん",
+          "meaning": "বিশৃঙ্খলা / Disorder, Confusion"
+        },
+        {
+          "word": "乱れる",
+          "reading": "みだれる",
+          "meaning": "এলোমেলো হওয়া/বিপর্য্যস্ত হওয়া / Fall into disorder"
+        },
+        {
+          "word": "乱暴",
+          "reading": "らんぼう",
+          "meaning": "উগ্র/রুক্ষ / Rough, Violent"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "ダイヤが乱れている。",
+          "reading": "だいや が みだれている。",
+          "bn": "ট্রেনের সময়সূচি বিপর্যয় ঘটেছে।"
+        }
+      ]
+    },
+    {
+      "id": 1162,
+      "kanji": "河",
+      "meaning": "নদী",
+      "meaningEn": "River, Stream",
+      "kunyomi": "かわ",
+      "onyomi": "カ",
+      "mnemonic": "পানির প্রবাহ সম্বলিত বড় নদী।",
+      "note": "খাল/ক্যানাল (運河), নদী (河川) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "運河",
+          "reading": "うんが",
+          "meaning": "খাল/ক্যানাল / Canal, Waterway"
+        },
+        {
+          "word": "河川",
+          "reading": "かせん",
+          "meaning": "নদীসমূহ / Rivers"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "大雨による河川の増水。",
+          "reading": "おおあめ に よる かせん の ぞうすい。",
+          "bn": "ভারী বর্ষণের কারণে নদীতে পানি বৃদ্ধি।"
+        }
+      ]
+    },
+    {
+      "id": 1163,
+      "kanji": "輸",
+      "meaning": "পরিবহন, রফতানি/আমদানি",
+      "meaningEn": "Transport, Convey",
+      "kunyomi": "",
+      "onyomi": "ユ",
+      "mnemonic": "চাকাওয়ালা গাড়িতে করে মালামাল এক স্থান থেকে অন্য স্থানে নিয়ে যাওয়া।",
+      "note": "রফতানি (輸出), রক্তদান/রক্ত দেওয়া (輸血), আমদানি (輸入), বা পরিবহন (輸送) প্রকাশে ব্যবহৃত。表",
+      "vocabulary": [
+        {
+          "word": "輸出",
+          "reading": "ゆしゅつ",
+          "meaning": "রফতানি / Exportation"
+        },
+        {
+          "word": "輸入",
+          "reading": "ゆにゅう",
+          "meaning": "আমদানি / Importation"
+        },
+        {
+          "word": "輸血",
+          "reading": "ゆけつ",
+          "meaning": "রক্ত সঞ্চালন / Blood transfusion"
+        },
+        {
+          "word": "輸送",
+          "reading": "ゆそう",
+          "meaning": "পরিবহন / Transportation"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "バスによる代行輸送を行う。",
+          "reading": "ばす に よる だいこう ゆそう を おこなう。",
+          "bn": "বাস দিয়ে বিকল্প পরিবহন সেবা পরিচালনা করা হচ্ছে।"
+        }
+      ]
+    }
+  ]
+}

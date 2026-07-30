@@ -1,82 +1,78 @@
 {
   "week": 4,
   "title": "Week 4",
-
-  "theme": "学校",
-  "themeEn": "School",
-  "themeBn": "বিদ্যালয়",
-
-  "jlptLevel": "N3",
-
+  "theme": "Exam & Learning",
+  "themeEn": "Exam & Learning",
+  "themeBn": "পরীক্ষা ও শিক্ষা",
+  "jlptLevel": "N2",
   "totalDays": 6,
-  "totalKanji": 48,
-
+  "totalKanji": 89,
   "days": [
     {
-      "lessonId": 19,
+      "lessonId": 55,
       "day": 1,
-      "title": "授業",
-      "titleEn": "Class",
-      "titleBn": "ক্লাস",
-      "kanjiStart": 455,
-      "kanjiEnd": 462,
-      "kanjiCount": 8,
-      "file": "day_01.json"
+      "title": "Advertisements",
+      "titleEn": "Advertisements",
+      "titleBn": "বিজ্ঞাপন",
+      "kanjiStart": 851,
+      "kanjiEnd": 864,
+      "kanjiCount": 14,
+      "file": "week_4/day_01.json"
     },
     {
-      "lessonId": 20,
+      "lessonId": 56,
       "day": 2,
-      "title": "図書館",
-      "titleEn": "Library",
-      "titleBn": "গ্রন্থাগার",
-      "kanjiStart": 463,
-      "kanjiEnd": 470,
-      "kanjiCount": 8,
-      "file": "day_02.json"
+      "title": "Notices",
+      "titleEn": "Notices",
+      "titleBn": "বিজ্ঞপ্তি ও নোটিশ",
+      "kanjiStart": 865,
+      "kanjiEnd": 878,
+      "kanjiCount": 14,
+      "file": "week_4/day_02.json"
     },
     {
-      "lessonId": 21,
+      "lessonId": 57,
       "day": 3,
-      "title": "試験",
-      "titleEn": "Examination",
-      "titleBn": "পরীক্ষা",
-      "kanjiStart": 471,
-      "kanjiEnd": 478,
-      "kanjiCount": 8,
-      "file": "day_03.json"
+      "title": "Book Index / Contents",
+      "titleEn": "Book Index / Contents",
+      "titleBn": "বইয়ের সূচিপত্র",
+      "kanjiStart": 879,
+      "kanjiEnd": 892,
+      "kanjiCount": 14,
+      "file": "week_4/day_03.json"
     },
     {
-      "lessonId": 22,
+      "lessonId": 58,
       "day": 4,
-      "title": "作文",
-      "titleEn": "Composition",
-      "titleBn": "রচনা",
-      "kanjiStart": 479,
-      "kanjiEnd": 486,
-      "kanjiCount": 8,
-      "file": "day_04.json"
+      "title": "Exam / Test Instructions",
+      "titleEn": "Exam / Test Instructions",
+      "titleBn": "পরীক্ষার নির্দেশাবলী",
+      "kanjiStart": 893,
+      "kanjiEnd": 906,
+      "kanjiCount": 14,
+      "file": "week_4/day_04.json"
     },
     {
-      "lessonId": 23,
+      "lessonId": 59,
       "day": 5,
-      "title": "新聞",
-      "titleEn": "Newspaper",
-      "titleBn": "সংবাদপত্র",
-      "kanjiStart": 487,
-      "kanjiEnd": 494,
-      "kanjiCount": 8,
-      "file": "day_05.json"
+      "title": "Answer Sheets",
+      "titleEn": "Answer Sheets",
+      "titleBn": "উত্তরপত্র",
+      "kanjiStart": 907,
+      "kanjiEnd": 919,
+      "kanjiCount": 13,
+      "file": "week_4/day_05.json"
     },
     {
-      "lessonId": 24,
+      "lessonId": 60,
       "day": 6,
-      "title": "旅行",
-      "titleEn": "Travel",
-      "titleBn": "ভ্রমণ",
-      "kanjiStart": 495,
-      "kanjiEnd": 502,
-      "kanjiCount": 8,
-      "file": "day_06.json"
+      "title": "Composition",
+      "titleEn": "Composition",
+      "titleBn": "রচনা / অনুচ্ছেদ",
+      "kanjiStart": 920,
+      "kanjiEnd": 939,
+      "kanjiCount": 20,
+      "file": "week_4/day_06.json"
     }
   ]
 }

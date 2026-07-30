@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:japanise_language/chatbot/screen/chatbot_screen.dart';
 
 class AppFloatingActionButton extends StatelessWidget {
   const AppFloatingActionButton({super.key});
@@ -10,7 +11,7 @@ class AppFloatingActionButton extends StatelessWidget {
       onPressed: () {
 
         /// Navigate to AI Chat Screen
-        // Get.to(() => const AiChatScreen());
+        Get.to(() => const ChatbotScreen());
 
       },
       icon: const Icon(Icons.smart_toy),

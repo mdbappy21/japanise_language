@@ -1,0 +1,78 @@
+{
+  "week": 7,
+  "title": "Week 7",
+  "theme": "よむ②",
+  "themeEn": "Read 2",
+  "themeBn": "পড়া ২",
+  "jlptLevel": "N2",
+  "totalDays": 6,
+  "totalKanji": 77,
+  "days": [
+    {
+      "lessonId": 73,
+      "day": 1,
+      "title": "看板",
+      "titleEn": "Signboards",
+      "titleBn": "সাইনবোর্ড ও বিজ্ঞাপন",
+      "kanjiStart": 1096,
+      "kanjiEnd": 1108,
+      "kanjiCount": 13,
+      "file": "week_7/day_01.json"
+    },
+    {
+      "lessonId": 74,
+      "day": 2,
+      "title": "広告・チラシ",
+      "titleEn": "Advertisements / Flyers",
+      "titleBn": "বিজ্ঞাপন ও লিফলেট",
+      "kanjiStart": 1109,
+      "kanjiEnd": 1122,
+      "kanjiCount": 14,
+      "file": "week_7/day_02.json"
+    },
+    {
+      "lessonId": 75,
+      "day": 3,
+      "title": "求人・募集",
+      "titleEn": "Job Offers / Recruitment",
+      "titleBn": "চাকরির বিজ্ঞপ্তি ও নিয়োগ",
+      "kanjiStart": 1123,
+      "kanjiEnd": 1136,
+      "kanjiCount": 14,
+      "file": "week_7/day_03.json"
+    },
+    {
+      "lessonId": 76,
+      "day": 4,
+      "title": "説明書・注意文",
+      "titleEn": "Instruction Manuals / Caution Notices",
+      "titleBn": "নির্দেশিকা ও সতর্কবার্তা",
+      "kanjiStart": 1137,
+      "kanjiEnd": 1151,
+      "kanjiCount": 15,
+      "file": "week_7/day_04.json"
+    },
+    {
+      "lessonId": 77,
+      "day": 5,
+      "title": "交通情報",
+      "titleEn": "Traffic Information",
+      "titleBn": "যোগাযোগ ও ট্রাফিক তথ্য",
+      "kanjiStart": 1152,
+      "kanjiEnd": 1163,
+      "kanjiCount": 12,
+      "file": "week_7/day_05.json"
+    },
+    {
+      "lessonId": 78,
+      "day": 6,
+      "title": "気象情報",
+      "titleEn": "Weather Information",
+      "titleBn": "আবহাওয়ার তথ্য",
+      "kanjiStart": 1164,
+      "kanjiEnd": 1172,
+      "kanjiCount": 9,
+      "file": "week_7/day_06.json"
+    }
+  ]
+}

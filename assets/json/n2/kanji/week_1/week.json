@@ -21,7 +21,7 @@
       "kanjiStart": 603,
       "kanjiEnd": 616,
       "kanjiCount": 14,
-      "file": "day_1.json"
+      "file": "week_1/day_01.json"
     },
     {
       "lessonId": 38,
@@ -32,7 +32,7 @@
       "kanjiStart": 617,
       "kanjiEnd": 628,
       "kanjiCount": 12,
-      "file": "day_2.json"
+      "file": "week_1/day_02.json"
     },
     {
       "lessonId": 39,
@@ -43,7 +43,7 @@
       "kanjiStart": 629,
       "kanjiEnd": 640,
       "kanjiCount": 12,
-      "file": "day_3.json"
+      "file": "week_1/day_03.json"
     },
     {
       "lessonId": 40,
@@ -54,7 +54,7 @@
       "kanjiStart": 641,
       "kanjiEnd": 654,
       "kanjiCount": 14,
-      "file": "day_4.json"
+      "file": "week_1/day_04.json"
     },
     {
       "lessonId": 41,
@@ -65,7 +65,7 @@
       "kanjiStart": 655,
       "kanjiEnd": 668,
       "kanjiCount": 14,
-      "file": "day_5.json"
+      "file": "week_1/day_05.json"
     },
     {
       "lessonId": 42,
@@ -76,7 +76,7 @@
       "kanjiStart": 669,
       "kanjiEnd": 682,
       "kanjiCount": 14,
-      "file": "day_6.json"
+      "file": "week_1/day_06.json"
     }
   ]
 }

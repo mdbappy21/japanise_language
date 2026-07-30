@@ -1,82 +1,78 @@
 {
   "week": 3,
   "title": "Week 3",
-
-  "theme": "生活",
-  "themeEn": "Daily Life",
-  "themeBn": "দৈনন্দিন জীবন",
-
-  "jlptLevel": "N3",
-
+  "theme": "Use ②",
+  "themeEn": "Use ②",
+  "themeBn": "ব্যবহার ও প্রয়োগ ②",
+  "jlptLevel": "N2",
   "totalDays": 6,
-  "totalKanji": 48,
-
+  "totalKanji": 84,
   "days": [
     {
-      "lessonId": 13,
+      "lessonId": 49,
       "day": 1,
-      "title": "銀行",
-      "titleEn": "Bank",
-      "titleBn": "ব্যাংক",
-      "kanjiStart": 407,
-      "kanjiEnd": 414,
-      "kanjiCount": 8,
-      "file": "day_01.json"
+      "title": "Mail",
+      "titleEn": "Mail",
+      "titleBn": "ডাক ও চিঠি",
+      "kanjiStart": 767,
+      "kanjiEnd": 780,
+      "kanjiCount": 14,
+      "file": "week_3/day_01.json"
     },
     {
-      "lessonId": 14,
+      "lessonId": 50,
       "day": 2,
-      "title": "郵便局",
-      "titleEn": "Post Office",
-      "titleBn": "ডাকঘর",
-      "kanjiStart": 415,
-      "kanjiEnd": 422,
-      "kanjiCount": 8,
-      "file": "day_02.json"
+      "title": "Delivery Service",
+      "titleEn": "Delivery Service",
+      "titleBn": "কুরিয়ার ও পার্সেল সেবা",
+      "kanjiStart": 781,
+      "kanjiEnd": 794,
+      "kanjiCount": 14,
+      "file": "week_3/day_02.json"
     },
     {
-      "lessonId": 15,
+      "lessonId": 51,
       "day": 3,
-      "title": "引っ越し",
-      "titleEn": "Moving House",
-      "titleBn": "বাসা পরিবর্তন",
-      "kanjiStart": 423,
-      "kanjiEnd": 430,
-      "kanjiCount": 8,
-      "file": "day_03.json"
+      "title": "Shopping",
+      "titleEn": "Shopping",
+      "titleBn": "কেনাকাটা",
+      "kanjiStart": 795,
+      "kanjiEnd": 808,
+      "kanjiCount": 14,
+      "file": "week_3/day_03.json"
     },
     {
-      "lessonId": 16,
+      "lessonId": 52,
       "day": 4,
-      "title": "電話",
-      "titleEn": "Telephone",
-      "titleBn": "টেলিফোন",
-      "kanjiStart": 431,
-      "kanjiEnd": 438,
-      "kanjiCount": 8,
-      "file": "day_04.json"
+      "title": "Eating Out",
+      "titleEn": "Eating Out",
+      "titleBn": "রেস্তোরাঁ ও বাইরে খাওয়া",
+      "kanjiStart": 809,
+      "kanjiEnd": 822,
+      "kanjiCount": 14,
+      "file": "week_3/day_04.json"
     },
     {
-      "lessonId": 17,
+      "lessonId": 53,
       "day": 5,
-      "title": "洗濯",
-      "titleEn": "Laundry",
-      "titleBn": "কাপড় ধোয়া",
-      "kanjiStart": 439,
-      "kanjiEnd": 446,
-      "kanjiCount": 8,
-      "file": "day_05.json"
+      "title": "Medical Care",
+      "titleEn": "Medical Care",
+      "titleBn": "চিকিৎসা সেবা ও হাসপাতাল",
+      "kanjiStart": 823,
+      "kanjiEnd": 836,
+      "kanjiCount": 14,
+      "file": "week_3/day_05.json"
     },
     {
-      "lessonId": 18,
+      "lessonId": 54,
       "day": 6,
-      "title": "掃除",
-      "titleEn": "Cleaning",
-      "titleBn": "পরিষ্কার-পরিচ্ছন্নতা",
-      "kanjiStart": 447,
-      "kanjiEnd": 454,
-      "kanjiCount": 8,
-      "file": "day_06.json"
+      "title": "Trouble and Emergency",
+      "titleEn": "Trouble and Emergency",
+      "titleBn": "সমস্যা ও জরুরি পরিস্থিতি",
+      "kanjiStart": 837,
+      "kanjiEnd": 850,
+      "kanjiCount": 14,
+      "file": "week_3/day_06.json"
     }
   ]
 }

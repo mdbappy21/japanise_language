@@ -1,0 +1,78 @@
+{
+  "week": 2,
+  "title": "Week 2",
+  "theme": "Use ①",
+  "themeEn": "Use ①",
+  "themeBn": "ব্যবহার ও প্রয়োগ ①",
+  "jlptLevel": "N2",
+  "totalDays": 6,
+  "totalKanji": 84,
+  "days": [
+    {
+      "lessonId": 43,
+      "day": 1,
+      "title": "Automatic Ticket Machine",
+      "titleEn": "Automatic Ticket Machine",
+      "titleBn": "স্বয়ংক্রিয় টিকিট বিক্রয় মেশিন",
+      "kanjiStart": 683,
+      "kanjiEnd": 696,
+      "kanjiCount": 14,
+      "file": "week_2/day_01.json"
+    },
+    {
+      "lessonId": 44,
+      "day": 2,
+      "title": "At the Station",
+      "titleEn": "At the Station",
+      "titleBn": "রেলওয়ে স্টেশনে",
+      "kanjiStart": 697,
+      "kanjiEnd": 710,
+      "kanjiCount": 14,
+      "file": "week_2/day_02.json"
+    },
+    {
+      "lessonId": 45,
+      "day": 3,
+      "title": "In the Train",
+      "titleEn": "In the Train",
+      "titleBn": "ট্রেনের ভেতরে",
+      "kanjiStart": 711,
+      "kanjiEnd": 724,
+      "kanjiCount": 14,
+      "file": "week_2/day_03.json"
+    },
+    {
+      "lessonId": 46,
+      "day": 4,
+      "title": "At the Bank",
+      "titleEn": "At the Bank",
+      "titleBn": "ব্যাংকে",
+      "kanjiStart": 725,
+      "kanjiEnd": 738,
+      "kanjiCount": 14,
+      "file": "week_2/day_04.json"
+    },
+    {
+      "lessonId": 47,
+      "day": 5,
+      "title": "Telephones, Cell Phones",
+      "titleEn": "Telephones, Cell Phones",
+      "titleBn": "টেলিফোন এবং মোবাইল ফোন",
+      "kanjiStart": 739,
+      "kanjiEnd": 752,
+      "kanjiCount": 14,
+      "file": "week_2/day_05.json"
+    },
+    {
+      "lessonId": 48,
+      "day": 6,
+      "title": "Cell Phones, Personal Computers",
+      "titleEn": "Cell Phones, Personal Computers",
+      "titleBn": "মোবাইল ফোন ও কম্পিউটার",
+      "kanjiStart": 753,
+      "kanjiEnd": 766,
+      "kanjiCount": 14,
+      "file": "week_2/day_06.json"
+    }
+  ]
+}

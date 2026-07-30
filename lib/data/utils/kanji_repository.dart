@@ -13,9 +13,7 @@ class KanjiRepository {
   // N5 / N4
   // ===============================
 
-  Future<KanjiLessonListModel> getLessonList({
-    required String level,
-  }) async {
+  Future<KanjiLessonListModel> getLessonList({required String level,}) async {
     final json = await _assetService.loadJson(
       'assets/json/$level/kanji/kanji_lessons.json',
     );
@@ -23,10 +21,7 @@ class KanjiRepository {
     return KanjiLessonListModel.fromJson(json);
   }
 
-  Future<KanjiLessonModel> getLesson({
-    required String level,
-    required String fileName,
-  }) async {
+  Future<KanjiLessonModel> getLesson({required String level, required String fileName,}) async {
     final json = await _assetService.loadJson(
       'assets/json/$level/kanji/$fileName',
     );
@@ -38,9 +33,7 @@ class KanjiRepository {
   // N3
   // ===============================
 
-  Future<KanjiWeeksModel> getWeeks({
-    required String level,
-  }) async {
+  Future<KanjiWeeksModel> getWeeks({required String level,}) async {
     final json = await _assetService.loadJson(
       'assets/json/$level/kanji/weeks.json',
     );
@@ -48,10 +41,7 @@ class KanjiRepository {
     return KanjiWeeksModel.fromJson(json);
   }
 
-  Future<KanjiWeekModel> getWeek({
-    required String level,
-    required String weekFolder,
-  }) async {
+  Future<KanjiWeekModel> getWeek({required String level, required String weekFolder,}) async {
     final json = await _assetService.loadJson(
       'assets/json/$level/kanji/$weekFolder/week.json',
     );
@@ -59,11 +49,7 @@ class KanjiRepository {
     return KanjiWeekModel.fromJson(json);
   }
 
-  Future<KanjiLessonModel> getDay({
-    required String level,
-    required String weekFolder,
-    required String dayFile,
-  }) async {
+  Future<KanjiLessonModel> getDay({required String level, required String weekFolder, required String dayFile,}) async {
     final json = await _assetService.loadJson(
       'assets/json/$level/kanji/$weekFolder/$dayFile',
     );

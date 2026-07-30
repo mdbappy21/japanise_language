@@ -1,82 +1,78 @@
 {
   "week": 6,
   "title": "Week 6",
-
-  "theme": "よむ",
-  "themeEn": "Reading",
-  "themeBn": "পড়া",
-
-  "jlptLevel": "N3",
-
+  "theme": "みる②",
+  "themeEn": "Look and See 2",
+  "themeBn": "দেখা ২",
+  "jlptLevel": "N2",
   "totalDays": 6,
-  "totalKanji": 48,
-
+  "totalKanji": 76,
   "days": [
     {
-      "lessonId": 35,
+      "lessonId": 67,
       "day": 1,
-      "title": "天気予報",
-      "titleEn": "The Weather Forecast",
-      "titleBn": "আবহাওয়ার পূর্বাভাস",
-      "kanjiStart": 281,
-      "kanjiEnd": 288,
-      "kanjiCount": 8,
-      "file": "day_01.json"
+      "title": "お知らせ",
+      "titleEn": "Notice",
+      "titleBn": "বিজ্ঞপ্তি ও নোটিশ",
+      "kanjiStart": 1020,
+      "kanjiEnd": 1030,
+      "kanjiCount": 11,
+      "file": "week_6/day_01.json"
     },
     {
-      "lessonId": 36,
+      "lessonId": 68,
       "day": 2,
-      "title": "求人広告",
-      "titleEn": "A Help-Wanted Ad",
-      "titleBn": "চাকরির বিজ্ঞাপন",
-      "kanjiStart": 289,
-      "kanjiEnd": 296,
-      "kanjiCount": 8,
-      "file": "day_02.json"
+      "title": "案内・注意書き",
+      "titleEn": "Guide / Cautions",
+      "titleBn": "নির্দেশিকা ও সতর্কবার্তা",
+      "kanjiStart": 1031,
+      "kanjiEnd": 1041,
+      "kanjiCount": 11,
+      "file": "week_6/day_02.json"
     },
     {
-      "lessonId": 37,
+      "lessonId": 69,
       "day": 3,
-      "title": "スポーツ記事",
-      "titleEn": "A Sports Article",
-      "titleBn": "খেলাধুলার সংবাদ",
-      "kanjiStart": 297,
-      "kanjiEnd": 304,
-      "kanjiCount": 8,
-      "file": "day_03.json"
+      "title": "ニュース",
+      "titleEn": "News",
+      "titleBn": "সংবাদ ও খবর",
+      "kanjiStart": 1042,
+      "kanjiEnd": 1054,
+      "kanjiCount": 13,
+      "file": "week_6/day_03.json"
     },
     {
-      "lessonId": 38,
+      "lessonId": 70,
       "day": 4,
-      "title": "経済",
-      "titleEn": "The Economy",
-      "titleBn": "অর্থনীতি",
-      "kanjiStart": 305,
-      "kanjiEnd": 312,
-      "kanjiCount": 8,
-      "file": "day_04.json"
+      "title": "地図",
+      "titleEn": "Maps",
+      "titleBn": "মানচিত্র",
+      "kanjiStart": 1055,
+      "kanjiEnd": 1068,
+      "kanjiCount": 14,
+      "file": "week_6/day_04.json"
     },
     {
-      "lessonId": 39,
+      "lessonId": 71,
       "day": 5,
-      "title": "地球温暖化",
-      "titleEn": "Global Warming",
-      "titleBn": "বৈশ্বিক উষ্ণায়ন",
-      "kanjiStart": 313,
-      "kanjiEnd": 320,
-      "kanjiCount": 8,
-      "file": "day_05.json"
+      "title": "文化財・展示",
+      "titleEn": "Cultural Property / Exhibition",
+      "titleBn": "সাংস্কৃতিক সম্পদ ও প্রদর্শনী",
+      "kanjiStart": 1069,
+      "kanjiEnd": 1082,
+      "kanjiCount": 14,
+      "file": "week_6/day_05.json"
     },
     {
-      "lessonId": 40,
+      "lessonId": 72,
       "day": 6,
-      "title": "政治",
-      "titleEn": "Politics",
-      "titleBn": "রাজনীতি",
-      "kanjiStart": 321,
-      "kanjiEnd": 328,
-      "kanjiCount": 8,
-      "file": "day_06.json"
+      "title": "どっち？",
+      "titleEn": "Which One?",
+      "titleBn": "কোনটি?",
+      "kanjiStart": 1083,
+      "kanjiEnd": 1095,
+      "kanjiCount": 13,
+      "file": "week_6/day_06.json"
     }
   ]
 }

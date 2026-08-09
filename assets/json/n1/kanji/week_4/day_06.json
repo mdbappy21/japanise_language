@@ -1,0 +1,433 @@
+{
+  "lessonId": 102,
+  "title": "Ōya, Taika (Kanji with Multiple Readings and Meanings)",
+  "week": 4,
+  "day": 6,
+  "theme": "Ōya, Taika (Words with Different Meanings Depending on the Reading)",
+  "themeEn": "Ōya, Taika (Words with Different Meanings Depending on the Reading)",
+  "themeBn": "ওইয়া, তাইকা (উচ্চারণের উপর ভিত্তি করে অর্থের পরিবর্তন)",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 1945,
+      "kanji": "大家",
+      "meaning": "বাড়িওয়ালা, উগ্র / মাস্টার",
+      "meaningEn": "Landlord, Master",
+      "kunyomi": "おおや",
+      "onyomi": "タイカ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "大家さん",
+          "reading": "おおやさん",
+          "meaning": "landlord"
+        },
+        {
+          "word": "大家",
+          "reading": "たいか",
+          "meaning": "master/expert"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "下宿先の大家さん",
+          "reading": "げしゅくさきのおおやさん",
+          "bn": "মেসের বাড়িওয়ালা"
+        }
+      ]
+    },
+    {
+      "id": 1948,
+      "kanji": "上手",
+      "meaning": "দক্ষ, স্টেজের বাম দিক, আরও ভালো",
+      "meaningEn": "Good at, Stage left, Better",
+      "kunyomi": "じょうず・かみて・うわて",
+      "onyomi": "",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "上手",
+          "reading": "じょうず",
+          "meaning": "good at"
+        },
+        {
+          "word": "下手",
+          "reading": "かみて",
+          "meaning": "stage left"
+        },
+        {
+          "word": "下手",
+          "reading": "うわて",
+          "meaning": "better/superior"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "舞台の上手",
+          "reading": "ぶたのかみて",
+          "bn": "মঞ্চের বাঁ দিক"
+        }
+      ]
+    },
+    {
+      "id": 1951,
+      "kanji": "下手",
+      "meaning": "অদক্ষ, স্টেজের ডান দিক, নিম্ন অবস্থান বা মনোভাব",
+      "meaningEn": "Poor at, Stage right, Lower position",
+      "kunyomi": "へた・しもて・したで・したて",
+      "onyomi": "",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "下手",
+          "reading": "へた",
+          "meaning": "poor at"
+        },
+        {
+          "word": "下手",
+          "reading": "しもて",
+          "meaning": "stage right"
+        },
+        {
+          "word": "下手",
+          "reading": "したで",
+          "meaning": "lower position"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "舞台の下手",
+          "reading": "ぶたのしもて",
+          "bn": "মঞ্চের ডান দিক"
+        }
+      ]
+    },
+    {
+      "id": 1955,
+      "kanji": "目下",
+      "meaning": "অধীনস্থ, বর্তমানে",
+      "meaningEn": "Subordinate, At present",
+      "kunyomi": "めした・もっか",
+      "onyomi": "",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "目下",
+          "reading": "めした",
+          "meaning": "subordinate"
+        },
+        {
+          "word": "目下",
+          "reading": "もっか",
+          "meaning": "at present"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "その件は目下調査中だ。",
+          "reading": "そのけんはもっかちょうさちゅうだ。",
+          "bn": "বিষয়টি বর্তমানে তদন্তাধীন রয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 1958,
+      "kanji": "品",
+      "meaning": "পণ্য, ভদ্রতা / মর্যাদা",
+      "meaningEn": "Goods, Grace, Dignity",
+      "kunyomi": "しな",
+      "onyomi": "ヒン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "品",
+          "reading": "しな",
+          "meaning": "goods"
+        },
+        {
+          "word": "品",
+          "reading": "ひん",
+          "meaning": "grace/dignity"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "これはいい品だ。",
+          "reading": "これはいいしなだ。",
+          "bn": "এটি একটি ভালো পণ্য।"
+        }
+      ]
+    },
+    {
+      "id": 1961,
+      "kanji": "角",
+      "meaning": "বর্গক্ষেত্র / কোণ, মোড়, শিং",
+      "meaningEn": "Square, Corner, Horn",
+      "kunyomi": "かく・かど・つの",
+      "onyomi": "カク",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "角",
+          "reading": "かく",
+          "meaning": "square"
+        },
+        {
+          "word": "角",
+          "reading": "かど",
+          "meaning": "corner"
+        },
+        {
+          "word": "角",
+          "reading": "つの",
+          "meaning": "horn"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "次の角を曲がる",
+          "reading": "つぎのかどをまがる",
+          "bn": "পরবর্তী মোড় ঘুরুন।"
+        }
+      ]
+    },
+    {
+      "id": 1965,
+      "kanji": "分別",
+      "meaning": "বিবেচনা, আলাদা করা / বাছাই করা",
+      "meaningEn": "Discretion, Sorting",
+      "kunyomi": "",
+      "onyomi": "ふんべつ・ぶんべつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "分別",
+          "reading": "ふんべつ",
+          "meaning": "discretion"
+        },
+        {
+          "word": "分別",
+          "reading": "ぶんべつ",
+          "meaning": "sorting/separation"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "ゴミを分別する",
+          "reading": "ごみをぶんべつする",
+          "bn": "ময়লা আলাদা করা।"
+        }
+      ]
+    },
+    {
+      "id": 1968,
+      "kanji": "札",
+      "meaning": "কাগজি নোট / বিল, প্লেট / নামফলক",
+      "meaningEn": "Bill, Plate, Tag",
+      "kunyomi": "ふだ",
+      "onyomi": "サツ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "札",
+          "reading": "さつ",
+          "meaning": "bill/note"
+        },
+        {
+          "word": "札",
+          "reading": "ふだ",
+          "meaning": "plate/tag"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "千円札を崩す",
+          "reading": "せんえんさつをくずす",
+          "bn": "এক হাজার ইয়েনের নোট ভাঙানো।"
+        }
+      ]
+    },
+    {
+      "id": 1971,
+      "kanji": "生物",
+      "meaning": "জীবন্ত প্রাণী, পচনশীল কাঁচা খাবার",
+      "meaningEn": "Living things, Perishables",
+      "kunyomi": "",
+      "onyomi": "せいぶつ・なまもの",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "生物",
+          "reading": "せいぶつ",
+          "meaning": "living things"
+        },
+        {
+          "word": "生物",
+          "reading": "なまもの",
+          "meaning": "perishables"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "生物につき要冷蔵",
+          "reading": "なまものにつきようれいぞう",
+          "bn": "পচনশীল হওয়ায় ফ্রিজে রাখতে হবে।"
+        }
+      ]
+    },
+    {
+      "id": 1975,
+      "kanji": "色紙",
+      "meaning": "লেখার জন্য রঙিন বোর্ড, রঙিন কাগজ",
+      "meaningEn": "High-quality paperboard, Coloured paper",
+      "kunyomi": "",
+      "onyomi": "しきし・いろがみ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "色紙",
+          "reading": "しきし",
+          "meaning": "square piece of high-quality paperboard for writing"
+        },
+        {
+          "word": "色紙",
+          "reading": "いろがみ",
+          "meaning": "coloured paper"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "色紙にサインをもらう",
+          "reading": "しきしにさいんをもらう",
+          "bn": "রঙিন বোর্ডে অটোগ্রাফ নেওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1978,
+      "kanji": "今日",
+      "meaning": "আজ, আজকাল",
+      "meaningEn": "Today, These days",
+      "kunyomi": "",
+      "onyomi": "きょう・こんにち",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "今日",
+          "reading": "きょう",
+          "meaning": "today"
+        },
+        {
+          "word": "今日",
+          "reading": "こんにち",
+          "meaning": "these days"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "今日の予定",
+          "reading": "きょうのよてい",
+          "bn": "আজকের পরিকল্পনা"
+        }
+      ]
+    },
+    {
+      "id": 1981,
+      "kanji": "紅葉",
+      "meaning": "ম্যাপল গাছ, শরতের লাল পাতা",
+      "meaningEn": "Japanese maple, Autumn leaves",
+      "kunyomi": "もみじ・こうよう",
+      "onyomi": "",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "紅葉",
+          "reading": "もみじ",
+          "meaning": "Japanese maple"
+        },
+        {
+          "word": "紅葉",
+          "reading": "こうよう",
+          "meaning": "autumn leaves"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "山が紅葉する",
+          "reading": "やまがこうようする",
+          "bn": "পাহাড়ের পাতা লাল হয়ে গেছে।"
+        }
+      ]
+    },
+    {
+      "id": 1984,
+      "kanji": "大勢",
+      "meaning": "অনেক মানুষ, অধিকাংশ",
+      "meaningEn": "Crowd of people, Majority",
+      "kunyomi": "",
+      "onyomi": "おおぜい・たいせい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "大勢",
+          "reading": "おおぜい",
+          "meaning": "a crowd of people"
+        },
+        {
+          "word": "大勢",
+          "reading": "たいせい",
+          "meaning": "the majority"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "大勢の見物人",
+          "reading": "おおぜいのみんぶつにん",
+          "bn": "অনেক দর্শক"
+        }
+      ]
+    },
+    {
+      "id": 1987,
+      "kanji": "風車",
+      "meaning": "উইন্ডমিল, পিনহুইল (বায়ুকল)",
+      "meaningEn": "Windmill, Pinwheel",
+      "kunyomi": "",
+      "onyomi": "ふうしゃ・かざぐるま",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "風車",
+          "reading": "ふうしゃ",
+          "meaning": "a windmill"
+        },
+        {
+          "word": "風車",
+          "reading": "かざぐるま",
+          "meaning": "a pinwheel"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "風車小屋",
+          "reading": "ふうしゃごや",
+          "bn": "উইন্ডমিল কুটির"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "week": 4,
+  "title": "Week 4",
+  "theme": "難しい読みを覚えよう",
+  "themeEn": "Let's Memorize Difficult Readings",
+  "themeBn": "কঠিন উচ্চারণগুলো আয়ত্ত করি",
+  "jlptLevel": "N1",
+  "totalDays": 6,
+  "totalKanji": 125,
+  "days": [
+    {
+      "lessonId": 97,
+      "day": 1,
+      "title": "漢字の足し算・引き算",
+      "titleEn": "Kanji Addition and Subtraction",
+      "titleBn": "কানজি যোগ ও বিয়োগ",
+      "kanjiStart": 1756,
+      "kanjiEnd": 1800,
+      "kanjiCount": 45,
+      "file": "week_4/day_01.json"
+    },
+    {
+      "lessonId": 98,
+      "day": 2,
+      "title": "同音異義語",
+      "titleEn": "Homonyms",
+      "titleBn": "সমোচ্চারিত ভিন্নার্থক শব্দ",
+      "kanjiStart": 1801,
+      "kanjiEnd": 1827,
+      "kanjiCount": 27,
+      "file": "week_4/day_02.json"
+    },
+    {
+      "lessonId": 99,
+      "day": 3,
+      "title": "訓読みの練習",
+      "titleEn": "Kun-yomi Practice",
+      "titleBn": "কুন-ইওমি অনুশীলন",
+      "kanjiStart": 1828,
+      "kanjiEnd": 1855,
+      "kanjiCount": 28,
+      "file": "week_4/day_03.json"
+    },
+    {
+      "lessonId": 100,
+      "day": 4,
+      "title": "田舎・景色・迷子",
+      "titleEn": "Inaka, Keshiki & Maigo (Special Readings / Tokushu Yomi)",
+      "titleBn": "ইনাকা, কেসিকি এবং মাইগো (বিশেষ বা ব্যতিক্রমী উচ্চারণ)",
+      "kanjiStart": 1856,
+      "kanjiEnd": 1888,
+      "kanjiCount": 33,
+      "file": "week_4/day_04.json"
+    },
+    {
+      "lessonId": 101,
+      "day": 5,
+      "title": "興味・興奮",
+      "titleEn": "Kyōmi, Kōfun (Kanji with Two Onyomi Readings)",
+      "titleBn": "কিওমি, কোফুন (দুটি অন-ইওমি উচ্চারণযুক্ত কানজি)",
+      "kanjiStart": 1889,
+      "kanjiEnd": 1934,
+      "kanjiCount": 46,
+      "file": "week_4/day_05.json"
+    },
+    {
+      "lessonId": 102,
+      "day": 6,
+      "title": "大家・大家",
+      "titleEn": "Ōya & Taika (Words Whose Meanings Change Based on Reading)",
+      "titleBn": "ওওয়া এবং তাইকা (উচ্চারণের ভিত্তিতে অর্থ পরিবর্তন হওয়া শব্দাবলী)",
+      "kanjiStart": 1947,
+      "kanjiEnd": 1980,
+      "kanjiCount": 34,
+      "file": "week_4/day_06.json"
+    }
+  ]
+}

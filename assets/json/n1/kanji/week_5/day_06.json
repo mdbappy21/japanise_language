@@ -1,0 +1,594 @@
+{
+  "lessonId": 108,
+  "title": "Chyuusya, Chyuusya, etc. (Homophones / Words with the Same Onyomi)",
+  "week": 5,
+  "day": 6,
+  "theme": "Chyuusya, Chyuusya, etc. (Words sharing the same Onyomi reading with different kanji/meanings)",
+  "themeEn": "Chyuusya, Chyuusya, etc. (Words sharing the same Onyomi reading with different kanji/meanings)",
+  "themeBn": "চ্যুউশা, চ্যুউশা ইত্যাদি (একই ওনিওমি উচ্চারণের ভিন্ন কানজি ও অর্থ)",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 2443,
+      "kanji": "夫妻",
+      "meaning": "মালিক দম্পতি",
+      "meaningEn": "A couple that is one's landlord",
+      "kunyomi": "",
+      "onyomi": "ふさい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "大家さんご夫妻",
+          "reading": "おおやさんごふさい",
+          "meaning": "a couple that is one's landlord"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2446,
+      "kanji": "負債",
+      "meaning": "প্রচুর ঋণ বা দেনার দায়ে থাকা",
+      "meaningEn": "Debt, Liabilities",
+      "kunyomi": "",
+      "onyomi": "ふさい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "多額の負債を抱える",
+          "reading": "たがくのふさいをかかえる",
+          "meaning": "be in deep debt"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2449,
+      "kanji": "注射",
+      "meaning": "মাংসপেশিতে বা শিরায় ইনজেকশন দেওয়া",
+      "meaningEn": "Injection",
+      "kunyomi": "",
+      "onyomi": "ちゅうしゃ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "筋肉に注射をする",
+          "reading": "きんにくにちゅうしゃをする",
+          "meaning": "give an intramuscular injection"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2452,
+      "kanji": "駐車",
+      "meaning": "গাড়ি পার্কিং নিষেধ",
+      "meaningEn": "Parking",
+      "kunyomi": "",
+      "onyomi": "ちゅうしゃ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "駐車禁止",
+          "reading": "ちゅうしゃきんし",
+          "meaning": "no parking"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2455,
+      "kanji": "平行",
+      "meaning": "সমান্তরাল চতুর্ভুজ বা আলোচনার সমান্তরাল অবস্থা",
+      "meaningEn": "Parallel",
+      "kunyomi": "",
+      "onyomi": "へいこう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "平行四辺形",
+          "reading": "へいこうしへんけい",
+          "meaning": "a parallelogram"
+        },
+        {
+          "word": "話合いが平行線をたどる",
+          "reading": "はなしあいがへいこうせんをたどる",
+          "meaning": "negotiations fail to reach a consensus"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2458,
+      "kanji": "並行",
+      "meaning": "একসাথে দুটি জরিপ পরিচালনা করা",
+      "meaningEn": "Doing things concurrently, Running parallel",
+      "kunyomi": "",
+      "onyomi": "へいこう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "2つの調査を並行して行う",
+          "reading": "ふたつのちょうさをへいこうして行う",
+          "meaning": "conduct two surveys at the same time"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2461,
+      "kanji": "平衡",
+      "meaning": "ভারসাম্য বজায় রাখা বা ভারসাম্য অনুভূতি হারানো",
+      "meaningEn": "Equilibrium, Balance",
+      "kunyomi": "",
+      "onyomi": "へいこう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "平衡感覚を失う",
+          "reading": "へいこうかんかくをうしなう",
+          "meaning": "lose one's sense of balance"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2464,
+      "kanji": "閉口",
+      "meaning": "অপ্রীতিকর প্রশ্নে চুপসে যাওয়া বা বিরক্ত হওয়া",
+      "meaningEn": "Being at a loss, Silenced, Annoyed",
+      "kunyomi": "",
+      "onyomi": "へいこう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "失礼な質問に閉口する",
+          "reading": "しつれいなしつもんにへいこうする",
+          "meaning": "be annoyed by a rude question"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2467,
+      "kanji": "街頭",
+      "meaning": "রাস্তার মোড়ে বা রাজপথে বক্তৃতা দেওয়া",
+      "meaningEn": "Street, Outdoors",
+      "kunyomi": "",
+      "onyomi": "がいとう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "街頭で演説する",
+          "reading": "がいとうでえんぜつする",
+          "meaning": "give a speech on the street"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2470,
+      "kanji": "該当",
+      "meaning": "উপযুক্ত ব্যক্তি না থাকা বা শর্ত পূরণ করা",
+      "meaningEn": "Falling under, Corresponding, Applicable",
+      "kunyomi": "",
+      "onyomi": "がいとう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "該当者なし",
+          "reading": "がいとうしゃなし",
+          "meaning": "no eligible person"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2473,
+      "kanji": "血管",
+      "meaning": "রক্তনালীতে ইনজেকশন দেওয়া",
+      "meaningEn": "Blood vessel",
+      "kunyomi": "",
+      "onyomi": "けっかん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "血管に注射をする",
+          "reading": "けっかんにちゅうしゃをする",
+          "meaning": "give an injection into a vein"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2476,
+      "kanji": "欠陥",
+      "meaning": "ত্রুটিপূর্ণ গাড়ি",
+      "meaningEn": "Defect, Flaw",
+      "kunyomi": "",
+      "onyomi": "けっかん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "欠陥のある車",
+          "reading": "けっかんのあるくるま",
+          "meaning": "a defective car"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2479,
+      "kanji": "汽車",
+      "meaning": "বাষ্পীয় ইঞ্জিন বা ট্রেন",
+      "meaningEn": "Steam train, Train",
+      "kunyomi": "",
+      "onyomi": "きしゃ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "蒸気機関車のこと",
+          "reading": "じょうききかんしゃのこと",
+          "meaning": "a locomotive"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2482,
+      "kanji": "貴社",
+      "meaning": "আপনার কোম্পানি (সম্মানসূচক)",
+      "meaningEn": "Your company",
+      "kunyomi": "",
+      "onyomi": "きしゃ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "相手の会社のこと（敬語）",
+          "reading": "あいてのかいしゃのこと",
+          "meaning": "your company"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2485,
+      "kanji": "記者",
+      "meaning": "সংবাদকর্মী বা সাংবাদিক",
+      "meaningEn": "Reporter, Journalist",
+      "kunyomi": "",
+      "onyomi": "きしゃ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "彼は新聞記者だ",
+          "reading": "かれはしんぶんきしゃだ",
+          "meaning": "He is a newspaper reporter."
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2488,
+      "kanji": "危険",
+      "meaning": "ঝুঁকিপূর্ণ কাজ",
+      "meaningEn": "Danger, Dangerous",
+      "kunyomi": "",
+      "onyomi": "きけん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "危険な仕事",
+          "reading": "きけんなしごと",
+          "meaning": "a dangerous job"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2491,
+      "kanji": "棄権",
+      "meaning": "ভোটাধিকার প্রয়োগ থেকে বিরত থাকা বা ভোট বর্জন করা",
+      "meaningEn": "Abstaining from voting, Waiver of rights",
+      "kunyomi": "",
+      "onyomi": "きけん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "投票を棄権する",
+          "reading": "とうひょうをきけんする",
+          "meaning": "abstain from voting"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2494,
+      "kanji": "化繊",
+      "meaning": "কৃত্রিম বা সিন্থেটিক ফাইবার",
+      "meaningEn": "Synthetic fiber",
+      "kunyomi": "",
+      "onyomi": "かせん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "化学繊維のこと",
+          "reading": "かがくせんいること",
+          "meaning": "a synthetic material"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2497,
+      "kanji": "河川",
+      "meaning": "নদী বা নদীর তীরবর্তী কাজ",
+      "meaningEn": "Rivers",
+      "kunyomi": "",
+      "onyomi": "かせん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "河川工事",
+          "reading": "かせんこうじ",
+          "meaning": "improvement work on a riverbank"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2500,
+      "kanji": "下線",
+      "meaning": "নিচে দাগ দেওয়া অংশ",
+      "meaningEn": "Underline",
+      "kunyomi": "",
+      "onyomi": "かせん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "下線部の読みを書きなさい",
+          "meaning": "Please read the underlined portions."
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2503,
+      "kanji": "契機",
+      "meaning": "দুর্ঘটনাকে নিরাপত্তা ব্যবস্থার পুনর্মূল্যায়নের সুযোগ বা উপলক্ষ হিসেবে ব্যবহার করা",
+      "meaningEn": "Opportunity, Chance, Trigger",
+      "kunyomi": "",
+      "onyomi": "けいき",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "事故を契機に安全性を見直す",
+          "reading": "じこをけいきにあんぜんせいをみなおす",
+          "meaning": "use the accident as an opportunity to review the safety measures"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2506,
+      "kanji": "景気",
+      "meaning": "অর্থনৈতিক অবস্থা পুনরুদ্ধার হওয়া",
+      "meaningEn": "Economic condition, Business climate",
+      "kunyomi": "",
+      "onyomi": "けいき",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "景気が回復する",
+          "reading": "けいきがかいふくする",
+          "meaning": "economy recovers"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2509,
+      "kanji": "計器",
+      "meaning": "পরিমাপক যন্ত্র স্থাপন করা",
+      "meaningEn": "Measuring instrument, Gauge",
+      "kunyomi": "",
+      "onyomi": "けいき",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "計器を導入する",
+          "reading": "けいきをどうにゅうする",
+          "meaning": "introduce a measuring instrument"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2512,
+      "kanji": "刑期",
+      "meaning": "কারাদণ্ডের মেয়াদ বা সাজা শেষ করা",
+      "meaningEn": "Prison term, Sentence duration",
+      "kunyomi": "",
+      "onyomi": "けいき",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "刑期を終える",
+          "reading": "けいきをおえる",
+          "meaning": "complete one's prison term"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2515,
+      "kanji": "抱負",
+      "meaning": "বছরের প্রত্যাশা বা সংকল্প ব্যক্ত করা",
+      "meaningEn": "Aspiration, Ambition, Resolution",
+      "kunyomi": "",
+      "onyomi": "ほうふ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "今年の抱負を語る",
+          "reading": "ことしのほうふをかたる",
+          "meaning": "talk about one's hope for this year"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2518,
+      "kanji": "豊富",
+      "meaning": "প্রচুর খাদ্য উপাদান বা অভিজ্ঞতায় সমৃদ্ধ",
+      "meaningEn": "Abundant, Rich, Plentiful",
+      "kunyomi": "",
+      "onyomi": "ほうふ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "豊富な食材",
+          "reading": "ほうふなしょくざい",
+          "meaning": "a variety of ingredients"
+        },
+        {
+          "word": "経験豊富",
+          "reading": "けいけんほうふ",
+          "meaning": "well-experienced"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2521,
+      "kanji": "凶作",
+      "meaning": "দুর্যোগপূর্ণ বা খারাপ ফসল উৎপাদনের বছর",
+      "meaningEn": "Poor harvest, Bad crop year",
+      "kunyomi": "",
+      "onyomi": "きょうさく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "凶作の年と豊作の年",
+          "reading": "きょうさくの年とほうさくの年",
+          "meaning": "a year of a poor harvest and a year of a good harvest"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2524,
+      "kanji": "共作",
+      "meaning": "এ ও বি-র যৌথভাবে তৈরি করা কোনো সংগীত বা শিল্পকর্ম",
+      "meaningEn": "Joint work, Collaboration",
+      "kunyomi": "",
+      "onyomi": "きょうさく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "A氏とB氏共作の曲",
+          "reading": "AしとBしきょうさくのきょく",
+          "meaning": "a piece jointly composed by Mr. A and Mr. B"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2527,
+      "kanji": "核心",
+      "meaning": "মর্মার্থ বা মূল বিষয়ে পৌঁছানো/মূল বিষয় স্পর্শ করা",
+      "meaningEn": "Core, Heart (of the matter)",
+      "kunyomi": "",
+      "onyomi": "かくしん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "核心に迫る",
+          "reading": "かくしんにせまる",
+          "meaning": "reach the heart of the matter"
+        },
+        {
+          "word": "核心をつく",
+          "reading": "かくしんをつく",
+          "meaning": "get to the point"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2530,
+      "kanji": "確信",
+      "meaning": "দৃঢ় বিশ্বাস বা আত্মবিশ্বাস থাকা, কোনো বিষয়ে নিশ্চিত হওয়া",
+      "meaningEn": "Conviction, Confidence, Certainty",
+      "kunyomi": "",
+      "onyomi": "かくしん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "確信する",
+          "reading": "かくしんする",
+          "meaning": "be convinced of"
+        },
+        {
+          "word": "確信がない",
+          "reading": "かくしんがない",
+          "meaning": "be uncertain"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2533,
+      "kanji": "革新",
+      "meaning": "প্রযুক্তির বিকাশ বা নতুন রাজনৈতিক দল/সংস্কার",
+      "meaningEn": "Innovation, Reform",
+      "kunyomi": "",
+      "onyomi": "かくしん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "技術革新",
+          "reading": "ぎじゅにかくしん",
+          "meaning": "technical innovation"
+        },
+        {
+          "word": "革新政党",
+          "reading": "かくしんせいとう",
+          "meaning": "a progressive political party"
+        }
+      ],
+      "examples": []
+    }
+  ]
+}

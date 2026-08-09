@@ -1,0 +1,78 @@
+{
+  "week": 2,
+  "title": "Week 2",
+  "theme": "Kanji with Similar Components and Readings ②",
+  "themeEn": "Kanji with Similar Components and Readings ②",
+  "themeBn": "একই উপাদান ও উচ্চারণের কাঞ্জি ②",
+  "jlptLevel": "N1",
+  "totalDays": 6,
+  "totalKanji": 182,
+  "days": [
+    {
+      "lessonId": 85,
+      "day": 1,
+      "title": "Kanji with Same On-Reading ①",
+      "titleEn": "Kanji with Same On-Reading ①",
+      "titleBn": "একই ওন-উচ্চারণের কাঞ্জি ①",
+      "kanjiStart": 1361,
+      "kanjiEnd": 1391,
+      "kanjiCount": 31,
+      "file": "week_2/day_01.json"
+    },
+    {
+      "lessonId": 86,
+      "day": 2,
+      "title": "Kanji with Same On-Reading ②",
+      "titleEn": "Kanji with Same On-Reading ②",
+      "titleBn": "একই ওন-উচ্চারণের কাঞ্জি ②",
+      "kanjiStart": 1392,
+      "kanjiEnd": 1424,
+      "kanjiCount": 33,
+      "file": "week_2/day_02.json"
+    },
+    {
+      "lessonId": 87,
+      "day": 3,
+      "title": "Kanji with Same On-Reading ③",
+      "titleEn": "Kanji with Same On-Reading ③",
+      "titleBn": "একই ওন-উচ্চারণের কাঞ্জি ③",
+      "kanjiStart": 1425,
+      "kanjiEnd": 1459,
+      "kanjiCount": 35,
+      "file": "week_2/day_03.json"
+    },
+    {
+      "lessonId": 88,
+      "day": 4,
+      "title": "Kanji with Same Components but Different Readings",
+      "titleEn": "Kanji with Same Components but Different Readings",
+      "titleBn": "একই উপাদান কিন্তু ভিন্ন উচ্চারণের কাঞ্জি",
+      "kanjiStart": 1460,
+      "kanjiEnd": 1488,
+      "kanjiCount": 29,
+      "file": "week_2/day_04.json"
+    },
+    {
+      "lessonId": 89,
+      "day": 5,
+      "title": "Kanji with Multiple Readings",
+      "titleEn": "Kanji with Multiple Readings",
+      "titleBn": "একাধিক উচ্চারণযুক্ত কাঞ্জি",
+      "kanjiStart": 1489,
+      "kanjiEnd": 1526,
+      "kanjiCount": 38,
+      "file": "week_2/day_05.json"
+    },
+    {
+      "lessonId": 90,
+      "day": 6,
+      "title": "Kanji with Similar Components and Readings ②",
+      "titleEn": "Kanji with Similar Components and Readings ②",
+      "titleBn": "একই গঠন ও উচ্চারণের কাঞ্জি ②",
+      "kanjiStart": 1534,
+      "kanjiEnd": 1561,
+      "kanjiCount": 28,
+      "file": "week_2/day_06.json"
+    }
+  ]
+}

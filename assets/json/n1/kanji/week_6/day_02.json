@@ -1,0 +1,654 @@
+{
+  "lessonId": 110,
+  "title": "返済・返却・返還",
+  "week": 6,
+  "day": 2,
+  "theme": "返済・返却・返還 (Repayment, Return, Restoration, etc.)",
+  "themeEn": "Repayment, Return, Restoration, etc.",
+  "themeBn": "পরিশোধ, ফেরত দেওয়া, প্রত্যর্পণ ইত্যাদি",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 2534,
+      "kanji": "復旧",
+      "meaning": "পুনরুদ্ধার বা আগের অবস্থায় ফিরিয়ে আনা",
+      "meaningEn": "Restoration, Recovery",
+      "kunyomi": "",
+      "onyomi": "ふっきゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "交通・通信・電気・ガスなどが復旧する",
+          "reading": "こうつう・つうしん・でんき・ガスなどがふっきゅうする",
+          "meaning": "transportation, communication, electricity, gas, etc. are restored"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2535,
+      "kanji": "回復",
+      "meaning": "পুনরুদ্ধার বা সুস্থ হয়ে ওঠা",
+      "meaningEn": "Recovery, Recuperation",
+      "kunyomi": "",
+      "onyomi": "かいふく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "天気・病気が回復する",
+          "reading": "てんき・びょうきがかいふくする",
+          "meaning": "weather or illness recovers"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2536,
+      "kanji": "復帰",
+      "meaning": "কাজে ফিরে আসা",
+      "meaningEn": "Return, Comeback",
+      "kunyomi": "",
+      "onyomi": "ふっき",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "仕事に復帰する",
+          "reading": "しごとにふっきする",
+          "meaning": "return to work"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2537,
+      "kanji": "復活",
+      "meaning": "পুনরুজ্জীবন বা পুনরায় চালু হওয়া",
+      "meaningEn": "Revival, Restoration",
+      "kunyomi": "",
+      "onyomi": "ふっかつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "昔の行事が復活する",
+          "reading": "むかしのぎょうじがふっかつする",
+          "meaning": "old events are revived"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2538,
+      "kanji": "復興",
+      "meaning": "পুনর্গঠন বা দেশের অর্থনীতি চাঙ্গা করা",
+      "meaningEn": "Reconstruction, Revival",
+      "kunyomi": "",
+      "onyomi": "ふっこう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "国や経済が復興する",
+          "reading": "くにやけいざいがふっこうする",
+          "meaning": "country or economy is reconstructed"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2539,
+      "kanji": "返済",
+      "meaning": "ঋণ বা লোন পরিশোধ করা",
+      "meaningEn": "Repayment",
+      "kunyomi": "",
+      "onyomi": "へんさい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "借金・ローンを返済する",
+          "reading": "しゃっきん・ローンをへんさいする",
+          "meaning": "repay a debt or loan"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2540,
+      "kanji": "返却",
+      "meaning": "বই, ডিভিডি বা যন্ত্রপাতি ফেরত দেওয়া",
+      "meaningEn": "Return",
+      "kunyomi": "",
+      "onyomi": "へんきゃく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "図書・DVD・機材などを返却する",
+          "reading": "としょ・DVD・きざなどをへんきゃくする",
+          "meaning": "return books, DVDs, equipment, etc."
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2541,
+      "kanji": "返還",
+      "meaning": "মূল মালিকের কাছে কিছু ফেরত দেওয়া",
+      "meaningEn": "Return, Restoration",
+      "kunyomi": "",
+      "onyomi": "へんかん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "領土などを元の持ち主に返還する",
+          "reading": "りょうどなどをもとのもちぬしにへんかんする",
+          "meaning": "return territory, etc. to the original owner"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2542,
+      "kanji": "遠慮",
+      "meaning": "সংকোচ করা বা প্রস্তাব ফিরিয়ে নেওয়া",
+      "meaningEn": "Modesty, Restraint, Hesitation",
+      "kunyomi": "",
+      "onyomi": "えんりょ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "誘いや申し出を遠慮する",
+          "reading": "さそいやもうしでをえんりょする",
+          "meaning": "refrain from an invitation or offer"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2543,
+      "kanji": "考慮",
+      "meaning": "বিবেচনা করা",
+      "meaningEn": "Consideration",
+      "kunyomi": "",
+      "onyomi": "こうりょ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "指摘された点を考慮に入れる",
+          "reading": "してきされたてんをこうりょにいれる",
+          "meaning": "take the pointed-out matters into consideration"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2544,
+      "kanji": "配慮",
+      "meaning": "মনোযোগ বা যত্ন নেওয়া",
+      "meaningEn": "Attention, Care",
+      "kunyomi": "",
+      "onyomi": "はいりょ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "配慮に欠ける行動",
+          "reading": "はいりょにかけるこうどう",
+          "meaning": "thoughtless behavior"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2545,
+      "kanji": "修正",
+      "meaning": "ভুলত্রুটি সংশোধন করা",
+      "meaningEn": "Correction, Amendment, Modification",
+      "kunyomi": "",
+      "onyomi": "しゅうせい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "間違ったところを修正する",
+          "reading": "まちがったところをしゅうせいする",
+          "meaning": "correct mistakes"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2546,
+      "kanji": "改正",
+      "meaning": "পরিবর্তন বা সংশোধন করা (যেমন বাস-ট্রেনের ভাড়া বা সময়সূচি)",
+      "meaningEn": "Amendment, Alteration",
+      "kunyomi": "",
+      "onyomi": "かいせい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "バス・電車の料金・時刻を改正する",
+          "reading": "バス・でんしゃのりょうきん・じこくをかいせいする",
+          "meaning": "revise bus and train fares/schedules"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2547,
+      "kanji": "訂正",
+      "meaning": "লেখা বা কথার ভুল সংশোধন করা",
+      "meaningEn": "Correction, Revision",
+      "kunyomi": "",
+      "onyomi": "ていせい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "文章・言葉の間違いを訂正する",
+          "reading": "ぶんしょう・ことばのまちがいをていせいする",
+          "meaning": "correct errors in text or speech"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2548,
+      "kanji": "是正",
+      "meaning": "খারাপ দিক বা অন্যায় সংশোধন করা",
+      "meaningEn": "Correction, Rectification",
+      "kunyomi": "",
+      "onyomi": "ぜせい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "悪い点を是正する",
+          "reading": "わるいてんをぜせいする",
+          "meaning": "rectify bad points"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2549,
+      "kanji": "申請",
+      "meaning": "আবেদন করা (যেমন পাসপোর্ট বা ভিসা)",
+      "meaningEn": "Application",
+      "kunyomi": "",
+      "onyomi": "しんせい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "パスポート・ビザを申請する",
+          "reading": "パスポート・ビザをしんせいする",
+          "meaning": "apply for a passport or visa"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2550,
+      "kanji": "申告",
+      "meaning": "ঘোষণা দেওয়া বা রিপোর্ট করা (যেমন কর ঘোষণা)",
+      "meaningEn": "Report, Declaration",
+      "kunyomi": "",
+      "onyomi": "しんこく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "税金を申告する",
+          "reading": "ぜいきんをしんこくする",
+          "meaning": "declare taxes"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2551,
+      "kanji": "翻訳",
+      "meaning": "অনুবাদ করা",
+      "meaningEn": "Translation",
+      "kunyomi": "",
+      "onyomi": "ほんやく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "『源氏物語』の翻訳",
+          "reading": "『げんじものがたり』のほんやく",
+          "meaning": "translation of 'The Tale of Genji'"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2552,
+      "kanji": "通訳",
+      "meaning": "দোভাষী বা কথ্য অনুবাদ",
+      "meaningEn": "Interpretation",
+      "kunyomi": "",
+      "onyomi": "つうやく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "インタビューの通訳",
+          "reading": "インタビューのつうやく",
+          "meaning": "interview interpretation"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2553,
+      "kanji": "消化",
+      "meaning": "খাবার হজম করা বা কাজের পরিকল্পনা শেষ করা",
+      "meaningEn": "Digestion",
+      "kunyomi": "",
+      "onyomi": "しょうか",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "食物を消化する",
+          "reading": "しょくもつをしょうかする",
+          "meaning": "digest food"
+        },
+        {
+          "word": "日程を消化する",
+          "reading": "にっていをしょうかする",
+          "meaning": "complete a schedule"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2554,
+      "kanji": "消費",
+      "meaning": "বিদ্যুৎ বা সম্পদ খরচ/ব্যায় করা",
+      "meaningEn": "Consumption",
+      "kunyomi": "",
+      "onyomi": "しょうひ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "電力を消費する",
+          "reading": "でんりょくをしょうひする",
+          "meaning": "consume electric power"
+        },
+        {
+          "word": "消費者",
+          "reading": "しょうひしゃ",
+          "meaning": "consumer"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2555,
+      "kanji": "消耗",
+      "meaning": "শারীরিক শক্তি নিঃশেষ হওয়া",
+      "meaningEn": "Exhaustion, Consumption",
+      "kunyomi": "",
+      "onyomi": "しょうもう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "体を消耗する",
+          "reading": "からだをしょうもうする",
+          "meaning": "exhaust one's body"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2556,
+      "kanji": "推薦",
+      "meaning": "সুপারিশ করা",
+      "meaningEn": "Recommendation, Referral",
+      "kunyomi": "",
+      "onyomi": "すいせん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "推薦状",
+          "reading": "すいせんじょう",
+          "meaning": "letter of recommendation"
+        },
+        {
+          "word": "推薦入学",
+          "reading": "すいせんにゅうがく",
+          "meaning": "admission by recommendation"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2557,
+      "kanji": "推奨",
+      "meaning": "জোরালোভাবে কিছু সমর্থন বা সুপারিশ করা",
+      "meaningEn": "Recommendation, Endorsement",
+      "kunyomi": "",
+      "onyomi": "すいしょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "推奨される解決策",
+          "reading": "すいしょうされるかいけつさく",
+          "meaning": "recommended solution"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2558,
+      "kanji": "障害",
+      "meaning": "বাধা, ত্রুটি বা সার্ভার ডাউন হওয়া",
+      "meaningEn": "Obstacle, Barrier, Impairment",
+      "kunyomi": "",
+      "onyomi": "しょうがい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "サーバー・電波などの障害",
+          "reading": "サーバー・でんぱなどのしょうがい",
+          "meaning": "server or radio wave failure/trouble"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2559,
+      "kanji": "支障",
+      "meaning": "কাজে ব্যাঘাত ঘটা বা বাধা সৃষ্টি হওয়া",
+      "meaningEn": "Obstacle, Trouble, Hindrance",
+      "kunyomi": "",
+      "onyomi": "ししょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "業務に支障を来す",
+          "reading": "ぎょうむにししょうをきたす",
+          "meaning": "hinder business operations"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2560,
+      "kanji": "所定",
+      "meaning": "নির্দিষ্ট বা নির্ধারিত",
+      "meaningEn": "Prescribed, Fixed",
+      "kunyomi": "",
+      "onyomi": "しょてい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "所定の用紙を用いる",
+          "reading": "しょていのようしをもちいる",
+          "meaning": "use the prescribed form"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2561,
+      "kanji": "規定",
+      "meaning": "নিয়মকানুন বা প্রবিধান",
+      "meaningEn": "Regulation",
+      "kunyomi": "",
+      "onyomi": "きてい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "規定の料金を払う",
+          "reading": "きていのりょうきんをはらう",
+          "meaning": "pay the specified fee"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2562,
+      "kanji": "窮屈",
+      "meaning": "আঁটসাঁট বা অস্বস্তিকর জীবন",
+      "meaningEn": "Cramped, Tight, Rigid",
+      "kunyomi": "",
+      "onyomi": "きゅうくつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "狭くて窮屈な場所",
+          "reading": "せまくてきゅうくつなばしょ",
+          "meaning": "a narrow and cramped place"
+        },
+        {
+          "word": "自由がなく窮屈な生活",
+          "reading": "じゆうがなくきゅうくつなせいかつ",
+          "meaning": "a restrictive and cramped life"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2563,
+      "kanji": "退屈",
+      "meaning": "বিরক্তিকর বা একঘেয়েমি দিন",
+      "meaningEn": "Boring, Tedious",
+      "kunyomi": "",
+      "onyomi": "たいくつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "することがなく退屈な日",
+          "reading": "することがなくたいくつなひ",
+          "meaning": "a boring day with nothing to do"
+        },
+        {
+          "word": "退屈な話",
+          "reading": "たいくつなはなし",
+          "meaning": "a tedious story"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2564,
+      "kanji": "怠慢",
+      "meaning": "অবহেলা বা কর্মে গাফিলতি",
+      "meaningEn": "Neglectful, Lazy",
+      "kunyomi": "",
+      "onyomi": "たいまん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "職務怠慢",
+          "reading": "しょくむたいまん",
+          "meaning": "neglect of duty"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2565,
+      "kanji": "緩慢",
+      "meaning": "মন্থর বা ধীরগতির কাজ",
+      "meaningEn": "Slow, Sluggish",
+      "kunyomi": "",
+      "onyomi": "かんまん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "緩慢な動作",
+          "reading": "かんまんなどうさ",
+          "meaning": "sluggish movement"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2566,
+      "kanji": "散漫",
+      "meaning": "মনোযোগহীন বা বিক্ষিপ্ত",
+      "meaningEn": "Loose, Distracted, Absent-minded",
+      "kunyomi": "",
+      "onyomi": "さんまん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "注意散漫",
+          "reading": "ちゅういさんまん",
+          "meaning": "absent-mindedness, distraction"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2567,
+      "kanji": "爛漫",
+      "meaning": "ফুলে পরিপূর্ণ বা প্রস্ফুটিত",
+      "meaningEn": "In full bloom, Brilliant",
+      "kunyomi": "",
+      "onyomi": "らんまん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "天真爛漫",
+          "reading": "てんしんらんまん",
+          "meaning": "naive and innocent, simple-hearted"
+        },
+        {
+          "word": "春爛漫",
+          "reading": "はるらんまん",
+          "meaning": "spring in full bloom"
+        }
+      ],
+      "examples": []
+    }
+  ]
+}

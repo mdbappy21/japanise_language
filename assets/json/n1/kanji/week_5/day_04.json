@@ -1,0 +1,729 @@
+{
+  "lessonId": 106,
+  "title": "Taisyou, Syoutai, etc. (Homophones / Words with the Same Onyomi)",
+  "week": 5,
+  "day": 4,
+  "theme": "Taisyou, Syoutai, etc. (Words sharing the same Onyomi reading with different kanji/meanings)",
+  "themeEn": "Taisyou, Syoutai, etc. (Words sharing the same Onyomi reading with different kanji/meanings)",
+  "themeBn": "তাইশো, শ্যোটাই ইত্যাদি (একই ওনিওমি উচ্চারণের ভিন্ন কানজি ও অর্থ)",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 2245,
+      "kanji": "対象",
+      "meaning": "বিদেশিদের জন্য বিশেষ পরীক্ষা, গবেষণার বিষয়বস্তু",
+      "meaningEn": "Target, Subject of",
+      "kunyomi": "",
+      "onyomi": "たいしょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "外国人対象の試験",
+          "reading": "がいこくじんたいしょうのしけん",
+          "meaning": "a test designed for foreigners"
+        },
+        {
+          "word": "調査対象",
+          "reading": "ちょうさたいしょう",
+          "meaning": "subject of the survey"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2248,
+      "kanji": "対称",
+      "meaning": "বাম ও ডান পাশের সুষম বা প্রতিসম ডিজাইন",
+      "meaningEn": "Symmetrical",
+      "kunyomi": "",
+      "onyomi": "たいしょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "左右対称のデザイン",
+          "reading": "さゆうたいしょうのでざいん",
+          "meaning": "a symmetrical design"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2251,
+      "kanji": "対照",
+      "meaning": "তুলনা করা বা একে অপরের বিপরীত দুই ব্যক্তি",
+      "meaningEn": "Contrast, Compare",
+      "kunyomi": "",
+      "onyomi": "たいしょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "対照的な二人",
+          "reading": "たいしょうてきなふたり",
+          "meaning": "two contrasting people"
+        },
+        {
+          "word": "比較・対照する",
+          "reading": "ひかく・たいしょうする",
+          "meaning": "compare"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2254,
+      "kanji": "招待",
+      "meaning": "আমন্ত্রণপত্র পাঠানো বা আমন্ত্রণ গ্রহণ করা",
+      "meaningEn": "Invitation",
+      "kunyomi": "",
+      "onyomi": "しょうたい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "招待状",
+          "reading": "しょうたいじょう",
+          "meaning": "a letter of invitation"
+        },
+        {
+          "word": "招待を受ける",
+          "reading": "しょうたいをうける",
+          "meaning": "receive an invitation"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2257,
+      "kanji": "正体",
+      "meaning": "আসল রূপ বা আসল চরিত্র প্রকাশ পাওয়া, অজানা পরিচয়",
+      "meaningEn": "True identity, True character",
+      "kunyomi": "",
+      "onyomi": "しょうたい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "正体を現す",
+          "reading": "しょうたいをあらわす",
+          "meaning": "unmask"
+        },
+        {
+          "word": "正体不明",
+          "reading": "しょうたいふめい",
+          "meaning": "unidentified"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2260,
+      "kanji": "最近",
+      "meaning": "সাম্প্রতিক ঘটনা",
+      "meaningEn": "Recently, Latest",
+      "kunyomi": "",
+      "onyomi": "さいきん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "最近の出来事",
+          "reading": "さいきんのできごと",
+          "meaning": "a recent event"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2263,
+      "kanji": "細菌",
+      "meaning": "ব্যাকটেরিয়া দ্বারা সংক্রামিত হওয়া",
+      "meaningEn": "Bacterium, Germ",
+      "kunyomi": "",
+      "onyomi": "さいきん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "細菌に感染する",
+          "reading": "さいきんにかんせんする",
+          "meaning": "contract a bacterial infection"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2266,
+      "kanji": "後退",
+      "meaning": "উপকূলরেখা পিছিয়ে যাওয়া (বিপরীত: অগ্রযাত্রা বা সামনে এগোনো)",
+      "meaningEn": "Retreat, Move backward",
+      "kunyomi": "",
+      "onyomi": "こうたい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "海岸線が後退する",
+          "reading": "かいがんせんがこうたいする",
+          "meaning": "a shoreline retreats"
+        },
+        {
+          "word": "前進",
+          "reading": "ぜんしん",
+          "meaning": "moving forward"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2269,
+      "kanji": "交代",
+      "meaning": "প্রজন্মের পরিবর্তন হওয়া",
+      "meaningEn": "Alternation, Generation change",
+      "kunyomi": "",
+      "onyomi": "こうたい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "世代交代",
+          "reading": "せだいこうたい",
+          "meaning": "generational change"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2272,
+      "kanji": "交替",
+      "meaning": "ড্রাইভিংয়ের সময় পালা করে গাড়ি চালানো",
+      "meaningEn": "Take turns, Alternate",
+      "kunyomi": "",
+      "onyomi": "こうたい",
+      "mnemonic": "",
+      "note": "‘交代’ হিসেবেও লেখা যেতে পারে",
+      "vocabulary": [
+        {
+          "word": "交替で運転する",
+          "reading": "こうたいでうんてんする",
+          "meaning": "take turns driving"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2275,
+      "kanji": "不振",
+      "meaning": "ব্যবসার মন্দা অবস্থা বা খাওয়ার রুচি না থাকা",
+      "meaningEn": "Slump, Poor condition",
+      "kunyomi": "",
+      "onyomi": "ふしん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "経営不振",
+          "reading": "けいえいふしん",
+          "meaning": "a business slump"
+        },
+        {
+          "word": "食欲不振",
+          "reading": "しょくよくふしん",
+          "meaning": "a poor appetite"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2278,
+      "kanji": "不信",
+      "meaning": "মানুষের প্রতি অবিশ্বাস বা রাজনীতির প্রতি অনীহা",
+      "meaningEn": "Distrust, Mistrust",
+      "kunyomi": "",
+      "onyomi": "ふしん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "人間不信",
+          "reading": "にんげんふしん",
+          "meaning": "distrust of others"
+        },
+        {
+          "word": "政治不信",
+          "reading": "せいじふしん",
+          "meaning": "distrust of politics"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2281,
+      "kanji": "不審",
+      "meaning": "সন্দেহজনক আচরণ বা সন্দেহজনক বস্তু",
+      "meaningEn": "Suspicious, Dubious",
+      "kunyomi": "",
+      "onyomi": "ふしん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "挙動不審",
+          "reading": "きょどうふしん",
+          "meaning": "suspicious behavior"
+        },
+        {
+          "word": "不審物",
+          "reading": "ふしんぶつ",
+          "meaning": "a suspicious object"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2284,
+      "kanji": "保証",
+      "meaning": "জামিনদার বা ওয়্যারেন্টি প্রদান করা",
+      "meaningEn": "Guarantee, Warranty",
+      "kunyomi": "",
+      "onyomi": "ほしょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "保証人",
+          "reading": "ほしょうにん",
+          "meaning": "a guarantor"
+        },
+        {
+          "word": "保証書",
+          "reading": "ほしょうしょ",
+          "meaning": "a warranty"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2287,
+      "kanji": "保障",
+      "meaning": "সামাজিক নিরাপত্তা বা জাতীয় নিরাপত্তা বিধান করা",
+      "meaningEn": "Security, Safeguard",
+      "kunyomi": "",
+      "onyomi": "ほしょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "社会保障",
+          "reading": "しゃかいほしょう",
+          "meaning": "social welfare"
+        },
+        {
+          "word": "安全保障",
+          "reading": "あんぜんほしょう",
+          "meaning": "security"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2290,
+      "kanji": "補償",
+      "meaning": "ক্ষতিপূরণ বা প্রাকৃতিক দুর্যোগজনিত ক্ষতিপূরণ",
+      "meaningEn": "Compensation, Indemnity",
+      "kunyomi": "",
+      "onyomi": "ほしょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "損害補償",
+          "reading": "そんがいほしょう",
+          "meaning": "compensation for loss/damage"
+        },
+        {
+          "word": "災害補償",
+          "reading": "さいがいほしょう",
+          "meaning": "compensation for loss/damage in a natural disaster"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2293,
+      "kanji": "開放",
+      "meaning": "বিদ্যালয় জনসাধারণের জন্য উন্মুক্ত বা খোলা রাখা",
+      "meaningEn": "Open to the public, Release",
+      "kunyomi": "",
+      "onyomi": "かいほう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "学校を開放する",
+          "reading": "がっこうをかいほうする",
+          "meaning": "open a school"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2296,
+      "kanji": "解放",
+      "meaning": "বন্দী বা জিম্মি মানুষকে মুক্ত করা",
+      "meaningEn": "Release, Liberation",
+      "kunyomi": "",
+      "onyomi": "かいほう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "人質を解放する",
+          "reading": "ひとじちをかいほうする",
+          "meaning": "release a hostage"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2299,
+      "kanji": "介護",
+      "meaning": "অসুস্থ রোগীর সেবাযত্ন করা",
+      "meaningEn": "Nursing care, Looking after",
+      "kunyomi": "",
+      "onyomi": "かいご",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "病人を介護する",
+          "reading": "びょうにんをかいごする",
+          "meaning": "look after a sick person"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2302,
+      "kanji": "加工",
+      "meaning": "প্রক্রিয়াজাত খাদ্য তৈরি করা",
+      "meaningEn": "Processing, Manufacturing",
+      "kunyomi": "",
+      "onyomi": "かこう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "加工食品",
+          "reading": "かこうしょくひん",
+          "meaning": "processed food"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2305,
+      "kanji": "下降",
+      "meaning": "বিমান নিচে নামা বা অবতরণ করা (বিপরীত: 상승)",
+      "meaningEn": "Descent, Fall",
+      "kunyomi": "",
+      "onyomi": "かこう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "飛行機が下降する",
+          "reading": "ひこうきがかこうする",
+          "meaning": "an aircraft descends"
+        },
+        {
+          "word": "上昇",
+          "reading": "じょうしょう",
+          "meaning": "a rise"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2308,
+      "kanji": "河口",
+      "meaning": "নদীর মোহনা (যেমন নীল নদের মোহনা)",
+      "meaningEn": "River mouth, Estuary",
+      "kunyomi": "",
+      "onyomi": "かこう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "ナイル川の河口",
+          "reading": "ないるがわのかこう",
+          "meaning": "the mouth of the Nile"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2311,
+      "kanji": "火口",
+      "meaning": "আগ্নেয়গিরির জ্বালামুখ বা গহ্বর",
+      "meaningEn": "Crater",
+      "kunyomi": "",
+      "onyomi": "かこう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "火山の火口",
+          "reading": "かざんのかこう",
+          "meaning": "a crater"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2314,
+      "kanji": "家庭",
+      "meaning": "গৃহশিক্ষক বা পারিবারিক পরিবেশ",
+      "meaningEn": "Home, Family",
+      "kunyomi": "",
+      "onyomi": "かてい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "家庭教師",
+          "reading": "かていきょうし",
+          "meaning": "a tutor"
+        },
+        {
+          "word": "家庭的な",
+          "reading": "かてい的な",
+          "meaning": "homely"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2317,
+      "kanji": "過程",
+      "meaning": "প্রক্রিয়া এবং তার ফলাফল, উৎপাদন প্রক্রিয়া",
+      "meaningEn": "Process",
+      "kunyomi": "",
+      "onyomi": "かてい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "過程と結果",
+          "reading": "かていとけっか",
+          "meaning": "process and result"
+        },
+        {
+          "word": "生産過程",
+          "reading": "せいさんかてい",
+          "meaning": "production process"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2320,
+      "kanji": "仮定",
+      "meaning": "অনুমানের ওপর ভিত্তি করা বা অনুমান করা",
+      "meaningEn": "Assumption, Hypothesis",
+      "kunyomi": "",
+      "onyomi": "かてい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "仮定に基づく",
+          "reading": "かていにもとづく",
+          "meaning": "based on an assumption"
+        },
+        {
+          "word": "仮定する",
+          "reading": "かていする",
+          "meaning": "assume"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2323,
+      "kanji": "課程",
+      "meaning": "ডক্টরাল কোর্স বা শিক্ষা কার্যক্রম",
+      "meaningEn": "Course of study, Curriculum",
+      "kunyomi": "",
+      "onyomi": "かてい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "博士課程",
+          "reading": "はかせかてい",
+          "meaning": "a doctoral course"
+        },
+        {
+          "word": "教育課程",
+          "reading": "きょういくかてい",
+          "meaning": "a curriculum"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2326,
+      "kanji": "期限",
+      "meaning": "মেদ বা সময় শেষ হওয়া (যেমন ব্যবহারের শেষ সময় বা মেয়াদ উত্তীর্ণ)",
+      "meaningEn": "Time limit, Deadline, Expiry",
+      "kunyomi": "",
+      "onyomi": "きげん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "期限が切れる",
+          "reading": "きげんがきれる",
+          "meaning": "expire"
+        },
+        {
+          "word": "消費期限",
+          "reading": "しょうひきげん",
+          "meaning": "use-by date"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2329,
+      "kanji": "機嫌",
+      "meaning": "মেজাজ খারাপ বা ভালো থাকা",
+      "meaningEn": "Mood, Temper",
+      "kunyomi": "",
+      "onyomi": "きげん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "機嫌が悪い",
+          "reading": "きげんがわるい",
+          "meaning": "in a bad mood"
+        },
+        {
+          "word": "上機嫌",
+          "reading": "じょうきげん",
+          "meaning": "in a good mood"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2332,
+      "kanji": "起源",
+      "meaning": "জীবনের উৎস বা সূচনা",
+      "meaningEn": "Origin, Source",
+      "kunyomi": "",
+      "onyomi": "きげん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "生命の起源",
+          "reading": "せいめいのきげん",
+          "meaning": "the origin of life"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2335,
+      "kanji": "進行",
+      "meaning": "সভা পরিচালনা করা বা এগিয়ে যাওয়া",
+      "meaningEn": "Progress, Proceed, Run (a meeting)",
+      "kunyomi": "",
+      "onyomi": "しんこう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "会議を進行する",
+          "reading": "かいぎをしんこうする",
+          "meaning": "run a meeting"
+        },
+        {
+          "word": "進行方向",
+          "reading": "しんこうほうこう",
+          "meaning": "the direction in which one is going"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2338,
+      "kanji": "振興",
+      "meaning": "শহর বা অঞ্চলের উন্নয়ন ও সমৃদ্ধি সাধন করা",
+      "meaningEn": "Promotion, Encouragement",
+      "kunyomi": "",
+      "onyomi": "しんこう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "町の振興を図る",
+          "reading": "まちのしんこうをはかる",
+          "meaning": "promote the development of a town"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2341,
+      "kanji": "新興",
+      "meaning": "নতুন গড়ে ওঠা আবাসিক এলাকা বা নতুন ধর্ম",
+      "meaningEn": "Emerging, New",
+      "kunyomi": "",
+      "onyomi": "しんこう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "新興住宅地",
+          "reading": "しんこうじゅうたくち",
+          "meaning": "a newly developed residential area"
+        },
+        {
+          "word": "新興宗教",
+          "reading": "しんこうしゅうきょう",
+          "meaning": "a new religion"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2344,
+      "kanji": "信仰",
+      "meaning": "ধর্ম, দেবতা বা প্রকৃতির প্রতি গভীর বিশ্বাস রাখা",
+      "meaningEn": "Religious faith, Belief",
+      "kunyomi": "",
+      "onyomi": "しんこう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "宗教・神仏・自然を信仰する",
+          "reading": "しゅうきょう・しんぶつ・しぜんをしんこうする",
+          "meaning": "believe in a religion, god/Buddha, nature"
+        },
+        {
+          "word": "信仰が厚い",
+          "reading": "しんこうがあつい",
+          "meaning": "be very religious"
+        }
+      ],
+      "examples": []
+    }
+  ]
+}

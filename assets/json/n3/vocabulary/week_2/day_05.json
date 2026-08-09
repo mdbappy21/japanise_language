@@ -1,0 +1,255 @@
+{
+  "id": 5,
+  "lesson": 2,
+  "title": "Day 5 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "つうこうどめ",
+      "kanji": "通行止め",
+      "romaji": "tsūkōdome",
+      "english": "The road is closed",
+      "bangla": "রাস্তা বন্ধ"
+    },
+    {
+      "id": 2,
+      "jp": "しんごう",
+      "kanji": "信号",
+      "romaji": "shingō",
+      "english": "Traffic light",
+      "bangla": "ট্রাফিক সিগন্যাল"
+    },
+    {
+      "id": 3,
+      "jp": "よつかど",
+      "kanji": "四つ角",
+      "romaji": "yotsukado",
+      "english": "Crossroads",
+      "bangla": "চৌরাস্তা"
+    },
+    {
+      "id": 4,
+      "jp": "こうじちゅう",
+      "kanji": "工事中",
+      "romaji": "kōjichū",
+      "english": "Under construction",
+      "bangla": "নির্মাণাধীন/ কাজ চলছে"
+    },
+    {
+      "id": 5,
+      "jp": "こうさてん",
+      "kanji": "交差点",
+      "romaji": "kōsaten",
+      "english": "Intersection",
+      "bangla": "চৌরাস্তার ক্রসিং"
+    },
+    {
+      "id": 6,
+      "jp": "ふみきり",
+      "kanji": "踏切",
+      "romaji": "fumikiri",
+      "english": "Railway crossing",
+      "bangla": "রেইল ক্রসিং"
+    },
+    {
+      "id": 7,
+      "jp": "おうだんほどう",
+      "kanji": "横断歩道",
+      "romaji": "ōdanhodō",
+      "english": "Pedestrian crossing",
+      "bangla": "জেব্রা ক্রসিং/ রাস্তা পারাপার"
+    },
+    {
+      "id": 8,
+      "jp": "ばすてい（ばすのていりゅうじょ）",
+      "kanji": "バス停（バスの停留所）",
+      "romaji": "basutei (basu no teiryūjo)",
+      "english": "Bus stop",
+      "bangla": "বাস থামানোর জায়গা"
+    },
+    {
+      "id": 9,
+      "jp": "せんろ",
+      "kanji": "線路",
+      "romaji": "senro",
+      "english": "Railway",
+      "bangla": "রেল লাইন"
+    },
+    {
+      "id": 10,
+      "jp": "いっぽうつうこう",
+      "kanji": "一方通行",
+      "romaji": "ippō tsūkō",
+      "english": "One-way traffic",
+      "bangla": "একমুখী চলাচল"
+    },
+    {
+      "id": 11,
+      "jp": "じゅうたい",
+      "kanji": "渋滞",
+      "romaji": "jūtai",
+      "english": "Congestion",
+      "bangla": "যানজট"
+    },
+    {
+      "id": 12,
+      "jp": "どうろがこんでいる／じゅうたいしている",
+      "kanji": "道路が混んでいる／渋滞している",
+      "romaji": "dōro ga konde iru / jūtai shite iru",
+      "english": "The road is congestion",
+      "bangla": "রাস্তা যানজট হয়ে আছে"
+    },
+    {
+      "id": 13,
+      "jp": "すいている",
+      "kanji": "空いている",
+      "romaji": "suite iru",
+      "english": "The road is empty",
+      "bangla": "ফাঁকা আছে"
+    },
+    {
+      "id": 14,
+      "jp": "まわりみち／とおまわりをする",
+      "kanji": "回り道／遠回りをする",
+      "romaji": "mawarimichi / tōmawari o suru",
+      "english": "Make a detour",
+      "bangla": "ঘোরা পথে যাওয়া"
+    },
+    {
+      "id": 15,
+      "jp": "ちかみちをする",
+      "kanji": "近道をする",
+      "romaji": "chikamichi o suru",
+      "english": "Make a shortcut",
+      "bangla": "শর্টকাট পথে যাওয়া"
+    },
+    {
+      "id": 16,
+      "jp": "つきあたりをひだりにまがる",
+      "kanji": "突き当たりを左に曲がる",
+      "romaji": "tsukiatari o hidari ni magaru",
+      "english": "Turn to the left at the far end of the street",
+      "bangla": "রাস্তার শেষে বামে মোড় নেওয়া"
+    },
+    {
+      "id": 17,
+      "jp": "ばすがていしゃする",
+      "kanji": "バスが停車する",
+      "romaji": "basu ga teisha suru",
+      "english": "The bus stops",
+      "bangla": "বাস বন্ধ করা"
+    },
+    {
+      "id": 18,
+      "jp": "せんろをこえる",
+      "kanji": "線路を越える",
+      "romaji": "senro o koeru",
+      "english": "Go over the railway crossing",
+      "bangla": "রেল ক্রসিং অতিক্রম করা"
+    },
+    {
+      "id": 19,
+      "jp": "トラックをおいこす",
+      "kanji": "トラックを追い越す",
+      "romaji": "torakku o oikosu",
+      "english": "Pass a truck",
+      "bangla": "ট্রাক অতিক্রম করা"
+    },
+    {
+      "id": 20,
+      "jp": "じそく１００キロではしる",
+      "kanji": "時速100キロで走る",
+      "romaji": "jisoku hyaku kiro de hashiru",
+      "english": "Drive at 100 kilometers an hour",
+      "bangla": "১০০ কি.মি গতিতে চালানো"
+    },
+    {
+      "id": 21,
+      "jp": "スピードいはんではかまる",
+      "kanji": "スピード違反で捕まる",
+      "romaji": "supīdo ihan de tsukamaru",
+      "english": "Get a speeding ticket",
+      "bangla": "অতিরিক্ত গতির জন্য জরিমানা হওয়া"
+    },
+    {
+      "id": 22,
+      "jp": "ちゅうしゃいはんをする",
+      "kanji": "駐車違反をする",
+      "romaji": "chūsha ihan o suru",
+      "english": "Get a parking ticket",
+      "bangla": "পার্কিং নিয়ম অমান্য করা"
+    },
+    {
+      "id": 23,
+      "jp": "しんごうをむする／しんごうむし",
+      "kanji": "信号を無視する／信号無視",
+      "romaji": "shingō o mushi suru / shingō mushi",
+      "english": "Go through a red light / Disobeying traffic signals",
+      "bangla": "ট্রাফিক সিগন্যাল অমান্য করা"
+    },
+    {
+      "id": 24,
+      "jp": "くるまをぶつける",
+      "kanji": "車をぶつける",
+      "romaji": "kuruma o butsukeru",
+      "english": "Bump one's car into",
+      "bangla": "কোন গাড়ীর পিছনে ধাক্কা দেওয়া"
+    },
+    {
+      "id": 25,
+      "jp": "くるまがぶつかる",
+      "kanji": "車がぶつかる",
+      "romaji": "kuruma ga butsukaru",
+      "english": "One's car bumps into",
+      "bangla": "গাড়ীর পিছনে ধাক্কা লাগা"
+    },
+    {
+      "id": 26,
+      "jp": "ねこをひく",
+      "kanji": "猫をひく",
+      "romaji": "neko o hiku",
+      "english": "Run over a cat",
+      "bangla": "বিড়াল চাপা দেওয়া"
+    },
+    {
+      "id": 27,
+      "jp": "ねこがくるまにひかれる",
+      "kanji": "猫が車にひかれる",
+      "romaji": "neko ga kuruma ni hikareru",
+      "english": "A cat gets run over by car",
+      "bangla": "বিড়াল চাপা পড়া"
+    },
+    {
+      "id": 28,
+      "jp": "こうつうじこにあう",
+      "kanji": "交通事故にあう",
+      "romaji": "kōtsū jiko ni au",
+      "english": "Get involved in a car accident",
+      "bangla": "সড়ক দুর্ঘটনায় পতিত হওয়া"
+    },
+    {
+      "id": 29,
+      "jp": "くるまにきをつける",
+      "kanji": "車に気をつける",
+      "romaji": "kuruma ni ki o tsukeru",
+      "english": "Watch out for cars",
+      "bangla": "গাড়ীর প্রতি সতর্ক হওয়া"
+    },
+    {
+      "id": 30,
+      "jp": "ななめにおうだんする",
+      "kanji": "斜めに横断する",
+      "romaji": "naname ni ōdan suru",
+      "english": "Walk across the street diagonally",
+      "bangla": "আড়াআড়ি রাস্তাপার হওয়া"
+    },
+    {
+      "id": 31,
+      "jp": "どうろをよこぎる",
+      "kanji": "道路を横切る",
+      "romaji": "dōro o yokogiru",
+      "english": "Go across the road",
+      "bangla": "রাস্তা পার হওয়া"
+    }
+  ]
+}

@@ -14,6 +14,7 @@ import 'package:japanise_language/presentation/ui/screens/lesson_mock_test/lesso
 import 'package:japanise_language/presentation/ui/screens/reading/reading_screen.dart';
 import 'package:japanise_language/presentation/ui/screens/verb_screen.dart';
 import 'package:japanise_language/presentation/ui/screens/vocabulary/vocabulary_lessons_screen.dart';
+import 'package:japanise_language/presentation/ui/screens/vocabulary/vocabulary_week_screen.dart';
 
 class LessonNavigator {
   LessonNavigator._();
@@ -41,8 +42,19 @@ class LessonNavigator {
         break;
 
       case 'শব্দভাণ্ডার':
-        await Get.find<VocabularyController>().loadLessons(level: level.level.toLowerCase(),);
-        Get.to(() => VocabularyLessonsScreen(level: level.level));
+        final currentLevel = level.level.toLowerCase();
+
+        if (currentLevel == 'n5' || currentLevel == 'n4') {
+          await Get.find<VocabularyController>()
+              .loadLessons(level: currentLevel);
+
+          Get.to(() => VocabularyLessonsScreen(level: level.level,));
+        } else {
+          await Get.find<VocabularyController>()
+              .loadWeeks(level: currentLevel);
+
+          Get.to(() => VocabularyWeekScreen(level: level.level));
+        }
         break;
 
       case 'ব্যাকরণ':

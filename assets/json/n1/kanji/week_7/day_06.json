@@ -1,0 +1,969 @@
+{
+  "lessonId": 37,
+  "title": "Day 6",
+  "week": 7,
+  "day": 6,
+  "theme": "音訓いっしょに覚える (Reenforcing On-yomi and Kun-yomi)",
+  "themeEn": "Learning On-yomi and Kun-yomi Together",
+  "themeBn": "অন-ইয়মি এবং কুন-ইয়মি একসাথে শেখা",
+  "jlptLevel": "N2",
+  "kanjis": [
+    {
+      "id": 2845,
+      "kanji": "再会",
+      "meaning": "পুনর্মিলন, আবার দেখা হওয়া",
+      "meaningEn": "Reunion, meeting again",
+      "kunyomi": "ふたたび あう",
+      "onyomi": "さいかい",
+      "mnemonic": "다시 만나는 것을 의미합니다.",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "再会する",
+          "reading": "さいかいする",
+          "meaning": "পুনর্মিলন হওয়া"
+        },
+        {
+          "word": "再び会う",
+          "reading": "ふたたびあう",
+          "meaning": "আবার দেখা করা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "十年のぶりの再会",
+          "reading": "じゅうねんぶりのさいかい",
+          "bn": "দশ বছর পর পুনর্মিলন"
+        }
+      ]
+    },
+    {
+      "id": 2846,
+      "kanji": "全滅",
+      "meaning": "সম্পূর্ণ ধ্বংস, সর্বস্বান্ত",
+      "meaningEn": "Total destruction, annihilation",
+      "kunyomi": "すべて ほろびる",
+      "onyomi": "ぜんめつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "全滅する",
+          "reading": "ぜんめつする",
+          "meaning": "সম্পূর্ণ ধ্বংস হওয়া"
+        },
+        {
+          "word": "全て滅びる",
+          "reading": "すべてほろびる",
+          "meaning": "সব ধ্বংস হয়ে যাওয়া"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "全て滅びる",
+          "reading": "すべてほろびる",
+          "bn": "সব ধ্বংস হয়ে যাওয়া"
+        }
+      ]
+    },
+    {
+      "id": 2847,
+      "kanji": "粉砕",
+      "meaning": "চূর্ণ-বিচূর্ণ করা",
+      "meaningEn": "Crush, smash to pieces",
+      "kunyomi": "こなごな に くくだく",
+      "onyomi": "ふんさい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "粉砕する",
+          "reading": "ふんさいする",
+          "meaning": "চূর্ণ করা"
+        },
+        {
+          "word": "粉々に砕く",
+          "reading": "こなごなにかくだく",
+          "meaning": "টুকরো টুকরো করে ভাঙা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "粉々に砕く",
+          "reading": "こなごなにかくだく",
+          "bn": "টুকরো টুকরো করে ভাঙা"
+        }
+      ]
+    },
+    {
+      "id": 2848,
+      "kanji": "競争",
+      "meaning": "প্রতিযোগিতা",
+      "meaningEn": "Competition, contest",
+      "kunyomi": "きそい あらう",
+      "onyomi": "きょうそう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "競争する",
+          "reading": "きょうそうする",
+          "meaning": "প্রতিযোগিতা করা"
+        },
+        {
+          "word": "競い合う",
+          "reading": "きそいあらう",
+          "meaning": "একে অপরের সাথে প্রতিদ্বন্দ্বিতা করা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "競い合う",
+          "reading": "きそいあらう",
+          "bn": "প্রতিদ্বন্দ্বিতা করা"
+        }
+      ]
+    },
+    {
+      "id": 2849,
+      "kanji": "促進",
+      "meaning": "ত্বরান্বিত করা, উৎসাহিত করা",
+      "meaningEn": "Promotion, acceleration",
+      "kunyomi": "促して 進める",
+      "onyomi": "そくしん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "促進する",
+          "reading": "そくしんする",
+          "meaning": "ত্বরান্বিত করা"
+        },
+        {
+          "word": "促して進める",
+          "reading": "うながしてすすめる",
+          "meaning": "তাগিদ দিয়ে এগিয়ে নেওয়া"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "促して進める",
+          "reading": "うながしてすすめる",
+          "bn": "তাগিদ দিয়ে এগিয়ে নেওয়া"
+        }
+      ]
+    },
+    {
+      "id": 2850,
+      "kanji": "勧誘",
+      "meaning": "আমন্ত্রণ, প্ররোচনা",
+      "meaningEn": "Invitation, persuasion",
+      "kunyomi": "勧めて 誘う",
+      "onyomi": "かんゆう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "勧誘する",
+          "reading": "かんゆうする",
+          "meaning": "আমন্ত্রণ জানানো / রিক্রুট করা"
+        },
+        {
+          "word": "勧めて誘う",
+          "reading": "すすめてさそう",
+          "meaning": "প্ররোচিত করা বা আমন্ত্রণ জানানো"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "勧めて誘う",
+          "reading": "すすめてさそう",
+          "bn": "প্ররোচিত করা বা আমন্ত্রণ জানানো"
+        }
+      ]
+    },
+    {
+      "id": 2851,
+      "kanji": "養育",
+      "meaning": "লালন-পালন, প্রতিপালন",
+      "meaningEn": "Fostering, upbringing",
+      "kunyomi": "養って 育てる",
+      "onyomi": "よういく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "養育する",
+          "reading": "よういくする",
+          "meaning": "লালন-পালন করা"
+        },
+        {
+          "word": "養って育てる",
+          "reading": "やしなってそだてる",
+          "meaning": "যত্ন সহকারে বড় করা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "養って育てる",
+          "reading": "やしなってそだてる",
+          "bn": "যত্ন সহকারে বড় করা"
+        }
+      ]
+    },
+    {
+      "id": 2852,
+      "kanji": "装飾",
+      "meaning": "সজ্জা, অলংকরণ",
+      "meaningEn": "Decoration, ornament",
+      "kunyomi": "装って 飾る",
+      "onyomi": "そうしょく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "装飾する",
+          "reading": "そうしょくする",
+          "meaning": "সাজানো"
+        },
+        {
+          "word": "装って飾る",
+          "reading": "よそおってかざる",
+          "meaning": "সাজসজ্জা করা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "装って飾る",
+          "reading": "よそおってかざる",
+          "bn": "সাজসজ্জা করা"
+        }
+      ]
+    },
+    {
+      "id": 2853,
+      "kanji": "尊敬",
+      "meaning": "সম্মান, শ্রদ্ধা",
+      "meaningEn": "Respect, esteem",
+      "kunyomi": "尊んで 敬う",
+      "onyomi": "そんけい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "尊敬する",
+          "reading": "そんけいする",
+          "meaning": "সম্মান করা"
+        },
+        {
+          "word": "尊んで敬う",
+          "reading": "とうとんでうやまう",
+          "meaning": "শ্রদ্ধা ও ভক্তি করা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "尊んで敬う",
+          "reading": "とうとんでうやまう",
+          "bn": "শ্রদ্ধা ও ভক্তি করা"
+        }
+      ]
+    },
+    {
+      "id": 2854,
+      "kanji": "募集",
+      "meaning": "নিয়োগ, সংগ্রহ, আহ্বান",
+      "meaningEn": "Recruitment, collection",
+      "kunyomi": "募って 集める",
+      "onyomi": "ぼしゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "募集する",
+          "reading": "ぼしゅうする",
+          "meaning": "নিয়োগ করা / আবেদন আহ্বান করা"
+        },
+        {
+          "word": "募って集める",
+          "reading": "つのってあつめる",
+          "meaning": "একত্রিত করা বা আহ্বান করা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "募って集める",
+          "reading": "つのってあつめる",
+          "bn": "একত্রিত করা বা আহ্বান করা"
+        }
+      ]
+    },
+    {
+      "id": 2855,
+      "kanji": "巡回",
+      "meaning": "টহল, ঘুরে বেড়ানো",
+      "meaningEn": "Patrol, tour",
+      "kunyomi": "巡って 回る",
+      "onyomi": "じゅんかい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "巡回する",
+          "reading": "じゅんかいする",
+          "meaning": "টহল দেওয়া"
+        },
+        {
+          "word": "巡って回る",
+          "reading": "めぐってまわる",
+          "meaning": "ঘুরে ঘুরে পরিদর্শন করা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "巡って回る",
+          "reading": "めぐってまわる",
+          "bn": "ঘুরে ঘুরে পরিদর্শন করা"
+        }
+      ]
+    },
+    {
+      "id": 2856,
+      "kanji": "崩壊",
+      "meaning": "ধসে পড়া, পতন",
+      "meaningEn": "Collapse, decay",
+      "kunyomi": "崩れて 壊れる",
+      "onyomi": "ほうかい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "崩壊する",
+          "reading": "ほうかいする",
+          "meaning": "ধসে পড়া"
+        },
+        {
+          "word": "崩れて壊れる",
+          "reading": "くずれてこわれる",
+          "meaning": "ভেঙে চুরমার হয়ে যাওয়া"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "崩れて壊れる",
+          "reading": "くずれてこわれる",
+          "bn": "ভেঙে চুরমার হয়ে যাওয়া"
+        }
+      ]
+    },
+    {
+      "id": 2857,
+      "kanji": "荒廃",
+      "meaning": "ধ্বংসপ্রাপ্ত, বিরান",
+      "meaningEn": "Ruin, devastation",
+      "kunyomi": "荒れて 廃れる",
+      "onyomi": "こうはい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "荒廃する",
+          "reading": "こうはいする",
+          "meaning": "উদ্বাস্তু বা ধ্বংস হওয়া"
+        },
+        {
+          "word": "荒れて廃れる",
+          "reading": "あれてすたれる",
+          "meaning": "উপেক্ষিত ও ধ্বংস হয়ে যাওয়া"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "荒れて廃れる",
+          "reading": "あれてすたれる",
+          "bn": "উপেক্ষিত ও ধ্বংস হয়ে যাওয়া"
+        }
+      ]
+    },
+    {
+      "id": 2858,
+      "kanji": "飼育",
+      "meaning": "পশু পালন",
+      "meaningEn": "Breeding, raising animals",
+      "kunyomi": "飼って 育てる",
+      "onyomi": "しいく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "飼育する",
+          "reading": "しいくする",
+          "meaning": "পশু পালন করা"
+        },
+        {
+          "word": "飼って育てる",
+          "reading": "かってそだてる",
+          "meaning": "পোষা ও লালন করা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "飼って育てる",
+          "reading": "かってそだてる",
+          "bn": "পোষা ও লালন করা"
+        }
+      ]
+    },
+    {
+      "id": 2859,
+      "kanji": "黙認",
+      "meaning": "নীরব সম্মতি, দেখেও না দেখার ভান করা",
+      "meaningEn": "Toleration, tacit approval",
+      "kunyomi": "黙って 認める",
+      "onyomi": "もくにん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "黙認する",
+          "reading": "もくにんする",
+          "meaning": "নীরবে মেনে নেওয়া"
+        },
+        {
+          "word": "黙って認める",
+          "reading": "だまってみとめる",
+          "meaning": "কিছু না বলে অনুমোদন দেওয়া"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "黙って認める",
+          "reading": "だまってみとめる",
+          "bn": "কিছু না বলে অনুমোদন দেওয়া"
+        }
+      ]
+    },
+    {
+      "id": 2860,
+      "kanji": "漂流",
+      "meaning": "ভেসে চলা, উদ্দেশ্যহীনভাবে ঘুরে বেড়ানো",
+      "meaningEn": "Drifting, wandering",
+      "kunyomi": "漂って 流される",
+      "onyomi": "ひょうりゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "漂流する",
+          "reading": "ひょうりゅうする",
+          "meaning": "ভেসে চলা"
+        },
+        {
+          "word": "漂って流される",
+          "reading": "ただよってながされる",
+          "meaning": "ভাসতে ভাসতে ভেসে যাওয়া"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "漂って流される",
+          "reading": "ただよってながされる",
+          "bn": "ভাসতে ভাসতে ভেসে যাওয়া"
+        }
+      ]
+    },
+    {
+      "id": 2861,
+      "kanji": "忍耐",
+      "meaning": "ধৈর্য, সহিষ্ণুতা",
+      "meaningEn": "Perseverance, patience",
+      "kunyomi": "耐え 忍ぶ",
+      "onyomi": "にんたい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "忍耐する",
+          "reading": "にんたいする",
+          "meaning": "ধৈর্য ধারণ করা"
+        },
+        {
+          "word": "耐え忍ぶ",
+          "reading": "たえしのぶ",
+          "meaning": "সহ্য করা ও ধৈর্য ধরা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "耐え忍ぶ",
+          "reading": "たえしのぶ",
+          "bn": "সহ্য করা ও ধৈর্য ধরা"
+        }
+      ]
+    },
+    {
+      "id": 2862,
+      "kanji": "負傷",
+      "meaning": "আহত হওয়া",
+      "meaningEn": "Injury, being wounded",
+      "kunyomi": "傷を 負う",
+      "onyomi": "ふしょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "負傷する",
+          "reading": "ふしょうする",
+          "meaning": "আহত হওয়া"
+        },
+        {
+          "word": "傷を負う",
+          "reading": "きずをおう",
+          "meaning": "আঘাত পাওয়া"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "傷を負う",
+          "reading": "きずをおう",
+          "bn": "আঘাত পাওয়া"
+        }
+      ]
+    },
+    {
+      "id": 2863,
+      "kanji": "保温",
+      "meaning": "তাপ রক্ষা করা, উষ্ণ রাখা",
+      "meaningEn": "Heat retention, keeping warm",
+      "kunyomi": "温かさを 保つ",
+      "onyomi": "ほおん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "保温する",
+          "reading": "ほおんする",
+          "meaning": "উষ্ণ রাখা"
+        },
+        {
+          "word": "温かさを保つ",
+          "reading": "あたたかさをたもつ",
+          "meaning": "গরম ধরে রাখা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "温かさを保つ",
+          "reading": "あたたかさをたもつ",
+          "bn": "গরম ধরে রাখা"
+        }
+      ]
+    },
+    {
+      "id": 2864,
+      "kanji": "開催",
+      "meaning": "অনুষ্ঠান বা সভা আয়োজন করা",
+      "meaningEn": "Holding an event, exhibition",
+      "kunyomi": "催しを 開く",
+      "onyomi": "かいさい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "開催する",
+          "reading": "かいさいする",
+          "meaning": "আয়োজন করা"
+        },
+        {
+          "word": "催しを開く",
+          "reading": "もよおしをひらく",
+          "meaning": "অনুষ্ঠান বা ইভেন্ট শুরু করা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "催しを開く",
+          "reading": "もよおしをひらく",
+          "bn": "অনুষ্ঠান বা ইভেন্ট শুরু করা"
+        }
+      ]
+    },
+    {
+      "id": 2865,
+      "kanji": "就職",
+      "meaning": "চাকরি পাওয়া, কর্মজীবনে প্রবেশ",
+      "meaningEn": "Getting a job, finding employment",
+      "kunyomi": "職に 就く",
+      "onyomi": "しゅうしょく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "就職する",
+          "reading": "しゅうしょくする",
+          "meaning": "চাকরি পাওয়া"
+        },
+        {
+          "word": "職に就く",
+          "reading": "しょくにつく",
+          "meaning": "কর্মে নিযুক্ত হওয়া"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "職に就く",
+          "reading": "しょくにつく",
+          "bn": "কর্মে নিযুক্ত হওয়া"
+        }
+      ]
+    },
+    {
+      "id": 2866,
+      "kanji": "潜水",
+      "meaning": "ডুবে যাওয়া, স্কুবা ডাইভিং",
+      "meaningEn": "Diving, underwater swimming",
+      "kunyomi": "水に 潜る",
+      "onyomi": "せんすい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "潜水する",
+          "reading": "せんすいする",
+          "meaning": "পানিতে ডুব দেওয়া"
+        },
+        {
+          "word": "水に潜る",
+          "reading": "みずにもぐる",
+          "meaning": "পানির নিচে প্রবেশ করা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "水に潜る",
+          "reading": "みずにもぐる",
+          "bn": "পানির নিচে প্রবেশ করা"
+        }
+      ]
+    },
+    {
+      "id": 2867,
+      "kanji": "豊富な",
+      "meaning": "প্রচুর, সমৃদ্ধ",
+      "meaningEn": "Abundant, plentiful",
+      "kunyomi": "豊かで 富んだ",
+      "onyomi": "ほうふな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "豊富",
+          "reading": "ほうふ",
+          "meaning": "প্রচুর / সমৃদ্ধ"
+        },
+        {
+          "word": "豊かで富んだ",
+          "reading": "ゆたかでとんだ",
+          "meaning": "সমৃদ্ধ ও পরিপূর্ণ"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "豊かで富んだ",
+          "reading": "ゆたかでとんだ",
+          "bn": "সমৃদ্ধ ও পরিপূর্ণ"
+        }
+      ]
+    },
+    {
+      "id": 2868,
+      "kanji": "貧乏な",
+      "meaning": "দরিদ্র, গরিব",
+      "meaningEn": "Poor, destitute",
+      "kunyomi": "貧しくて 乏しい",
+      "onyomi": "びんぼうな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "貧乏",
+          "reading": "びんぼう",
+          "meaning": "দরিদ্রতা"
+        },
+        {
+          "word": "貧しくて乏しい",
+          "reading": "まずしくてとぼしい",
+          "meaning": "দরিদ্র ও অভাবী"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "貧しくて乏しい",
+          "reading": "まずしくてとぼしい",
+          "bn": "দরিদ্র ও অভাবী"
+        }
+      ]
+    },
+    {
+      "id": 2869,
+      "kanji": "詳細な",
+      "meaning": "বিস্তারিত",
+      "meaningEn": "Detailed, specific",
+      "kunyomi": "詳しくて 細かい",
+      "onyomi": "しょうさいな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "詳細",
+          "reading": "しょうさい",
+          "meaning": "বিস্তারিত বিবরণ"
+        },
+        {
+          "word": "詳しくて細かい",
+          "reading": "くわしくてこまかい",
+          "meaning": "পুঙ্খানুপুঙ্খ ও বিশদ"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "詳しくて細かい",
+          "reading": "くわしくてこまかい",
+          "bn": "পুঙ্খানুপুঙ্খ ও বিশদ"
+        }
+      ]
+    },
+    {
+      "id": 2870,
+      "kanji": "悲惨な",
+      "meaning": "মর্মান্তিক, শোচনীয়",
+      "meaningEn": "Disastrous, tragic, miserable",
+      "kunyomi": "悲しくて 惨めな",
+      "onyomi": "ひさんな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "悲惨",
+          "reading": "ひさん",
+          "meaning": "মর্মান্তিক"
+        },
+        {
+          "word": "悲しくて惨めな",
+          "reading": "かなしくてみじめな",
+          "meaning": "দুঃখজনক ও করুণ"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "悲しくて惨めな",
+          "reading": "かなしくてみじめな",
+          "bn": "দুঃখজনক ও করুণ"
+        }
+      ]
+    },
+    {
+      "id": 2871,
+      "kanji": "鮮明な",
+      "meaning": "উজ্জ্বল, স্পষ্ট",
+      "meaningEn": "Vivid, clear, bright",
+      "kunyomi": "鮮やかで 明らかな",
+      "onyomi": "せんめいな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "鮮明",
+          "reading": "せんめい",
+          "meaning": "স্পষ্ট / উজ্জ্বল"
+        },
+        {
+          "word": "鮮やかで明らかな",
+          "reading": "あざやかであきらかな",
+          "meaning": "উজ্জ্বল ও দিবালোকের মতো স্পষ্ট"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "鮮やかで明らかな",
+          "reading": "あざやかであきらかな",
+          "bn": "উজ্জ্বল ও দিবালোকের মতো স্পষ্ট"
+        }
+      ]
+    },
+    {
+      "id": 2872,
+      "kanji": "透明な",
+      "meaning": "স্বচ্ছ",
+      "meaningEn": "Transparent",
+      "kunyomi": "明るくて 透き通った",
+      "onyomi": "とうめいな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "透明",
+          "reading": "とうめい",
+          "meaning": "স্বচ্ছতা"
+        },
+        {
+          "word": "明るくて透き通った",
+          "reading": "あかるくてすきとおった",
+          "meaning": "উজ্জ্বল ও স্বচ্ছ"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "明るくて透き通った",
+          "reading": "あかるくてすきとおった",
+          "bn": "উজ্জ্বল ও স্বচ্ছ"
+        }
+      ]
+    },
+    {
+      "id": 2873,
+      "kanji": "彫刻",
+      "meaning": "ভার্স্কর্য, খোদাই করা",
+      "meaningEn": "Sculpture, carving",
+      "kunyomi": "彫り刻んだもの",
+      "onyomi": "ちょうこく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "彫刻する",
+          "reading": "ちょうこくする",
+          "meaning": "ভার্স্কর্য তৈরি করা"
+        },
+        {
+          "word": "彫り刻んだもの",
+          "reading": "ほりきんだもの",
+          "meaning": "খোদাই করা বস্তু"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "彫り刻んだもの",
+          "reading": "ほりきんだもの",
+          "bn": "খোদাই করা বস্তু"
+        }
+      ]
+    },
+    {
+      "id": 2874,
+      "kanji": "悪癖",
+      "meaning": "খারাপ অভ্যাস",
+      "meaningEn": "A bad habit",
+      "kunyomi": "悪い 癖",
+      "onyomi": "あくへき",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "悪癖",
+          "reading": "あくへき",
+          "meaning": "কুঅভ্যাস"
+        },
+        {
+          "word": "悪い癖",
+          "reading": "わるいくせ",
+          "meaning": "খারাপ অভ্যাস"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "悪い癖",
+          "reading": "わるいくせ",
+          "bn": "খারাপ অভ্যাস"
+        }
+      ]
+    },
+    {
+      "id": 2875,
+      "kanji": "隣人",
+      "meaning": "প্রতিবেশী",
+      "meaningEn": "A neighbor",
+      "kunyomi": "隣の 人",
+      "onyomi": "りんじん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "隣人",
+          "reading": "りんじん",
+          "meaning": "প্রতিবেশী"
+        },
+        {
+          "word": "隣の人",
+          "reading": "となりのひと",
+          "meaning": "পাশের জন / প্রতিবেশী"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "隣の人",
+          "reading": "となりのひと",
+          "bn": "পাশের জন / প্রতিবেশী"
+        }
+      ]
+    },
+    {
+      "id": 2876,
+      "kanji": "免税品",
+      "meaning": "শুল্কমুক্ত পণ্য",
+      "meaningEn": "Duty-free goods",
+      "kunyomi": "税金を 免れる 品",
+      "onyomi": "めんぜいひん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "免税品",
+          "reading": "めんぜいひん",
+          "meaning": "ডিউটি ফ্রি পণ্য"
+        },
+        {
+          "word": "税金を免れる品",
+          "reading": "ぜいきんをまぬかれるしな",
+          "meaning": "করমুক্ত পণ্য"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "税金を免れる品",
+          "reading": "ぜいきんをまぬかれるしな",
+          "bn": "করমুক্ত পণ্য"
+        }
+      ]
+    },
+    {
+      "id": 2877,
+      "kanji": "後継者",
+      "meaning": "উত্তরসূরি",
+      "meaningEn": "Successor",
+      "kunyomi": "後を 継ぐ 者",
+      "onyomi": "こうけいしゃ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "後継者",
+          "reading": "こうけいしゃ",
+          "meaning": "উত্তরসূরি"
+        },
+        {
+          "word": "後を継ぐ者",
+          "reading": "あとをつぐもの",
+          "meaning": "দায়িত্ব গ্রহণকারী ব্যক্তি"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "後を継ぐ者",
+          "reading": "あとをつぐもの",
+          "bn": "দায়িত্ব গ্রহণকারী ব্যক্তি"
+        }
+      ]
+    }
+  ]
+}

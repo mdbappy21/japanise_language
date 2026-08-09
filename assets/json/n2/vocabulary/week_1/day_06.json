@@ -1,0 +1,279 @@
+{
+  "id": 6,
+  "lesson": 1,
+  "title": "Day 6 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "かわいらしい",
+      "kanji": "愛らしい",
+      "romaji": "kawairashii",
+      "english": "Lovely",
+      "bangla": "খুব সুন্দর"
+    },
+    {
+      "id": 2,
+      "jp": "かわいそうな",
+      "kanji": "可哀そうな",
+      "romaji": "kawaisou na",
+      "english": "Poor",
+      "bangla": "অসহায়"
+    },
+    {
+      "id": 3,
+      "jp": "ぎょうぎがいい",
+      "kanji": "行儀がいい",
+      "romaji": "gyougi ga ii",
+      "english": "Well-mannered",
+      "bangla": "শিষ্টাচারি"
+    },
+    {
+      "id": 4,
+      "jp": "りこうな／かしこい",
+      "kanji": "利口な／賢い",
+      "romaji": "rikou na / kashikoi",
+      "english": "Smart",
+      "bangla": "চালাক / বুদ্ধিমান"
+    },
+    {
+      "id": 5,
+      "jp": "ひとなつっこい",
+      "kanji": "人懐っこい",
+      "romaji": "hitonatsukkoi",
+      "english": "Friendly",
+      "bangla": "বন্ধুবর্ণ"
+    },
+    {
+      "id": 6,
+      "jp": "あまやかす",
+      "kanji": "甘やかす",
+      "romaji": "amayakasu",
+      "english": "Spoil",
+      "bangla": "বেশি আদরে নষ্ট করা"
+    },
+    {
+      "id": 7,
+      "jp": "かわいがらす",
+      "kanji": "可愛がる",
+      "romaji": "kawaigaru",
+      "english": "Adore",
+      "bangla": "খুব পছন্দ করা / বেশি আদর করা"
+    },
+    {
+      "id": 8,
+      "jp": "おんぶする",
+      "kanji": "おんぶする",
+      "romaji": "onbu suru",
+      "english": "Piggyback",
+      "bangla": "পিঠে নেওয়া"
+    },
+    {
+      "id": 9,
+      "jp": "だっこする",
+      "kanji": "抱っこする",
+      "romaji": "dakko suru",
+      "english": "Pick (the baby) up",
+      "bangla": "কোলে নেওয়া"
+    },
+    {
+      "id": 10,
+      "jp": "わがままな",
+      "kanji": "わがままな",
+      "romaji": "wagamama na",
+      "english": "Self-centered",
+      "bangla": "স্বার্থপর"
+    },
+    {
+      "id": 11,
+      "jp": "なまいきな",
+      "kanji": "生意気な",
+      "romaji": "namaiki na",
+      "english": "Impertinent",
+      "bangla": "নির্লজ্জ"
+    },
+    {
+      "id": 12,
+      "jp": "なまいきなたいど",
+      "kanji": "生意気な態度",
+      "romaji": "namaiki na taido",
+      "english": "Impudent",
+      "bangla": "নির্লজ্জ মনোভাব"
+    },
+    {
+      "id": 13,
+      "jp": "ほえる",
+      "kanji": "吠える",
+      "romaji": "hoeru",
+      "english": "Bark",
+      "bangla": "ঘেউ ঘেউ করা"
+    },
+    {
+      "id": 14,
+      "jp": "しっぽをふる",
+      "kanji": "尻尾を振る",
+      "romaji": "shippo o furu",
+      "english": "Wag its tail",
+      "bangla": "লেজ নাড়ানো"
+    },
+    {
+      "id": 15,
+      "jp": "ひとになれる",
+      "kanji": "人に慣れる",
+      "romaji": "hito ni nareru",
+      "english": "Become tame",
+      "bangla": "পোয মানা"
+    },
+    {
+      "id": 16,
+      "jp": "うなる",
+      "kanji": "唸る",
+      "romaji": "unaru",
+      "english": "Growl",
+      "bangla": "গর্জন করা"
+    },
+    {
+      "id": 17,
+      "jp": "あなをほる",
+      "kanji": "穴を掘る",
+      "romaji": "ana o horu",
+      "english": "Dig a hole",
+      "bangla": "গর্ত করা"
+    },
+    {
+      "id": 18,
+      "jp": "あなをうめる",
+      "kanji": "穴を埋める",
+      "romaji": "ana o umeru",
+      "english": "Fill a hole",
+      "bangla": "গর্ত ভরাট করা"
+    },
+    {
+      "id": 19,
+      "jp": "いくじ／こそだて",
+      "kanji": "育児／子育て",
+      "romaji": "ikuji / kosodate",
+      "english": "Child rearing",
+      "bangla": "সন্তান লালন-পালন করা"
+    },
+    {
+      "id": 20,
+      "jp": "おさない／こども",
+      "kanji": "幼い／子ども",
+      "romaji": "osanai / kodomo",
+      "english": "Young children",
+      "bangla": "ছোট বাচ্চা"
+    },
+    {
+      "id": 21,
+      "jp": "こどもがせいちょうする",
+      "kanji": "子どもが成長する",
+      "romaji": "kodomo ga seichou suru",
+      "english": "Kids grow",
+      "bangla": "বাচ্চা বড় হওয়া"
+    },
+    {
+      "id": 22,
+      "jp": "わがままにそだつ",
+      "kanji": "わがままに育つ",
+      "romaji": "wagamama ni sodatsu",
+      "english": "Grow up spoiled",
+      "bangla": "স্বার্থপরের মত বেড়ে ওঠা"
+    },
+    {
+      "id": 23,
+      "jp": "えらい",
+      "kanji": "偉い",
+      "romaji": "erai",
+      "english": "Admirable, VIP",
+      "bangla": "মহৎ / মহান"
+    },
+    {
+      "id": 24,
+      "jp": "あたまをなでる",
+      "kanji": "頭をなでる",
+      "romaji": "atama o naderu",
+      "english": "Pat on the head",
+      "bangla": "মাথায় চাটি মারা"
+    },
+    {
+      "id": 25,
+      "jp": "おしりをたたく／ぶつ",
+      "kanji": "おしりをたたく／打つ",
+      "romaji": "oshiri o tataku / butsu",
+      "english": "Spank",
+      "bangla": "পেছনে চাপড় মারা"
+    },
+    {
+      "id": 26,
+      "jp": "いたずらをする",
+      "kanji": "いたずらをする",
+      "romaji": "itazura o suru",
+      "english": "Get into mischief",
+      "bangla": "দুষ্টামি করা"
+    },
+    {
+      "id": 27,
+      "jp": "いたずらかな",
+      "kanji": "いたずらな",
+      "romaji": "itazura na",
+      "english": "Mischievous",
+      "bangla": "দুষ্টামি"
+    },
+    {
+      "id": 28,
+      "jp": "てをつなぐ",
+      "kanji": "手をつなぐ",
+      "romaji": "te o tsunagu",
+      "english": "Hold hands",
+      "bangla": "হাত ধরা"
+    },
+    {
+      "id": 29,
+      "jp": "てのはなす",
+      "kanji": "手を離す",
+      "romaji": "te o hanasu",
+      "english": "Let go",
+      "bangla": "হাত ছেড়ে দেওয়া"
+    },
+    {
+      "id": 30,
+      "jp": "こどもがまいごになる",
+      "kanji": "子どもが迷子になる",
+      "romaji": "kodomo ga maigo ni naru",
+      "english": "A child gets lost",
+      "bangla": "বাচ্চা হারিয়ে যাওয়া"
+    },
+    {
+      "id": 31,
+      "jp": "こどもがははおやのあとをついていく",
+      "kanji": "子どもが母親のあとをついていく",
+      "romaji": "kodomo ga hahaoya no ato o tsuite iku",
+      "english": "A child following its mother",
+      "bangla": "বাচ্চা মাকে অনুসরণ করে চলা"
+    },
+    {
+      "id": 32,
+      "jp": "いぬをかう",
+      "kanji": "犬を飼う",
+      "romaji": "inu o kau",
+      "english": "Keep a dog",
+      "bangla": "কুকুর পোষা"
+    },
+    {
+      "id": 33,
+      "jp": "さんぽにつれていく",
+      "kanji": "散歩に連れて行く",
+      "romaji": "sanpo ni tsurete iku",
+      "english": "Take out for a walk",
+      "bangla": "হাঁটতে নিয়ে যাওয়া"
+    },
+    {
+      "id": 34,
+      "jp": "いぬにえさをやる／あたえる",
+      "kanji": "犬にえさをやる／与える",
+      "romaji": "inu ni esa o yaru / ataeru",
+      "english": "Feed a dog",
+      "bangla": "কুকুরকে খাওয়ানো"
+    }
+  ]
+}

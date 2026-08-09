@@ -1,0 +1,774 @@
+{
+  "lessonId": 116,
+  "title": "隠れる・穏やか",
+  "week": 7,
+  "day": 2,
+  "theme": "隠れる・穏やか (Confusing Similar Kanji)",
+  "themeEn": "Confusing Similar Kanji",
+  "themeBn": "সদৃশ কানজি বা দেখতে একইরকম শব্দসমূহ",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 2735,
+      "kanji": "迎える",
+      "meaning": "বরণ করা, অভ্যর্থনা জানানো",
+      "meaningEn": "To meet, welcome",
+      "kunyomi": "むかえる",
+      "onyomi": "げい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "出迎え",
+          "reading": "でむかえ",
+          "meaning": "going to meet someone at the station"
+        },
+        {
+          "word": "歓迎",
+          "reading": "かんげい",
+          "meaning": "a welcome"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "空港で新しい仲間を温かく迎えた。",
+          "reading": "くうこう で あたらしい なかま を あたたかく むかえた。",
+          "bn": "এয়ারপোর্টে নতুন সঙ্গীকে উষ্ণ অভ্যর্থনা জানানো হলো।"
+        }
+      ]
+    },
+    {
+      "id": 2736,
+      "kanji": "抑える",
+      "meaning": "দমন করা, নিয়ন্ত্রণ করা",
+      "meaningEn": "To suppress, control",
+      "kunyomi": "おさえる",
+      "onyomi": "よく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "抑制",
+          "reading": "よくせい",
+          "meaning": "a restraint, suppression"
+        },
+        {
+          "word": "抑圧",
+          "reading": "よくあつ",
+          "meaning": "suppression, oppression"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "感情の高ぶりを必死に抑えた。",
+          "reading": "かんじょう の たかぶり を ひっしに おさえた。",
+          "bn": "অতিরিক্ত আবেগ অত্যন্ত কষ্টে দমন করলাম।"
+        }
+      ]
+    },
+    {
+      "id": 2737,
+      "kanji": "仰ぐ",
+      "meaning": "উপরের দিকে তাকানো, শ্রদ্ধা করা",
+      "meaningEn": "To look up, seek",
+      "kunyomi": "あおぐ",
+      "onyomi": "ぎょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "信仰",
+          "reading": "しんこう",
+          "meaning": "faith, belief"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "夜空を見上げて満月を仰いだ。",
+          "reading": "よぞら を みあげて まんげつ を あおいだ。",
+          "bn": "রাতের আকাশের দিকে তাকিয়ে পূর্ণিমার চাঁদ দেখলাম।"
+        }
+      ]
+    },
+    {
+      "id": 2738,
+      "kanji": "隠れる",
+      "meaning": "লুকানো, লুকিয়ে থাকা",
+      "meaningEn": "To hide",
+      "kunyomi": "かくれる",
+      "onyomi": "いん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "隠居",
+          "reading": "いんきょ",
+          "meaning": "retirement"
+        },
+        {
+          "word": "目隠し",
+          "reading": "めかくし",
+          "meaning": "a blindfold"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "子供たちがカーテンの後ろに隠れた。",
+          "reading": "こどもたち が カーテン の うしろ に かくれた。",
+          "bn": "বাচ্চাগুলো পর্দার পেছনে লুকিয়ে পড়ল।"
+        }
+      ]
+    },
+    {
+      "id": 2739,
+      "kanji": "穏やかな",
+      "meaning": "শান্ত, মৃদু",
+      "meaningEn": "Calm, moderate",
+      "kunyomi": "おだやかな",
+      "onyomi": "おん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "平穏な",
+          "reading": "へいおんな",
+          "meaning": "peaceful"
+        },
+        {
+          "word": "穏健な",
+          "reading": "おんけんな",
+          "meaning": "moderate, nonradical"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "今日はとても穏やかな天気だ。",
+          "reading": "きょう は とても おだやかな てんき だ。",
+          "bn": "আজ আবহাওয়া খুব শান্ত ও মনোরম।"
+        }
+      ]
+    },
+    {
+      "id": 2740,
+      "kanji": "小型",
+      "meaning": "ছোট আকৃতির, মিনি",
+      "meaningEn": "A small size",
+      "kunyomi": "",
+      "onyomi": "こがた",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "血液型",
+          "reading": "けつえきがた",
+          "meaning": "blood type"
+        },
+        {
+          "word": "典型的な",
+          "reading": "てんけいてきな",
+          "meaning": "typical, model"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "持ち運びに便利な小型のパソコンを買った。",
+          "reading": "もちはこび に べんり な こがた の パソコン を かった。",
+          "bn": "বহন করার জন্য সুবিধাজনক একটি ছোট সাইজের ল্যাপটপ কিনেছি।"
+        }
+      ]
+    },
+    {
+      "id": 2741,
+      "kanji": "堅い",
+      "meaning": "শক্ত, কঠিন",
+      "meaningEn": "Hard, solid",
+      "kunyomi": "かたい",
+      "onyomi": "けん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "堅実な",
+          "reading": "けんじつな",
+          "meaning": "steady, sound"
+        },
+        {
+          "word": "中堅",
+          "reading": "ちゅうけん",
+          "meaning": "backbone, mainstay"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "この木は非常に堅い材質でできている。",
+          "reading": "この き は ひじょうに かたい ざいしつ で できて いる。",
+          "bn": "এই গাছটি অত্যন্ত শক্ত উপাদানে তৈরি।"
+        }
+      ]
+    },
+    {
+      "id": 2742,
+      "kanji": "存じる",
+      "meaning": "জানা, মনে করা (বিনীত রূপ)",
+      "meaningEn": "To know, think",
+      "kunyomi": "",
+      "onyomi": "ぞんじる",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "共存",
+          "reading": "きょうそん / きょうぞん",
+          "meaning": "coexistence"
+        },
+        {
+          "word": "依存",
+          "reading": "いそん / いぞん",
+          "meaning": "dependence"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "その件については存じております。",
+          "reading": "その けん について は ぞんじて おります。",
+          "bn": "সে বিষয়টি সম্পর্কে আমার জানা আছে।"
+        }
+      ]
+    },
+    {
+      "id": 2743,
+      "kanji": "存在",
+      "meaning": "অস্তিত্ব",
+      "meaningEn": "Existence",
+      "kunyomi": "",
+      "onyomi": "そんざい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "在庫",
+          "reading": "ざいこ",
+          "meaning": "stock, inventory"
+        },
+        {
+          "word": "不在",
+          "reading": "ふざい",
+          "meaning": "absence"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "宇宙における生命の存在を探る。",
+          "reading": "うちゅう における せいめい の そんざい を さぐる。",
+          "bn": "মহাবিশ্বে জীবনের অস্তিত্ব অনুসন্ধান করা।"
+        }
+      ]
+    },
+    {
+      "id": 2744,
+      "kanji": "感じる",
+      "meaning": "অনুভব করা",
+      "meaningEn": "To feel",
+      "kunyomi": "かんじる",
+      "onyomi": "かん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "感心な",
+          "reading": "かんしんな",
+          "meaning": "admirable"
+        },
+        {
+          "word": "感染",
+          "reading": "かんせん",
+          "meaning": "infection"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "涼しい秋風を心地よく感じた。",
+          "reading": "すずしい あきかぜ を ここちよく かんじた。",
+          "bn": "শীতল শরৎ বাতাস বেশ আরামদায়ক মনে হলো।"
+        }
+      ]
+    },
+    {
+      "id": 2745,
+      "kanji": "迷惑な",
+      "meaning": "বিরক্তিকর, যন্ত্রণাদায়ক",
+      "meaningEn": "Annoying, troublesome",
+      "kunyomi": "",
+      "onyomi": "めいわくな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "惑星",
+          "reading": "わくせい",
+          "meaning": "planet"
+        },
+        {
+          "word": "戸惑う",
+          "reading": "とまどう",
+          "meaning": "to be at a loss"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "夜中に大きな音を立てるのは迷惑だ。",
+          "reading": "よなか に おおきな おと を たてる の は めいわく だ。",
+          "bn": "মধ্যরাতে জোরে শব্দ করা বিরক্তিকর।"
+        }
+      ]
+    },
+    {
+      "id": 2746,
+      "kanji": "済む",
+      "meaning": "শেষ হওয়া, মিটে যাওয়া",
+      "meaningEn": "To be finished, over",
+      "kunyomi": "すむ",
+      "onyomi": "さい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "経済",
+          "reading": "けいざい",
+          "meaning": "economy"
+        },
+        {
+          "word": "返済",
+          "reading": "へんさい",
+          "meaning": "repayment"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "今日の仕事はこれでようやく済んだ。",
+          "reading": "きょう の しごと は これで ようやく すんだ。",
+          "bn": "আজকের কাজ এতক্ষণে শেষ হলো।"
+        }
+      ]
+    },
+    {
+      "id": 2747,
+      "kanji": "洗剤",
+      "meaning": "ডিটারজেন্ট, পরিষ্কারক সাবান",
+      "meaningEn": "Detergent, cleanser",
+      "kunyomi": "",
+      "onyomi": "せんざい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "薬剤",
+          "reading": "やくざい",
+          "meaning": "medicine, drug"
+        },
+        {
+          "word": "錠剤",
+          "reading": "じょうざい",
+          "meaning": "tablet, pill"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "食器を洗うために台所用洗剤を使う。",
+          "reading": "しょっき を あらう ため に だいどころよう せんざい を つかう。",
+          "bn": "বাসনপত্র ধোয়ার জন্য রান্নার ঘরের ডিটারজেন্ট ব্যবহার করি।"
+        }
+      ]
+    },
+    {
+      "id": 2748,
+      "kanji": "哀れ",
+      "meaning": "করুণ, দুঃখজনক",
+      "meaningEn": "Pity, misery",
+      "kunyomi": "あわれ",
+      "onyomi": "あい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "哀愁",
+          "reading": "あいしゅう",
+          "meaning": "pathos, sorrow"
+        },
+        {
+          "word": "哀悼",
+          "reading": "あいとう",
+          "meaning": "mourning, condolence"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "野良猫の哀れな姿を見て胸が痛んだ。",
+          "reading": "のらねこ の あわれな すがた を みて むね が いたんだ。",
+          "bn": "রাস্তার বিড়ালটির করুণ রূপ দেখে বুক কেঁপে উঠল।"
+        }
+      ]
+    },
+    {
+      "id": 2749,
+      "kanji": "衰える",
+      "meaning": "দুর্বল হওয়া, ক্ষয় পাওয়া",
+      "meaningEn": "To deteriorate, weaken",
+      "kunyomi": "おとろえる",
+      "onyomi": "すい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "衰弱する",
+          "reading": "すいじゃくする",
+          "meaning": "to become weak"
+        },
+        {
+          "word": "老衰",
+          "reading": "ろうすい",
+          "meaning": "decrepitude, old age weakness"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "年を取るにつれて体力が衰えてきた。",
+          "reading": "とし を とる に つれて たいりょく が おとろえて きた。",
+          "bn": "বয়স বাড়ার সাথে সাথে শারীরিক শক্তি কমে আসছে।"
+        }
+      ]
+    },
+    {
+      "id": 2750,
+      "kanji": "遺跡",
+      "meaning": "ঐতিহাসিক নিদর্শন, ধ্বংসাবশেষ",
+      "meaningEn": "Remains, ruins",
+      "kunyomi": "",
+      "onyomi": "いせき",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "遺族",
+          "reading": "いぞく",
+          "meaning": "the bereaved family"
+        },
+        {
+          "word": "遺言",
+          "reading": "ゆいごん / いごん",
+          "meaning": "a will, testament"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "古代の遺跡から貴重な土器が見つかった。",
+          "reading": "こだい の いせき から きちょうな どき が みつかった。",
+          "bn": "প্রাচীন ঐতিহাসিক নিদর্শন থেকে মূল্যবান মাটির পাত্র পাওয়া গেছে।"
+        }
+      ]
+    },
+    {
+      "id": 2751,
+      "kanji": "小遣い",
+      "meaning": "হাতখরচ, পকেট মানি",
+      "meaningEn": "An allowance, pocket money",
+      "kunyomi": "こづかい",
+      "onyomi": "",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "無駄遣い",
+          "reading": "むだづかい",
+          "meaning": "a waste, squandering"
+        },
+        {
+          "word": "派遣",
+          "reading": "はけん",
+          "meaning": "dispatch, sending"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "毎月のお小遣いを計画的に使う。",
+          "reading": "まいつき の おこづかい を けいかくてき に つかう。",
+          "bn": "প্রতি মাসের হাতখরচ পরিকল্পনা অনুযায়ী খরচ করি।"
+        }
+      ]
+    },
+    {
+      "id": 2752,
+      "kanji": "特徴",
+      "meaning": "বৈশিষ্ট্য",
+      "meaningEn": "Features, characteristics",
+      "kunyomi": "",
+      "onyomi": "とくちょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "象徴",
+          "reading": "しょうちょう",
+          "meaning": "a symbol"
+        },
+        {
+          "word": "徴収",
+          "reading": "ちょうしゅう",
+          "meaning": "levy, collection"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "この動物の大きな耳が一番の特徴だ。",
+          "reading": "この どうぶつ の おおきな みみ が いちばん の とくちょう だ。",
+          "bn": "এই প্রাণীর বড় কানগুলোই এর সবচেয়ে বড় বৈশিষ্ট্য।"
+        }
+      ]
+    },
+    {
+      "id": 2753,
+      "kanji": "微笑む",
+      "meaning": "মৃদু হাসা, মুচকি হাসা",
+      "meaningEn": "To smile",
+      "kunyomi": "ほほえむ",
+      "onyomi": "びしょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "微妙な",
+          "reading": "びみょうな",
+          "meaning": "subtle, delicate"
+        },
+        {
+          "word": "顕微鏡",
+          "reading": "けんびきょう",
+          "meaning": "microscope"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "赤ちゃんが優しく微笑んだ。",
+          "reading": "あかちゃん が やさしく ほほえんだ。",
+          "bn": "শিশু টির মিষ্টি হাসিতে মন জুড়িয়ে গেল।"
+        }
+      ]
+    },
+    {
+      "id": 2754,
+      "kanji": "侮辱",
+      "meaning": "অপমান, অবমাননা",
+      "meaningEn": "An insult",
+      "kunyomi": "",
+      "onyomi": "ぶじょく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "侮る",
+          "reading": "あなどる",
+          "meaning": "to make light of, look down on"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "他人の努力を侮辱してはならない。",
+          "reading": "たにん のどりょく を ぶじょく して は なら ない。",
+          "bn": "অন্যের পরিশ্রমকে অপমান করা উচিত নয়।"
+        }
+      ]
+    },
+    {
+      "id": 2755,
+      "kanji": "悔しい",
+      "meaning": "মনস্তাপদায়ক, হতাশাজনক, আফসোস",
+      "meaningEn": "Mortifying, vexing",
+      "kunyomi": "くやしい",
+      "onyomi": "かい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "悔やむ",
+          "reading": "くやむ",
+          "meaning": "to regret, lament"
+        },
+        {
+          "word": "後悔",
+          "reading": "こうかい",
+          "meaning": "regret"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "試合に負けてとても悔しい思いをした。",
+          "reading": "しあい に まけて とても くやしい おもい を した。",
+          "bn": "খেলায় হেরে গিয়ে খুব খারাপ ও আফসোস লেগেছে।"
+        }
+      ]
+    },
+    {
+      "id": 2756,
+      "kanji": "即座に",
+      "meaning": "তাত্ক্ষণিকভাবে, সাথে সাথে",
+      "meaningEn": "Immediately",
+      "kunyomi": "",
+      "onyomi": "そくざに",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "即",
+          "reading": "そく",
+          "meaning": "immediately"
+        },
+        {
+          "word": "即席",
+          "reading": "そくせき",
+          "meaning": "instant, impromptu"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "質問に対して即座に答えた。",
+          "reading": "しつもん に たいして そくざに こたえた。",
+          "bn": "প্রশ্নের উত্তরে তৎক্ষণাৎ জবাব দিলাম।"
+        }
+      ]
+    },
+    {
+      "id": 2757,
+      "kanji": "既に",
+      "meaning": "ইতিমধ্যেই",
+      "meaningEn": "Already",
+      "kunyomi": "すでに",
+      "onyomi": "き",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "既婚",
+          "reading": "きこん",
+          "meaning": "married"
+        },
+        {
+          "word": "既製",
+          "reading": "きせい",
+          "meaning": "ready-made"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "そのニュースは既に知っていた。",
+          "reading": "その ニュース は すでに しっていた。",
+          "bn": "খবরটি আমি আগেই জানতাম।"
+        }
+      ]
+    },
+    {
+      "id": 2758,
+      "kanji": "殻",
+      "meaning": "খোলস, খোসা",
+      "meaningEn": "A husk, shell",
+      "kunyomi": "から",
+      "onyomi": "かく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "貝殻",
+          "reading": "かいがら",
+          "meaning": "seashell"
+        },
+        {
+          "word": "吸い殻",
+          "reading": "すいがら",
+          "meaning": "cigarette butt"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "ゆで卵の殻をきれいに剥いた。",
+          "reading": "ゆでたまご の から を きれい に むいた。",
+          "bn": "সিদ্ধ ডিমের খোসা পরিষ্কার করে ছাড়িয়ে নিলাম।"
+        }
+      ]
+    },
+    {
+      "id": 2759,
+      "kanji": "穀物",
+      "meaning": "শস্যদানা, খাদ্যশস্য",
+      "meaningEn": "Grain, cereals",
+      "kunyomi": "",
+      "onyomi": "こくもつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [],
+      "examples": [
+        {
+          "jp": "この地域では多くの穀物が栽培されている。",
+          "reading": "この ちいき で は おおく の こくもつ が さいばい されている。",
+          "bn": "এই অঞ্চলে প্রচুর খাদ্যশস্য চাষ করা হয়।"
+        }
+      ]
+    },
+    {
+      "id": 2760,
+      "kanji": "補充する",
+      "meaning": "পুনঃপূরণ করা, রিফিল করা",
+      "meaningEn": "To refill, supplement",
+      "kunyomi": "",
+      "onyomi": "ほじゅうする",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "充電",
+          "reading": "じゅうでん",
+          "meaning": "charging (battery)"
+        },
+        {
+          "word": "充滿する",
+          "reading": "じゅうまんする",
+          "meaning": "to be filled with"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "コピー機に紙を補充してください。",
+          "reading": "コピーき に かみ を ほじゅう してください。",
+          "bn": "কপি মেশিনে কাগজ রিফিল করে দিন।"
+        }
+      ]
+    },
+    {
+      "id": 2761,
+      "kanji": "弁解",
+      "meaning": "ওজর আপত্তি, কৈফিয়ত, ওজর",
+      "meaningEn": "An excuse",
+      "kunyomi": "",
+      "onyomi": "べんかい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "弁論大会",
+          "reading": "べんろんたいかい",
+          "meaning": "speech contest"
+        },
+        {
+          "word": "勘弁する",
+          "reading": "かんべんする",
+          "meaning": "to forgive, pardon"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "遅刻の言い訳や弁解は聞きたくない。",
+          "reading": "ちこく の いいわけ や べんかい は ききたく ない。",
+          "bn": "দেরি করার কোনো অজুহাত বা কৈফিয়ত আমি শুনতে চাই না।"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,560 @@
+{
+  "lessonId": 105,
+  "title": "Semeru, Semeru (Homophones / Words with the Same Kunyomi)",
+  "week": 5,
+  "day": 3,
+  "theme": "Semeru, Semeru (Words sharing the same reading with different kanji/meanings)",
+  "themeEn": "Semeru, Semeru (Words sharing the same reading with different kanji/meanings)",
+  "themeBn": "সেমেরু, সেমেরু (একই উচ্চারণের ভিন্ন কানজি ও অর্থ)",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 2167,
+      "kanji": "望む",
+      "meaning": "উন্নতি কামনা করা, সমুদ্রের দিকে মুখ করা বা দেখা",
+      "meaningEn": "Hope for, Face on",
+      "kunyomi": "のぞ.む",
+      "onyomi": "ボウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "改善を望む",
+          "reading": "かいぜんをのぞむ",
+          "meaning": "hope for an improvement"
+        },
+        {
+          "word": "海を臨む",
+          "reading": "うみをのぞむ",
+          "meaning": "face on the sea"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2170,
+      "kanji": "臨む",
+      "meaning": "পরীক্ষায় অংশগ্রহণ করা বা উপস্থিত হওয়া",
+      "meaningEn": "Go to an exam, Face",
+      "kunyomi": "のぞ.む",
+      "onyomi": "リン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "試験に臨む",
+          "reading": "しけんにのぞむ",
+          "meaning": "go to an exam"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2173,
+      "kanji": "攻める",
+      "meaning": "বিপক্ষ দলকে আক্রমণ করা",
+      "meaningEn": "Attack",
+      "kunyomi": "せ.める",
+      "onyomi": "コウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "相手チームを攻める",
+          "reading": "あいてちーむをせめる",
+          "meaning": "attack the opposing team"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2176,
+      "kanji": "責める",
+      "meaning": "কাউকে দোষ দেওয়া বা অভিযুক্ত করা",
+      "meaningEn": "Accuse, Blame",
+      "kunyomi": "せ.める",
+      "onyomi": "セキ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "非を責める",
+          "reading": "ひをせめる",
+          "meaning": "accuse someone"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2179,
+      "kanji": "差す",
+      "meaning": "ছাতা ধরা, কৃত্রিম দাঁত",
+      "meaningEn": "Put up (umbrella), False teeth",
+      "kunyomi": "さ.す",
+      "onyomi": "サ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "傘を差す",
+          "reading": "かさをさす",
+          "meaning": "put up an umbrella"
+        },
+        {
+          "word": "差し歯",
+          "reading": "さしば",
+          "meaning": "false teeth"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2182,
+      "kanji": "挿す",
+      "meaning": "ফুলদানিতে ফুল রাখা",
+      "meaningEn": "Put flowers in a vase",
+      "kunyomi": "さ.す",
+      "onyomi": "ソウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "花瓶に花を挿す",
+          "reading": "かびんに花をさす",
+          "meaning": "put flowers in a vase"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2185,
+      "kanji": "指す",
+      "meaning": "আঙুল দিয়ে নির্দেশ করা, উত্তর দিকে নির্দেশ করা",
+      "meaningEn": "Point at, Point to the north",
+      "kunyomi": "さ.す",
+      "onyomi": "シ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "指で指す",
+          "reading": "ゆびでさす",
+          "meaning": "point one's finger at"
+        },
+        {
+          "word": "北を指す",
+          "reading": "きたをさす",
+          "meaning": "point to the north"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2188,
+      "kanji": "刺す",
+      "meaning": "ছুরি দিয়ে আঘাত করা বা কোপ দেওয়া, কাঁটা দিয়ে ফোটানো, কাঁচা মাছ (সাশিমি)",
+      "meaningEn": "Stab, Prick, Raw fish",
+      "kunyomi": "さ.す",
+      "onyomi": "シ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "ナイフで刺す",
+          "reading": "ないふでさす",
+          "meaning": "stab with a knife"
+        },
+        {
+          "word": "とげを刺す",
+          "reading": "とげをさす",
+          "meaning": "prick with a thorn"
+        },
+        {
+          "word": "刺身",
+          "reading": "さしみ",
+          "meaning": "raw fish"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2191,
+      "kanji": "絶つ",
+      "meaning": "যোগাযোগ বিচ্ছিন্ন হওয়া, খাওয়া দাওয়া বন্ধ করা, জীবন শেষ করা (আত্মহত্যা)",
+      "meaningEn": "Cut off, Quit, Kill oneself",
+      "kunyomi": "た.つ",
+      "onyomi": "ゼツ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "消息を絶つ",
+          "reading": "しょうそくをたつ",
+          "meaning": "have not heard from"
+        },
+        {
+          "word": "食事を絶つ",
+          "reading": "しょくじをたつ",
+          "meaning": "quit eating"
+        },
+        {
+          "word": "命を絶つ",
+          "reading": "いのちをたつ",
+          "meaning": "kill oneself"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2194,
+      "kanji": "断つ",
+      "meaning": "মদ ছাড় খাওয়া বা পান করা ছেড়ে দেওয়া, উপবাস করা",
+      "meaningEn": "Quit (drinking), Fast",
+      "kunyomi": "た.つ",
+      "onyomi": "ダン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "酒を断つ",
+          "reading": "さけをたつ",
+          "meaning": "quit drinking"
+        },
+        {
+          "word": "食事を断つ",
+          "reading": "しょくじをたつ",
+          "meaning": "fast"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2197,
+      "kanji": "裁つ",
+      "meaning": "কাপড় কাটা বা মাপমতো সেলাইয়ের জন্য কাটা",
+      "meaningEn": "Cut fabric",
+      "kunyomi": "た.つ",
+      "onyomi": "サイ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "布を裁つ",
+          "reading": "ぬをたつ",
+          "meaning": "cut fabric"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2200,
+      "kanji": "閉める",
+      "meaning": "দরজা বন্ধ করা",
+      "meaningEn": "Close a door",
+      "kunyomi": "し.める",
+      "onyomi": "ヘイ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "扉を閉める",
+          "reading": "とびらをしめる",
+          "meaning": "close a door"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2203,
+      "kanji": "締める",
+      "meaning": "বেল্ট শক্ত করে বাঁধা, নেকটাই পরা, সিল বা বন্ধ করা",
+      "meaningEn": "Tighten, Wear a tie",
+      "kunyomi": "し.める",
+      "onyomi": "テイ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "ベルトを締める",
+          "reading": "べるとをしめる",
+          "meaning": "wear a belt"
+        },
+        {
+          "word": "ネクタイを締める",
+          "reading": "ねくたいをしめる",
+          "meaning": "wear a tie"
+        },
+        {
+          "word": "締め切る",
+          "reading": "しめきる",
+          "meaning": "keep shut"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2206,
+      "kanji": "絞める",
+      "meaning": "গলা টিপে ধরা",
+      "meaningEn": "Strangle",
+      "kunyomi": "し.める",
+      "onyomi": "コウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "首を絞める",
+          "reading": "くびをしめる",
+          "meaning": "strangle someone"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2209,
+      "kanji": "占める",
+      "meaning": "সংখ্যাগরিষ্ঠতা অধিকার করা বা দখল করা",
+      "meaningEn": "Occupy, Be a majority",
+      "kunyomi": "し.める",
+      "onyomi": "セン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "過半数を占める",
+          "reading": "かはんすうをしめる",
+          "meaning": "be a majority"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2212,
+      "kanji": "計る",
+      "meaning": "সংখ্যা বা সময় পরিমাপ করা",
+      "meaningEn": "Measure (number/time)",
+      "kunyomi": "はか.る",
+      "onyomi": "ケイ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "数や時間を計る",
+          "reading": "かずやじかんをはかる",
+          "meaning": "measure a number or time"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2215,
+      "kanji": "測る",
+      "meaning": "তাপমাত্রা মাপা, দৈর্ঘ্য ও প্রস্থ মাপা",
+      "meaningEn": "Measure (temperature/length)",
+      "kunyomi": "はか.る",
+      "onyomi": "ソク",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "熱を測る",
+          "reading": "ねつをはかる",
+          "meaning": "take one's temperature"
+        },
+        {
+          "word": "長さ・広さを測る",
+          "reading": "ながさ・ひろさをはかる",
+          "meaning": "measure length and width"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 218,
+      "kanji": "量る",
+      "meaning": "ওজন মাপা, পরিমাণ মাপা",
+      "meaningEn": "Measure (weight/quantity)",
+      "kunyomi": "はか.る",
+      "onyomi": "リョウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "重さを量る",
+          "reading": "おもさをはかる",
+          "meaning": "measure weight"
+        },
+        {
+          "word": "量を量る",
+          "reading": "りょうをはかる",
+          "meaning": "measure quantity"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2221,
+      "kanji": "諮る",
+      "meaning": "কাউন্সিলে বা বোর্ডে মতামত বা পরামর্শের জন্য পেশ করা",
+      "meaningEn": "Consult, Refer to a council",
+      "kunyomi": "はか.る",
+      "onyomi": "シ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "審議会に諮る",
+          "reading": "しんぎかいにはかる",
+          "meaning": "refer to a council"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2224,
+      "kanji": "謀る",
+      "meaning": "গুপ্তহত্যা পরিকল্পনা করা",
+      "meaningEn": "Plot, Attempt an assassination",
+      "kunyomi": "はか.る",
+      "onyomi": "ボウ・ム",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "暗殺を謀る",
+          "reading": "あんさつをはかる",
+          "meaning": "attempt an assassination"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2227,
+      "kanji": "図る",
+      "meaning": "সুবিধা বা সুযোগ নিশ্চিত করার চেষ্টা করা, আত্মহত্যা করার চেষ্টা করা",
+      "meaningEn": "Plan, Aim, Consult convenience",
+      "kunyomi": "はか.る",
+      "onyomi": "ズ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "便宜を図る",
+          "reading": "べんぎをはかる",
+          "meaning": "consult someone's convenience"
+        },
+        {
+          "word": "自殺を図る",
+          "reading": "じさつをはかる",
+          "meaning": "commit suicide"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2230,
+      "kanji": "犯す",
+      "meaning": "অপরাধ করা, আইন লঙ্ঘন করা",
+      "meaningEn": "Commit (a crime), Violate (laws)",
+      "kunyomi": "おか.す",
+      "onyomi": "はん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "罪・過ちを犯す",
+          "reading": "つみ・あやまちをおかす",
+          "meaning": "commit a crime"
+        },
+        {
+          "word": "法を犯す",
+          "reading": "ほうをおかす",
+          "meaning": "violate laws"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2233,
+      "kanji": "冒す",
+      "meaning": "বিপদ বা ঝুঁকি নেওয়া",
+      "meaningEn": "Take risks, Face danger",
+      "kunyomi": "おか.す",
+      "onyomi": "ボウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "危険を冒す",
+          "reading": "きけんをおかす",
+          "meaning": "take risks"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2236,
+      "kanji": "侵す",
+      "meaning": "এলাকা বা সীমানা দখল করা, গোপনীয়তা লঙ্ঘন করা",
+      "meaningEn": "Invade, Violate (privacy/territory)",
+      "kunyomi": "おか.す",
+      "onyomi": "シン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "領土を侵す",
+          "reading": "りょうどをおかす",
+          "meaning": "invade territory"
+        },
+        {
+          "word": "プライバシーを侵す",
+          "reading": "ぷらいばしーをおかす",
+          "meaning": "violate privacy"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2239,
+      "kanji": "顧みる",
+      "meaning": "ইতিহাস বা অতীত ফিরে দেখা, পরিবার বা আপনজনদের অবহেলা না করে খোঁজ নেওয়া",
+      "meaningEn": "Look back, Review history, Consider",
+      "kunyomi": "かえり.みる",
+      "onyomi": "コ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "歴史・過去を顧みる",
+          "reading": "れきし・かこをかえりみる",
+          "meaning": "review history/the past"
+        },
+        {
+          "word": "家庭を顧みる",
+          "reading": "かていをかえりみる",
+          "meaning": "consider/ignore one's family"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2242,
+      "kanji": "省みる",
+      "meaning": "নিজের কাজের আত্মসমালোচনা করা বা ভুলত্রুটি শুধরে নেওয়া",
+      "meaningEn": "Reflect on oneself",
+      "kunyomi": "かえり.みる",
+      "onyomi": "セイ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "自らを省みる",
+          "reading": "みずからをかえりみる",
+          "meaning": "reflect on oneself"
+        }
+      ],
+      "examples": []
+    }
+  ]
+}

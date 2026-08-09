@@ -1,0 +1,559 @@
+{
+  "lessonId": 101,
+  "title": "Kyōmi, Kōfun (Kanji with Two Onyomi Readings)",
+  "week": 4,
+  "day": 5,
+  "theme": "Kyōmi, Kōfun (Kanji with Two Onyomi Readings)",
+  "themeEn": "Kyōmi, Kōfun (Kanji with Two Onyomi Readings)",
+  "themeBn": "কিওমি, কোফুন (দুটি অন-ইওমি উচ্চারণযুক্ত কানজি)",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 1889,
+      "kanji": "興",
+      "meaning": "আগ্রহ / কৌতূহল",
+      "meaningEn": "Interest",
+      "kunyomi": "",
+      "onyomi": "キョウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "興味",
+          "reading": "きょうみ",
+          "meaning": "interest"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 1890,
+      "kanji": "興",
+      "meaning": "উত্তেজনা",
+      "meaningEn": "Excitement",
+      "kunyomi": "おこ.す・おこ.る",
+      "onyomi": "コウ・キョウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "興奮",
+          "reading": "こうふん",
+          "meaning": "excitement"
+        },
+        {
+          "word": "余興",
+          "reading": "よきょう",
+          "meaning": "entertainment"
+        },
+        {
+          "word": "復興",
+          "reading": "ふっこう",
+          "meaning": "reconstruction"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "金メダルが取れた興奮で、ゆうべは眠れませんでした。",
+          "reading": "きんめだるがとれたこうふんで、ゆうべはねむれませんでした。",
+          "bn": "সোনাজয়ী উত্তেজনায় গত রাতে আমি ঘুমাতে পারিনি।"
+        }
+      ]
+    },
+    {
+      "id": 1893,
+      "kanji": "一",
+      "meaning": "একইভাবে / সমভাবে, এককথায়",
+      "meaningEn": "One, Uniformly",
+      "kunyomi": "ひと",
+      "onyomi": "イチ・イツ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "一律",
+          "reading": "いちりつ",
+          "meaning": "uniformly"
+        },
+        {
+          "word": "統一",
+          "reading": "とういつ",
+          "meaning": "unification"
+        },
+        {
+          "word": "一概に",
+          "reading": "いちがいに",
+          "meaning": "indiscriminately"
+        },
+        {
+          "word": "同一の",
+          "reading": "どういつの",
+          "meaning": "identical"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "文字や記号の表記を統一する。",
+          "reading": "もじやきごうのひょうきをとういつする。",
+          "bn": "বর্ণ ও চিহ্নের ব্যবহার একরূপ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1897,
+      "kanji": "石",
+      "meaning": "পাথর / শিলা, চুম্বক, জীবাশ্ম",
+      "meaningEn": "Stone, Rock",
+      "kunyomi": "いし",
+      "onyomi": "セキ・シャク",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "岩石",
+          "reading": "がんせき",
+          "meaning": "a rock"
+        },
+        {
+          "word": "磁石",
+          "reading": "じしゃく",
+          "meaning": "a magnet"
+        },
+        {
+          "word": "化石",
+          "reading": "かせき",
+          "meaning": "a fossil"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 1900,
+      "kanji": "施",
+      "meaning": "বাস্তবায়ন, নির্মাণ, প্রতিষ্ঠান",
+      "meaningEn": "Perform, Execute, Provide",
+      "kunyomi": "施.す",
+      "onyomi": "シ・セ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "実施",
+          "reading": "じっし",
+          "meaning": "enforcement"
+        },
+        {
+          "word": "施工",
+          "reading": "せこう",
+          "meaning": "construction"
+        },
+        {
+          "word": "施設",
+          "reading": "しせつ",
+          "meaning": "an institution"
+        },
+        {
+          "word": "施術",
+          "reading": "せじゅつ",
+          "meaning": "performing surgery"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 1904,
+      "kanji": "素",
+      "meaning": "অক্সিজেন, সরল, কাঁচামাল",
+      "meaningEn": "Element, Naked, Simple",
+      "kunyomi": "もと",
+      "onyomi": "ソ・ス",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "酸素",
+          "reading": "さんそ",
+          "meaning": "oxygen"
+        },
+        {
+          "word": "素直な",
+          "reading": "すなおな",
+          "meaning": "gentle"
+        },
+        {
+          "word": "素材",
+          "reading": "そざい",
+          "meaning": "material"
+        },
+        {
+          "word": "素敵な",
+          "reading": "すてきな",
+          "meaning": "nice"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 1908,
+      "kanji": "無",
+      "meaning": "উপেক্ষা করা, নিরাপদ, অনুতপ্ত",
+      "meaningEn": "Nothingness, None",
+      "kunyomi": "な.い",
+      "onyomi": "ム・ブ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "無視",
+          "reading": "むし",
+          "meaning": "disregard"
+        },
+        {
+          "word": "無事",
+          "reading": "ぶじ",
+          "meaning": "safe"
+        },
+        {
+          "word": "無念な",
+          "reading": "むねんな",
+          "meaning": "regretful"
+        },
+        {
+          "word": "無難な",
+          "reading": "ぶなんな",
+          "meaning": "safe"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 1912,
+      "kanji": "率",
+      "meaning": "দক্ষতা, অনুপাত, নেতৃত্ব",
+      "meaningEn": "Rate, Ratio, Proportion",
+      "kunyomi": "ひき.いる",
+      "onyomi": "ソツ・リツ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "効率",
+          "reading": "こうりつ",
+          "meaning": "efficiency"
+        },
+        {
+          "word": "統率",
+          "reading": "とうそつ",
+          "meaning": "leadership"
+        },
+        {
+          "word": "比率",
+          "reading": "ひりつ",
+          "meaning": "ratio"
+        },
+        {
+          "word": "軽率な",
+          "reading": "けいそつな",
+          "meaning": "hasty"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 1916,
+      "kanji": "平",
+      "meaning": "গড়, সমতা, নিরপেক্ষ",
+      "meaningEn": "Even, Flat, Peace",
+      "kunyomi": "たい.ら・ひら",
+      "onyomi": "ヘイ・ビョウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "平均",
+          "reading": "へいきん",
+          "meaning": "average"
+        },
+        {
+          "word": "平等",
+          "reading": "びょうどう",
+          "meaning": "equality"
+        },
+        {
+          "word": "公平な",
+          "reading": "こうへいな",
+          "meaning": "fair"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 1919,
+      "kanji": "易",
+      "meaning": "বাণিজ্য, সহজ",
+      "meaningEn": "Easy, Simple, Trading",
+      "kunyomi": "やす.い",
+      "onyomi": "エキ・イ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "貿易",
+          "reading": "ぼうえき",
+          "meaning": "trade"
+        },
+        {
+          "word": "簡易",
+          "reading": "かんい",
+          "meaning": "simple"
+        },
+        {
+          "word": "安易な",
+          "reading": "あんいな",
+          "meaning": "easy"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 1922,
+      "kanji": "児",
+      "meaning": "শিশু, শিশু চিকিৎসা, শিশু পালন",
+      "meaningEn": "Child, Newborn",
+      "kunyomi": "こ",
+      "onyomi": "ジ・ニ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "児童",
+          "reading": "じどう",
+          "meaning": "children"
+        },
+        {
+          "word": "小児科",
+          "reading": "しょうにか",
+          "meaning": "pediatrics"
+        },
+        {
+          "word": "育児",
+          "reading": "いくじ",
+          "meaning": "childcare"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 1925,
+      "kanji": "装",
+      "meaning": "যন্ত্র, পোশাক",
+      "meaningEn": "Outfit, Dress, Pretend",
+      "kunyomi": "よそお.う",
+      "onyomi": "ソウ・ショウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "装置",
+          "reading": "そうち",
+          "meaning": "device"
+        },
+        {
+          "word": "衣装",
+          "reading": "いしょう",
+          "meaning": "clothes"
+        },
+        {
+          "word": "服装",
+          "reading": "ふくそう",
+          "meaning": "style of dress"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "車にはいろいろな安全装置がついています。",
+          "reading": "くるまにはいろいろなあんぜんそうちがついています。",
+          "bn": "গাড়িতে বিভিন্ন ধরনের নিরাপত্তা সরঞ্জাম যুক্ত আছে।"
+        }
+      ]
+    },
+    {
+      "id": 1928,
+      "kanji": "省",
+      "meaning": "সংক্ষিপ্তকরণ, আত্মসমালোচনা, মন্ত্রণালয়",
+      "meaningEn": "Consist, Focus, Omit",
+      "kunyomi": "かえり.みる",
+      "onyomi": "ショウ・セイ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "省略",
+          "reading": "しょうりゃく",
+          "meaning": "omission"
+        },
+        {
+          "word": "反省",
+          "reading": "はんせい",
+          "meaning": "reflection"
+        },
+        {
+          "word": "省庁",
+          "reading": "しょうちょう",
+          "meaning": "ministries"
+        },
+        {
+          "word": "帰省",
+          "reading": "きせい",
+          "meaning": "homecoming"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 1932,
+      "kanji": "重",
+      "meaning": "গুরুত্বপূর্ণ, সম্মান, কঠোর",
+      "meaningEn": "Heavy, Important",
+      "kunyomi": "おも.い・かさ.ねる",
+      "onyomi": "ジュウ・チョウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "重要な",
+          "reading": "じゅうような",
+          "meaning": "important"
+        },
+        {
+          "word": "尊重",
+          "reading": "そんちょう",
+          "meaning": "respect"
+        },
+        {
+          "word": "厳重な",
+          "reading": "げんじゅうな",
+          "meaning": "strict"
+        },
+        {
+          "word": "貴重な",
+          "reading": "きちょうな",
+          "meaning": "valuable"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "貴重なお時間をいただきまして、ありがとうございます。",
+          "reading": "きちょうなおじかんをいただきまして、ありがとうございます。",
+          "bn": "মূল্যবান সময় দেওয়ার জন্য আপনাকে ধন্যবাদ।"
+        }
+      ]
+    },
+    {
+      "id": 1936,
+      "kanji": "競",
+      "meaning": "প্রতিযোগিতা, ঘোড়দৌড়",
+      "meaningEn": "Compete, Contest",
+      "kunyomi": "きそ.う・競.る",
+      "onyomi": "キョウ・ケイ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "競合",
+          "reading": "きょうごう",
+          "meaning": "rivalry"
+        },
+        {
+          "word": "競馬",
+          "reading": "けいば",
+          "meaning": "horse racing"
+        },
+        {
+          "word": "競技",
+          "reading": "きょうぎ",
+          "meaning": "game/contest"
+        },
+        {
+          "word": "競輪",
+          "reading": "けいりん",
+          "meaning": "bicycle race"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "競合する会社との争いが激しくなってきた。",
+          "reading": "きょうごうするかいしゃとのあらそいがはげしくなってきた。",
+          "bn": "প্রতিদ্বন্দ্বী কোম্পানিগুলোর সাথে প্রতিযোগিতা তীব্র আকার ধারণ করেছে।"
+        }
+      ]
+    },
+    {
+      "id": 1940,
+      "kanji": "悪",
+      "meaning": "ভয়াবহ, ঘৃণা, শয়তান",
+      "meaningEn": "Evil, Bad",
+      "kunyomi": "わる.い",
+      "onyomi": "アク・オ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "険悪な",
+          "reading": "けんあくな",
+          "meaning": "hostile"
+        },
+        {
+          "word": "憎悪",
+          "reading": "ぞうお",
+          "meaning": "hatred"
+        },
+        {
+          "word": "悪魔",
+          "reading": "あくま",
+          "meaning": "devil"
+        },
+        {
+          "word": "悪寒",
+          "reading": "おかん",
+          "meaning": "chill"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "その場は険悪なムードに包まれた。",
+          "reading": "そのばはけんあくなむーどにつつまれた。",
+          "bn": "সেখানে একটি প্রতিকূল ও থমথমে পরিবেশ বিরাজ করছিল।"
+        }
+      ]
+    },
+    {
+      "id": 1944,
+      "kanji": "外",
+      "meaning": "বহিরাগত, সার্জারি, কূটনীতি",
+      "meaningEn": "Outside, Foreign",
+      "kunyomi": "そと・ほか・はず.す",
+      "onyomi": "ガイ・ゲ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "外来",
+          "reading": "がいらい",
+          "meaning": "outpatient/foreign"
+        },
+        {
+          "word": "外科",
+          "reading": "げか",
+          "meaning": "surgery"
+        },
+        {
+          "word": "外交",
+          "reading": "がいこう",
+          "meaning": "diplomacy"
+        }
+      ],
+      "examples": []
+    }
+  ]
+}

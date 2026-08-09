@@ -1,0 +1,78 @@
+{
+  "week": 5,
+  "title": "Week 5",
+  "theme": "同音異義語② (Homophones 2)",
+  "themeEn": "Homophones 2",
+  "themeBn": "সমোচ্চারিত ভিন্নার্থক শব্দ ২",
+  "jlptLevel": "N1",
+  "totalDays": 6,
+  "totalKanji": 501,
+  "days": [
+    {
+      "lessonId": 103,
+      "day": 1,
+      "title": "かわ・す・すみ・かげ・あぶら・あつい",
+      "titleEn": "Kawa, Su, Sumi, Kage, Abura, Atsui",
+      "titleBn": "কাওয়া, সু, সুমি, কাগে, আবুরা, আতসুই",
+      "kanjiStart": 1988,
+      "kanjiEnd": 2081,
+      "kanjiCount": 94,
+      "file": "week_5/day_01.json"
+    },
+    {
+      "lessonId": 104,
+      "day": 2,
+      "title": "つとめる・たえる・すむ・あおぐ・うつ",
+      "titleEn": "Tsutomeru, Taeru, Sumu, Aogu, Utsu",
+      "titleBn": "সুতোমেরু, তায়েরু, সুমু, আওগু, উত্সু",
+      "kanjiStart": 2082,
+      "kanjiEnd": 2166,
+      "kanjiCount": 85,
+      "file": "week_5/day_02.json"
+    },
+    {
+      "lessonId": 105,
+      "day": 3,
+      "title": "のぞむ・せめる・さす・たつ・しめる",
+      "titleEn": "Nozomu, Semeru, Sasu, Tatsu, Shimeru",
+      "titleBn": "নোজোমু, সেমেরু, সাসু, তাত্সু, শিমেরু",
+      "kanjiStart": 2167,
+      "kanjiEnd": 2244,
+      "kanjiCount": 78,
+      "file": "week_5/day_03.json"
+    },
+    {
+      "lessonId": 106,
+      "day": 4,
+      "title": "たいしょう・しょうたい・さいきん・こうたい・ふしん",
+      "titleEn": "Taishou, Shoutai, Saikin, Koutai, Fushin",
+      "titleBn": "তাইশো, শোতাই, সাইকিন, কোতাই, ফুশিন",
+      "kanjiStart": 2245,
+      "kanjiEnd": 2346,
+      "kanjiCount": 102,
+      "file": "week_5/day_04.json"
+    },
+    {
+      "lessonId": 107,
+      "day": 5,
+      "title": "ひなん・ふつう・ほけん・けいせい・えいせい・しきゅう・きかく",
+      "titleEn": "Hinan, Futsuu, Hoken, Keisei, Eisei, Shikyuu, Kikaku",
+      "titleBn": "হিনান, ফুতসু, হোকেন, কেইসেই, এইসেই, শিক্যু, কিকাকু",
+      "kanjiStart": 2347,
+      "kanjiEnd": 2442,
+      "kanjiCount": 96,
+      "file": "week_5/day_05.json"
+    },
+    {
+      "lessonId": 108,
+      "day": 6,
+      "title": "ふさい・ちゅうしゃ・へいこう・がいとう・けっかん・きしゃ",
+      "titleEn": "Fusai, Chuusha, Heikou, Gaitou, Kekkan, Kisha",
+      "titleBn": "ফুসাই, চিউশা, হেইকো, গাইতো, কেক্কান, কিশা",
+      "kanjiStart": 2443,
+      "kanjiEnd": 2488,
+      "kanjiCount": 46,
+      "file": "week_5/day_06.json"
+    }
+  ]
+}

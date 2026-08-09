@@ -1,0 +1,785 @@
+{
+  "lessonId": 86,
+  "title": "Day 02",
+  "week": 2,
+  "day": 2,
+  "theme": "Kanji with Same Components & Readings ② - Part 2",
+  "themeEn": "Kanji with Same Components & Readings ② - Part 2",
+  "themeBn": "একই উপাদান ও উচ্চারণযুক্ত কাঞ্জি ② - পর্ব ২",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 1393,
+      "kanji": "列",
+      "meaning": "সারি, লাইন",
+      "meaningEn": "File, Row, Rank",
+      "kunyomi": "",
+      "onyomi": "レツ",
+      "mnemonic": "মানুষের সারিবদ্ধভাবে দাঁড়িয়ে থাকার দৃশ্য।",
+      "note": "মিছিল / লাইন (行列) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "行列",
+          "reading": "ぎょうれつ",
+          "meaning": "মিছিল / লাইন / Procession, Line"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "人気の店には長い行列ができる。",
+          "reading": "にんきのみせにながいぎょうれつができる。",
+          "bn": "জনপ্রিয় দোকানের সামনে দীর্ঘ লাইন তৈরি হয়।"
+        }
+      ]
+    },
+    {
+      "id": 1394,
+      "kanji": "烈",
+      "meaning": "তীব্র, প্রচণ্ড",
+      "meaningEn": "Ardent, Violent, Severe",
+      "kunyomi": "",
+      "onyomi": "レツ",
+      "mnemonic": "আগুনের তীব্রতা যা সব কিছু তছনছ করে দেয়।",
+      "note": "তীব্র / শক্তিশালী (強烈な) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "強烈な",
+          "reading": "きょうれつな",
+          "meaning": "তীব্র / শক্তিশালী / Severe, Intense"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "強烈な日差しを浴びる。",
+          "reading": "きょうれつなひざしをあびる。",
+          "bn": "তীব্র রোদ গায়ে মাখা।"
+        }
+      ]
+    },
+    {
+      "id": 1395,
+      "kanji": "裂",
+      "meaning": "বিভক্ত করা, ছিঁড়ে ফেলা",
+      "meaningEn": "Split, Rend, Tear",
+      "kunyomi": "さ・く",
+      "onyomi": "レツ",
+      "mnemonic": "কাপড় বা কোনো বস্তু হাত দিয়ে দুই ভাগে ছিঁড়ে ফেলা।",
+      "note": "বিভাজন / খণ্ডন (分裂) বা ছিঁড়ে ফেলা (裂く) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "分裂",
+          "reading": "ぶんれつ",
+          "meaning": "বিভাজন / খণ্ডন / Divide, Split"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "細胞が分裂する。",
+          "reading": "さいぼうがぶんれつする。",
+          "bn": "কোষ বিভাজন হওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1396,
+      "kanji": "例",
+      "meaning": "উদাহরণ, প্রথা",
+      "meaningEn": "Example, Custom",
+      "kunyomi": "たと・える",
+      "onyomi": "レイ",
+      "mnemonic": "মানুষের তৈরি করা পুরনো রীতিনীতি বা উদাহরণ।",
+      "note": "প্রথা / রীতি (慣例) বা উদাহরণ (例) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "慣例",
+          "reading": "かんれい",
+          "meaning": "প্রথা / রীতি / Custom, Convention"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "慣例に従って式を行う。",
+          "reading": "かんれいにしたがっておこなう。",
+          "bn": "প্রথা অনুযায়ী অনুষ্ঠান পালন করা।"
+        }
+      ]
+    },
+    {
+      "id": 1397,
+      "kanji": "違",
+      "meaning": "পার্থক্য, ভিন্ন হওয়া",
+      "meaningEn": "Difference, Differ",
+      "kunyomi": "ちが・う",
+      "onyomi": "イ",
+      "mnemonic": "পথ ভুল করে অন্য দিকে চলে যাওয়ার পার্থক্য।",
+      "note": "পার্থক্য / অমিল (相違) বা ভিন্ন হওয়া (違う) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "相違",
+          "reading": "そうい",
+          "meaning": "পার্থক্য / অমিল / Difference"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "二人の意見に相違がある。",
+          "reading": "ふたりのいけんにそういがある。",
+          "bn": "দুজন ব্যক্তির মতামতের মধ্যে পার্থক্য রয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 1398,
+      "kanji": "偉",
+      "meaning": "মহান, শ্রেষ্ঠ",
+      "meaningEn": "Admirable, Great",
+      "kunyomi": "えら・い",
+      "onyomi": "イ",
+      "mnemonic": "মানুষের শ্রদ্ধা পাওয়ার যোগ্য মহান ব্যক্তি।",
+      "note": "মহান (偉大な) বা শ্রেষ্ঠ/বড় (偉い) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "偉大な",
+          "reading": "いだいな",
+          "meaning": "মহান / Great, Grand"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "偉大な科学者になりたい。",
+          "reading": "いだいなかかくしゃになりたい。",
+          "bn": "মহান বিজ্ঞানী হতে চাই।"
+        }
+      ]
+    },
+    {
+      "id": 1399,
+      "kanji": "緯",
+      "meaning": "অক্ষাংশ, বিবরণ",
+      "meaningEn": "Woof, Horizontal, Latitude",
+      "kunyomi": "よこいと",
+      "onyomi": "イ",
+      "mnemonic": "সুতা বা অক্ষাংশের আড়াআড়ি রেখা।",
+      "note": "বিবরণ / পরিস্থিতি (経緯) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "経緯",
+          "reading": "けいい",
+          "meaning": "বিবরণ / পরিস্থিতি / Details, Circumstances"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "事件の経緯を説明する。",
+          "reading": "じけんのけいいをせつめいする。",
+          "bn": "ঘটনার বিস্তারিত বিবরণ ব্যাখ্যা করা।"
+        }
+      ]
+    },
+    {
+      "id": 1400,
+      "kanji": "衛",
+      "meaning": "রক্ষা, পাহারা",
+      "meaningEn": "Defense, Protection",
+      "kunyomi": "",
+      "onyomi": "エイ",
+      "mnemonic": "প্রহরী বা দেয়াল দ্বারা এলাকা রক্ষা করা।",
+      "note": "নিরাপত্তা প্রহরী (護衛) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "護衛",
+          "reading": "ごえい",
+          "meaning": "নিরাপত্তা প্রহরী / Guard, Escort"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "要人を護衛する。",
+          "reading": "ようじんをごえいする。",
+          "bn": "গুরুত্বপূর্ণ ব্যক্তিকে নিরাপত্তা প্রহরা দেওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1401,
+      "kanji": "倍",
+      "meaning": "গুণ, দ্বিগুণ",
+      "meaningEn": "Double, Times, Fold",
+      "kunyomi": "",
+      "onyomi": "バイ",
+      "mnemonic": "মানুষের শক্তি বা সংখ্যার দ্বিগুণ বৃদ্ধি।",
+      "note": "বর্ধিত হার (倍率) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "倍率",
+          "reading": "ばいりつ",
+          "meaning": "বর্ধিত হার / প্রতিযোগিতার হার / Magnification"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "試験の倍率が非常に高い。",
+          "reading": "しけんのばいりつがひじょうにたかい。",
+          "bn": "পরীক্ষার প্রতিযোগিতার হার অত্যন্ত বেশি।"
+        }
+      ]
+    },
+    {
+      "id": 1402,
+      "kanji": "培",
+      "meaning": "চাষ করা, বিকাশ করা",
+      "meaningEn": "Cultivate, Foster",
+      "kunyomi": "つちか・う",
+      "onyomi": "バイ",
+      "mnemonic": "গাছের গোড়ায় মাটি দিয়ে চাষ করা বা যত্ন নেওয়া।",
+      "note": "কৃষি / চাষাবাদ (栽培) বা লালনপালন করা (培う) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "栽培",
+          "reading": "さいばい",
+          "meaning": "কৃষি / চাষাবাদ / Cultivation"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "野菜を栽培する。",
+          "reading": "やさいをさいばいする。",
+          "bn": "শাকসবজি চাষ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1403,
+      "kanji": "陪",
+      "meaning": "সহগামী হওয়া",
+      "meaningEn": "Follow, Attend on",
+      "kunyomi": "",
+      "onyomi": "バイ",
+      "mnemonic": "উচ্চপদস্থ ব্যক্তির সাথে সহগামী হয়ে চলা।",
+      "note": "জুরি সদস্য (陪審員) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "陪審員",
+          "reading": "ばいしんいん",
+          "meaning": "জুরি সদস্য / Juror"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "陪審員制度に参加する。",
+          "reading": "ばいしんいんせいどにさんかする。",
+          "bn": "জুরি সদস্য পদ্ধতিতে অংশগ্রহণ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1404,
+      "kanji": "賠",
+      "meaning": "ক্ষতিপূরণ দেওয়া",
+      "meaningEn": "Compensation, Indemnify",
+      "kunyomi": "",
+      "onyomi": "バイ",
+      "mnemonic": "আর্থিক লোকসানের বিনিময়ে অর্থ দিয়ে ক্ষতিপূরণ দেওয়া।",
+      "note": "ক্ষতিপূরণ (賠償) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "賠償",
+          "reading": "ばいしょう",
+          "meaning": "ক্ষতিপূরণ / Compensation"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "損害賠償を請求する。",
+          "reading": "そんがいばいしょうをせいきゅうする。",
+          "bn": "ক্ষতির বিপরীতে ক্ষতিপূরণ দাবি করা।"
+        }
+      ]
+    },
+    {
+      "id": 1405,
+      "kanji": "剖",
+      "meaning": "ব্যবচ্ছেদ করা",
+      "meaningEn": "Divide, Dissect",
+      "kunyomi": "",
+      "onyomi": "ボウ",
+      "mnemonic": "ছুরির সাহায্যে ব্যবচ্ছেদ করে ভেতরে দেখা।",
+      "note": "ব্যবচ্ছেদ / বিশ্লেষণ (解剖) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "解剖",
+          "reading": "かいぼう",
+          "meaning": "ব্যবচ্ছেদ / বিশ্লেষণ / Dissection, Analysis"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "事件を解剖する。",
+          "reading": "じけんをかいぼうする。",
+          "bn": "ঘটনাটি বিশ্লেষণ (ব্যবচ্ছেদ) করা।"
+        }
+      ]
+    },
+    {
+      "id": 1406,
+      "kanji": "因",
+      "meaning": "কারণ, নির্ভর করা",
+      "meaningEn": "Cause, Depend on",
+      "kunyomi": "よ・る",
+      "onyomi": "イン",
+      "mnemonic": "কোনো বিষয়ের মূল কারণ বা ভিত্তি।",
+      "note": "কারণ (原因) বা নির্ভর করা (因る) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "原因",
+          "reading": "げんいん",
+          "meaning": "কারণ / Cause"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "原因を追究する。",
+          "reading": "げんいんをついきゅうする。",
+          "bn": "কারণ অনুসন্ধান করা।"
+        }
+      ]
+    },
+    {
+      "id": 1407,
+      "kanji": "姻",
+      "meaning": "বৈবাহিক সম্পর্ক",
+      "meaningEn": "Matrimony, Marry",
+      "kunyomi": "",
+      "onyomi": "イン",
+      "mnemonic": "নারীর সাথে বৈবাহিক বন্ধন বা পরিবার।",
+      "note": "বিবাহের নিবন্ধন (婚姻届) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "婚姻届",
+          "reading": "こんいんとどけ",
+          "meaning": "বিবাহের নিবন্ধন / Marriage registration"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "婚姻届を役所に提出する。",
+          "reading": "こんいんとどけをやくしょにていしゅつする。",
+          "bn": "বিবাহের নিবন্ধনের কাগজ সরকারি দপ্তরে জমা দেওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1408,
+      "kanji": "恩",
+      "meaning": "অনুগ্রহ, করুণা",
+      "meaningEn": "Grace, Kindness, Favour",
+      "kunyomi": "",
+      "onyomi": "オン",
+      "mnemonic": "অন্যের হৃদয়ের ভালোবাসা ও অনুগ্রহ।",
+      "note": "সুবিধা / অনুগ্রহ (恩恵) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "恩恵",
+          "reading": "おんけい",
+          "meaning": "সুবিধা / অনুগ্রহ / Favour, Benefit"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "技術の恩恵を受ける。",
+          "reading": "ぎじゅつのおんけいをうける。",
+          "bn": "প্রযুক্তির সুযোগ-সুবিধা গ্রহণ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1409,
+      "kanji": "識",
+      "meaning": "জ্ঞান, জানা",
+      "meaningEn": "Discriminating, Know",
+      "kunyomi": "",
+      "onyomi": "シキ",
+      "mnemonic": "কথা বলার মাধ্যমে জ্ঞান বা চেনার ক্ষমতা।",
+      "note": "জ্ঞান (知識) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "知識",
+          "reading": "ちしき",
+          "meaning": "জ্ঞান / Knowledge"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "知識を深める。",
+          "reading": "ちしきをふかめる。",
+          "bn": "জ্ঞান বৃদ্ধি করা।"
+        }
+      ]
+    },
+    {
+      "id": 1410,
+      "kanji": "織",
+      "meaning": "বোনা, কাপাকাপড়",
+      "meaningEn": "Weave, Fabric",
+      "kunyomi": "お・る",
+      "onyomi": "シキ",
+      "mnemonic": "সুতা বুনে তৈরি করা সংগঠন বা কাপড়।",
+      "note": "সংগঠন (組織) বা বোনা (織る) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "組織",
+          "reading": "そしき",
+          "meaning": "সংগঠন / Organization"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "新しい組織を作る。",
+          "reading": "あたらしいそしきをつくる。",
+          "bn": "নতুন সংগঠন তৈরি করা।"
+        }
+      ]
+    },
+    {
+      "id": 1411,
+      "kanji": "職",
+      "meaning": "পেশা, চাকরি",
+      "meaningEn": "Post, Employment, Job",
+      "kunyomi": "",
+      "onyomi": "ショク",
+      "mnemonic": "পেশাগত দায়িত্ব বা কাজের জায়গা।",
+      "note": "পেশা / জীবিকা (職業) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "職業",
+          "reading": "しょくぎょう",
+          "meaning": "পেশা / জীবিকা / Occupation, Profession"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "職業を選択する。",
+          "reading": "しょくぎょうをせんたくする。",
+          "bn": "পেশা নির্বাচন করা।"
+        }
+      ]
+    },
+    {
+      "id": 1412,
+      "kanji": "偶",
+      "meaning": "হঠাৎ, জোড় সংখ্যা",
+      "meaningEn": "Accidentally, Even number",
+      "kunyomi": "たま",
+      "onyomi": "グウ",
+      "mnemonic": "মানুষের হঠাৎ দেখা হওয়ার সুযোগ বা জোড় অবস্থা।",
+      "note": "সংযোগবশত / হঠাৎ (偶然) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "偶然",
+          "reading": "ぐうぜん",
+          "meaning": "সংযোগবশত / হঠাৎ / Chance, Coincidence"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "駅で偶然友人に会う。",
+          "reading": "えきでぐうぜんゆうじんにあう。",
+          "bn": "স্টেশনে হঠাৎ বন্ধুর সাথে দেখা হওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1413,
+      "kanji": "隅",
+      "meaning": "কোণ, কোণা",
+      "meaningEn": "Corner, Nook",
+      "kunyomi": "すみ",
+      "onyomi": "グウ",
+      "mnemonic": "ঘরের এক কোণে বা কোনো জায়গার শেষ প্রান্ত।",
+      "note": "একটি কোণ (一隅) বা কোণা (隅) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "一隅",
+          "reading": "いちぐう",
+          "meaning": "একটি কোণ / Corner"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "部屋の隅に置く。",
+          "reading": "へやのすみにおく。",
+          "bn": "ঘরের কোণে রাখা।"
+        }
+      ]
+    },
+    {
+      "id": 1414,
+      "kanji": "遇",
+      "meaning": "আচরণ করা, দেখা হওয়া",
+      "meaningEn": "Meet, Treat, Entertain",
+      "kunyomi": "あ・う",
+      "onyomi": "グウ",
+      "mnemonic": "কারোর সাথে দেখা করে বা আচরণ করে সময় কাটানো।",
+      "note": "আচরণ / সুযোগ-সুবিধা (待遇) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "待遇",
+          "reading": "たいぐう",
+          "meaning": "আচরণ / সুযোগ-সুবিধা / Treatment"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "良い待遇を受ける。",
+          "reading": "よいたいぐうをうける。",
+          "bn": "ভালো সুযোগ-সুবিধা পাওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1415,
+      "kanji": "愚",
+      "meaning": "বোকা, মূর্খতা",
+      "meaningEn": "Foolish, Foolishness",
+      "kunyomi": "おろ・か",
+      "onyomi": "グ",
+      "mnemonic": "হৃদয় যা চিন্তা করতে ভুল করে বা বোকার মতো কাজ করে।",
+      "note": "অভিযোগ / নালিশ (愚痴) বা বোকা (愚か) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "愚痴",
+          "reading": "ぐち",
+          "meaning": "অভিযোগ / নালিশ / Grumble"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "愚痴をこぼす。",
+          "reading": "ぐちをこぼす。",
+          "bn": "অভিযোগ করা (নালিশ করা)।"
+        }
+      ]
+    },
+    {
+      "id": 1416,
+      "kanji": "疑",
+      "meaning": "সন্দেহ করা",
+      "meaningEn": "Doubt, Distrust",
+      "kunyomi": "うたが・う",
+      "onyomi": "ギ",
+      "mnemonic": "মানুষের মনের ভেতরে কোনো কিছু নিয়ে দ্বিধা বা সন্দেহ।",
+      "note": "প্রশ্ন / সন্দেহ (疑問) বা সন্দেহ করা (疑う) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "疑問",
+          "reading": "ぎもん",
+          "meaning": "প্রশ্ন / সন্দেহ / Question, Doubt"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "疑問を持つ。",
+          "reading": "ぎもんをもつ。",
+          "bn": "সন্দেহ পোষণ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1417,
+      "kanji": "擬",
+      "meaning": "অনুকরণ করা, নকল করা",
+      "meaningEn": "Mimic, Aim at",
+      "kunyomi": "まね・る",
+      "onyomi": "ギ",
+      "mnemonic": "অন্যের মতো নকল বা অনুকরণের চেষ্টা করা।",
+      "note": "মডেল টেস্ট / মক পরীক্ষা (模擬試験) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "模擬試験",
+          "reading": "もぎしけん",
+          "meaning": "মডেল টেস্ট / মক পরীক্ষা / Mock exam"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "模擬試験を受ける。",
+          "reading": "もぎしけんをうける。",
+          "bn": "মডেল টেস্ট বা মক পরীক্ষা দেওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1418,
+      "kanji": "凝",
+      "meaning": "জমাট বাঁধা, একদৃষ্টিতে দেখা",
+      "meaningEn": "Congeal, Freeze, Stiffen",
+      "kunyomi": "こ・る",
+      "onyomi": "ギョウ",
+      "mnemonic": "কোনো কিছুতে গভীরভাবে মনোনিবেশ করে জমাট বাঁধা বা তাকিয়ে থাকা।",
+      "note": "একদৃষ্টিতে তাকানো (凝視) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "凝視",
+          "reading": "ぎょうし",
+          "meaning": "একদৃষ্টিতে তাকানো / Stare"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "獲物を凝視する。",
+          "reading": "えものをぎょうしする。",
+          "bn": "শিকারের দিকে একদৃষ্টিতে তাকিয়ে থাকা।"
+        }
+      ]
+    },
+    {
+      "id": 1419,
+      "kanji": "郎",
+      "meaning": "ছেলে (নামের অংশ)",
+      "meaningEn": "Son, Counter for sons",
+      "kunyomi": "",
+      "onyomi": "ロウ",
+      "mnemonic": "প্রাচীনকালের ছেলেদের সম্মানসূচক নাম।",
+      "note": "নামের অংশ (太郎) হিসেবে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "太郎",
+          "reading": "たろう",
+          "meaning": "তারো (নাম) / Taro (male name)"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "太郎は元気な子供だ。",
+          "reading": "たろうはげんきなこどもだ。",
+          "bn": "তারো একজন সুস্থ-সবল শিশু।"
+        }
+      ]
+    },
+    {
+      "id": 1420,
+      "kanji": "朗",
+      "meaning": "প্রফুল্ল, স্পষ্ট",
+      "meaningEn": "Cheerful, Clear",
+      "kunyomi": "ほが・らか",
+      "onyomi": "ロウ",
+      "mnemonic": "উজ্জ্বল বা প্রফুল্ল মেজাজ।",
+      "note": "সশব্দে পাঠ (朗読) বা প্রফুল্ল (朗らか) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "朗読",
+          "reading": "ろうどく",
+          "meaning": "সশব্দে পাঠ / Reading aloud"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "詩を朗読する。",
+          "reading": "しをろうどくする。",
+          "bn": "কবিতা সশব্দে পাঠ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1421,
+      "kanji": "浪",
+      "meaning": "অপচয়, ঘুরে বেড়ানো",
+      "meaningEn": "Wandering, Waves",
+      "kunyomi": "",
+      "onyomi": "ロウ",
+      "mnemonic": "ঢেউয়ের মতো লক্ষ্যহীনভাবে সময় বা অর্থ নষ্ট করা।",
+      "note": "অপচয় (浪費) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "浪費",
+          "reading": "ろうひ",
+          "meaning": "অপচয় / Waste"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "時間を浪費してはいけない。",
+          "reading": "じかんをろうひしてはいけない。",
+          "bn": "সময় অপচয় করা উচিত নয়।"
+        }
+      ]
+    },
+    {
+      "id": 1422,
+      "kanji": "廊",
+      "meaning": "করিডোর, বারান্দা",
+      "meaningEn": "Corridor, Hall",
+      "kunyomi": "",
+      "onyomi": "ロウ",
+      "mnemonic": "ভবনের এক প্রান্ত থেকে অন্য প্রান্তে যাওয়ার লম্বা পথ।",
+      "note": "করিডোর / বারান্দা (廊下) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "廊下",
+          "reading": "ろうか",
+          "meaning": "করিডোর / বারান্দা / Corridor"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "廊下を走らないでください。",
+          "reading": "ろうかをはしらないでください。",
+          "bn": "দয়া করে বারান্দায় দৌড়াদৌড়ি করবেন না।"
+        }
+      ]
+    },
+    {
+      "id": 1423,
+      "kanji": "良",
+      "meaning": "ভালো, উৎকৃষ্ট",
+      "meaningEn": "Good, Pleasing",
+      "kunyomi": "よ・い",
+      "onyomi": "リョウ",
+      "mnemonic": "মানুষের ভেতরের ভালো গুণ বা বিবেক।",
+      "note": "বিবেক (良心) বা সৎ / ভালো স্বভাবের (善良な) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "良心",
+          "reading": "りょうしん",
+          "meaning": "বিবেক / Conscience"
+        },
+        {
+          "word": "善良な",
+          "reading": "ぜんりょうな",
+          "meaning": "সৎ / ভালো স্বভাবের / Good-natured"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "良心に従って行動する。",
+          "reading": "りょうしんにしたがってこうどうする。",
+          "bn": "বিবেক অনুযায়ী কাজ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1424,
+      "kanji": "億",
+      "meaning": "দশ কোটি",
+      "meaningEn": "Hundred million",
+      "kunyomi": "",
+      "onyomi": "オク",
+      "mnemonic": "অগণিত বা বিশাল পরিমাণ সংখ্যা।",
+      "note": "দশ কোটি (一億) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        {
+          "word": "一億",
+          "reading": "いちおく",
+          "meaning": "দশ কোটি / A hundred million"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "人口は一億人を超えている。",
+          "reading": "じんこうはいちおくをこえている。",
+          "bn": "জনসংখ্যা দশ কোটির বেশি।"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,588 @@
+{
+  "lessonId": 114,
+  "title": "単刀直入・一言一句",
+  "week": 6,
+  "day": 6,
+  "theme": "単刀直入・一言一句 (Four-character Idioms / Yojijukugo)",
+  "themeEn": "Four-character Idioms (Yojijukugo)",
+  "themeBn": "চার অক্ষরের প্রবচন বা ইডিওম (Yojijukugo)",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 2667,
+      "kanji": "唯一無二",
+      "meaning": "একমাত্র এবং দ্বিতীয় কেউ নেই এমন, অনন্য",
+      "meaningEn": "Unique, One and only",
+      "kunyomi": "",
+      "onyomi": "ゆいいつむに",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "唯一無二の存在",
+          "reading": "ゆいいつむにのそんざい",
+          "meaning": "unique existence"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2668,
+      "kanji": "単刀直入",
+      "meaning": "কোনো ঘুরিয়ে-পেঁচিয়ে কথা না বলে সরাসরি মূল কথায় আসা",
+      "meaningEn": "Straightforward, Getting straight to the point",
+      "kunyomi": "",
+      "onyomi": "たんとうちょくニュウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "単刀直入に言う",
+          "reading": "たんとうちょくにいう",
+          "meaning": "speak straightforwardly"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2669,
+      "kanji": "無色透明",
+      "meaning": "রঙহীন এবং স্বচ্ছ",
+      "meaningEn": "Colorless and transparent",
+      "kunyomi": "",
+      "onyomi": "むしょくとうめい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "無色透明の液体",
+          "reading": "むしょくとうめいのえきたい",
+          "meaning": "colorless and transparent liquid"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2670,
+      "kanji": "一言一句",
+      "meaning": "প্রতিটি শব্দ এবং প্রতিটি বাক্য",
+      "meaningEn": "Each and every word",
+      "kunyomi": "",
+      "onyomi": "いちごんいっく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "一言一句漏らさず書き写す",
+          "reading": "いちごんいっくもらさずかきう写す",
+          "meaning": "copy down every single word without omitting any"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2671,
+      "kanji": "時期尚早",
+      "meaning": "কোনো কিছুর জন্য এখনো সময় উপযুক্ত হয়নি",
+      "meaningEn": "Premature, Too early",
+      "kunyomi": "",
+      "onyomi": "じきしょうそう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "その件はまだ時期尚早だ。",
+          "reading": "そのけんはまだじきしょうそうだ。",
+          "meaning": "That matter is still premature."
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2672,
+      "kanji": "和洋折衷",
+      "meaning": "জাপানি এবং পশ্চিমা সংস্কৃতির সংমিশ্রণ",
+      "meaningEn": "Blending of Japanese and Western styles",
+      "kunyomi": "",
+      "onyomi": "わようせっちゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "和洋折衷の部屋",
+          "reading": "わようせっちゅうのへや",
+          "meaning": "room with a blend of Japanese and Western styles"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2673,
+      "kanji": "被害妄想",
+      "meaning": "অন্যরা আমার ক্ষতি করতে চায় এমন ভুল ধারণা (পারানয়া)",
+      "meaningEn": "Persecutory delusion, Paranoia",
+      "kunyomi": "",
+      "onyomi": "ひがいもうそう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "被害妄想の傾向のある人",
+          "reading": "ひがいもうそうのけいこうのあるひと",
+          "meaning": "person prone to persecutory delusions"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2674,
+      "kanji": "喜怒哀楽",
+      "meaning": "আনন্দ, রাগ, দুঃখ এবং উল্লাস (মানবীয় আবেগসমূহ)",
+      "meaningEn": "Emotions (joy, anger, grief, and pleasure)",
+      "kunyomi": "",
+      "onyomi": "きどあいらく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "喜怒哀楽が激しい",
+          "reading": "きどあいらくがはげしい",
+          "meaning": "volatile in emotions"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2675,
+      "kanji": "起承転結",
+      "meaning": "লেখার বা গল্পের ভূমিকা, বিকাশ, মোড় পরিবর্তন ও উপসংহার",
+      "meaningEn": "Introduction, development, twist, and conclusion",
+      "kunyomi": "",
+      "onyomi": "きしょうてんけつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "起承転結のはっきりした文章",
+          "reading": "きしょうてんけつのはっきりしたぶんしょう",
+          "meaning": "essay with a clear structure of intro, development, twist, and conclusion"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2676,
+      "kanji": "危機一髪",
+      "meaning": "চুলচেরা ব্যবধানে বিপদ থেকে রক্ষা পাওয়া",
+      "meaningEn": "A narrow escape, Touch and go",
+      "kunyomi": "",
+      "onyomi": "ききいっぱつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "危機一髪のところで助かった。",
+          "reading": "ききいっぱつのところでたすかった。",
+          "meaning": "Saved by a hair's breadth."
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2677,
+      "kanji": "創意工夫",
+      "meaning": "নতুন চিন্তা ও উপায়ে কোনো কাজ করা",
+      "meaningEn": "Ingenuity, Originality",
+      "kunyomi": "",
+      "onyomi": "そういくふう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "創意工夫を凝らす",
+          "reading": "そういくふうをこらす",
+          "meaning": "devise ingenious ways"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2678,
+      "kanji": "試行錯誤",
+      "meaning": "চেষ্টা ও ভুলের মাধ্যমে সঠিক উপায় বের করা",
+      "meaningEn": "Trial and error",
+      "kunyomi": "",
+      "onyomi": "しこうさくご",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "試行錯誤を繰り返す",
+          "reading": "しこうさくごをくりかえす",
+          "meaning": "repeat trial and error"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2679,
+      "kanji": "右往左往",
+      "meaning": "কী করা উচিত বুঝতে না পেরে ছোটাছুটি করা বা দিশেহারা হওয়া",
+      "meaningEn": "Moving about in confusion, Going back and forth",
+      "kunyomi": "",
+      "onyomi": "うおうさおう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "右往左往する",
+          "reading": "うおうさおうする",
+          "meaning": "run around in utter confusion"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2680,
+      "kanji": "単身赴任",
+      "meaning": "পরিবারকে পেছনে ফেলে একা অন্য শহরে গিয়ে চাকরি করা",
+      "meaningEn": "Taking up a post in another city away from one's family",
+      "kunyomi": "",
+      "onyomi": "たんしんふにん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "家族を残して単身赴任する。",
+          "reading": "かぞくをのこしてたんしんふにんする。",
+          "meaning": "Leave family behind and move for work."
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2681,
+      "kanji": "自信喪失",
+      "meaning": "নিজের ওপর থেকে আত্মবিশ্বাস হারিয়ে ফেলা",
+      "meaningEn": "Loss of confidence",
+      "kunyomi": "",
+      "onyomi": "じしんそうしつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "自信喪失する",
+          "reading": "じしんそうしつする",
+          "meaning": "lose one's confidence"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2682,
+      "kanji": "質実剛健",
+      "meaning": "সাদাসিধে কিন্তু শক্তিশালী ও মার্জিত (গঠন বা ডিজাইন)",
+      "meaningEn": "Simplicity and sturdiness",
+      "kunyomi": "",
+      "onyomi": "しつじつごうけん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "質実剛健なデザイン",
+          "reading": "しつじつごうけんなデザイン",
+          "meaning": "sturdy and unadorned design"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2683,
+      "kanji": "亭主関白",
+      "meaning": "পরিবারে একচ্ছত্র আধিপত্য বিস্তারকারী স্বামী",
+      "meaningEn": "A domineering husband",
+      "kunyomi": "",
+      "onyomi": "ていしゅかんぱく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "かかあ天下",
+          "reading": "かかあでんか",
+          "meaning": "petticoat government, henpecked husband's household"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2684,
+      "kanji": "油断大敵",
+      "meaning": "অসাবধানতা বা অতিরিক্ত আত্মবিশ্বাস সবচেয়ে বড় শত্রু",
+      "meaningEn": "Overconfidence is our biggest enemy",
+      "kunyomi": "",
+      "onyomi": "ゆだんたいてき",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "油断すると失敗する。",
+          "reading": "ゆだんするとしっぱいする。",
+          "meaning": "If you are careless, you will fail."
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2685,
+      "kanji": "暗中模索",
+      "meaning": "অন্ধকারে হাতড়ে হাতড়ে উপায় বা পথ খোঁজা",
+      "meaningEn": "Groping in the dark, Searching blindly",
+      "kunyomi": "",
+      "onyomi": "あんちゅうもさく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "暗中模索する",
+          "reading": "あんちゅうもさくする",
+          "meaning": "grope in the dark for a solution"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2686,
+      "kanji": "臨機応変",
+      "meaning": "পরিস্থিতি অনুযায়ী তাৎক্ষণিক সঠিক সিদ্ধান্ত নেওয়া",
+      "meaningEn": "Adapting to circumstances, Ad hoc measures",
+      "kunyomi": "",
+      "onyomi": "りんきおうへん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "臨機応変に対応する",
+          "reading": "りんきおうへんにたいおうする",
+          "meaning": "respond flexibly to the situation"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2687,
+      "kanji": "悪戦苦闘",
+      "meaning": "কঠিন পরিস্থিতিতে তীব্র সংগ্রাম করা",
+      "meaningEn": "Struggling hard against adversity",
+      "kunyomi": "",
+      "onyomi": "あくせんくとう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "悪戦苦闘する",
+          "reading": "あくせんくとうする",
+          "meaning": "put up a hard fight"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2688,
+      "kanji": "一喜一憂",
+      "meaning": "কখনো আনন্দ আবার কখনো উদ্বেগে ভোগা",
+      "meaningEn": "Alternation between joy and despair",
+      "kunyomi": "",
+      "onyomi": "いっきいちゆう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "他人の言動に一喜一憂する",
+          "reading": "たにんのげんどうにいっきいちゆうする",
+          "meaning": "fluctuate between joy and worry based on others' words and deeds"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2689,
+      "kanji": "不法投棄",
+      "meaning": "বেআইনিভাবে আবর্জনা বা জিনিসপত্র ফেলা",
+      "meaningEn": "Illegal dumping",
+      "kunyomi": "",
+      "onyomi": "ふほうとうき",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "不法投棄は罰せられます。",
+          "reading": "ふほうとうきはばっせられます。",
+          "meaning": "Illegal dumping is punishable."
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2690,
+      "kanji": "自暴自棄",
+      "meaning": "নিরাশ হয়ে নিজের প্রতি যত্ন বা আশা ছেড়ে দেওয়া",
+      "meaningEn": "Desperation, Giving up on oneself",
+      "kunyomi": "",
+      "onyomi": "じぼうじき",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "自暴自棄になる",
+          "reading": "じぼうじきになる",
+          "meaning": "become desperate and reckless"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2691,
+      "kanji": "感慨無量",
+      "meaning": "অসীম আবেগ বা স্মৃতিকাতরতায় মন ভরে যাওয়া",
+      "meaningEn": "Filled with deep emotion",
+      "kunyomi": "",
+      "onyomi": "かんがいむりょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "優勝できて感慨無量だ。",
+          "reading": "ゆうしょうできてかんがいむりょうだ。",
+          "meaning": "I am filled with deep emotion to have won the championship."
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2692,
+      "kanji": "情状酌量",
+      "meaning": "অপরাধের পেছনের পরিস্থিতি বিবেচনা করে লঘু শাস্তি দেওয়া",
+      "meaningEn": "Making allowances for extenuating circumstances",
+      "kunyomi": "",
+      "onyomi": "じょうじょうしゃくりょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "情状酌量の余地がある。",
+          "reading": "じょうじょうしゃくりょうのよちがある。",
+          "meaning": "There are extenuating circumstances."
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2693,
+      "kanji": "支離滅裂",
+      "meaning": "সম্পূর্ণ এলোমেলো বা অসংলগ্ন",
+      "meaningEn": "Incoherent, Disjointed",
+      "kunyomi": "",
+      "onyomi": "しりめつれつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "支離滅裂な言動",
+          "reading": "しりめつれつなげんどう",
+          "meaning": "incoherent speech and behavior"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2694,
+      "kanji": "美辞麗句",
+      "meaning": "মনোরম কিন্তু ফাঁপা বা আলংকারিক শব্দমালা",
+      "meaningEn": "Flowery language, Fine words",
+      "kunyomi": "",
+      "onyomi": "びじれいく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "美辞麗句を並べる",
+          "reading": "びじれいくをならべる",
+          "meaning": "use flowery language"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2695,
+      "kanji": "五里霧中",
+      "meaning": "কী করা উচিত বা পরিস্থিতি কী তা একদম বুঝতে না পারা",
+      "meaningEn": "Lost in a fog, Losing one's bearings",
+      "kunyomi": "",
+      "onyomi": "ごりむちゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "どうしたらいいかわからず、五里霧中の状態だ。",
+          "reading": "どうしたらいいかわからず、ごりむちゅうのじょうたいだ。",
+          "meaning": "Not knowing what to do, I am completely in the dark."
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2696,
+      "kanji": "新陳代謝",
+      "meaning": "মেটাবলিজম বা পুরনো জিনিস বদলে নতুন আসার প্রক্রিয়া",
+      "meaningEn": "Metabolism, Renewal",
+      "kunyomi": "",
+      "onyomi": "しんちんたいしゃ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "新陳代謝を高める",
+          "reading": "しんちんたいしゃを高める",
+          "meaning": "boost metabolism / promote renewal"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2697,
+      "kanji": "一網打尽",
+      "meaning": "একবারে অপরাধী চক্র বা শত্রুদের সবাইকে ধরে ফেলা",
+      "meaningEn": "Catching a whole gang at once, Rounding up",
+      "kunyomi": "",
+      "onyomi": "いちもうだじん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "害虫を一網打尽にする",
+          "reading": "がいちゅうを一網打尽にする",
+          "meaning": "wipe out pests all at once"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2698,
+      "kanji": "冠婚葬祭",
+      "meaning": "জন্ম, বিবাহ, অন্ত্যেষ্টিক্রিয়া ইত্যাদির সামাজিক অনুষ্ঠানসমূহ",
+      "meaningEn": "Ceremonial occasions (rites of passage)",
+      "kunyomi": "",
+      "onyomi": "かんこんそうさい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "冠婚葬祭のガイドブック",
+          "reading": "かんこんそうさいのガイドブック",
+          "meaning": "guidebook for ceremonial occasions"
+        }
+      ],
+      "examples": []
+    }
+  ]
+}

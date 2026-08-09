@@ -1,0 +1,263 @@
+{
+  "id": 6,
+  "lesson": 2,
+  "title": "Day 6 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "つうちょう",
+      "kanji": "通帳",
+      "romaji": "tsūchō",
+      "english": "Bank book",
+      "bangla": "ব্যাংকের বই"
+    },
+    {
+      "id": 2,
+      "jp": "（キャッシュ）カード",
+      "kanji": "（キャッシュ）カード",
+      "romaji": "(kyasshu) kādo",
+      "english": "Bank / cash card",
+      "bangla": "ব্যাংকের ডেবিট কার্ড"
+    },
+    {
+      "id": 3,
+      "jp": "はんこ／いんかん",
+      "kanji": "はんこ／印鑑",
+      "romaji": "hanko / inkan",
+      "english": "One's seal",
+      "bangla": "সিল মোহর"
+    },
+    {
+      "id": 4,
+      "jp": "サイン",
+      "kanji": "サイン",
+      "romaji": "sain",
+      "english": "Signature",
+      "bangla": "স্বাক্ষর"
+    },
+    {
+      "id": 5,
+      "jp": "せんえんさつ",
+      "kanji": "千円札",
+      "romaji": "sen'ensatsu",
+      "english": "Thousand yen bill",
+      "bangla": "১ হাজার ইয়েন নোট"
+    },
+    {
+      "id": 6,
+      "jp": "しへい／おさつ",
+      "kanji": "紙幣／お札",
+      "romaji": "shihei / osatsu",
+      "english": "Bill",
+      "bangla": "ব্যাংক নোট"
+    },
+    {
+      "id": 7,
+      "jp": "ひゃくえんだま",
+      "kanji": "百円玉",
+      "romaji": "hyaku'endama",
+      "english": "Hundred yen coin",
+      "bangla": "১০০ ইয়েন পয়সা"
+    },
+    {
+      "id": 8,
+      "jp": "こうか",
+      "kanji": "硬貨",
+      "romaji": "kōka",
+      "english": "Coin",
+      "bangla": "পয়সা/ কয়েন"
+    },
+    {
+      "id": 9,
+      "jp": "おかねをためる／ちょきんする",
+      "kanji": "お金を貯める／貯金する",
+      "romaji": "okane o tameru / chokin suru",
+      "english": "Save",
+      "bangla": "টাকা সঞ্চয় করা"
+    },
+    {
+      "id": 10,
+      "jp": "よきんする",
+      "kanji": "預金する",
+      "romaji": "yokin suru",
+      "english": "Put money in a bank account",
+      "bangla": "ব্যাংকে টাকা রাখা"
+    },
+    {
+      "id": 11,
+      "jp": "ぎんこうにおかねをあずける",
+      "kanji": "銀行にお金を預ける",
+      "romaji": "ginkō ni okane o azukeru",
+      "english": "Put money in a bank account",
+      "bangla": "ব্যাংকে টাকা রাখা"
+    },
+    {
+      "id": 12,
+      "jp": "きゅうりょうをひきだす／おろす",
+      "kanji": "給料を引き出す／下ろす",
+      "romaji": "kyūryō o hikidasu / orosu",
+      "english": "Withdraw (some of) one's pay",
+      "bangla": "বেতন উত্তোলন করা"
+    },
+    {
+      "id": 13,
+      "jp": "つうちょうきにゅうをする",
+      "kanji": "通帳記入をする",
+      "romaji": "tsūchō kinyū o suru",
+      "english": "Update a bankbook",
+      "bangla": "ব্যাংক বই আপডেট করা"
+    },
+    {
+      "id": 14,
+      "jp": "つうちょうにきにゅうする",
+      "kanji": "通帳に記入する",
+      "romaji": "tsūchō ni kinyū suru",
+      "english": "Update a bankbook",
+      "bangla": "ব্যাংক বই আপডেট করা"
+    },
+    {
+      "id": 15,
+      "jp": "あんしょうばんごう",
+      "kanji": "暗証番号",
+      "romaji": "anshō bangō",
+      "english": "PIN (Personal Identification number)",
+      "bangla": "পিন নাম্বার"
+    },
+    {
+      "id": 16,
+      "jp": "ぎんこうのほんてん",
+      "kanji": "銀行の本店",
+      "romaji": "ginkō no honten",
+      "english": "The main branch office of a bank",
+      "bangla": "ব্যাংকের প্রধান শাখা"
+    },
+    {
+      "id": 17,
+      "jp": "ぎんこうのしてん",
+      "kanji": "銀行の支店",
+      "romaji": "ginkō no shiten",
+      "english": "A branch office of a bank",
+      "bangla": "ব্যাংকের শাখা অফিস"
+    },
+    {
+      "id": 18,
+      "jp": "こうざをひらく",
+      "kanji": "口座を開く",
+      "romaji": "kōza o hiraku",
+      "english": "Open an account",
+      "bangla": "ব্যাংক হিসাব খোলা"
+    },
+    {
+      "id": 19,
+      "jp": "やちんをふりこむ",
+      "kanji": "家賃を振り込む",
+      "romaji": "yachin o furikomu",
+      "english": "Transfer a money rent",
+      "bangla": "বাসাভাড়া ব্যাংকের মাধ্যমে প্রদান করা"
+    },
+    {
+      "id": 20,
+      "jp": "ふりこみ",
+      "kanji": "振り込み",
+      "romaji": "furikomi",
+      "english": "Bank transfer",
+      "bangla": "ব্যাংকের মাধ্যমে টাকা লেনদেন"
+    },
+    {
+      "id": 21,
+      "jp": "こうきょうりょうきんをしはらう",
+      "kanji": "公共料金を支払う",
+      "romaji": "kōkyō ryōkin o shiharau",
+      "english": "Pay the utility charges",
+      "bangla": "উপযোগ বিল পরিশোধ করা"
+    },
+    {
+      "id": 22,
+      "jp": "しはらい",
+      "kanji": "支払い",
+      "romaji": "shiharai",
+      "english": "Payment",
+      "bangla": "পরিশোধ"
+    },
+    {
+      "id": 23,
+      "jp": "しょうひんのだいきんをはらう",
+      "kanji": "商品の代金を払う",
+      "romaji": "shōhin no daikin o harau",
+      "english": "Pay the bill by bank transfer",
+      "bangla": "পণ্য দ্রব্যের মূল্য ব্যাংকের মাধ্যমে পরিশোধ করা"
+    },
+    {
+      "id": 24,
+      "jp": "まどぐちでりょうがえをする",
+      "kanji": "窓口で両替をする",
+      "romaji": "madoguchi de ryōgae o suru",
+      "english": "Break a bill at the bank counter",
+      "bangla": "ব্যাংকের কাউন্টারের মাধ্যমে টাকা ভাঙ্গানো"
+    },
+    {
+      "id": 25,
+      "jp": "そうきんする",
+      "kanji": "送金する",
+      "romaji": "sōkin suru",
+      "english": "Remit",
+      "bangla": "টাকা পাঠানো"
+    },
+    {
+      "id": 26,
+      "jp": "しおくりする",
+      "kanji": "仕送りする",
+      "romaji": "shiokuri suru",
+      "english": "Monthly allowance",
+      "bangla": "মাসিক ভাতা"
+    },
+    {
+      "id": 27,
+      "jp": "てすうりょうがかかる",
+      "kanji": "手数料がかかる",
+      "romaji": "tesūryō ga kakaru",
+      "english": "Incur handling charge",
+      "bangla": "হস্তান্তর চার্জ বহন করা"
+    },
+    {
+      "id": 28,
+      "jp": "あてな",
+      "kanji": "宛名",
+      "romaji": "atena",
+      "english": "Address",
+      "bangla": "প্রাপকের ঠিকানা"
+    },
+    {
+      "id": 29,
+      "jp": "さしだしにんめい",
+      "kanji": "差出人名",
+      "romaji": "sashidashinin mei",
+      "english": "Sender",
+      "bangla": "প্রেরকের ঠিকানা"
+    },
+    {
+      "id": 30,
+      "jp": "てがみをそくたつですだす",
+      "kanji": "手紙を速達で出す",
+      "romaji": "tegami o sokutatsu de dasu",
+      "english": "Send a letter by express mail",
+      "bangla": "ই,এম,এস, এর মাধ্যমে চিঠি পাঠানো"
+    },
+    {
+      "id": 31,
+      "jp": "こづうま",
+      "kanji": "小包",
+      "romaji": "kozutsumi",
+      "english": "Parcel",
+      "bangla": "পার্সেল"
+    },
+    {
+      "id": 32,
+      "jp": "そうりょうがかかる",
+      "kanji": "送料がかかる",
+      "romaji": "sōryō ga kakaru",
+      "english": "Incur shipping charge",
+      "bangla": "পরিবহন চার্জ বহন করা"
+    }
+  ]
+}

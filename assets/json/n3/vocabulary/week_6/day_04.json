@@ -1,0 +1,287 @@
+{
+  "id":22,
+  "lesson": 35,
+  "title": "Day 4 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "りそうのひとにであう",
+      "kanji": "理想の人に出会う",
+      "romaji": "risō no hito ni deau",
+      "english": "Meet an ideal person",
+      "bangla": "আদর্শ ব্যক্তির সাথে দেখা করা"
+    },
+    {
+      "id": 2,
+      "jp": "であい",
+      "kanji": "出会い",
+      "romaji": "deai",
+      "english": "An encounter (n)",
+      "bangla": "সম্মুখীন / সাক্ষাৎ"
+    },
+    {
+      "id": 3,
+      "jp": "きゃくをでむかえる",
+      "kanji": "客を迎える",
+      "romaji": "kyaku o demukaeru",
+      "english": "Meet the guests",
+      "bangla": "গ্রাহকের সাথে দেখা করা"
+    },
+    {
+      "id": 4,
+      "jp": "でむかえ",
+      "kanji": "迎え",
+      "romaji": "demukae",
+      "english": "Meeting someone (n)",
+      "bangla": "কারো সাথে দেখা করা"
+    },
+    {
+      "id": 5,
+      "jp": "みおくる",
+      "kanji": "見送る",
+      "romaji": "miokuru",
+      "english": "See off",
+      "bangla": "বিদায় দেওয়া"
+    },
+    {
+      "id": 6,
+      "jp": "みおくり",
+      "kanji": "見送り",
+      "romaji": "miokuri",
+      "english": "Send-off",
+      "bangla": "বিদায় সংবর্ধনা"
+    },
+    {
+      "id": 7,
+      "jp": "そらをみあげる",
+      "kanji": "空を見上げる",
+      "romaji": "sora o miageru",
+      "english": "Look up at the sky",
+      "bangla": "আকাশের দিকে তাকাও"
+    },
+    {
+      "id": 8,
+      "jp": "とおりをみおろす",
+      "kanji": "通りを見下ろす",
+      "romaji": "tōri o miorosu",
+      "english": "Look down at the street",
+      "bangla": "রাস্তার দিকে তাকাও"
+    },
+    {
+      "id": 9,
+      "jp": "きゅうにたちどまる",
+      "kanji": "急に立ち止まる",
+      "romaji": "kyū ni tachidomaru",
+      "english": "Suddenly stop walking",
+      "bangla": "হঠাৎ হাঁটা বন্ধ করা"
+    },
+    {
+      "id": 10,
+      "jp": "ソファからたちあがる",
+      "kanji": "ソファから立ち上がる",
+      "romaji": "sofa kara tachiagaru",
+      "english": "Get up off the couch",
+      "bangla": "সোফা থেকে উঠে দাঁড়ানো"
+    },
+    {
+      "id": 11,
+      "jp": "てらのまえをとおりかかる",
+      "kanji": "寺の前を通りかかる",
+      "romaji": "tera no mae o tōrikakaru",
+      "english": "Walk by the temple",
+      "bangla": "মন্দিরের সামনে দিয়ে যাওয়া"
+    },
+    {
+      "id": 12,
+      "jp": "ゆうびんきょくをとおりすぎる",
+      "kanji": "郵便局を通り過ぎる",
+      "romaji": "yūbinkyoku o tōrisugiru",
+      "english": "Pass by the post office",
+      "bangla": "পোস্ট অফিস অতিক্রম করে যাওয়া"
+    },
+    {
+      "id": 13,
+      "jp": "となりのひとにはなしかける",
+      "kanji": "隣の人に話かける",
+      "romaji": "tonari no hito ni hanashikakeru",
+      "english": "Talk to the person sitting next to me",
+      "bangla": "পাশের ব্যক্তির সাথে কথা বলা"
+    },
+    {
+      "id": 14,
+      "jp": "たなかさんとはなしあう",
+      "kanji": "田中さんと話し合う",
+      "romaji": "Tanaka-san to hanashiau",
+      "english": "Discuss with Tanaka-san",
+      "bangla": "মিঃ তানাকার সাথে আলোচনা করা"
+    },
+    {
+      "id": 15,
+      "jp": "はなしめい",
+      "kanji": "話し合い",
+      "romaji": "hanashiai",
+      "english": "Discussion",
+      "bangla": "আলোচনা"
+    },
+    {
+      "id": 16,
+      "jp": "なかむらさんとしりあう",
+      "kanji": "中村さんと知り合う",
+      "romaji": "Nakamura-san to shiriau",
+      "english": "Get to know Nakamura-san",
+      "bangla": "মিঃ নাকামুরার সাথে পরিচিত হওয়া"
+    },
+    {
+      "id": 17,
+      "jp": "しりあう",
+      "kanji": "知り合う",
+      "romaji": "shiriau",
+      "english": "Acquaintance (n)",
+      "bangla": "পরিচিত"
+    },
+    {
+      "id": 18,
+      "jp": "えきでまちあわせる",
+      "kanji": "駅で待ち合わせる",
+      "romaji": "eki de machiawaseru",
+      "english": "Meet up at the station",
+      "bangla": "স্টেশনে সাক্ষাৎ করা"
+    },
+    {
+      "id": 19,
+      "jp": "まちあわせ",
+      "kanji": "待ち合わせ",
+      "romaji": "machiawase",
+      "english": "Meeting",
+      "bangla": "সাক্ষাৎ"
+    },
+    {
+      "id": 20,
+      "jp": "でんわでといあわせる",
+      "kanji": "電話で問い合わせる",
+      "romaji": "denwa de toiawaseru",
+      "english": "Inquire by phone",
+      "bangla": "ফোন দিয়ে যোগাযোগ করা"
+    },
+    {
+      "id": 21,
+      "jp": "といあわせ",
+      "kanji": "問い合わせ",
+      "romaji": "toiawase",
+      "english": "Inquire",
+      "bangla": "জিজ্ঞাসা করা/অনুসন্ধান করা"
+    },
+    {
+      "id": 22,
+      "jp": "りょこうがいしゃにもうしこむ",
+      "kanji": "旅行会社に申し込む",
+      "romaji": "ryokō gaisha ni mōshikomu",
+      "english": "Ask a travel agent to arrange a trip",
+      "bangla": "ট্র্যাভেল এজেন্সিতে ভ্রমণের জন্য আবেদন করা"
+    },
+    {
+      "id": 23,
+      "jp": "もうしこみ",
+      "kanji": "申し込み",
+      "romaji": "mōshikomi",
+      "english": "Application",
+      "bangla": "আবেদন"
+    },
+    {
+      "id": 24,
+      "jp": "もうしこみをしめきる",
+      "kanji": "申し込みを締め切る",
+      "romaji": "mōshikomi o shimekiru",
+      "english": "No longer accept application",
+      "bangla": "আবেদনের সময় শেষ"
+    },
+    {
+      "id": 25,
+      "jp": "しめきり",
+      "kanji": "締め切り",
+      "romaji": "shimekiri",
+      "english": "Deadline",
+      "bangla": "সময়সীমা / শেষ তারিখ"
+    },
+    {
+      "id": 26,
+      "jp": "もうしこみをうける",
+      "kanji": "申し込みを受ける",
+      "romaji": "mōshikomi o ukeru",
+      "english": "Accept application",
+      "bangla": "আবেদন গ্রহণ করা"
+    },
+    {
+      "id": 27,
+      "jp": "うけつけ",
+      "kanji": "受付",
+      "romaji": "uketsuke",
+      "english": "Reception",
+      "bangla": "অভর্থনা / রিসিপশন"
+    },
+    {
+      "id": 28,
+      "jp": "にもつをうけとる",
+      "kanji": "荷物を受け取る",
+      "romaji": "nimotsu o uketoru",
+      "english": "Receive a parcel",
+      "bangla": "পার্সেল গ্রহণ করা"
+    },
+    {
+      "id": 29,
+      "jp": "うけとり",
+      "kanji": "受け取り",
+      "romaji": "uketori",
+      "english": "Receipt",
+      "bangla": "গ্রহণ"
+    },
+    {
+      "id": 30,
+      "jp": "でんちをとりかえる",
+      "kanji": "電池を取り替える",
+      "romaji": "denchi o torikaeru",
+      "english": "Change the battery",
+      "bangla": "ব্যাটারি পরিবর্তন করা"
+    },
+    {
+      "id": 31,
+      "jp": "やくをとりけす",
+      "kanji": "予約を取り消す",
+      "romaji": "yaku o torikesu",
+      "english": "Cancel a reservation",
+      "bangla": "আগাম বুকিং বাতিল করা"
+    },
+    {
+      "id": 32,
+      "jp": "とりけし",
+      "kanji": "取り消し",
+      "romaji": "torikeshi",
+      "english": "Cancellation",
+      "bangla": "বাতিল"
+    },
+    {
+      "id": 33,
+      "jp": "CDをとりだす",
+      "kanji": "CDを取り出す",
+      "romaji": "CD o toridasu",
+      "english": "Take out CD",
+      "bangla": "সিডি সরানো"
+    },
+    {
+      "id": 34,
+      "jp": "こどもがとびだす",
+      "kanji": "子供が飛び出す",
+      "romaji": "kodomo ga tobidasu",
+      "english": "A kid runs out on the street",
+      "bangla": "বাচ্চা রাস্তায় দৌড়াদৌড়ি করা"
+    },
+    {
+      "id": 35,
+      "jp": "プールにとびこむ",
+      "kanji": "プールに飛び込む",
+      "romaji": "pūru ni tobikomu",
+      "english": "Jump into the swimming pool",
+      "bangla": "পুলের পানিতে ঝাপ দেওয়া"
+    }
+  ]
+}

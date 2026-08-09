@@ -1,0 +1,78 @@
+{
+  "week": 3,
+  "title": "第3週",
+  "theme": "訓読みを覚えよう",
+  "themeEn": "Kun-readings (Verbs)",
+  "themeBn": "কুন-ইওমি (ক্রিয়াপদ)",
+  "jlptLevel": "N1",
+  "totalDays": 6,
+  "totalKanji": 102,
+  "days": [
+    {
+      "lessonId": 91,
+      "day": 1,
+      "title": "育つ・育てる",
+      "titleEn": "Sodatsu & Sodateru",
+      "titleBn": "সোডাৎসু এবং সোডাতেরু",
+      "kanjiStart": 1541,
+      "kanjiEnd": 1575,
+      "kanjiCount": 35,
+      "file": "week_3/day_01.json"
+    },
+    {
+      "lessonId": 92,
+      "day": 2,
+      "title": "伸びる・伸ばす",
+      "titleEn": "Nobiru & Nobasu",
+      "titleBn": "নোবিরু এবং নোবাসু",
+      "kanjiStart": 1576,
+      "kanjiEnd": 1608,
+      "kanjiCount": 33,
+      "file": "week_3/day_02.json"
+    },
+    {
+      "lessonId": 93,
+      "day": 3,
+      "title": "転がる・転がす",
+      "titleEn": "Korogaru & Korogasu",
+      "titleBn": "কোরোগারু এবং কোরোগাসু",
+      "kanjiStart": 1609,
+      "kanjiEnd": 1642,
+      "kanjiCount": 34,
+      "file": "week_3/day_03.json"
+    },
+    {
+      "lessonId": 94,
+      "day": 4,
+      "title": "伴う・狂う・誓う",
+      "titleEn": "Tomonau, Kuruu & Chikau",
+      "titleBn": "তোমোনাউ, কুরুউ এবং চিকাউ",
+      "kanjiStart": 1643,
+      "kanjiEnd": 1677,
+      "kanjiCount": 35,
+      "file": "week_3/day_04.json"
+    },
+    {
+      "lessonId": 95,
+      "day": 5,
+      "title": "縛る・絞る・殴る",
+      "titleEn": "Shibaru, Shiboru & Naguru",
+      "titleBn": "শিবালু, শিবোরু এবং নাগুরু",
+      "kanjiStart": 1678,
+      "kanjiEnd": 1711,
+      "kanjiCount": 34,
+      "file": "week_3/day_05.json"
+    },
+    {
+      "lessonId": 96,
+      "day": 6,
+      "title": "用いる・率いる・悔いる",
+      "titleEn": "Mochiiru, Hikiiru & Kuiiru",
+      "titleBn": "মোচীইরু, হিকীইরু এবং কুইইরু",
+      "kanjiStart": 1712,
+      "kanjiEnd": 1747,
+      "kanjiCount": 36,
+      "file": "week_3/day_06.json"
+    }
+  ]
+}

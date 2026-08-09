@@ -1,0 +1,287 @@
+{
+  "id": 5,
+  "lesson": 3,
+  "title": "Day 5 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "えんかいをひらく",
+      "kanji": "宴会を開く",
+      "romaji": "enkai o hiraku",
+      "english": "Hold a party",
+      "bangla": "পার্টি করা"
+    },
+    {
+      "id": 2,
+      "jp": "のみかい",
+      "kanji": "飲み会",
+      "romaji": "nomikai",
+      "english": "Drinking party",
+      "bangla": "পান করার পার্টি"
+    },
+    {
+      "id": 3,
+      "jp": "そうべつかい",
+      "kanji": "送別会",
+      "romaji": "sōbetsukai",
+      "english": "A farewell party",
+      "bangla": "বিদায় অনুষ্ঠান"
+    },
+    {
+      "id": 4,
+      "jp": "かんげいかい",
+      "kanji": "歓迎会",
+      "romaji": "kangeikai",
+      "english": "Welcome party",
+      "bangla": "স্বাগত / বরণ অনুষ্ঠান"
+    },
+    {
+      "id": 5,
+      "jp": "のみほうだい",
+      "kanji": "飲み放題",
+      "romaji": "nomihōdai",
+      "english": "All you can drink",
+      "bangla": "যত ইচ্ছা পান করা যাবে"
+    },
+    {
+      "id": 6,
+      "jp": "たべほうだい",
+      "kanji": "食べ放題",
+      "romaji": "tabehōdai",
+      "english": "All you can eat",
+      "bangla": "যত ইচ্ছা খাওয়া যাবে"
+    },
+    {
+      "id": 7,
+      "jp": "（お）さけをつぐ",
+      "kanji": "（お）酒を注ぐ",
+      "romaji": "(o)sake o tsugu",
+      "english": "Pour sake into a glass",
+      "bangla": "গ্লাসে পানীয় ঢালা"
+    },
+    {
+      "id": 8,
+      "jp": "おゆをそそぐ",
+      "kanji": "お湯を注ぐ",
+      "romaji": "oyu o sosogu",
+      "english": "Pour hot water",
+      "bangla": "গরম পানি ঢালা"
+    },
+    {
+      "id": 9,
+      "jp": "かんぱいする",
+      "kanji": "乾杯する",
+      "romaji": "kanpai suru",
+      "english": "Toast",
+      "bangla": "চিয়ার্স"
+    },
+    {
+      "id": 10,
+      "jp": "もりあがる",
+      "kanji": "盛り上がる",
+      "romaji": "moriagaru",
+      "english": "Come to life",
+      "bangla": "উত্তেজিত হওয়া"
+    },
+    {
+      "id": 11,
+      "jp": "うちがもりあがる",
+      "kanji": "打ちが盛り上がる",
+      "romaji": "uchi ga moriagaru",
+      "english": "A mound of dirt",
+      "bangla": "মাটি উঁচু হয়ে স্তূপাকার হওয়া"
+    },
+    {
+      "id": 12,
+      "jp": "ビールのあわ",
+      "kanji": "ビールの泡",
+      "romaji": "bīru no awa",
+      "english": "The head of the beer",
+      "bangla": "বিয়ারের ফেনা"
+    },
+    {
+      "id": 13,
+      "jp": "あふれる",
+      "kanji": "溢れる",
+      "romaji": "afureru",
+      "english": "Overflow",
+      "bangla": "উপচে পড়া"
+    },
+    {
+      "id": 14,
+      "jp": "こぼす",
+      "kanji": "零す",
+      "romaji": "kobosu",
+      "english": "Spill",
+      "bangla": "ছিটকে পড়া"
+    },
+    {
+      "id": 15,
+      "jp": "こぼれる",
+      "kanji": "零れる",
+      "romaji": "koboreru",
+      "english": "Overflow",
+      "bangla": "উপচে পড়া"
+    },
+    {
+      "id": 16,
+      "jp": "ビールをいっきにのむ",
+      "kanji": "ビールを一気に飲む",
+      "romaji": "bīru o ikki ni nomu",
+      "english": "Down a mug of beer in one gulp",
+      "bangla": "এক নিশ্বাসে বিয়ার পান করা"
+    },
+    {
+      "id": 17,
+      "jp": "ウエスキーのみずわり",
+      "kanji": "ウイスキーの水割り",
+      "romaji": "uisukī no mizuwari",
+      "english": "Whisky and water",
+      "bangla": "হুইস্কিও পানির মিশ্রণ"
+    },
+    {
+      "id": 18,
+      "jp": "（お）つまみのチーズ",
+      "kanji": "（お）つまみのチーズ",
+      "romaji": "(o)tsumami no chīzu",
+      "english": "Cheese for snacking",
+      "bangla": "নাস্তার জন্য পনির"
+    },
+    {
+      "id": 19,
+      "jp": "おさけによう",
+      "kanji": "お酒に酔う",
+      "romaji": "osake ni yō",
+      "english": "Get drunk",
+      "bangla": "মাতাল হওয়া"
+    },
+    {
+      "id": 20,
+      "jp": "よっぱらう",
+      "kanji": "酔っ払う",
+      "romaji": "yopparau",
+      "english": "Get drunk",
+      "bangla": "মাতাল হওয়া"
+    },
+    {
+      "id": 21,
+      "jp": "よっぱらい",
+      "kanji": "酔っ払い",
+      "romaji": "yopparai",
+      "english": "A drunk",
+      "bangla": "মাতাল"
+    },
+    {
+      "id": 22,
+      "jp": "あばれる",
+      "kanji": "暴れる",
+      "romaji": "abareru",
+      "english": "Get out-of-control",
+      "bangla": "নিয়ন্ত্রণহীন হওয়া"
+    },
+    {
+      "id": 23,
+      "jp": "にぎやかな",
+      "kanji": "賑やかな",
+      "romaji": "nigiyaka na",
+      "english": "Lively",
+      "bangla": "জমজমাট পূর্ণ"
+    },
+    {
+      "id": 24,
+      "jp": "やかましい",
+      "kanji": "喧しい",
+      "romaji": "yakamashī",
+      "english": "Noisy",
+      "bangla": "গোলযোগ পূর্ণ"
+    },
+    {
+      "id": 25,
+      "jp": "さわがしい",
+      "kanji": "騒がしい",
+      "romaji": "sawagashī",
+      "english": "Be making noise",
+      "bangla": "গোলযোগ করা"
+    },
+    {
+      "id": 26,
+      "jp": "さわぐ",
+      "kanji": "騒ぐ",
+      "romaji": "sawagu",
+      "english": "Make merry",
+      "bangla": "আনন্দ করা"
+    },
+    {
+      "id": 27,
+      "jp": "そうぞうしい",
+      "kanji": "騒々しい",
+      "romaji": "sōzōshī",
+      "english": "Noisy",
+      "bangla": "গোলযোগ পূর্ণ"
+    },
+    {
+      "id": 28,
+      "jp": "たばこのけむり",
+      "kanji": "タバコの煙",
+      "romaji": "tabako no kemuri",
+      "english": "Cigarette smoke",
+      "bangla": "সিগারেটের ধোঁয়া"
+    },
+    {
+      "id": 29,
+      "jp": "けむい／けむたい",
+      "kanji": "煙い／煙たい",
+      "romaji": "kemui / kemutai",
+      "english": "Smoky",
+      "bangla": "ধোঁয়াটে"
+    },
+    {
+      "id": 30,
+      "jp": "ガラスをわる",
+      "kanji": "ガラスを割る",
+      "romaji": "garasu o waru",
+      "english": "Break the glass",
+      "bangla": "গ্লাস ভাঙ্গা"
+    },
+    {
+      "id": 31,
+      "jp": "ガラスがわれる",
+      "kanji": "ガラスが割れる",
+      "romaji": "garasu ga wareru",
+      "english": "A glass breaks",
+      "bangla": "গ্লাস ভেঙে গেছে"
+    },
+    {
+      "id": 32,
+      "jp": "ビールびんをたおす",
+      "kanji": "ビール瓶を倒す",
+      "romaji": "bīrubin o taosu",
+      "english": "Knock the bottle of beer over",
+      "bangla": "বিয়ারের বোতল হেলানো"
+    },
+    {
+      "id": 33,
+      "jp": "ビールびんがたおれる",
+      "kanji": "ビール瓶が倒れる",
+      "romaji": "bīrubin ga taoreru",
+      "english": "A beer bottle falls over",
+      "bangla": "বিয়ারের বোতল পরে যাওয়া"
+    },
+    {
+      "id": 34,
+      "jp": "ほかのきゃくめいわくをかける",
+      "kanji": "他の客に迷惑をかける",
+      "romaji": "hoka no kyaku ni meiwaku o kakeru",
+      "english": "Cause other customers trouble",
+      "bangla": "অন্য ক্রেতাকে বিরক্ত করা"
+    },
+    {
+      "id": 35,
+      "jp": "ほかのきゃくめいわくがかかる",
+      "kanji": "他の客に迷惑がかかる",
+      "romaji": "hoka no kyaku ni meiwaku ga kakaru",
+      "english": "Cause someone trouble",
+      "bangla": "অন্য ক্রেতারা বিরক্ত হওয়া"
+    }
+  ]
+}

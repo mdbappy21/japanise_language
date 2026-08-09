@@ -1,0 +1,190 @@
+{  "id": 14,
+  "lesson": 14,
+  "title": "Day 2 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "おくにはどちらですか",
+      "kanji": "お国はどちらですか",
+      "romaji": "okuni wa dochira desu ka",
+      "english": "Where is your country",
+      "bangla": "আপনাদের দেশ কোথায়?"
+    },
+    {
+      "id": 2,
+      "jp": "おううまれはどちらですか",
+      "kanji": "お生まれはどちらですか",
+      "romaji": "oumare wa dochira desu ka",
+      "english": "Where was born?",
+      "bangla": "জন্ম কোথায়?"
+    },
+    {
+      "id": 3,
+      "jp": "どちらのごしゅっしんですか",
+      "kanji": "どちらのご出身ですか",
+      "romaji": "dochira no goshusshin desu ka",
+      "english": "Where are you from?",
+      "bangla": "আপনি কোথার নাগরিক?"
+    },
+    {
+      "id": 4,
+      "jp": "イギリスしゅっしんです",
+      "kanji": "イギリス出身です",
+      "romaji": "igirisu shusshin desu",
+      "english": "I am British",
+      "bangla": "আমি ইংরেজ"
+    },
+    {
+      "id": 5,
+      "jp": "おすまいはどちらですか",
+      "kanji": "お住まいはどちらですか",
+      "romaji": "osumai wa dochira desu ka",
+      "english": "Where do you live?",
+      "bangla": "কোথায় বসবাস করেন?"
+    },
+    {
+      "id": 6,
+      "jp": "このちかくです",
+      "kanji": "この近くです",
+      "romaji": "kono chikaku desu",
+      "english": "I live near here.",
+      "bangla": "কাছাকাছি বসবাস করি"
+    },
+    {
+      "id": 7,
+      "jp": "せんじつは、ありがとうございました",
+      "kanji": "先日は、ありがとうございました",
+      "romaji": "senjitsu wa, arigatō gozaimashita",
+      "english": "Thank you for your kindness.",
+      "bangla": "সেদিনের সহযোগিতার জন্য ধন্যবাদ"
+    },
+    {
+      "id": 8,
+      "jp": "とんでもないです。こちらこそ。",
+      "kanji": "とんでもないです。こちらこそ。",
+      "romaji": "tondemonai desu. kochirakoso.",
+      "english": "Please do not mention it. / You are very welcome./ Not at all.",
+      "bangla": "তেমন কিছু না । আপনাকেও ধন্যবাদ"
+    },
+    {
+      "id": 9,
+      "jp": "どうぞおあがりください",
+      "kanji": "どうぞお上がりください",
+      "romaji": "dōzo oagari kudasai",
+      "english": "Please come in.",
+      "bangla": "আসুন ভিতরে আসুন"
+    },
+    {
+      "id": 10,
+      "jp": "おじゃまする",
+      "kanji": "お邪魔する",
+      "romaji": "ojamasuru",
+      "english": "Thank you.",
+      "bangla": "ধন্যবাদ। বিরক্ত করলাম"
+    },
+    {
+      "id": 11,
+      "jp": "こちらでおかけになっておまちください",
+      "kanji": "こちらでおかけになってお待ちください",
+      "romaji": "kochira de okake ni natte omachi kudasai",
+      "english": "Please have a seat here",
+      "bangla": "দয়া করে এখানে বসে অপেক্ষা করুন"
+    },
+    {
+      "id": 12,
+      "jp": "おちゃをおもちします",
+      "kanji": "お茶をお持ちします",
+      "romaji": "ocha o omochi shimasu",
+      "english": "I will bring some tea.",
+      "bangla": "চা নিয়ে আসছি"
+    },
+    {
+      "id": 13,
+      "jp": "どうぞおかまいなく",
+      "kanji": "どうぞおかまいなく",
+      "romaji": "dōzo okamainaku",
+      "english": "You really don't need to.",
+      "bangla": "ব্যস্ত হবেন না দয়া করে"
+    },
+    {
+      "id": 14,
+      "jp": "どうぞおめしあがりください",
+      "kanji": "どうぞお召し上がりください",
+      "romaji": "dōzo omeshiagari kudasai",
+      "english": "Please go ahead and serve yourselves.",
+      "bangla": "দয়া করে খাবার খান"
+    },
+    {
+      "id": 15,
+      "jp": "では、えんりょなくいただきます",
+      "kanji": "では、遠慮なくいただきます",
+      "romaji": "dewa, enryo naku itadakimasu",
+      "english": "Thank you. (I will have some)",
+      "bangla": "আমি নিচ্ছি ধন্যবাদ"
+    },
+    {
+      "id": 16,
+      "jp": "ごぶさたしています。おげんきでいらっしゃいますか",
+      "kanji": "ご無沙汰しています。お元気でいらっしゃいますか",
+      "romaji": "gobusata shiteimasu. ogenki de irasshaimasu ka",
+      "english": "It's been a long time since we saw each other. How have you been?",
+      "bangla": "অনেক দিন পরে দেখা। আপনি কেমন আছেন?"
+    },
+    {
+      "id": 17,
+      "jp": "ええ、おかげさまで",
+      "kanji": "ええ、おかげさまで",
+      "romaji": "ee, okagesama de",
+      "english": "Quite well, thank you.",
+      "bangla": "ভালো আছি আপনার দোয়ায়"
+    },
+    {
+      "id": 18,
+      "jp": "たなかさんのごしゅじん、なくなったそうですよ",
+      "kanji": "田中さんのご主人、亡くなったそうですよ",
+      "romaji": "tanaka-san no goshujin, nakunatta sō desu yo",
+      "english": "I have heard that tanaka-san's husband passed away.",
+      "bangla": "শুনলাম মিঃ তানাকার স্বামী মারা গিয়েছে"
+    },
+    {
+      "id": 19,
+      "jp": "そうですか。おきのどくに",
+      "kanji": "そうですか。お気の毒に",
+      "romaji": "sō desu ka. okinodoku ni",
+      "english": "Is that right? I am really sorry to hear that.",
+      "bangla": "তাই নাকি? খুব দুঃখের বিষয়।"
+    },
+    {
+      "id": 20,
+      "jp": "おめにかかるのたのしみにしています",
+      "kanji": "お目にかかるの楽しみにしています",
+      "romaji": "o ni kakaru no tanoshimi ni shiteimasu",
+      "english": "I am looking forward to seeing you.",
+      "bangla": "আপনার সাথে দেখা করার জন্য অধীর অগ্রহে অপেক্ষা করছি (চিঠির ক্ষেত্রে)"
+    },
+    {
+      "id": 21,
+      "jp": "おさきにしつれいします",
+      "kanji": "お先に失礼します",
+      "romaji": "osaki ni shitsurei shimasu",
+      "english": "Staff member: See you tomorrow.",
+      "bangla": "কর্মচারীঃ আগে চলে যাচ্ছি"
+    },
+    {
+      "id": 22,
+      "jp": "ごくろうさま／おつかれさま",
+      "kanji": "ご苦労さま／お疲れさま",
+      "romaji": "gokurōsama / otsukaresama",
+      "english": "Manager: Good night. (thank for your hard work)",
+      "bangla": "ম্যানেজারঃ তোমার শ্রমের জন্য ধন্যবাদ"
+    },
+    {
+      "id": 23,
+      "jp": "おさきに。おつかれさまでした",
+      "kanji": "お先に。お疲れさまでした",
+      "romaji": "osaki ni. otsukaresama deshita",
+      "english": "Manager: Good bye! Staff member: You must be tried. Good night.",
+      "bangla": "ম্যানেজারঃ আগে যাচ্ছি কর্মচারীঃ অনেক ধন্যবাদ"
+    }
+  ]
+}

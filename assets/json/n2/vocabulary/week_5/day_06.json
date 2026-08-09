@@ -1,0 +1,271 @@
+{
+  "id": 18,
+  "lesson": 18,
+  "title": "Day 6 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "はながさく",
+      "kanji": "花が咲く",
+      "romaji": "hana ga saku",
+      "english": "Flowers bloom",
+      "bangla": "ফুল ফোটা"
+    },
+    {
+      "id": 2,
+      "jp": "はながちる",
+      "kanji": "花が散る",
+      "romaji": "hana ga chiru",
+      "english": "Flowers fall down",
+      "bangla": "ফুল ঝড়ে পরা"
+    },
+    {
+      "id": 3,
+      "jp": "きがかれる",
+      "kanji": "木が枯れる",
+      "romaji": "ki ga kareru",
+      "english": "A tree dies",
+      "bangla": "গাছ মরে যাওয়া"
+    },
+    {
+      "id": 4,
+      "jp": "やまがくずれる",
+      "kanji": "山が崩れる",
+      "romaji": "yama ga kuzureru",
+      "english": "A mountain collapses",
+      "bangla": "পাহাড় ধসে পরা"
+    },
+    {
+      "id": 5,
+      "jp": "けわしいやま",
+      "kanji": "険しい山",
+      "romaji": "kewashii yama",
+      "english": "A rugged mountain",
+      "bangla": "বিপজ্জনক / উঁচু নিচু পাহাড়"
+    },
+    {
+      "id": 6,
+      "jp": "なだらかなさか",
+      "kanji": "緩やかな坂",
+      "romaji": "nadaraka na saka",
+      "english": "A gentle slope",
+      "bangla": "মৃদু ঢাল"
+    },
+    {
+      "id": 7,
+      "jp": "はこがつぶれる",
+      "kanji": "箱がつぶれる",
+      "romaji": "hako ga tsubureru",
+      "english": "A box collapses",
+      "bangla": "বাক্স ভেঙে যাওয়া"
+    },
+    {
+      "id": 8,
+      "jp": "つぶす",
+      "kanji": "潰す",
+      "romaji": "tsubusu",
+      "english": "Crush",
+      "bangla": "ভাঙা"
+    },
+    {
+      "id": 9,
+      "jp": "うく",
+      "kanji": "浮く",
+      "romaji": "uku",
+      "english": "Float",
+      "bangla": "ভাসা / ভাসমান"
+    },
+    {
+      "id": 10,
+      "jp": "しずむ",
+      "kanji": "沈む",
+      "romaji": "shizumu",
+      "english": "Sink",
+      "bangla": "ডোবা"
+    },
+    {
+      "id": 11,
+      "jp": "むしあつい",
+      "kanji": "蒸し暑い",
+      "romaji": "mushiatsui",
+      "english": "Humid",
+      "bangla": "স্যাঁতসেতে গরম"
+    },
+    {
+      "id": 12,
+      "jp": "くさる",
+      "kanji": "腐る",
+      "romaji": "kusaru",
+      "english": "Rot",
+      "bangla": "পচা"
+    },
+    {
+      "id": 13,
+      "jp": "かびがはえる",
+      "kanji": "カビが生える",
+      "romaji": "kabi ga haeru",
+      "english": "Get moldy",
+      "bangla": "ছাতা পড়া / বাসী হওয়া"
+    },
+    {
+      "id": 14,
+      "jp": "へんなにおいがする",
+      "kanji": "変なにおいがする",
+      "romaji": "hen na nioi ga suru",
+      "english": "It stinks",
+      "bangla": "খারাপ গন্ধ বের হওয়া"
+    },
+    {
+      "id": 15,
+      "jp": "におう",
+      "kanji": "匂う",
+      "romaji": "niou",
+      "english": "(Something) smells",
+      "bangla": "গন্ধ"
+    },
+    {
+      "id": 16,
+      "jp": "きみがわるいいきもの",
+      "kanji": "気味が悪い生き物",
+      "romaji": "kimi ga warui ikimono",
+      "english": "A creepy creature",
+      "bangla": "ভয়ংকর প্রাণী"
+    },
+    {
+      "id": 17,
+      "jp": "きもちがわるいいきもの",
+      "kanji": "気持ちが悪い生き物",
+      "romaji": "kimochi ga warui ikimono",
+      "english": "A creepy creature",
+      "bangla": "ভয়ংকর প্রাণী"
+    },
+    {
+      "id": 18,
+      "jp": "したしいゆうじん",
+      "kanji": "親しい友人",
+      "romaji": "shitashii yūjin",
+      "english": "A close friend",
+      "bangla": "কাছের বন্ধু"
+    },
+    {
+      "id": 19,
+      "jp": "しにゆう",
+      "kanji": "親友",
+      "romaji": "shinyū",
+      "english": "A best friend",
+      "bangla": "সবচেয়ে ভালো বন্ধু"
+    },
+    {
+      "id": 20,
+      "jp": "あやしいおとこ",
+      "kanji": "怪しい男",
+      "romaji": "ayashii otoko",
+      "english": "A suspicious guy",
+      "bangla": "সন্দেহজনক লোক"
+    },
+    {
+      "id": 21,
+      "jp": "おそろしいじけん",
+      "kanji": "恐ろしい事件",
+      "romaji": "osoroshii jiken",
+      "english": "A dreadful incident",
+      "bangla": "ভংকর ঘটনা"
+    },
+    {
+      "id": 22,
+      "jp": "さびたほうちょう",
+      "kanji": "錆びた包丁",
+      "romaji": "sabita hōchō",
+      "english": "A rusty knife",
+      "bangla": "মরিচা পড়া ছুরি"
+    },
+    {
+      "id": 23,
+      "jp": "さびる",
+      "kanji": "錆びる",
+      "romaji": "sabiru",
+      "english": "Rust",
+      "bangla": "মরিচা পড়া"
+    },
+    {
+      "id": 24,
+      "jp": "するどい",
+      "kanji": "鋭い",
+      "romaji": "surudoi",
+      "english": "Sharp",
+      "bangla": "ধারালো"
+    },
+    {
+      "id": 25,
+      "jp": "にぶい",
+      "kanji": "鈍い",
+      "romaji": "nibui",
+      "english": "Dull",
+      "bangla": "ভোতা"
+    },
+    {
+      "id": 26,
+      "jp": "のろいくるま",
+      "kanji": "ノロい車",
+      "romaji": "noroi kuruma",
+      "english": "A slow car",
+      "bangla": "ধীর গতির গাড়ি"
+    },
+    {
+      "id": 27,
+      "jp": "あんぜんなばしょ",
+      "kanji": "安全な場所",
+      "romaji": "anzen na basho",
+      "english": "A safe place",
+      "bangla": "নিরাপদ জায়গা"
+    },
+    {
+      "id": 28,
+      "jp": "うすぐらいへや",
+      "kanji": "薄暗い部屋",
+      "romaji": "usugurai heya",
+      "english": "A dim room",
+      "bangla": "মৃদু আলোর ঘর"
+    },
+    {
+      "id": 29,
+      "jp": "まぶしいあかり",
+      "kanji": "眩しい明かり",
+      "romaji": "mabushii akari",
+      "english": "A glaring light",
+      "bangla": "উজ্জ্বল আলো"
+    },
+    {
+      "id": 30,
+      "jp": "くわしいせつめいしよ",
+      "kanji": "詳しい説明書",
+      "romaji": "kuwashii setsumeisho",
+      "english": "Detailed manual",
+      "bangla": "বিস্তারিত বিবরণ পত্র"
+    },
+    {
+      "id": 31,
+      "jp": "くわしくせつめいする",
+      "kanji": "詳しく説明する",
+      "romaji": "kuwashiku setsumei suru",
+      "english": "Explain in details",
+      "bangla": "বিস্তারিত ব্যাখ্যা করা"
+    },
+    {
+      "id": 32,
+      "jp": "くだらないしょせつ",
+      "kanji": "くだらない小説",
+      "romaji": "kudaranai shōsetsu",
+      "english": "A worthless novel",
+      "bangla": "বাজে উপন্যাস"
+    },
+    {
+      "id": 33,
+      "jp": "でたらめにこたえる",
+      "kanji": "出鱈目に答える",
+      "romaji": "detarameni kotaeru",
+      "english": "Give a haphazard answer",
+      "bangla": "এলোমেলো ভাবে উত্তর দেওয়া"
+    }
+  ]
+}

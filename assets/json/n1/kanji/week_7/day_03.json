@@ -1,0 +1,768 @@
+{
+  "lessonId": 117,
+  "title": "再検査・再編成",
+  "week": 7,
+  "day": 3,
+  "theme": "再検査・再編成 (Prefixes in Kanji)",
+  "themeEn": "Prefixes in Kanji",
+  "themeBn": "কানজির উপসর্গ বা পূর্বপদসমূহ",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 2762,
+      "kanji": "名曲",
+      "meaning": "বিখ্যাত গান, সুরের মাস্টারপিস",
+      "meaningEn": "A famous tune",
+      "kunyomi": "",
+      "onyomi": "めいきょく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "名選手",
+          "reading": "めいせんしゅ",
+          "meaning": "a famous player"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "このクラシック音楽は世界中で愛される名曲だ。",
+          "reading": "この クラシックおんがく は せかいじゅう で あいされる めいきょく だ。",
+          "bn": "এই ক্লাসিক্যাল সঙ্গীতটি সারা বিশ্বে সমাদৃত একটি বিখ্যাত গান।"
+        }
+      ]
+    },
+    {
+      "id": 2763,
+      "kanji": "高性能",
+      "meaning": "উচ্চ কার্যক্ষমতা, হাই-পারফরম্যান্স",
+      "meaningEn": "High performance",
+      "kunyomi": "",
+      "onyomi": "こうせいのう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "高学歴",
+          "reading": "こうがくれき",
+          "meaning": "high academic qualifications"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "新しいスマートフォンは高性能カメラを搭載している。",
+          "reading": "あたらしい スマートフォン は こうせいのう カメラ を とうさい している。",
+          "bn": "নতুন স্মার্টফোনটিতে উচ্চ কার্যক্ষমতার ক্যামেরা রয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 2764,
+      "kanji": "低血圧",
+      "meaning": "নিম্ন রক্তচাপ",
+      "meaningEn": "Low blood pressure",
+      "kunyomi": "",
+      "onyomi": "ていけつあつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "低気圧",
+          "reading": "ていきあつ",
+          "meaning": "low atmospheric pressure"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "朝が苦手なのは低血圧のせいかもしれない。",
+          "reading": "あさ が にがて な の は ていけつあつ の せい かもしれない。",
+          "bn": "সকালে উঠতে সমস্যা হওয়ার কারণ হয়তো নিম্ন রক্তচাপ।"
+        }
+      ]
+    },
+    {
+      "id": 2765,
+      "kanji": "重金属",
+      "meaning": "ভারী ধাতু",
+      "meaningEn": "Heavy metal",
+      "kunyomi": "",
+      "onyomi": "じゅうきんぞく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "重工業",
+          "reading": "じゅうこうぎょう",
+          "meaning": "heavy industries"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "工場から排出される排水に含まれる重金属が問題になっている。",
+          "reading": "こうじょう から はいしゅつ される はいすい に ふくまれる じゅうきんぞく が もんだい に なって いる。",
+          "bn": "কারখানা থেকে নির্গত বর্জ্য পানিতে থাকা ভারী ধাতু একটি বড় সমস্যায় পরিণত হয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 2766,
+      "kanji": "軽自動車",
+      "meaning": "মিনি কার, ছোট গাড়ি",
+      "meaningEn": "A minicar",
+      "kunyomi": "",
+      "onyomi": "けいじどうしゃ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "軽工業",
+          "reading": "けいこうぎょう",
+          "meaning": "light industries"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "狭い道でも運転しやすい軽自動車が人気だ。",
+          "reading": "せまい みち でも うんてんしやすい けいじどうしゃ が にんき だ。",
+          "bn": "সংকীর্ণ রাস্তাতেও সহজে চালানো যায় এমন মিনি কার বেশ জনপ্রিয়।"
+        }
+      ]
+    },
+    {
+      "id": 2767,
+      "kanji": "好青年",
+      "meaning": "সদাচারী তরুণ, ভালো যুবক",
+      "meaningEn": "A good young man",
+      "kunyomi": "",
+      "onyomi": "こうせいねん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "好都合",
+          "reading": "こうつごう",
+          "meaning": "advantageous"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "彼は礼儀正しくて誰からも好まれる好青年だ。",
+          "reading": "かれ は れいぎただしくて だれ から も このまれる こうせいねん だ。",
+          "bn": "সে অত্যন্ত ভদ্র এবং সবার কাছে পছন্দনীয় একজন ভালো যুবক।"
+        }
+      ]
+    },
+    {
+      "id": 2768,
+      "kanji": "悪循環",
+      "meaning": "দুষ্টচক্র, খারাপ বৃত্ত",
+      "meaningEn": "A vicious circle",
+      "kunyomi": "",
+      "onyomi": "あくじゅんかん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "悪役",
+          "reading": "あくやく",
+          "meaning": "a villain"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "忙しさから睡眠不足になり、さらに効率が落ちる悪循環に陥った。",
+          "reading": "いそがしさ から すいみんぶそく に なり、 さらに こうりつ が おちる あくじゅんかん に おちいった。",
+          "bn": "ব্যস্ততা থেকে ঘুমের অভাব দেখা দিল এবং কর্মদক্ষতা আরও কমে যাওয়ার দুষ্টচক্রে পড়ে গেলাম।"
+        }
+      ]
+    },
+    {
+      "id": 2769,
+      "kanji": "急停車",
+      "meaning": "হঠাৎ ব্রেক করা, আকস্মিক থামানো",
+      "meaningEn": "A sudden stop",
+      "kunyomi": "",
+      "onyomi": "きゅうていしゃ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "急発進",
+          "reading": "きゅうはっしん",
+          "meaning": "a sudden start"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "危険を避けるために電車が急停車した。",
+          "reading": "きけん を さける ため に でんしゃ が きゅうていしゃ した。",
+          "bn": "ঝুঁকি এড়াতে ট্রেনটি হঠাৎ করে থেমে যায়।"
+        }
+      ]
+    },
+    {
+      "id": 2770,
+      "kanji": "正反対",
+      "meaning": "সম্পূর্ণ বিপরীত",
+      "meaningEn": "A complete opposite",
+      "kunyomi": "",
+      "onyomi": "せいはんたい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "正三角形",
+          "reading": "せいさんかっけい",
+          "meaning": "an equilateral triangle"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "双子なのに性格は正反対だ。",
+          "reading": "ふたご なのに せいかく は せいはんたい だ。",
+          "bn": "যমজ হওয়া সত্ত্বেও তাদের চরিত্র সম্পূর্ণ বিপরীত।"
+        }
+      ]
+    },
+    {
+      "id": 2771,
+      "kanji": "広範囲",
+      "meaning": "বিস্তীর্ণ এলাকা, বিশাল পরিসর",
+      "meaningEn": "A wide area",
+      "kunyomi": "",
+      "onyomi": "こうはんい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [],
+      "examples": [
+        {
+          "jp": "台風の影響で広範囲にわたって大雨が降った。",
+          "reading": "たいふう の えいきょう で こうはんい にわたって おおあめ が ふった。",
+          "bn": "ঘূর্ণিঝড়ের প্রভাবে বিস্তীর্ণ এলাকজুড়ে ভারী বৃষ্টিপাত হয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 2772,
+      "kanji": "真犯人",
+      "meaning": "আসল অপরাধী",
+      "meaningEn": "A real culprit",
+      "kunyomi": "",
+      "onyomi": "しんはんにん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [],
+      "examples": [
+        {
+          "jp": "長い捜査の末に真犯人が逮捕された。",
+          "reading": "ながい そうさ の すえ に しんはんにん が たいほ された。",
+          "bn": "দীর্ঘ তদন্তের পর আসল অপরাধীকে গ্রেপ্তার করা হলো।"
+        }
+      ]
+    },
+    {
+      "id": 2773,
+      "kanji": "再検査",
+      "meaning": "পুনঃ পরীক্ষা",
+      "meaningEn": "A reexamination",
+      "kunyomi": "",
+      "onyomi": "さいけんさ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "再編成",
+          "reading": "さいへんせい",
+          "meaning": "a reorganization"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "健康診断の結果が悪く、再検査を受けることになった。",
+          "reading": "けんこうしんだん の けっか が わるく、 さいけんさ を うける こと に なった。",
+          "bn": "স্বাস্থ্য পরীক্ষার ফলাফল খারাপ হওয়ায় পুনরায় পরীক্ষা করাতে হলো।"
+        }
+      ]
+    },
+    {
+      "id": 2774,
+      "kanji": "助監督",
+      "meaning": "সহকারী পরিচালক",
+      "meaningEn": "An assistant director",
+      "kunyomi": "",
+      "onyomi": "じょかんとく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "助動詞",
+          "reading": "じょどうし",
+          "meaning": "an auxiliary verb"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "彼は長年、有名な映画の助監督を務めていた。",
+          "reading": "かれ は ながねん、 ゆうめいな えいが の じょかんとく を つとめて いた。",
+          "bn": "তিনি দীর্ঘদিন ধরে বিখ্যাত চলচ্চিত্রের সহকারী পরিচালক হিসেবে দায়িত্ব পালন করেছেন।"
+        }
+      ]
+    },
+    {
+      "id": 2775,
+      "kanji": "副作用",
+      "meaning": "পার্শ্বপ্রতিক্রিয়া",
+      "meaningEn": "A side effect",
+      "kunyomi": "",
+      "onyomi": "ふくさよう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "副都心",
+          "reading": "ふくとしん",
+          "meaning": "a subcenter, secondary city center"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "この薬には眠くなるという副作用がある。",
+          "reading": "この くすり に は ねむくなる という ふくさよう が ある。",
+          "bn": "এই ওষুধটির ঘুম পাওয়ার মতো পার্শ্বপ্রতিক্রিয়া রয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 2776,
+      "kanji": "初耳",
+      "meaning": "প্রথম শোনা কথা",
+      "meaningEn": "Hearing something for the first time",
+      "kunyomi": "",
+      "onyomi": "はつみみ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "初公開",
+          "reading": "はつこうかい",
+          "meaning": "a premiere, first public release"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "その計画について聞いたのは私にとって初耳だった。",
+          "reading": "その けいかく について きいた の は わたし にとって はつみみ だった。",
+          "bn": "ওই পরিকল্পনা সম্পর্কে এই প্রথম শুনলাম।"
+        }
+      ]
+    },
+    {
+      "id": 2777,
+      "kanji": "諸問題",
+      "meaning": "নানাবিধ সমস্যাসমূহ",
+      "meaningEn": "Many problems",
+      "kunyomi": "",
+      "onyomi": "しょもんだい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "諸事情",
+          "reading": "しょじじょう",
+          "meaning": "various circumstances"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "現代社会には解決すべき諸問題がたくさんある。",
+          "reading": "げんだいしゃかい に は かいけつすべき しょもんだい が たくさん ある。",
+          "bn": "আধুনিক সমাজে সমাধান করার মতো নানা সমস্যা রয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 2778,
+      "kanji": "被害者",
+      "meaning": "ক্ষতিগ্রস্ত ব্যক্তি, ভিকটিম",
+      "meaningEn": "Victims",
+      "kunyomi": "",
+      "onyomi": "ひがいしゃ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "被災者",
+          "reading": "ひさいしゃ",
+          "meaning": "victims in a natural disaster"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "詐欺事件の被害者を救済するための活動を行う。",
+          "reading": "さぎじけん の ひがいしゃ を きゅうさい する ため の かつう を おこなう。",
+          "bn": "প্রতারণা মামলার ভিকটিমদের সহায়তা করার জন্য কার্যক্রম পরিচালনা করা হয়।"
+        }
+      ]
+    },
+    {
+      "id": 2779,
+      "kanji": "異文化",
+      "meaning": "ভিনদেশী বা ভিন্ন সংস্কৃতি",
+      "meaningEn": "A different culture",
+      "kunyomi": "",
+      "onyomi": "いぶんか",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "異次元",
+          "reading": "いじげん",
+          "meaning": "a different dimension"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "留学生活を通して異文化への理解が深まった。",
+          "reading": "りゅうがくせいかつ を とおして いぶんか へ の りかい が ふかまった。",
+          "bn": "শিক্ষা জীবনের মাধ্যমে ভিন্ন সংস্কৃতি সম্পর্কে আমার বোঝাপড়া গভীর হয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 2780,
+      "kanji": "旧姓",
+      "meaning": "পুরোনো পদবি বা বিয়ের আগের নাম",
+      "meaningEn": "A maiden name",
+      "kunyomi": "",
+      "onyomi": "きゅうせい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "旧体制",
+          "reading": "きゅうたいせい",
+          "meaning": "old regime"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "彼女は仕事では旧姓を使い続けている。",
+          "reading": "かのじょ は しごと で は きゅうせい を つかいつづけて いる。",
+          "bn": "সে পেশাগত ক্ষেত্রে বিয়ের আগের পদবি ব্যবহার করে চলেছে।"
+        }
+      ]
+    },
+    {
+      "id": 2781,
+      "kanji": "誤字",
+      "meaning": "বানান ভুল, মুদ্রণ প্রমাদ",
+      "meaningEn": "A typographical error",
+      "kunyomi": "",
+      "onyomi": "ごじ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "誤作動",
+          "reading": "ごさどう",
+          "meaning": "a malfunction"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "レポートを提出する前に誤字がないか確認した。",
+          "reading": "レポート を ていしゅつ する まえ に ごじ が ない か かくにん した。",
+          "bn": "রিপোর্ট জমা দেওয়ার আগে কোনো বানান ভুল আছে কি না তা চেক করে নিলাম।"
+        }
+      ]
+    },
+    {
+      "id": 2782,
+      "kanji": "仮契約",
+      "meaning": "সাময়িক চুক্তি",
+      "meaningEn": "A temporary contract",
+      "kunyomi": "",
+      "onyomi": "かりけいやく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "仮免許",
+          "reading": "かりめんきょ",
+          "meaning": "a provisional license"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "マンションを買うためにまず仮契約を結んだ。",
+          "reading": "マンション を かう ため に まず かりけいやく を むすんだ。",
+          "bn": "অ্যাপার্টমেন্টটি কেনার জন্য প্রথমে একটি সাময়িক চুক্তি সম্পন্ন করলাম।"
+        }
+      ]
+    },
+    {
+      "id": 2783,
+      "kanji": "準会員",
+      "meaning": "সহযোগী সদস্য",
+      "meaningEn": "An associate member",
+      "kunyomi": "",
+      "onyomi": "じゅんかいいん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "準決勝",
+          "reading": "じゅんけっしょう",
+          "meaning": "semifinals"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "このクラブの準会員として登録手続きをした。",
+          "reading": "この クラブ の じゅんかいいん として とうろく てつづき を した。",
+          "bn": "এই ক্লাবের সহযোগী সদস্য হিসেবে নিবন্ধনের প্রক্রিয়া সম্পন্ন করেছি।"
+        }
+      ]
+    },
+    {
+      "id": 2784,
+      "kanji": "乱気流",
+      "meaning": "বিক্ষুব্ধ বায়ুপ্রবাহ, টার্বুলেন্স",
+      "meaningEn": "Turbulence",
+      "kunyomi": "",
+      "onyomi": "らんきりゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "乱反射",
+          "reading": "らんはんしゃ",
+          "meaning": "diffused reflection"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "飛行機が乱気流に巻き込まれて大きく揺れた。",
+          "reading": "ひこうき が らんきりゅう に まきこまれて おおきく ゆれた。",
+          "bn": "বিমানটি টার্বুলেন্সের কবলে পড়ে মারাত্মকভাবে কেঁপে উঠল।"
+        }
+      ]
+    },
+    {
+      "id": 2785,
+      "kanji": "棒読み",
+      "meaning": "ভাবলেশহীন বা একঘেয়ে সুরে পড়া",
+      "meaningEn": "Reading in a monotone voice",
+      "kunyomi": "",
+      "onyomi": "ぼうよみ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "棒立ち",
+          "reading": "ぼうだち",
+          "meaning": "standing perfectly still"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "彼のセリフの言い方がまるで棒読みのようだった。",
+          "reading": "かれ の セリフ の いいかた が まるで ぼうよみ の よう だった。",
+          "bn": "তাঁর সংলাপ বলার ভঙ্গিটি একদম একঘেয়ে পড়ার মতো ছিল।"
+        }
+      ]
+    },
+    {
+      "id": 2786,
+      "kanji": "超音波",
+      "meaning": "অতিস্বনক তরঙ্গ, আল্ট্রাসাউন্ড",
+      "meaningEn": "Ultrasonic waves",
+      "kunyomi": "",
+      "onyomi": "ちょうおんぱ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "超能力",
+          "reading": "ちょうのうりょく",
+          "meaning": "a supernatural power"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "医療の現場では超音波検査が広く利用されている。",
+          "reading": "いりょう の げんば で は ちょうおんぱけんさ が ひろく りよう されている。",
+          "bn": "চিকিৎসা ক্ষেত্রে আল্ট্রাসাউন্ড পরীক্ষা ব্যাপকভাবে ব্যবহৃত হয়।"
+        }
+      ]
+    },
+    {
+      "id": 2787,
+      "kanji": "亜熱帯",
+      "meaning": "উপক্রান্তীয় অঞ্চল",
+      "meaningEn": "The subtropical zone",
+      "kunyomi": "",
+      "onyomi": "あねったい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "亜寒帯",
+          "reading": "あかんたい",
+          "meaning": "the subarctic zone"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "この島は亜熱帯気候に属し、一年中温暖だ。",
+          "reading": "この しま は あねったいきこう に ぞくし、 いちねんじゅう おんだん だ。",
+          "bn": "এই দ্বীপটি উপক্রান্তীয় জলবায়ুর অন্তর্ভুক্ত এবং সারা বছরই উষ্ণ থাকে।"
+        }
+      ]
+    },
+    {
+      "id": 2788,
+      "kanji": "微調整",
+      "meaning": "সূক্ষ্ম সামঞ্জস্য বা মডিফিকেশন",
+      "meaningEn": "A subtle adjustment",
+      "kunyomi": "",
+      "onyomi": "びちょうせい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "微粒子",
+          "reading": "びりゅうし",
+          "meaning": "minute particles"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "機械の性能を上げるために微調整を行った。",
+          "reading": "きかい の せいのう を あげる ため に びちょうせい を おこなった。",
+          "bn": "মেশিনের কার্যক্ষমতা বাড়াতে সূক্ষ্ম সামঞ্জস্য করা হয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 2789,
+      "kanji": "序章",
+      "meaning": "ভূমিকা, প্রারম্ভিক অধ্যায়",
+      "meaningEn": "An introduction",
+      "kunyomi": "",
+      "onyomi": "じょしょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "序曲",
+          "reading": "じょきょく",
+          "meaning": "an overture"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "小説の序章を読むだけで物語の面白さが伝わってくる。",
+          "reading": "しょうせつ の じょしょう を よむ だけ で ものがたり の おもしろさ が つたわって くる。",
+          "bn": "উপন্যাসের ভূমিকাটুকুই পড়ার পর গল্পের আকর্ষণীয় দিকটি ফুটে ওঠে।"
+        }
+      ]
+    },
+    {
+      "id": 2790,
+      "kanji": "猛練習",
+      "meaning": "কঠোর অনুশীলন",
+      "meaningEn": "Heavy training/practice",
+      "kunyomi": "",
+      "onyomi": "もうれんしゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "猛特訓",
+          "reading": "もうとっくん",
+          "meaning": "special crash training"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "試合に勝つためにチーム一丸となって猛練習に励んだ。",
+          "reading": "しあい に かつ ため に チーム いちがん と なって もうれんしゅう に はげんだ。",
+          "bn": "খেলায় জয়ের জন্য দলগতভাবে কঠোর অনুশীলন করেছি।"
+        }
+      ]
+    },
+    {
+      "id": 2791,
+      "kanji": "俗語",
+      "meaning": "স্ল্যাং, কথ্য বা চলতি ভাষা",
+      "meaningEn": "Slang",
+      "kunyomi": "",
+      "onyomi": "ぞくご",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "俗説",
+          "reading": "ぞくせつ",
+          "meaning": "a common belief"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "若い人の間で使われている新しい俗語を調べる。",
+          "reading": "わかい ひと の あいだ で つかわれて いる あたらしい ぞくご を しらべる。",
+          "bn": "তরুণদের মাঝে ব্যবহৃত নতুন স্ল্যাং বা চলতি শব্দগুলো অনুসন্ধান করছি।"
+        }
+      ]
+    },
+    {
+      "id": 2792,
+      "kanji": "豆知識",
+      "meaning": "মজার তথ্য, ছোটখাটো জ্ঞান",
+      "meaningEn": "Bits of knowledge",
+      "kunyomi": "",
+      "onyomi": "まめちしき",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "豆電球",
+          "reading": "まめでんきゅう",
+          "meaning": "a miniature bulb"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "生活に役立つ便利な豆知識を本で覚えた。",
+          "reading": "せいかつ に やくだつ べんり な まめちしき を ほん で おぼえた。",
+          "bn": "জীবনে কাজে লাগে এমন দারুন সব তথ্য বই থেকে শিখেছি।"
+        }
+      ]
+    },
+    {
+      "id": 2793,
+      "kanji": "偽札",
+      "meaning": "জাল নোট, ভুয়া টাকা",
+      "meaningEn": "A counterfeit bill",
+      "kunyomi": "",
+      "onyomi": "にせさつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "偽者",
+          "reading": "にせもの",
+          "meaning": "an impostor"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "お店で買い物をした際に見慣れない偽札が見つかった。",
+          "reading": "おみせ で かいもの を した さい に み慣れない にせさつ が みつかった。",
+          "bn": "দোকানে কেনাকাটার সময় অপরিচিত একটি জাল নোট পাওয়া গেছে।"
+        }
+      ]
+    }
+  ]
+}

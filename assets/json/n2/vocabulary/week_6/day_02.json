@@ -1,0 +1,391 @@
+{
+  "id": 20,
+  "lesson": 33,
+  "title": "Day 2 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "うっかりする",
+      "kanji": "うっかりする",
+      "romaji": "ukkari suru",
+      "english": "Inadvertently / be careless",
+      "bangla": "অসাবধানতাবশত"
+    },
+    {
+      "id": 2,
+      "jp": "しゅくだいをうっかりわすれる",
+      "kanji": "宿題とうっかり忘れる",
+      "romaji": "shukudai o ukkari wasureru",
+      "english": "Absent-mindedly forget to do the homework",
+      "bangla": "বাড়ির কাজ অজান্তেই ভুলে যাই"
+    },
+    {
+      "id": 3,
+      "jp": "すっかり",
+      "kanji": "すっかり",
+      "romaji": "sukkari",
+      "english": "Completely",
+      "bangla": "সম্পূর্ণ ভাবে"
+    },
+    {
+      "id": 4,
+      "jp": "すっかりわすれた",
+      "kanji": "すっかり忘れた",
+      "romaji": "sukkari wasureta",
+      "english": "I completely forgot",
+      "bangla": "সম্পূর্ণভাবে ভুলে গেছি"
+    },
+    {
+      "id": 5,
+      "jp": "がっかりする",
+      "kanji": "がっかりする",
+      "romaji": "gakkari suru",
+      "english": "To be disappointed",
+      "bangla": "নিরাশ হওয়া"
+    },
+    {
+      "id": 6,
+      "jp": "しけんにおちてがっかりする",
+      "kanji": "試験に落ちてがっかりする",
+      "romaji": "shiken ni ochite gakkari suru",
+      "english": "Feel disappointed that one did not pass the exam",
+      "bangla": "পরীক্ষায় ফেল করে হতাশ হওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "やっぱり／やほり",
+      "kanji": "やっぱり／矢張り",
+      "romaji": "yappari / yahori",
+      "english": "Above all",
+      "bangla": "সর্বপরি"
+    },
+    {
+      "id": 8,
+      "jp": "やっぱりおもったとおりだ",
+      "kanji": "思ったとおりだ",
+      "romaji": "yappari omotta tōri da",
+      "english": "Ah, that's exactly what I thought",
+      "bangla": "যা ভেবেছিলাম ঠিক তাই"
+    },
+    {
+      "id": 9,
+      "jp": "１８さいといっても、やほりまだこまだ。",
+      "kanji": "18歳と言っても、やっぱりまだ子供だ。",
+      "romaji": "18-sai to itte mo, yappari mada kodomo da.",
+      "english": "Although he is eighteen, he is still a child",
+      "bangla": "১৮ বছর বলেও সর্বপরি এখনও শিশু"
+    },
+    {
+      "id": 10,
+      "jp": "しっかりする",
+      "kanji": "しっかりする",
+      "romaji": "shikkari suru",
+      "english": "To be firm",
+      "bangla": "দৃঢ় হওয়া"
+    },
+    {
+      "id": 11,
+      "jp": "しっかりしたこども",
+      "kanji": "しっかりした子ども",
+      "romaji": "shikkari shita kodomo",
+      "english": "A matured child",
+      "bangla": "দৃঢ় ব্যক্তি / একটি পরিণত শিশু"
+    },
+    {
+      "id": 12,
+      "jp": "しっかりしろ！",
+      "kanji": "しっかりしろ！",
+      "romaji": "shikkari shiro!",
+      "english": "Don't let it get you down",
+      "bangla": "নিজেকে হারতে দিওনা / ভালো মত করো"
+    },
+    {
+      "id": 13,
+      "jp": "すっきりする",
+      "kanji": "すっきりする",
+      "romaji": "sukkiri suru",
+      "english": "Refresh / clean",
+      "bangla": "সতেজ করা / ভাল অনুভব করা"
+    },
+    {
+      "id": 14,
+      "jp": "へやがすっきりする",
+      "kanji": "部屋がすっきりする",
+      "romaji": "heya ga sukkiri suru",
+      "english": "The room looks tidy and clean",
+      "bangla": "রুম পরিপাটি এবং ঝরঝরে করা"
+    },
+    {
+      "id": 15,
+      "jp": "きぶんがすっきりする",
+      "kanji": "気分がすっきりする",
+      "romaji": "kibun ga sukkiri suru",
+      "english": "Feel refreshed",
+      "bangla": "সতেজ অনুভব করা"
+    },
+    {
+      "id": 16,
+      "jp": "さっぱりする",
+      "kanji": "さっぱりする",
+      "romaji": "sappari suru",
+      "english": "Refreshing",
+      "bangla": "অবসাদ দূর করে এমন / সতেজ কারক"
+    },
+    {
+      "id": 17,
+      "jp": "ふろにはいってさっぱりする",
+      "kanji": "風呂に入ってさっぱりする",
+      "romaji": "furo ni haitte sappari suru",
+      "english": "Feel refreshed after the bath",
+      "bangla": "গোসল করে ফ্রেশ হয়ে নেয়া"
+    },
+    {
+      "id": 18,
+      "jp": "このもんだいはさっぱりわからない",
+      "kanji": "この問題はさっぱりわからない",
+      "romaji": "kono mondai wa sappari wakaranai",
+      "english": "I have no idea what this is",
+      "bangla": "এই প্রশ্ন সম্পর্কে কোন ধারণা নাই"
+    },
+    {
+      "id": 19,
+      "jp": "ぐっすり",
+      "kanji": "ぐっすり",
+      "romaji": "gussuri",
+      "english": "Deeply / attentively",
+      "bangla": "গভীর ভাবে / মনোযোগ সহকারে"
+    },
+    {
+      "id": 20,
+      "jp": "ぐっすりねむる",
+      "kanji": "ぐっすり眠る",
+      "romaji": "gussuri nemuru",
+      "english": "Sleep tightly",
+      "bangla": "গভীর ভাবে ঘুমানো"
+    },
+    {
+      "id": 21,
+      "jp": "にっこりする／にこにこする",
+      "kanji": "にっこりする／にこにこする",
+      "romaji": "nikkori suru / nikoniko suru",
+      "english": "Smile / smile",
+      "bangla": "হাসা / খুশির হাসি"
+    },
+    {
+      "id": 22,
+      "jp": "にっこりわらう",
+      "kanji": "にっこり笑う",
+      "romaji": "nikkori warau",
+      "english": "Smile with your teeth out",
+      "bangla": "হাহা হাসি"
+    },
+    {
+      "id": 23,
+      "jp": "にこにこわらう",
+      "kanji": "にこにこ笑う",
+      "romaji": "nikoniko warau",
+      "english": "Smile",
+      "bangla": "আন্তরিক হাসি"
+    },
+    {
+      "id": 24,
+      "jp": "ほほえむ",
+      "kanji": "微笑む",
+      "romaji": "hohoemu",
+      "english": "Give a happy smile",
+      "bangla": "হাসা"
+    },
+    {
+      "id": 25,
+      "jp": "そっくり",
+      "kanji": "そっくり",
+      "romaji": "sokkuri",
+      "english": "Exactly the same",
+      "bangla": "ঠিক একইরকম / সেরকম"
+    },
+    {
+      "id": 26,
+      "jp": "あのおやこはそっくりだ",
+      "kanji": "あの親子はそっくりだ",
+      "romaji": "ano oyako wa sokkuri da",
+      "english": "That boy looks just his dad",
+      "bangla": "ঠিক বাবার মত দেখতে"
+    },
+    {
+      "id": 27,
+      "jp": "はっきりする",
+      "kanji": "はっきりする",
+      "romaji": "hakkari suru",
+      "english": "Clearly",
+      "bangla": "পরিষ্কারভাবে"
+    },
+    {
+      "id": 28,
+      "jp": "やまがはっきりみえる",
+      "kanji": "山がはっきり見える",
+      "romaji": "yama ga hakkari mieru",
+      "english": "Can see the mountain clearly",
+      "bangla": "পাহাড় পরিষ্কারভাবে দেখা যায়"
+    },
+    {
+      "id": 29,
+      "jp": "ぼんやり",
+      "kanji": "ぼんやり",
+      "romaji": "bonyari",
+      "english": "Vaguely",
+      "bangla": "অস্পষ্ট ভাবে"
+    },
+    {
+      "id": 30,
+      "jp": "やまがぼんやりみえる",
+      "kanji": "山がぼんやり見える",
+      "romaji": "yama ga bonyari mieru",
+      "english": "The mountains are seen vaguely",
+      "bangla": "পাহাড় অস্পষ্ট দেখায়"
+    },
+    {
+      "id": 31,
+      "jp": "のんびりする",
+      "kanji": "のんびりする",
+      "romaji": "nonbiri suru",
+      "english": "Take it easy",
+      "bangla": "অবসর"
+    },
+    {
+      "id": 32,
+      "jp": "のんびるすごす",
+      "kanji": "のんびり過ごす",
+      "romaji": "nonbiri sugosu",
+      "english": "Have a leisurely time / Relaxing",
+      "bangla": "অবসর সময় কাটানো"
+    },
+    {
+      "id": 33,
+      "jp": "きちんとする／ちゃんとする",
+      "kanji": "きちんとする／ちゃんとする",
+      "romaji": "kichinto suru / chanto suru",
+      "english": "Do it properly",
+      "bangla": "সুন্দর / সঠিক ভাবে"
+    },
+    {
+      "id": 34,
+      "jp": "ようふくをきちんと／ちゃんとしたたむ",
+      "kanji": "洋服をきちんと／ちゃんとしたたむ",
+      "romaji": "yōfuku o kichinto / chanto tatamu",
+      "english": "Fold the dress neatly",
+      "bangla": "কাপড় সুন্দর ভাবে ভাজ করা"
+    },
+    {
+      "id": 35,
+      "jp": "たいどをきちんとする／ちゃんとする",
+      "kanji": "態度をきちんとする／ちゃんとする",
+      "romaji": "taido o kichinto suru / chanto suru",
+      "english": "Show a proper attitude",
+      "bangla": "সুন্দর মনোভাব পোষণ করা"
+    },
+    {
+      "id": 36,
+      "jp": "ふと",
+      "kanji": "ふと",
+      "romaji": "futo",
+      "english": "Sudden",
+      "bangla": "হঠাৎ"
+    },
+    {
+      "id": 37,
+      "jp": "ふとおもいだす",
+      "kanji": "ふと思う出す",
+      "romaji": "futo omoidasu",
+      "english": "Is suddenly occurs to me",
+      "bangla": "হঠাৎ মনে পড়া"
+    },
+    {
+      "id": 38,
+      "jp": "わざと",
+      "kanji": "わざと",
+      "romaji": "wazato",
+      "english": "On purpose",
+      "bangla": "উদ্দেশ্যমূলক ভাবে"
+    },
+    {
+      "id": 39,
+      "jp": "わざとまける",
+      "kanji": "わざと負ける",
+      "romaji": "wazato makeru",
+      "english": "Intentionally lose",
+      "bangla": "উদ্দেশ্যমূলক ভাবে হেরে যাওয়া"
+    },
+    {
+      "id": 40,
+      "jp": "ほっとする",
+      "kanji": "ほっとする",
+      "romaji": "hotto suru",
+      "english": "Relieved",
+      "bangla": "স্বস্তি পাওয়া"
+    },
+    {
+      "id": 41,
+      "jp": "ははのびょうきがなおってほっとした",
+      "kanji": "母の病気が治ってほっとした",
+      "romaji": "haha no byōki ga naotte hotto shita",
+      "english": "I am relieved that my mother has recovered from the illness",
+      "bangla": "আমার মা অসুস্থতা থেকে সেরে উঠেছেন বলে স্বস্তি পেয়েছি"
+    },
+    {
+      "id": 42,
+      "jp": "じっとする",
+      "kanji": "じっとする",
+      "romaji": "jitto suru",
+      "english": "Stay still",
+      "bangla": "স্থির থাকা"
+    },
+    {
+      "id": 43,
+      "jp": "じっとがまんする",
+      "kanji": "じっと我慢する",
+      "romaji": "jitto gaman suru",
+      "english": "Bear patiently",
+      "bangla": "ধৈর্য ধারণ করা"
+    },
+    {
+      "id": 44,
+      "jp": "じっとみる",
+      "kanji": "じっと見る",
+      "romaji": "jitto miru",
+      "english": "Gaze",
+      "bangla": "স্পষ্টভাবে দেখা"
+    },
+    {
+      "id": 45,
+      "jp": "ざっとする",
+      "kanji": "ざっとする",
+      "romaji": "zatto suru",
+      "english": "Quick",
+      "bangla": "দ্রুত করা"
+    },
+    {
+      "id": 46,
+      "jp": "ざっとそうじする",
+      "kanji": "ざっと掃除する",
+      "romaji": "zatto sōji suru",
+      "english": "Clean quickly",
+      "bangla": "দ্রুত পরিষ্কার করা"
+    },
+    {
+      "id": 47,
+      "jp": "そっとする",
+      "kanji": "そっとする",
+      "romaji": "sotto suru",
+      "english": "Quietly",
+      "bangla": "আলতো করে"
+    },
+    {
+      "id": 48,
+      "jp": "そっとちかづく",
+      "kanji": "そっと近づく",
+      "romaji": "sotto chikazuku",
+      "english": "Quietly come close",
+      "bangla": "আলতোভাবে কাছে যাওয়া"
+    }
+  ]
+}

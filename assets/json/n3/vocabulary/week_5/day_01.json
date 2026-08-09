@@ -1,0 +1,79 @@
+{
+  "id": 13,
+  "lesson": 13,
+  "title": "Day 1 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "きゅうに／とつぜん／いきなり／とたんに",
+      "kanji": "急に／突然／いきなり／途端に",
+      "romaji": "kyū ni / totsuzen / ikinari / totan ni",
+      "english": "Sudden",
+      "bangla": "হঠাৎ"
+    },
+    {
+      "id": 2,
+      "jp": "とつぜんでんわがなった",
+      "kanji": "突然電話が鳴った",
+      "romaji": "totsuzen denwa ga natta",
+      "english": "The phone suddenly rang",
+      "bangla": "হঠাৎ ফোন বেজে ওঠা"
+    },
+    {
+      "id": 3,
+      "jp": "いきなりなきだす",
+      "kanji": "いきなり泣き出す",
+      "romaji": "ikinari nakidasu",
+      "english": "Cry out suddenly",
+      "bangla": "হঠাৎ কান্না করা"
+    },
+    {
+      "id": 4,
+      "jp": "とたんになきだす",
+      "kanji": "途端に泣き出す",
+      "romaji": "totan ni nakidasu",
+      "english": "All of a sudden, burst out in tears",
+      "bangla": "হঠাৎ কান্নায় ভেঙে পড়া"
+    },
+    {
+      "id": 5,
+      "jp": "さいごに／やっと／とうとう／けっきょく／ついに",
+      "kanji": "最後に／やっと／とうとう／結局／ついに",
+      "romaji": "saigo ni / yatto / tōtō / kekkyoku / tsui ni",
+      "english": "Till the end",
+      "bangla": "শেষ পর্যন্ত"
+    },
+    {
+      "id": 6,
+      "jp": "やっとけががなおった",
+      "kanji": "やっとけがが治った",
+      "romaji": "yatto kega ga naotta",
+      "english": "My wound has healed at last.",
+      "bangla": "শেষ পর্যন্ত ক্ষত ভালো হয়েছে"
+    },
+    {
+      "id": 7,
+      "jp": "うちのねかがとうとうしんじてしまった",
+      "kanji": "うちの猫がとうとう死んでしまった",
+      "romaji": "uchi no neko ga tōtō shindeshimatta",
+      "english": "Our cat finally died.",
+      "bangla": "আমাদের বিড়ালটা অবশেষে মারা গেল"
+    },
+    {
+      "id": 8,
+      "jp": "どりょくしたがけっきゃくむだだった",
+      "kanji": "努力したがけっきょく無駄だった",
+      "romaji": "doryoku shita ga kekkyoku muda datta",
+      "english": "My efforts did not amount to nothing",
+      "bangla": "অনেক চেষ্টা করেছি কিন্তু শেষ পর্যন্ত সফল হয়েছি"
+    },
+    {
+      "id": 9,
+      "jp": "ついにえがかんせいした",
+      "kanji": "ついに絵が完成した",
+      "romaji": "tsui ni e ga kansei shita",
+      "english": "Finally the painting was finished",
+      "bangla": "শেষ পর্যন্ত আঁকা শেষ হয়েছে"
+    }
+  ]
+}

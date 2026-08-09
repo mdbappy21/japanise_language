@@ -1,0 +1,744 @@
+{
+  "lessonId": 109,
+  "title": "弓・矢・盾",
+  "week": 6,
+  "day": 1,
+  "theme": "弓・矢・盾 (Bow, Arrow, Shield, etc.)",
+  "themeEn": "Bow, Arrow, Shield, etc.",
+  "themeBn": "ধনু, তীর, ঢাল ইত্যাদি",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 2500,
+      "kanji": "弓",
+      "meaning": "ধনু বা ধনুক",
+      "meaningEn": "Bow",
+      "kunyomi": "ゆみ",
+      "onyomi": "きゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "弓と矢",
+          "reading": "ゆみとや",
+          "meaning": "a bow and arrow"
+        },
+        {
+          "word": "弓を引く",
+          "reading": "ゆみをひく",
+          "meaning": "draw a bow"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2501,
+      "kanji": "矢",
+      "meaning": "তীর",
+      "meaningEn": "Arrow",
+      "kunyomi": "や",
+      "onyomi": "し",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "矢を射る",
+          "reading": "やをいる",
+          "meaning": "shoot an arrow"
+        },
+        {
+          "word": "矢を放つ",
+          "reading": "やをは放つ",
+          "meaning": "loose an arrow"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2502,
+      "kanji": "盾",
+      "meaning": "ঢাল",
+      "meaningEn": "Shield",
+      "kunyomi": "たて",
+      "onyomi": "じゅん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "盾",
+          "reading": "たて",
+          "meaning": "a shield"
+        },
+        {
+          "word": "記念の盾",
+          "reading": "きねんのたて",
+          "meaning": "a plaque"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2503,
+      "kanji": "旗",
+      "meaning": "পতাকা",
+      "meaningEn": "Flag",
+      "kunyomi": "はた",
+      "onyomi": "き",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "旗を振る",
+          "reading": "はたをふる",
+          "meaning": "wave a flag"
+        },
+        {
+          "word": "旗を立てる",
+          "reading": "はたをたてる",
+          "meaning": "hoist a flag"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2504,
+      "kanji": "傘",
+      "meaning": "ছাতা",
+      "meaningEn": "Umbrella",
+      "kunyomi": "かさ",
+      "onyomi": "さん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "傘をさす",
+          "reading": "かさをさす",
+          "meaning": "put up an umbrella"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2505,
+      "kanji": "綱",
+      "meaning": "দড়ি বা রশি",
+      "meaningEn": "Rope, Cable",
+      "kunyomi": "つな",
+      "onyomi": "こう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "綱引き",
+          "reading": "つなひき",
+          "meaning": "tug of war"
+        },
+        {
+          "word": "横綱",
+          "reading": "よこづな",
+          "meaning": "yokozuna (grand champion sumo wrestler)"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2506,
+      "kanji": "縄",
+      "meaning": "রশি বা দড়ি",
+      "meaningEn": "Rope, String",
+      "kunyomi": "なわ",
+      "onyomi": "じょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "縄跳び",
+          "reading": "なわとび",
+          "meaning": "rope skipping"
+        },
+        {
+          "word": "縄張り",
+          "reading": "なわばり",
+          "meaning": "one's territory"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2507,
+      "kanji": "鎖",
+      "meaning": "শিকল",
+      "meaningEn": "Chain",
+      "kunyomi": "くさり",
+      "onyomi": "さ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "鎖",
+          "reading": "くさり",
+          "meaning": "a chain"
+        },
+        {
+          "word": "鎖につなぐ",
+          "reading": "くさりにつなぐ",
+          "meaning": "chain"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2508,
+      "kanji": "網",
+      "meaning": "জাল",
+      "meaningEn": "Net, Web",
+      "kunyomi": "あみ",
+      "onyomi": "もう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "網で魚や虫を捕る",
+          "reading": "あみでさかなやむしをとる",
+          "meaning": "catch fish or insects in a net"
+        },
+        {
+          "word": "網の目",
+          "reading": "あみのめ",
+          "meaning": "the meshes of a net"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2509,
+      "kanji": "塊",
+      "meaning": "চাকা বা স্তূপ",
+      "meaningEn": "Lump, Clod",
+      "kunyomi": "かたまり",
+      "onyomi": "かい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "塊",
+          "reading": "かたまり",
+          "meaning": "a lump"
+        },
+        {
+          "word": "土の塊",
+          "reading": "つちのかたまり",
+          "meaning": "a lump of soil"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2510,
+      "kanji": "渦",
+      "meaning": "ঘূর্ণি",
+      "meaningEn": "Vortex, Whirlpool",
+      "kunyomi": "うず",
+      "onyomi": "か",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "渦巻き",
+          "reading": "うずまき",
+          "meaning": "a vortex"
+        },
+        {
+          "word": "渦潮",
+          "reading": "うずしお",
+          "meaning": "a whirling current"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2511,
+      "kanji": "泡",
+      "meaning": "বুদবুদ বা ফেনা",
+      "meaningEn": "Bubble, Foam",
+      "kunyomi": "あわ",
+      "onyomi": "ほう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "泡を立てる",
+          "reading": "あわをたてる",
+          "meaning": "work into a lather"
+        },
+        {
+          "word": "泡が立つ",
+          "reading": "あわがたつ",
+          "meaning": "rise in bubbles"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2512,
+      "kanji": "穴",
+      "meaning": "গর্ত বা ছিদ্র",
+      "meaningEn": "Hole",
+      "kunyomi": "あな",
+      "onyomi": "けつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "穴があく",
+          "reading": "あながあく",
+          "meaning": "make a hole"
+        },
+        {
+          "word": "穴を掘る",
+          "reading": "あなをほる",
+          "meaning": "dig a hole"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2513,
+      "kanji": "公",
+      "meaning": "জনসাধারণ বা সরকারি",
+      "meaningEn": "Public, Official",
+      "kunyomi": "おおやけ",
+      "onyomi": "こう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "公の場所",
+          "reading": "おおやけのばしょ",
+          "meaning": "a public place"
+        },
+        {
+          "word": "公になる",
+          "reading": "おおやけになる",
+          "meaning": "be made public"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2514,
+      "kanji": "恥",
+      "meaning": "লজ্জা",
+      "meaningEn": "Shame, Embarrassment",
+      "kunyomi": "はじ",
+      "onyomi": "ち",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "恥をかく",
+          "reading": "はじをかく",
+          "meaning": "embarrass oneself"
+        },
+        {
+          "word": "恥をさらす",
+          "reading": "はじをさらす",
+          "meaning": "disgrace oneself into public"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2515,
+      "kanji": "罪",
+      "meaning": "অপরাধ বা পাপ",
+      "meaningEn": "Crime, Sin, Guilt",
+      "kunyomi": "つみ",
+      "onyomi": "ざい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "罪の意識",
+          "reading": "つみのいしき",
+          "meaning": "a sense of guilt"
+        },
+        {
+          "word": "『罪と罰』",
+          "reading": "つみとばつ",
+          "meaning": "Crime and Punishment"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2516,
+      "kanji": "趣",
+      "meaning": "আকর্ষণ বা মার্জিত ভাব",
+      "meaningEn": "Taste, Elegance, Grace",
+      "kunyomi": "おもむき",
+      "onyomi": "しゅ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "趣のある庭",
+          "reading": "おもむきのあるにわ",
+          "meaning": "a tasteful garden"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2517,
+      "kanji": "技",
+      "meaning": "কৌশল বা দক্ষতা",
+      "meaningEn": "Skill, Art, Technique",
+      "kunyomi": "わざ",
+      "onyomi": "ぎ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "技を磨く",
+          "reading": "わざをみがく",
+          "meaning": "improve one's skill"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2518,
+      "kanji": "志",
+      "meaning": "আকাঙ্ক্ষা বা সংকল্প",
+      "meaningEn": "Aspiration, Will",
+      "kunyomi": "こころざし",
+      "onyomi": "し",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "志を果たす",
+          "reading": "こころざしをはたす",
+          "meaning": "realize one's aspirations"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2519,
+      "kanji": "暇",
+      "meaning": "অবকাশ বা সময়",
+      "meaningEn": "Spare time, Leisure",
+      "kunyomi": "ひま",
+      "onyomi": "か",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "暇をつぶす",
+          "reading": "ひまをつぶす",
+          "meaning": "kill time"
+        },
+        {
+          "word": "寝る暇もない",
+          "reading": "ねるひまもない",
+          "meaning": "too busy to sleep"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2520,
+      "kanji": "源",
+      "meaning": "উৎস",
+      "meaningEn": "Source, Origin",
+      "kunyomi": "みなもと",
+      "onyomi": "げん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "元気の源",
+          "reading": "げんきのかなもと",
+          "meaning": "a source of energy"
+        },
+        {
+          "word": "健康の源",
+          "reading": "けんこうのみなもと",
+          "meaning": "a source of health"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2521,
+      "kanji": "魂",
+      "meaning": "আত্মা",
+      "meaningEn": "Soul, Spirit",
+      "kunyomi": "たましい",
+      "onyomi": "こん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "肉体と魂",
+          "reading": "にくたいとたましい",
+          "meaning": "body and soul"
+        },
+        {
+          "word": "魂の叫び",
+          "reading": "たましいのさけび",
+          "meaning": "an outcry of a soul"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2522,
+      "kanji": "幻",
+      "meaning": "মায়া বা স্বপ্ন",
+      "meaningEn": "Phantom, Vision, Dream",
+      "kunyomi": "まぼろし",
+      "onyomi": "げん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "夢、幻",
+          "reading": "ゆめ、まぼろし",
+          "meaning": "a dream, illusion"
+        },
+        {
+          "word": "幻の酒",
+          "reading": "まぼろしのさけ",
+          "meaning": "a rare sake"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2523,
+      "kanji": "雷",
+      "meaning": "বজ্রপাত",
+      "meaningEn": "Thunder, Lightning",
+      "kunyomi": "かみなり",
+      "onyomi": "らい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "雷が鳴る",
+          "reading": "かみなりがなる",
+          "meaning": "thunder"
+        },
+        {
+          "word": "雷が落ちる",
+          "reading": "かみなりがおちる",
+          "meaning": "be struck by lightning"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2524,
+      "kanji": "霧",
+      "meaning": "কুয়াশা",
+      "meaningEn": "Fog, Mist",
+      "kunyomi": "きり",
+      "onyomi": "む",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "霧が出る",
+          "reading": "きりがでる",
+          "meaning": "a fog sets in"
+        },
+        {
+          "word": "霧が晴れる",
+          "reading": "きりがはれる",
+          "meaning": "a fog clears"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2525,
+      "kanji": "霜",
+      "meaning": "তুষারপাত বা কুয়াশা জমার মতো বরফ",
+      "meaningEn": "Frost",
+      "kunyomi": "しも",
+      "onyomi": "そう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "霜が降りる",
+          "reading": "しもがおりる",
+          "meaning": "a fog descends"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2526,
+      "kanji": "舌",
+      "meaning": "জিহ্বা",
+      "meaningEn": "Tongue",
+      "kunyomi": "した",
+      "onyomi": "ぜつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "舌を噛む",
+          "reading": "したをかむ",
+          "meaning": "bite one's tongue"
+        },
+        {
+          "word": "舌を出す",
+          "reading": "したをだす",
+          "meaning": "stick out one's tongue"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2527,
+      "kanji": "唇",
+      "meaning": "ঠোঁট",
+      "meaningEn": "Lips",
+      "kunyomi": "くちびる",
+      "onyomi": "しん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "唇を噛む",
+          "reading": "くちびるをかむ",
+          "meaning": "bite one's lip"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2528,
+      "kanji": "姿",
+      "meaning": "রূপ বা অবয়ব",
+      "meaningEn": "Figure, Shape, Appearance",
+      "kunyomi": "すがた",
+      "onyomi": "し",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "姿を現す",
+          "reading": "すがたをあらわす",
+          "meaning": "appear"
+        },
+        {
+          "word": "姿を消す",
+          "reading": "すがたをけす",
+          "meaning": "disappear"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2529,
+      "kanji": "襟",
+      "meaning": "কলার বা জামার গলা",
+      "meaningEn": "Neck, Collar, Lapel",
+      "kunyomi": "えり",
+      "onyomi": "きん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "シャツの襟",
+          "reading": "シャツのえり",
+          "meaning": "the neck of a shirt"
+        },
+        {
+          "word": "襟を正す",
+          "reading": "えりをただす",
+          "meaning": "straighten up"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2530,
+      "kanji": "丈",
+      "meaning": "দৈর্ঘ্য বা উচ্চতা",
+      "meaningEn": "Length, Height",
+      "kunyomi": "たけ",
+      "onyomi": "じょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "コートの丈",
+          "reading": "コートのたけ",
+          "meaning": "the length of a coat"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2531,
+      "kanji": "絹",
+      "meaning": "রেশম বা সিল্ক",
+      "meaningEn": "Silk",
+      "kunyomi": "きぬ",
+      "onyomi": "けん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "絹のスカーフ",
+          "reading": "きぬのスカーフ",
+          "meaning": "a silk scarf"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2532,
+      "kanji": "紫",
+      "meaning": "বেগুনি রঙ",
+      "meaningEn": "Purple, Violet",
+      "kunyomi": "むらさき",
+      "onyomi": "し",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "紫色のセーター",
+          "reading": "むらさきいろのセーター",
+          "meaning": "a purple sweater"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2533,
+      "kanji": "紺",
+      "meaning": "গাঢ় নীল রঙ",
+      "meaningEn": "Dark blue, Navy",
+      "kunyomi": "こん",
+      "onyomi": "こん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "紺色のスーツ",
+          "reading": "こんいろのスーツ",
+          "meaning": "a dark blue suit"
+        }
+      ],
+      "examples": []
+    }
+  ]
+}

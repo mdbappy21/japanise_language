@@ -1,0 +1,247 @@
+{
+  "id": 9,
+  "lesson": 8,
+  "title": "Day 3 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "きにゅうする",
+      "kanji": "記入する",
+      "romaji": "kinyū suru",
+      "english": "Fill in",
+      "bangla": "ভরাট করা"
+    },
+    {
+      "id": 2,
+      "jp": "みなおす",
+      "kanji": "見直す",
+      "romaji": "minaosu",
+      "english": "Look over",
+      "bangla": "পুনরায় দেখা"
+    },
+    {
+      "id": 3,
+      "jp": "みなおし",
+      "kanji": "見直し",
+      "romaji": "minaoshi",
+      "english": "Look over (n)",
+      "bangla": "দেখে নেওয়া"
+    },
+    {
+      "id": 4,
+      "jp": "まちがう／まちがえる",
+      "kanji": "間違う／間違える",
+      "romaji": "machigau / machigaeru",
+      "english": "Make a mistake",
+      "bangla": "ভুল করা"
+    },
+    {
+      "id": 5,
+      "jp": "かきなおす",
+      "kanji": "書き直す",
+      "romaji": "kakinaosu",
+      "english": "Rewrite",
+      "bangla": "ভুল সংশোধন করে লেখা"
+    },
+    {
+      "id": 6,
+      "jp": "まとめる",
+      "kanji": "まとめる",
+      "romaji": "matomeru",
+      "english": "Put together a report",
+      "bangla": "রিপোর্ট একসাথে করা"
+    },
+    {
+      "id": 7,
+      "jp": "しあげる",
+      "kanji": "仕上げる",
+      "romaji": "shiageru",
+      "english": "Finish a report",
+      "bangla": "রিপোর্ট শেষ করা"
+    },
+    {
+      "id": 8,
+      "jp": "ていしゅつする",
+      "kanji": "提出する",
+      "romaji": "teishutsu suru",
+      "english": "Submit a report",
+      "bangla": "রিপোর্ট জমা দেওয়া"
+    },
+    {
+      "id": 9,
+      "jp": "たんとうのせんせい",
+      "kanji": "担当の先生",
+      "romaji": "tantō no sensei",
+      "english": "The teacher in charge",
+      "bangla": "দায়িত্ব প্রাপ্ত শিক্ষক"
+    },
+    {
+      "id": 10,
+      "jp": "せんせいにおそわる",
+      "kanji": "先生に教わる",
+      "romaji": "sensei ni osowaru",
+      "english": "Be taught by teacher",
+      "bangla": "শিক্ষকের কাছে শেখা"
+    },
+    {
+      "id": 11,
+      "jp": "なんどもしかえす",
+      "kanji": "何度も繰り返す",
+      "romaji": "nando mo kurikaesu",
+      "english": "Repeat many times",
+      "bangla": "অনেকবার পুনরাবৃত্তি করা"
+    },
+    {
+      "id": 12,
+      "jp": "くりかえし",
+      "kanji": "繰り返し",
+      "romaji": "kurikaeshi",
+      "english": "Repeat (n)",
+      "bangla": "পুনরাবৃত্তি"
+    },
+    {
+      "id": 13,
+      "jp": "あんきする",
+      "kanji": "暗記する",
+      "romaji": "anki suru",
+      "english": "Memorize",
+      "bangla": "মুখস্থ করা"
+    },
+    {
+      "id": 14,
+      "jp": "しけんでとわれる",
+      "kanji": "試験で問われる",
+      "romaji": "shiken de towareru",
+      "english": "...are on the exam",
+      "bangla": "পরীক্ষায় আসবে"
+    },
+    {
+      "id": 15,
+      "jp": "とい",
+      "kanji": "問い",
+      "romaji": "toi",
+      "english": "Question",
+      "bangla": "প্রশ্ন"
+    },
+    {
+      "id": 16,
+      "jp": "おちついてかんがえる",
+      "kanji": "落ち着いて考える",
+      "romaji": "ochitsuite kangaeru",
+      "english": "Stop and think",
+      "bangla": "ঠান্ডা মাথায় চিন্তা করা"
+    },
+    {
+      "id": 17,
+      "jp": "ききなおす",
+      "kanji": "聞き直す",
+      "romaji": "kikinaosu",
+      "english": "Ask someone to repeat what they said",
+      "bangla": "পুনরায় শোনা"
+    },
+    {
+      "id": 18,
+      "jp": "いいなおす",
+      "kanji": "言い直す",
+      "romaji": "iinaosu",
+      "english": "Correct yourself",
+      "bangla": "নিজে নিজে ঠিক করা"
+    },
+    {
+      "id": 19,
+      "jp": "ききとる",
+      "kanji": "聞き取る",
+      "romaji": "kikitoru",
+      "english": "Follow what a person is saying",
+      "bangla": "কারো নির্দেশ অনুসরণ করা"
+    },
+    {
+      "id": 20,
+      "jp": "かきとる",
+      "kanji": "書き取る",
+      "romaji": "kakitoru",
+      "english": "Write down",
+      "bangla": "লিখে রাখা"
+    },
+    {
+      "id": 21,
+      "jp": "ききとり",
+      "kanji": "聞き取り",
+      "romaji": "kikitori",
+      "english": "Listen / follow",
+      "bangla": "শোনা/ অনুসরণ"
+    },
+    {
+      "id": 22,
+      "jp": "かきとり",
+      "kanji": "書き取り",
+      "romaji": "kakitori",
+      "english": "Written",
+      "bangla": "লিখিত"
+    },
+    {
+      "id": 23,
+      "jp": "ついている",
+      "kanji": "付いている",
+      "romaji": "tsuite iru",
+      "english": "Be lucky",
+      "bangla": "ভাগ্যবান"
+    },
+    {
+      "id": 24,
+      "jp": "ついていない",
+      "kanji": "付いていない",
+      "romaji": "tsuite inai",
+      "english": "Be unlucky",
+      "bangla": "দুর্ভাগ্য"
+    },
+    {
+      "id": 25,
+      "jp": "しけんがすむ",
+      "kanji": "試験が済む",
+      "romaji": "shiken ga sumu",
+      "english": "Finish the exam",
+      "bangla": "পরীক্ষা শেষ"
+    },
+    {
+      "id": 26,
+      "jp": "しけんのけっか",
+      "kanji": "試験の結果",
+      "romaji": "shiken no kekka",
+      "english": "The result of an exam",
+      "bangla": "পরীক্ষার ফলাফল"
+    },
+    {
+      "id": 27,
+      "jp": "カンニングする",
+      "kanji": "カンニングする",
+      "romaji": "kanningu suru",
+      "english": "Cheat on an exam",
+      "bangla": "পরীক্ষায় অসাধু উপায় অবলম্বন করা"
+    },
+    {
+      "id": 28,
+      "jp": "リポートのしたがきをする",
+      "kanji": "リポートの下書きをする",
+      "romaji": "ripōto no shitagaki o suru",
+      "english": "Draft a paper",
+      "bangla": "রিপোর্টের খসড়া তৈরি করা"
+    },
+    {
+      "id": 29,
+      "jp": "せいしょする",
+      "kanji": "清書する",
+      "romaji": "seisho suru",
+      "english": "Write a final draft",
+      "bangla": "চূড়ান্ত রিপোর্ট তৈরি করা"
+    },
+    {
+      "id": 30,
+      "jp": "ていしゅつきげんをまもる",
+      "kanji": "提出期限を守る",
+      "romaji": "teishutsu kigen o mamoru",
+      "english": "Submit in time",
+      "bangla": "যথা সময়ে জমা দেওয়া"
+    }
+  ]
+}

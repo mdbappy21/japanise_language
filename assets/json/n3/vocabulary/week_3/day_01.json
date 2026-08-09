@@ -1,0 +1,279 @@
+{
+  "id": 1,
+  "lesson": 3,
+  "title": "Day 1 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "こうさいする／つきあう",
+      "kanji": "交際する／付き合う",
+      "romaji": "kōsai suru / tsukiau",
+      "english": "Go out",
+      "bangla": "প্রেমের জন্য বেড়াতে যাওয়া"
+    },
+    {
+      "id": 2,
+      "jp": "けんかする",
+      "kanji": "喧嘩する",
+      "romaji": "kenka suru",
+      "english": "Have a fight",
+      "bangla": "ঝগড়া করা"
+    },
+    {
+      "id": 3,
+      "jp": "なかなおりする",
+      "kanji": "仲直りする",
+      "romaji": "nakanaori suru",
+      "english": "Reconcile / make up",
+      "bangla": "সমঝোতা করা"
+    },
+    {
+      "id": 4,
+      "jp": "なかがいい",
+      "kanji": "仲がいい",
+      "romaji": "naka ga ii",
+      "english": "Be good friends",
+      "bangla": "ভাল সম্পর্ক হওয়া"
+    },
+    {
+      "id": 5,
+      "jp": "なかよしだ",
+      "kanji": "仲良しだ",
+      "romaji": "nakayoshi da",
+      "english": "Good friends",
+      "bangla": "ভাল সম্পর্ক/ ভালো বন্ধু"
+    },
+    {
+      "id": 6,
+      "jp": "きになる",
+      "kanji": "気になる",
+      "romaji": "ki ni naru",
+      "english": "Want to know",
+      "bangla": "আগ্রহ থাকা/ জানতে চাওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "すきになる",
+      "kanji": "好きになる",
+      "romaji": "suki ni naru",
+      "english": "Come to like",
+      "bangla": "পছন্দ করতে শুরু করা"
+    },
+    {
+      "id": 8,
+      "jp": "きらいになる",
+      "kanji": "嫌いになる",
+      "romaji": "kirai ni naru",
+      "english": "Come to dislike",
+      "bangla": "অপছন্দ করতে শুরু করা"
+    },
+    {
+      "id": 9,
+      "jp": "いやなる",
+      "kanji": "嫌になる",
+      "romaji": "iya ni naru",
+      "english": "Lose interest",
+      "bangla": "আগ্রহ হারিয়ে ফেলা"
+    },
+    {
+      "id": 10,
+      "jp": "うらやましく",
+      "kanji": "羨ましい",
+      "romaji": "urayamashii",
+      "english": "Be envious",
+      "bangla": "হিংসুক/ হিংসা করা"
+    },
+    {
+      "id": 11,
+      "jp": "コンサートにさそう",
+      "kanji": "コンサートに誘う",
+      "romaji": "consāto ni sasou",
+      "english": "Invite someone to a concert",
+      "bangla": "কনসার্টে আমন্ত্রণ করা"
+    },
+    {
+      "id": 12,
+      "jp": "いやがる",
+      "kanji": "嫌がる",
+      "romaji": "iyagaru",
+      "english": "Dislike",
+      "bangla": "অপছন্দ করা"
+    },
+    {
+      "id": 13,
+      "jp": "ふれる",
+      "kanji": "振る",
+      "romaji": "furu",
+      "english": "Turn ..... down",
+      "bangla": "প্রত্যাখ্যান করা"
+    },
+    {
+      "id": 14,
+      "jp": "すかれる",
+      "kanji": "好かれる",
+      "romaji": "sukareru",
+      "english": "Be liked",
+      "bangla": "পছন্দ করেছে"
+    },
+    {
+      "id": 15,
+      "jp": "きらわれる",
+      "kanji": "嫌われる",
+      "romaji": "kirawareru",
+      "english": "Be disliked",
+      "bangla": "অপছন্দ করেছে"
+    },
+    {
+      "id": 16,
+      "jp": "いやがられる",
+      "kanji": "嫌がられる",
+      "romaji": "iyagarareru",
+      "english": "Be regarded annoying",
+      "bangla": "বিরক্ত হয়েছে"
+    },
+    {
+      "id": 17,
+      "jp": "ふられる",
+      "kanji": "振られる",
+      "romaji": "furareru",
+      "english": "Be turn down",
+      "bangla": "প্রত্যাখ্যান করেছে"
+    },
+    {
+      "id": 18,
+      "jp": "きがある",
+      "kanji": "気がある",
+      "romaji": "ki ga aru",
+      "english": "Be interested",
+      "bangla": "আগ্রহী হয়েছে"
+    },
+    {
+      "id": 19,
+      "jp": "あこがれる",
+      "kanji": "憧れる",
+      "romaji": "akorageru",
+      "english": "Longs to be / attracted to",
+      "bangla": "আকৃষ্ট হয়েছে"
+    },
+    {
+      "id": 20,
+      "jp": "むちゅうになる",
+      "kanji": "夢中になる",
+      "romaji": "muchū ni naru",
+      "english": "Be absorbed",
+      "bangla": "বেশি আসক্ত হয়ে পড়া"
+    },
+    {
+      "id": 21,
+      "jp": "こいをする",
+      "kanji": "恋をする",
+      "romaji": "koi o suru",
+      "english": "Fall in love",
+      "bangla": "প্রেমে পড়া"
+    },
+    {
+      "id": 22,
+      "jp": "じょせいににもてる",
+      "kanji": "女性にモテる",
+      "romaji": "josei ni moteru",
+      "english": "Be popular with women",
+      "bangla": "মহিলাদের কাছে জনপ্রিয় হওয়া"
+    },
+    {
+      "id": 23,
+      "jp": "おたがいにきにいる",
+      "kanji": "お互いに気に入る",
+      "romaji": "otagai ni ki ni iru",
+      "english": "Like each other",
+      "bangla": "একে অপরকে পছন্দ করা"
+    },
+    {
+      "id": 24,
+      "jp": "あいてのよていをきく",
+      "kanji": "相手の予定を聞く",
+      "romaji": "aite no yotei o kiku",
+      "english": "Inquire about someone's plan",
+      "bangla": "অপরের মতামত জানতে চাওয়া"
+    },
+    {
+      "id": 25,
+      "jp": "つごうをつける",
+      "kanji": "都合をつける",
+      "romaji": "tsugō o tsukeru",
+      "english": "Try to make oneself available",
+      "bangla": "নিজেকে উপলব্ধি করার চেষ্টা করা"
+    },
+    {
+      "id": 26,
+      "jp": "つごうがつく",
+      "kanji": "都合がつく",
+      "romaji": "tsugō ga tsuku",
+      "english": "to make oneself available",
+      "bangla": "নিজেকে উপলব্ধি করা"
+    },
+    {
+      "id": 27,
+      "jp": "つきあい",
+      "kanji": "付き合い",
+      "romaji": "tsukiai",
+      "english": "Relations",
+      "bangla": "সম্পর্ক"
+    },
+    {
+      "id": 28,
+      "jp": "かいものにつきあう",
+      "kanji": "買い物に付き合う",
+      "romaji": "kaimono ni tsukiau",
+      "english": "Go shopping with someone just to be nice",
+      "bangla": "ডেটিং এর উদ্দেশ্যে কেনাকাটা করতে যাওয়া"
+    },
+    {
+      "id": 29,
+      "jp": "こいびと",
+      "kanji": "恋人",
+      "romaji": "koibito",
+      "english": "Boy friend / girl friend",
+      "bangla": "প্রেমিক/ প্রেমিকা"
+    },
+    {
+      "id": 30,
+      "jp": "かれし",
+      "kanji": "彼氏",
+      "romaji": "kareshi",
+      "english": "Boyfriend",
+      "bangla": "প্রেমিক"
+    },
+    {
+      "id": 31,
+      "jp": "かのじょ",
+      "kanji": "彼女",
+      "romaji": "kanojo",
+      "english": "She / Girlfriend",
+      "bangla": "প্রেমিকা"
+    },
+    {
+      "id": 32,
+      "jp": "けっこんをもうしこむ",
+      "kanji": "結婚を申し込む",
+      "romaji": "kekkon o mōshikomu",
+      "english": "Propose",
+      "bangla": "বিয়ের প্রস্তাব দেওয়া"
+    },
+    {
+      "id": 33,
+      "jp": "ことわる",
+      "kanji": "断る",
+      "romaji": "kotowaru",
+      "english": "Turn ..... down",
+      "bangla": "প্রত্যাখ্যান করা"
+    },
+    {
+      "id": 34,
+      "jp": "あいまいなへんじをする",
+      "kanji": "曖昧な返事をする",
+      "romaji": "aimai na henji o suru",
+      "english": "Give a vague answer",
+      "bangla": "অস্পষ্ট উত্তর দেওয়া"
+    }
+  ]
+}

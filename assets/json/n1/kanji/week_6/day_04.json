@@ -1,0 +1,585 @@
+{
+  "lessonId": 112,
+  "title": "融通が利く・便宜を図る",
+  "week": 6,
+  "day": 4,
+  "theme": "融通が利く・便宜を図る (Be adaptable, Facilitate, etc.)",
+  "themeEn": "Be adaptable, Facilitate, etc.",
+  "themeBn": "নমনীয় হওয়া, সুবিধা করে দেওয়া ইত্যাদি",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 2604,
+      "kanji": "的を射る",
+      "meaning": "সঠিক লক্ষ্যে আঘাত করা বা উপযুক্ত হওয়া",
+      "meaningEn": "Hit the mark",
+      "kunyomi": "",
+      "onyomi": "まとをいる",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "的外れな",
+          "reading": "まとはずれな",
+          "meaning": "off the mark, irrelevant"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2605,
+      "kanji": "融通が利く",
+      "meaning": "নমনীয় বা পরিস্থিতি অনুযায়ী চলা",
+      "meaningEn": "Be flexible, Adaptable",
+      "kunyomi": "",
+      "onyomi": "ゆうづうがきく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "柔軟性がある",
+          "reading": "じゅうなんせいがある",
+          "meaning": "flexible"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2606,
+      "kanji": "便宜を図る",
+      "meaning": "কারও সুবিধা করে দেওয়া",
+      "meaningEn": "Facilitate, Make things convenient",
+      "kunyomi": "",
+      "onyomi": "べんぎをはかる",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "就職の便宜を図る",
+          "reading": "しゅうしょくのべんぎをはかる",
+          "meaning": "facilitate employment"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2607,
+      "kanji": "異を唱える",
+      "meaning": "ভিন্নমত পোষণ করা",
+      "meaningEn": "Object, Voice a different opinion",
+      "kunyomi": "",
+      "onyomi": "いをとなえる",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "反対意見を言う",
+          "reading": "はんたいいけんをいう",
+          "meaning": "express an opposing opinion"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2608,
+      "kanji": "誤解を招く",
+      "meaning": "ভুল বোঝাবুঝি সৃষ্টি করা",
+      "meaningEn": "Lead to misunderstanding",
+      "kunyomi": "",
+      "onyomi": "ごかいをまねく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "誤解のもととなる",
+          "reading": "ごかいのもととなる",
+          "meaning": "become the source of misunderstanding"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2609,
+      "kanji": "最善を尽くす",
+      "meaning": "সর্বোচ্চ চেষ্টা করা",
+      "meaningEn": "Do one's best",
+      "kunyomi": "",
+      "onyomi": "さいぜんをつくす",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "できるだけのことをする",
+          "reading": "できるだけのことをする",
+          "meaning": "do all that can be done"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2610,
+      "kanji": "屈辱を味わう",
+      "meaning": "অপমানিত হওয়া",
+      "meaningEn": "Experience humiliation",
+      "kunyomi": "",
+      "onyomi": "くつじょくをあじわう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "恥ずかしい思いをさせられる",
+          "reading": "はずかしいおもいをさせられる",
+          "meaning": "be made to feel embarrassed/humiliated"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2611,
+      "kanji": "愚痴をこぼす",
+      "meaning": "অভিযোগ করা বা বিড়বিড় করা",
+      "meaningEn": "Grumble, Complain",
+      "kunyomi": "",
+      "onyomi": "ぐちをこぼす",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "不満を言う",
+          "reading": "ふまんを言う",
+          "meaning": "complain"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2612,
+      "kanji": "添付書類",
+      "meaning": "সংযুক্ত কাগজপত্র",
+      "meaningEn": "Attached documents",
+      "kunyomi": "",
+      "onyomi": "てんぷしょるい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "電子メールと一緒に送る書類",
+          "reading": "でんしメールといっしょにおくるしょるい",
+          "meaning": "documents sent along with an e-mail"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2613,
+      "kanji": "功を奏す",
+      "meaning": "ফলপ্রসূ হওয়া বা সফল হওয়া",
+      "meaningEn": "Prove successful, Bear fruit",
+      "kunyomi": "",
+      "onyomi": "こうをそうす",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "日々の努力が功を奏す",
+          "reading": "ひびのどりょくがこうをそうす",
+          "meaning": "daily efforts bear fruit"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2614,
+      "kanji": "策を練る",
+      "meaning": "পরিকল্পনা তৈরি করা",
+      "meaningEn": "Devise a plan",
+      "kunyomi": "",
+      "onyomi": "さくをねる",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "方法をよく考える",
+          "reading": "ほうほうをよくかんがえる",
+          "meaning": "think carefully about methods"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2615,
+      "kanji": "現状を維持する",
+      "meaning": "বর্তমান অবস্থা বজায় রাখা",
+      "meaningEn": "Maintain the status quo",
+      "kunyomi": "",
+      "onyomi": "げんじょうをいじする",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "今の状態を変えない",
+          "reading": "いまのじょうたいを変えない",
+          "meaning": "not change the current state"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2616,
+      "kanji": "締め切りが迫る",
+      "meaning": "শেষ সময় বা ডেডলাইন কাছাকাছি চলে আসা",
+      "meaningEn": "Deadline is approaching",
+      "kunyomi": "",
+      "onyomi": "しめきりがせまる",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "期限が近づいている",
+          "reading": "きげんがちかづいている",
+          "meaning": "the time limit is approaching"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2617,
+      "kanji": "目の錯覚",
+      "meaning": "দৃষ্টির ভুল বা অলুশন",
+      "meaningEn": "Optical illusion",
+      "kunyomi": "",
+      "onyomi": "めのさっかく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "見間違える",
+          "reading": "みまちがえる",
+          "meaning": "misread, mistake for"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2618,
+      "kanji": "時代錯誤",
+      "meaning": "অ্যানাক্রোনিজিম বা যুগের সাথে বেমানান",
+      "meaningEn": "Anachronism",
+      "kunyomi": "",
+      "onyomi": "じだいさくご",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "時代錯誤な発言",
+          "reading": "じだいさくごなはつげん",
+          "meaning": "anachronistic remark"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2619,
+      "kanji": "耳を疑う",
+      "meaning": "কানে বিশ্বাস করতে না পারা",
+      "meaningEn": "Hardly believe one's ears",
+      "kunyomi": "",
+      "onyomi": "みみをうたがう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "聞いたことが信じられない",
+          "reading": "きいたことがしんじられない",
+          "meaning": "cannot believe what one heard"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2620,
+      "kanji": "腹に据えかねる",
+      "meaning": "রাগ চেপে রাখতে না পারা",
+      "meaningEn": "Cannot suppress one's anger",
+      "kunyomi": "",
+      "onyomi": "はらにすえかねる",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "怒りをおさえることができない",
+          "reading": "いかりをおさえることができない",
+          "meaning": "cannot hold back anger"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2621,
+      "kanji": "感情の起伏が激しい",
+      "meaning": "আবেগ বা মেজাজের ওঠানামা খুব বেশি হওয়া",
+      "meaningEn": "Emotionally volatile",
+      "kunyomi": "",
+      "onyomi": "かんじょうのきふくがはげしい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "気持ちの変化の幅が大きい",
+          "reading": "きもちのへんかのふばが大きいくない",
+          "meaning": "large range of emotional changes"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2622,
+      "kanji": "怒りを露わにする",
+      "meaning": "রাগ প্রকাশ করে ফেলা",
+      "meaningEn": "Show one's anger openly",
+      "kunyomi": "",
+      "onyomi": "いかりをあらわにする",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "怒る気持ちをはっきり表に出す",
+          "reading": "おこるきもちをはっきりおもてだす",
+          "meaning": "clearly express angry feelings"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2623,
+      "kanji": "軌道に乗る",
+      "meaning": "কাজে গতি আসা বা ঠিকঠাক চলা",
+      "meaningEn": "Get on track",
+      "kunyomi": "",
+      "onyomi": "きどうにのる",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "仕事が軌道に乗る",
+          "reading": "しごとがきどうにのる",
+          "meaning": "work gets on track"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2624,
+      "kanji": "陣中見舞い",
+      "meaning": "কাজে ব্যস্ত কাউকে দেখতে যাওয়া বা উপহার দেওয়া",
+      "meaningEn": "Encouraging gift/visit to workers",
+      "kunyomi": "",
+      "onyomi": "じんちゅうみまい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "忙しい仕事場を見舞う",
+          "reading": "いそがしいしごとばをみまう",
+          "meaning": "visit a busy workplace to give encouragement"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2625,
+      "kanji": "謹賀新年",
+      "meaning": "শুভ নববর্ষ (নববর্ষের শুভেচ্ছা)",
+      "meaningEn": "Happy New Year",
+      "kunyomi": "",
+      "onyomi": "きんがしんねん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "新春を祝う挨拶の書き言葉",
+          "reading": "しんしゅんをいわうあいさつのかきことば",
+          "meaning": "written greeting to celebrate the New Year"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2626,
+      "kanji": "娯楽番組・娯楽施設",
+      "meaning": "বিনোদনমূলক অনুষ্ঠান বা বিনোদন কেন্দ্র",
+      "meaningEn": "Entertainment program / facility",
+      "kunyomi": "",
+      "onyomi": "ごらくばんぐみ・ごらくしせつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "遊びや楽しみのための番組／施設",
+          "reading": "あそびやたのしみのためばんぐみ／しせつ",
+          "meaning": "program / facility for play and enjoyment"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2627,
+      "kanji": "妥協案・妥協策",
+      "meaning": "আপসের প্রস্তাব বা উপায়",
+      "meaningEn": "Compromise plan / measure",
+      "kunyomi": "",
+      "onyomi": "だきょうあん・だきょうさく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "互いに譲り合ってまとめる案／策",
+          "reading": "たがいにとじゆりあってまとめるあん／さく",
+          "meaning": "a plan/measure put together by mutual compromise"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2628,
+      "kanji": "扶養家族",
+      "meaning": "নির্ভরশীল পরিবারের সদস্য",
+      "meaningEn": "Dependent family members",
+      "kunyomi": "",
+      "onyomi": "ふようかぞく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "養うべき家族",
+          "reading": "やしなうべきかぞく",
+          "meaning": "family to be supported"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2629,
+      "kanji": "不吉な予感",
+      "meaning": "অশুভ বা খারাপ কিছুর পূর্বাভাস",
+      "meaningEn": "Ominous feeling, Bad premonition",
+      "kunyomi": "",
+      "onyomi": "ふきつなよかん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "悪いことが起こりそうな予感",
+          "reading": "わるいことがおこりそうなおかん",
+          "meaning": "premonition that something bad will happen"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2630,
+      "kanji": "拝啓・敬具",
+      "meaning": "চিঠির শুরু ও শেষের আনুষ্ঠানিক শব্দগুচ্ছ",
+      "meaningEn": "Dear Sir / Sincerely yours",
+      "kunyomi": "",
+      "onyomi": "はいけい・けいぐ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "正式な手紙の最初と最後に書く文句",
+          "reading": "せいしかなてがみのさいしょとさいごにかくもんく",
+          "meaning": "phrases written at the beginning and end of a formal letter"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2631,
+      "kanji": "炊事・洗濯",
+      "meaning": "রান্নাবান্না ও কাপড় ধোয়া",
+      "meaningEn": "Cooking and washing",
+      "kunyomi": "",
+      "onyomi": "すいじ・せんたく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "食事のしたくと洗濯",
+          "reading": "しょくじのしたくとせんたく",
+          "meaning": "meal preparation and laundry"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2632,
+      "kanji": "案の定",
+      "meaning": "পূর্বের অনুমান অনুযায়ী বা কথামতো",
+      "meaningEn": "Just as expected",
+      "kunyomi": "",
+      "onyomi": "あんのじょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "予想通り",
+          "reading": "よそうどおり",
+          "meaning": "as expected"
+        },
+        {
+          "word": "案の定失敗した",
+          "reading": "あんのじょうしっぱいした",
+          "meaning": "failed just as expected"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2633,
+      "kanji": "分け隔てなく",
+      "meaning": "কোনো ভেদাভেদ বা পক্ষপাত ছাড়া",
+      "meaningEn": "Without discrimination/favoritism",
+      "kunyomi": "",
+      "onyomi": "わけ隔てなく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "平等に",
+          "reading": "びょうどうに",
+          "meaning": "equally"
+        },
+        {
+          "word": "分け隔てなく育てる",
+          "reading": "わけ隔てなくそだてる",
+          "meaning": "raise without discrimination"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2634,
+      "kanji": "懲りない",
+      "meaning": "কষ্ট পেয়েও শিক্ষা না নেওয়া",
+      "meaningEn": "Unrepentant, Never learning a lesson",
+      "kunyomi": "",
+      "onyomi": "こりない",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "痛い目にあっても言動を正さない",
+          "reading": "いたいめにあってもげんどうをたださない",
+          "meaning": "not correct one's words or deeds even after a bitter experience"
+        },
+        {
+          "word": "しかられても懲りない子ども",
+          "reading": "しかられてもこりないこども",
+          "meaning": "a child who doesn't learn a lesson even when scolded"
+        }
+      ],
+      "examples": []
+    }
+  ]
+}

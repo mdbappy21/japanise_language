@@ -1,0 +1,159 @@
+{
+  "id": 6,
+  "lesson": 3,
+  "title": "Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "カードのゆうこうきげんをかくにんする",
+      "kanji": "カードの有効期限を確認する",
+      "romaji": "kādo no yūkō kigen o kakunin suru",
+      "english": "Confirm the expiry date of the credit card",
+      "bangla": "কার্ডের মেয়াদ উত্তীর্ণ তারিখ নিশ্চিত হওয়া"
+    },
+    {
+      "id": 2,
+      "jp": "（お）さつをくずす",
+      "kanji": "（お）札を崩す",
+      "romaji": "(o)satsu o kuzusu",
+      "english": "Break a bill",
+      "bangla": "টাকা ভাঙ্গানো"
+    },
+    {
+      "id": 3,
+      "jp": "おつりをもらう",
+      "kanji": "お釣りをもらう",
+      "romaji": "otsuri o morau",
+      "english": "Receive the change",
+      "bangla": "খুচরা ফেরত পাওয়া"
+    },
+    {
+      "id": 4,
+      "jp": "レシートりょうしゅうしょをもらう",
+      "kanji": "レシート・領収書をもらう",
+      "romaji": "reshīto / ryōshūsho o morau",
+      "english": "Ask for a receipt",
+      "bangla": "রসিদ নেওয়া"
+    },
+    {
+      "id": 5,
+      "jp": "ぜいたくをする",
+      "kanji": "ぜいたくをする",
+      "romaji": "zeitaku o suru",
+      "english": "Splurge",
+      "bangla": "বিলাসিতা করা"
+    },
+    {
+      "id": 6,
+      "jp": "むだづかいをする",
+      "kanji": "無駄遣いをする",
+      "romaji": "mudazukai o suru",
+      "english": "Wast money",
+      "bangla": "অপচয় করা"
+    },
+    {
+      "id": 7,
+      "jp": "せいきゅうしょがとどく",
+      "kanji": "請求書が届く",
+      "romaji": "seikyūsho ga todoku",
+      "english": "Receive a bill",
+      "bangla": "বিলের কাগজ পাওয়া"
+    },
+    {
+      "id": 8,
+      "jp": "ひようがかかる",
+      "kanji": "費用がかかる",
+      "romaji": "hiyō ga kakaru",
+      "english": "Cost a great deal",
+      "bangla": "ব্যয় বহুল"
+    },
+    {
+      "id": 9,
+      "jp": "こんげつのせいかつひがふそくする",
+      "kanji": "今月の生活費が不足する",
+      "romaji": "kongetsu no seikatsuhi ga fusoku suru",
+      "english": "Be short on living expenses for this month",
+      "bangla": "এই মাসের জিবন-যাপন খরচ সীমিত করা"
+    },
+    {
+      "id": 10,
+      "jp": "こうつうひ",
+      "kanji": "交通費",
+      "romaji": "kōtsūhi",
+      "english": "Transportation cost",
+      "bangla": "পরিবহন খরচ"
+    },
+    {
+      "id": 11,
+      "jp": "おかねが足りる",
+      "kanji": "お金が足りる",
+      "romaji": "okane ga tariru",
+      "english": "Have enough money",
+      "bangla": "যথেষ্ট টাকা"
+    },
+    {
+      "id": 12,
+      "jp": "足りない",
+      "kanji": "足りない",
+      "romaji": "tarinai",
+      "english": "Run out of money",
+      "bangla": "যথেষ্ট নাই"
+    },
+    {
+      "id": 13,
+      "jp": "しょくひをせつやくする",
+      "kanji": "食費を節約する",
+      "romaji": "shokuhi o setsuyaku suru",
+      "english": "Economize on food expenses",
+      "bangla": "খাবার খরচ কমানো"
+    },
+    {
+      "id": 14,
+      "jp": "むだをはぶく",
+      "kanji": "無駄を省く",
+      "romaji": "muda o habuku",
+      "english": "Eliminate waste",
+      "bangla": "অপচয় বন্ধ করা"
+    },
+    {
+      "id": 15,
+      "jp": "むだをなくす",
+      "kanji": "無駄をなくす",
+      "romaji": "muda o nakusu",
+      "english": "Prevent waste",
+      "bangla": "অপচয় না করা"
+    },
+    {
+      "id": 16,
+      "jp": "びんぼうになる",
+      "kanji": "貧乏になる",
+      "romaji": "binbō ni naru",
+      "english": "Become poor",
+      "bangla": "দরিদ্র হওয়া"
+    },
+    {
+      "id": 17,
+      "jp": "おかねもちになる",
+      "kanji": "お金持ちになる",
+      "romaji": "okanemochi ni naru",
+      "english": "Become rich",
+      "bangla": "ধনী হওয়া"
+    },
+    {
+      "id": 18,
+      "jp": "まずしいせいかつ",
+      "kanji": "貧しい生活",
+      "romaji": "mazushī seikatsu",
+      "english": "Poor life",
+      "bangla": "দরিদ্রতা পূর্ণ জীবন"
+    },
+    {
+      "id": 19,
+      "jp": "しゃっきんをする",
+      "kanji": "借金をする",
+      "romaji": "shakkin o suru",
+      "english": "Borrow money",
+      "bangla": "টাকা ধার নেওয়া"
+    }
+  ]
+}

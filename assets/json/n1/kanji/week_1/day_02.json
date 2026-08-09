@@ -1,0 +1,509 @@
+{
+  "lessonId": 80,
+  "title": "Day 02",
+  "week": 1,
+  "day": 2,
+  "theme": "及・級・吸",
+  "themeEn": "Kanji with similar components and On-readings 2",
+  "themeBn": "একই অংশ ও সমোচ্চারিত কানজি ২",
+  "kanjis": [
+    {
+      "id": 1208,
+      "kanji": "旨",
+      "meaning": "মূলভাব, উদ্দেশ্য, সুস্বাদু",
+      "meaningEn": "Point, Intent, Delicious",
+      "kunyomi": "うま・い、むね",
+      "onyomi": "シ",
+      "mnemonic": "মুখ দিয়ে বলা মূল কথা বা উপাদেয় অংশ।",
+      "note": "মূলসার/সারসংক্ষেপ (要旨), নির্দেশ/উদ্দেশ্য (趣旨), বা চর্বি (脂肪) তৈরিতে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "要旨", "reading": "ようし", "meaning": "সারসংক্ষেপ/মূলভাব / Summary, Gist" },
+        { "word": "趣旨", "reading": "しゅし", "meaning": "উদ্দেশ্য/মূল বক্তব্য / Purpose, Intent" }
+      ],
+      "examples": [
+        {
+          "jp": "論文の要旨を400字にまとめる。",
+          "reading": "ろんぶん の ようし を よんひゃくじ に まとめ る。",
+          "bn": "গবেষণাপত্রের সারসংক্ষেপ ৪০০ শব্দের মধ্যে তৈরি করা।"
+        }
+      ]
+    },
+    {
+      "id": 1209,
+      "kanji": "脂",
+      "meaning": "চর্বি, তেল",
+      "meaningEn": "Fat, Grease, Lard",
+      "kunyomi": "あぶら",
+      "onyomi": "シ",
+      "mnemonic": "শরীরের চর্বি বা তৈলাক্ত উপাদান।",
+      "note": "চর্বি (脂肪) বা তেল ও চর্বি (油脂) বোঝাতে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "脂肪", "reading": "しぼう", "meaning": "চর্বি / Fat" },
+        { "word": "油脂", "reading": "ゆし", "meaning": "তেল ও চর্বি / Oils and fats" }
+      ],
+      "examples": [
+        {
+          "jp": "運動をして脂肪を燃焼させる。",
+          "reading": "うんどう を して しぼう を ねんしょう させる。",
+          "bn": "ব্যায়াম করে চর্বি বার্ন করা।"
+        }
+      ]
+    },
+    {
+      "id": 1210,
+      "kanji": "及",
+      "meaning": "পৌঁছানো, বিস্তৃত হওয়া",
+      "meaningEn": "Reach, Extend to",
+      "kunyomi": "およ・ぶ、およ・ぼす",
+      "onyomi": "キュウ",
+      "mnemonic": "কারো কাছে বা কোনো স্থানে গিয়ে পৌঁছানো।",
+      "note": "প্রসারিত/ছড়িয়ে পড়া (普及) বা অনুসরণ/অন্বেষণ (追及) বোঝায়।",
+      "vocabulary": [
+        { "word": "普及", "reading": "ふきゅう", "meaning": "প্রসার/প্রচার / Spread, Popularization" },
+        { "word": "追及", "reading": "ついきゅう", "meaning": "অনুসরণ/তদন্ত / Investigation, Pursuit" }
+      ],
+      "examples": [
+        {
+          "jp": "スマートフォンが急速に普及した。",
+          "reading": "すまーとふぉん が きゅうそく に ふきゅう した。",
+          "bn": "স্মার্টফোন দ্রুত ছড়িয়ে পড়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 1211,
+      "kanji": "吸",
+      "meaning": "চোষা, শ্বাস নেওয়া",
+      "meaningEn": "Suck, Inhale, Absorb",
+      "kunyomi": "す・う",
+      "onyomi": "キュウ",
+      "mnemonic": "মুখ দিয়ে ভেতরে টেনে নেওয়া।",
+      "note": "শোষণ করা (吸収) বা শ্বাস-প্রশ্বাস (呼吸) বোঝাতে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "吸収", "reading": "きゅうしゅう", "meaning": "শোষণ করা / Absorption" },
+        { "word": "呼吸", "reading": "こきゅう", "meaning": "শ্বাস-প্রশ্বাস / Breathing, Respiration" }
+      ],
+      "examples": [
+        {
+          "jp": "深呼吸をして心を落ち着かせる。",
+          "reading": "しんこきゅう を して こころ を おちつかせる。",
+          "bn": "গভীর শ্বাস নিয়ে মন শান্ত করা।"
+        }
+      ]
+    },
+    {
+      "id": 1212,
+      "kanji": "巨",
+      "meaning": "বিশাল, প্রকাণ্ড",
+      "meaningEn": "Giant, Huge",
+      "kunyomi": "",
+      "onyomi": "キョ",
+      "mnemonic": "বিশাল বা বড় আকৃতির কিছু।",
+      "note": "বিশাল (巨大な) বা দৈত্য/দানব (巨人) বোঝায়।",
+      "vocabulary": [
+        { "word": "巨大な", "reading": "きょだいな", "meaning": "বিশাল/প্রকাণ্ড / Huge, Enormous" },
+        { "word": "巨人", "reading": "きょじん", "meaning": "দৈত্য/দানব / Giant" }
+      ],
+      "examples": [
+        {
+          "jp": "巨大な建造物を見上げる。",
+          "reading": "きょだいな けんぞうぶつ を みあげる。",
+          "bn": "বিশাল কাঠামোর দিকে তাকিয়ে দেখা।"
+        }
+      ]
+    },
+    {
+      "id": 1213,
+      "kanji": "拒",
+      "meaning": "প্রত্যাখ্যান করা, না বলা",
+      "meaningEn": "Refuse, Reject",
+      "kunyomi": "こば・む",
+      "onyomi": "キョ",
+      "mnemonic": "হাত দিয়ে সরিয়ে দিয়ে অস্বীকার করা।",
+      "note": "প্রত্যাখ্যান (拒否 / 拒絶) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "拒否", "reading": "きょひ", "meaning": "প্রত্যাখ্যান/অস্বীকার / Rejection, Refusal" },
+        { "word": "拒絶", "reading": "きょぜつ", "meaning": "সম্পূর্ণ প্রত্যাখ্যান / Rejection, Refusal" }
+      ],
+      "examples": [
+        {
+          "jp": "提案を拒否する。",
+          "reading": "ていあん を きょひ する。",
+          "bn": "প্রস্তাবটি প্রত্যাখ্যান করা।"
+        }
+      ]
+    },
+    {
+      "id": 1214,
+      "kanji": "砲",
+      "meaning": "কামান, বন্দুক",
+      "meaningEn": "Cannon, Gun",
+      "kunyomi": "",
+      "onyomi": "ホウ",
+      "mnemonic": "পাথরের মতো ভারী গোলা ছোড়ার যন্ত্র।",
+      "note": "কামান (大砲) বা বন্দুক/রাইফেল (鉄砲) বোঝায়।",
+      "vocabulary": [
+        { "word": "大砲", "reading": "たいほう", "meaning": "কামান / Cannon" },
+        { "word": "鉄砲", "reading": "てっぽう", "meaning": "বন্দুক / Gun" }
+      ],
+      "examples": [
+        {
+          "jp": "大砲の発射音が響く。",
+          "reading": "たいほう の はっしゃおん が ひびく。",
+          "bn": "কামানের বিকট শব্দ প্রতিধ্বনি হয়।"
+        }
+      ]
+    },
+    {
+      "id": 1215,
+      "kanji": "胞",
+      "meaning": "কোষ, প্লাসেন্টা",
+      "meaningEn": "Cell, Placenta",
+      "kunyomi": "",
+      "onyomi": "ホウ",
+      "mnemonic": "শরীরের ভেতরের সূক্ষ্ম কোষের আবরণ।",
+      "note": "দেশবাসী (同胞) বা জীবকোষ (細胞) বোঝাতে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "同胞", "reading": "どうほう", "meaning": "স্বদেশী/সহোদর / Countryman, Brother" },
+        { "word": "細胞", "reading": "さいぼう", "meaning": "কোষ / Cell" }
+      ],
+      "examples": [
+        {
+          "jp": "植物の細胞を顕微鏡で観察する。",
+          "reading": "しょくぶつ の さいぼう を けんびきょう で かんさつ する。",
+          "bn": "অণুবীক্ষণ যন্ত্র দিয়ে উদ্ভিদের কোষ পর্যবেক্ষণ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1216,
+      "kanji": "泡",
+      "meaning": "বুদ্বুদ, ফেনা",
+      "meaningEn": "Bubble, Foam",
+      "kunyomi": "あわ",
+      "onyomi": "ホウ",
+      "mnemonic": "পানিতে তৈরি বুদ্বুদ বা ফেনা।",
+      "note": "ফেনা (水泡) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "水泡", "reading": "すいほう", "meaning": "পানির বুদ্বুদ/ফেনা / Foam, Bubble" }
+      ],
+      "examples": [
+        {
+          "jp": "努力が水泡に帰した。",
+          "reading": "どりょく が すいほう に きした。",
+          "bn": "সমস্ত চেষ্টা জলে ভেসে গেল।"
+        }
+      ]
+    },
+    {
+      "id": 1217,
+      "kanji": "飽",
+      "meaning": "পরিতৃপ্ত, বিরক্ত",
+      "meaningEn": "Satiated, Tired of",
+      "kunyomi": "あ・きる",
+      "onyomi": "ホウ",
+      "mnemonic": "পেট ভরে খাবার পর আর না খাওয়ার অনুভূতি।",
+      "note": "সম্পৃক্ততা/পরিপূর্ণতা (飽和) বোঝাতে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "飽和", "reading": "ほうわ", "meaning": "সম্পৃক্ততা / Saturation" }
+      ],
+      "examples": [
+        {
+          "jp": "この業界の国内市場は飽和状態だ。",
+          "reading": "この ぎょうかい の こくないしじょう は ほうわじょうたい だ。",
+          "bn": "এই ইন্ডাস্ট্রির অভ্যন্তরীণ বাজার সম্পৃক্ত অবস্থায় রয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 1218,
+      "kanji": "召",
+      "meaning": "ডাকা, আমন্ত্রণ, খাওয়া (সম্মানসূচক)",
+      "meaningEn": "Summon, Call, Invite",
+      "kunyomi": "召す（め・す）",
+      "onyomi": "ショウ",
+      "mnemonic": "কাউকে ডেকে পাঠানো।",
+      "note": "সমাবেশ/ডাকা (召集) বোঝায়।",
+      "vocabulary": [
+        { "word": "召集", "reading": "しょうしゅう", "meaning": "আহ্বান/সমাবেশ / Summons, Convening" }
+      ],
+      "examples": [
+        {
+          "jp": "国会を召集する。",
+          "reading": "こっかい を しょうしゅう する。",
+          "bn": "পার্লামেন্ট অধিবেশন আহ্বান করা।"
+        }
+      ]
+    },
+    {
+      "id": 1219,
+      "kanji": "沼",
+      "meaning": "জলাভূমি, কাদা",
+      "meaningEn": "Marsh, Swamp, Lake",
+      "kunyomi": "ぬま",
+      "onyomi": "ショウ",
+      "mnemonic": "পানি ও কাদায় ভরা নিচু ভূমি।",
+      "note": "জলাভূমি/পাক (沼) প্রকাশে কুন'ইয়োমি `ぬま` বেশি ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "沼", "reading": "ぬま", "meaning": "জলাভূমি/পুকুর / Swamp, Marsh" }
+      ],
+      "examples": [
+        {
+          "jp": "深い沼にはまらないよう注意する。",
+          "reading": "ふかい ぬま に はまらない よう ちゅうい する。",
+          "bn": "গভীর কাদা বা জলাভূমিতে যাতে আটকে না যায় সে বিষয়ে সতর্ক হওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1220,
+      "kanji": "旦",
+      "meaning": "ভোর, সকাল, একদা",
+      "meaningEn": "Nightfall, Morning",
+      "kunyomi": "",
+      "onyomi": "タン、ダン",
+      "mnemonic": "দিগন্তের ওপর সূর্যের উদয়।",
+      "note": "একবার/সাময়িক (一旦) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "一旦", "reading": "いったん", "meaning": "একবার/সাময়িকভাবে / Once, Temporarily" },
+        { "word": "一旦停止", "reading": "いったんていし", "meaning": "সাময়িক থামা / Temporary stop" }
+      ],
+      "examples": [
+        {
+          "jp": "車を一旦停止させる。",
+          "reading": "くるま を いったんていし させる。",
+          "bn": "গাড়িটি সাময়িকভাবে থামানো।"
+        }
+      ]
+    },
+    {
+      "id": 1221,
+      "kanji": "胆",
+      "meaning": "পিত্ত, সাহস",
+      "meaningEn": "Gallbladder, Courage",
+      "kunyomi": "きも",
+      "onyomi": "タン",
+      "mnemonic": "শরীরের ভেতরের অঙ্গ যা সাহসের প্রতীক।",
+      "note": "সাহসী/দুঃসাহসী (大胆な) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "大胆な", "reading": "だいたんな", "meaning": "সাহসী/দুঃসাহসী / Bold, Daring" }
+      ],
+      "examples": [
+        {
+          "jp": "大胆な計画を実行に移す。",
+          "reading": "だいたんな けいかく を じっこう に うつす。",
+          "bn": "সাহসী পরিকল্পনা বাস্তবায়ন করা।"
+        }
+      ]
+    },
+    {
+      "id": 1222,
+      "kanji": "兼",
+      "meaning": "একসাথে দুই কাজ করা",
+      "meaningEn": "Concurrently, Combine",
+      "kunyomi": "かね・る",
+      "onyomi": "ケン",
+      "mnemonic": "এক সাথে দুটি জিনিস ধরে রাখা।",
+      "note": "বহুমুখী ব্যবহার (兼用) বা দ্বৈত পেশা (兼業) বোঝাতে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "兼業", "reading": "けんぎょう", "meaning": "পাশাপাশি অন্য ব্যবসা/পেশা / Side business" },
+        { "word": "兼用", "reading": "けんよう", "meaning": "বহুমুখী ব্যবহার / Multi-use" }
+      ],
+      "examples": [
+        {
+          "jp": "男女兼用のデザイン。",
+          "reading": "だんじょ けんよう の でざいん。",
+          "bn": "নারী-পুরুষ উভয়ের ব্যবহারের উপযোগী ডিজাইন।"
+        }
+      ]
+    },
+    {
+      "id": 1223,
+      "kanji": "嫌",
+      "meaning": "অপছন্দ, ঘৃণা",
+      "meaningEn": "Dislike, Hate",
+      "kunyomi": "きら・う、いや",
+      "onyomi": "ケン、ゲン",
+      "mnemonic": "মন থেকে কাউকে বা কিছুকে অপছন্দ করা।",
+      "note": "ঘৃণা (嫌悪) বা আত্ম-ঘৃণা (自己嫌悪) বোঝায়।",
+      "vocabulary": [
+        { "word": "嫌悪", "reading": "けんお", "meaning": "ঘৃণা/অপছন্দ / Hatred, Disgust" },
+        { "word": "自己嫌悪", "reading": "じこけんお", "meaning": "আত্ম-ঘৃণা / Self-hate" }
+      ],
+      "examples": [
+        {
+          "jp": "失敗して自己嫌悪に陥る。",
+          "reading": "しっぱい して じこけんお に おちいる。",
+          "bn": "ব্যর্থ হয়ে আত্ম-ঘৃণায় ভোগা।"
+        }
+      ]
+    },
+    {
+      "id": 1224,
+      "kanji": "干",
+      "meaning": "শুকানো, হস্তক্ষেপ",
+      "meaningEn": "Dry, Interfere",
+      "kunyomi": "ほ・す、ひ・る",
+      "onyomi": "カン",
+      "mnemonic": "রোদে জিনিসপত্র শুকাতে দেওয়া।",
+      "note": "হস্তক্ষেপ (干渉) বা ভাটা (干潮) বোঝাতে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "干渉", "reading": "かんしょう", "meaning": "হস্তক্ষেপ / Interference" },
+        { "word": "干潮", "reading": "かんちょう", "meaning": "ভাটা / Low tide" }
+      ],
+      "examples": [
+        {
+          "jp": "他人の内政に干渉してはならない。",
+          "reading": "たにん の ないせい に かんしょう して は ならない。",
+          "bn": "অন্যের অভ্যন্তরীণ বিষয়ে হস্তক্ষেপ করা উচিত নয়।"
+        }
+      ]
+    },
+    {
+      "id": 1225,
+      "kanji": "汗",
+      "meaning": "ঘাম",
+      "meaningEn": "Sweat, Perspiration",
+      "kunyomi": "あせ",
+      "onyomi": "カン",
+      "mnemonic": "শরীর থেকে বের হওয়া পানির ফোঁটা।",
+      "note": "ঘাম নির্গমন (発汗) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "発汗", "reading": "はっかん", "meaning": "ঘাম হওয়া / Sweat, Perspiration" },
+        { "word": "発汗作用", "reading": "はっかんさよう", "meaning": "ঘাম হওয়ার প্রক্রিয়া / Perspiration effect" }
+      ],
+      "examples": [
+        {
+          "jp": "運動による発汗作用で健康を保つ。",
+          "reading": "うんどう に よる はっかんさよう で けんこう を たもつ。",
+          "bn": "ব্যায়ামের মাধ্যমে ঘাম ঝরিয়ে স্বাস্থ্য ভালো রাখা।"
+        }
+      ]
+    },
+    {
+      "id": 1226,
+      "kanji": "刊",
+      "meaning": "প্রকাশনা, মুদ্রণ",
+      "meaningEn": "Publish, Print",
+      "kunyomi": "",
+      "onyomi": "カン",
+      "mnemonic": "কাঠ খোদাই করে বই ছাপানো।",
+      "note": "প্রকাশনা (刊行) বা সাপ্তাহিক পত্রিকা (週刊誌) বোঝায়।",
+      "vocabulary": [
+        { "word": "刊行", "reading": "かんこう", "meaning": "প্রকাশনা / Publication" },
+        { "word": "週刊誌", "reading": "しゅうかんし", "meaning": "সাপ্তাহিক পত্রিকা / Weekly magazine" }
+      ],
+      "examples": [
+        {
+          "jp": "新しい雑誌を刊行する。",
+          "reading": "あたらしい ざっし を かんこう する。",
+          "bn": "নতুন সাময়িকী প্রকাশ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1227,
+      "kanji": "肝",
+      "meaning": "যকৃৎ, লিভার, মূল অংশ",
+      "meaningEn": "Liver, Essential point",
+      "kunyomi": "きも",
+      "onyomi": "カン",
+      "mnemonic": "শরীরের অতি গুরুত্বপূর্ণ অঙ্গ লিভার।",
+      "note": "সবচেয়ে গুরুত্বপূর্ণ বিষয় (肝心) বা যকৃৎ (肝臓) বোঝায়।",
+      "vocabulary": [
+        { "word": "肝心な", "reading": "かんじんな", "meaning": "মূল/গুরুত্বপূর্ণ / Essential, Main" },
+        { "word": "肝臓", "reading": "かんぞう", "meaning": "যকৃৎ/লিভার / Liver" }
+      ],
+      "examples": [
+        {
+          "jp": "外見より中身が肝心だ。",
+          "reading": "がいけん より なかみ が かんじん だ。",
+          "bn": "বাহ্যিক রূপের চেয়ে ভেতরের বিষয়বস্তুই আসল।"
+        }
+      ]
+    },
+    {
+      "id": 1228,
+      "kanji": "幹",
+      "meaning": "গাছের গুঁড়ি, নির্বাহী কর্মকর্তা",
+      "meaningEn": "Tree trunk, Executive",
+      "kunyomi": "みき",
+      "onyomi": "カン",
+      "mnemonic": "গাছের মূল কাণ্ড যা শক্ত করে ধরে রাখে।",
+      "note": "উচ্চপদস্থ কর্মকর্তা (幹部) বা বুলেট ট্রেন (新幹線) বোঝায়।",
+      "vocabulary": [
+        { "word": "幹部", "reading": "かんぶ", "meaning": "উচ্চপদস্থ কর্মকর্তা/নির্বাহী / Executive, Management" },
+        { "word": "新幹線", "reading": "しんかんせん", "meaning": "শিনকানসেন/বুলেট ট্রেন / Shinkansen" }
+      ],
+      "examples": [
+        {
+          "jp": "新幹線で京都へ行く。",
+          "reading": "しんかんせん で きょうと へ いく。",
+          "bn": "শিনকানসেন ট্রেনে কিয়োটো যাওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1229,
+      "kanji": "屈",
+      "meaning": "বাঁকা হওয়া, মানিয়ে নেওয়া",
+      "meaningEn": "Bend, Yield, Unreasonable logic",
+      "kunyomi": "かが・む",
+      "onyomi": "クツ",
+      "mnemonic": "শরীর বাঁকানো বা নতি স্বীকার করা।",
+      "note": "অযৌক্তিক যুক্তি (理屈) বা বাঁকা হওয়া/প্রতিসরণ (屈折) বোঝায়।",
+      "vocabulary": [
+        { "word": "理屈", "reading": "りくつ", "meaning": "যুক্তি/কুযুক্তি / Logic, Pretext" },
+        { "word": "屈折", "reading": "くっせつ", "meaning": "প্রতিসরণ/বাঁকা হওয়া / Refraction, Distortion" }
+      ],
+      "examples": [
+        {
+          "jp": "彼は論理的というより理屈っぽい。",
+          "reading": "かれ は ろんりてき と いう より りくつ っぽい。",
+          "bn": "সে যুক্তিবাদীর চেয়ে কুযুক্তি দিতে বেশি পছন্দ করে।"
+        }
+      ]
+    },
+    {
+      "id": 1230,
+      "kanji": "掘",
+      "meaning": "খনন করা, খোঁড়া",
+      "meaningEn": "Dig, Excavate",
+      "kunyomi": "ほ・る",
+      "onyomi": "クツ",
+      "mnemonic": "হাত দিয়ে মাটি খুঁড়ে কিছু বের করা।",
+      "note": "খনন করা (発掘) বা খনি থেকে উত্তোলন (採掘) বোঝায়।",
+      "vocabulary": [
+        { "word": "発掘", "reading": "はっくつ", "meaning": "খনন/উদ্ধার / Excavation" },
+        { "word": "採掘する", "reading": "さいくつする", "meaning": "খনি উত্তোলন করা / Mine, Quarry" }
+      ],
+      "examples": [
+        {
+          "jp": "遺跡を発掘する。",
+          "reading": "いせき を はっくつ する。",
+          "bn": "প্রত্নতাত্ত্বিক নিদর্শন খনন করে বের করা।"
+        }
+      ]
+    },
+    {
+      "id": 1231,
+      "kanji": "堀",
+      "meaning": "পরিখা, খাল",
+      "meaningEn": "Moat, Ditch",
+      "kunyomi": "ほり",
+      "onyomi": "",
+      "mnemonic": "দুর্গের চারপাশে খুঁড়ে তৈরি পানির খাল।",
+      "note": "পরিখা (堀) অর্থে সাধারণত কুন'ইয়োমি `ほり` ব্যবহৃত হয়।",
+      "vocabulary": [
+        { "word": "堀", "reading": "ほり", "meaning": "পরিখা/খাল / Moat, Ditch" }
+      ],
+      "examples": [
+        {
+          "jp": "お城の周りに深い堀がある。",
+          "reading": "おしろ の まわり に ふかい ほり が ある。",
+          "bn": "দুর্গের চারপাশে গভীর পরিখা রয়েছে।"
+        }
+      ]
+    }
+  ]
+}

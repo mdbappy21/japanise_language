@@ -1,0 +1,303 @@
+{
+  "id": 15,
+  "lesson": 15,
+  "title": "Day 3 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "わたしは....ひとがすきです",
+      "kanji": "私は…人が好きです",
+      "romaji": "watashi wa ... hito ga suki desu",
+      "english": "I ...... like people",
+      "bangla": "আমি .....মানুষ পছন্দ করি"
+    },
+    {
+      "id": 2,
+      "jp": "かしこい",
+      "kanji": "賢い",
+      "romaji": "kashikoi",
+      "english": "Smart",
+      "bangla": "বুদ্ধিমান"
+    },
+    {
+      "id": 3,
+      "jp": "れいぎただしい",
+      "kanji": "礼儀正しい",
+      "romaji": "reigitadashii",
+      "english": "Polite",
+      "bangla": "ভদ্র / বিনম্র"
+    },
+    {
+      "id": 4,
+      "jp": "しょうじきな",
+      "kanji": "正直な",
+      "romaji": "shōjiki na",
+      "english": "Honest",
+      "bangla": "সৎ"
+    },
+    {
+      "id": 5,
+      "jp": "しょうじきにいうと",
+      "kanji": "正直に言うと",
+      "romaji": "shōjiki ni iu to",
+      "english": "To be honest with you",
+      "bangla": "সততার সাথে যদি বলি"
+    },
+    {
+      "id": 6,
+      "jp": "すなおな",
+      "kanji": "素直な",
+      "romaji": "sunao na",
+      "english": "Gentle",
+      "bangla": "ভদ্র"
+    },
+    {
+      "id": 7,
+      "jp": "じゅんすいな",
+      "kanji": "純粋な",
+      "romaji": "junsui na",
+      "english": "Innocent",
+      "bangla": "নিরীহ / সরল"
+    },
+    {
+      "id": 8,
+      "jp": "じゅんすいなきもち",
+      "kanji": "純粋な気持ち",
+      "romaji": "junsui na kimochi",
+      "english": "Genuine opinion",
+      "bangla": "সরল অনুভূতু"
+    },
+    {
+      "id": 9,
+      "jp": "かっこいい",
+      "kanji": "格好いい",
+      "romaji": "kakkoii",
+      "english": "Cool",
+      "bangla": "সুদর্শন"
+    },
+    {
+      "id": 10,
+      "jp": "かっこわるい",
+      "kanji": "格好悪い",
+      "romaji": "kakkowarui",
+      "english": "Not cool",
+      "bangla": "সুদর্শন নয়"
+    },
+    {
+      "id": 11,
+      "jp": "ゆうきのある",
+      "kanji": "勇気のある",
+      "romaji": "yūki no aru",
+      "english": "Brave",
+      "bangla": "সাহসী"
+    },
+    {
+      "id": 12,
+      "jp": "ユーモアのある",
+      "kanji": "ユーモアのある",
+      "romaji": "yūmoa no aru",
+      "english": "Humorous",
+      "bangla": "রসিক"
+    },
+    {
+      "id": 13,
+      "jp": "せっきゃくてきな",
+      "kanji": "積極的な",
+      "romaji": "sekkyakuteki na",
+      "english": "Positive",
+      "bangla": "ইতিবাচক"
+    },
+    {
+      "id": 14,
+      "jp": "しょうきゃくてきな",
+      "kanji": "消極的な",
+      "romaji": "shōkyakuteki na",
+      "english": "Negative",
+      "bangla": "নেতিবাচক"
+    },
+    {
+      "id": 15,
+      "jp": "おちついている",
+      "kanji": "落ち着いている",
+      "romaji": "ochitsuiteiru",
+      "english": "Self-possessed",
+      "bangla": "শান্ত থাকা / ধীরস্থির থাকা"
+    },
+    {
+      "id": 16,
+      "jp": "おちつく",
+      "kanji": "落ち着く",
+      "romaji": "ochitsuku",
+      "english": "Settle down",
+      "bangla": "শান্ত হওয়া"
+    },
+    {
+      "id": 17,
+      "jp": "おとなしい",
+      "kanji": "大人しい",
+      "romaji": "otonashii",
+      "english": "Quite",
+      "bangla": "শান্ত / নীরব"
+    },
+    {
+      "id": 18,
+      "jp": "まじめな",
+      "kanji": "真面目な",
+      "romaji": "majime na",
+      "english": "Diligent",
+      "bangla": "পরিশ্রমী"
+    },
+    {
+      "id": 19,
+      "jp": "のんきな",
+      "kanji": "呑気な",
+      "romaji": "nonki na",
+      "english": "Easy-going",
+      "bangla": "মিশুক প্রকৃতির"
+    },
+    {
+      "id": 20,
+      "jp": "ハンサムな",
+      "kanji": "ハンサムな",
+      "romaji": "hansamu na",
+      "english": "Good-looking",
+      "bangla": "সুদর্শন ছেলে"
+    },
+    {
+      "id": 21,
+      "jp": "びじん",
+      "kanji": "美人",
+      "romaji": "bijin",
+      "english": "Beautiful women",
+      "bangla": "সুন্দরী মেয়ে"
+    },
+    {
+      "id": 22,
+      "jp": "スマートな／やせている",
+      "kanji": "スマートな／痩せている",
+      "romaji": "sumāto na / yaseteiru",
+      "english": "Slim",
+      "bangla": "চিকন স্বাস্থ্য"
+    },
+    {
+      "id": 23,
+      "jp": "わたしは…ひとがすきではありません",
+      "kanji": "私は…人が好きではありません",
+      "romaji": "watashi wa ... hito ga suki dewa arimasen",
+      "english": "I ...... do not like people",
+      "bangla": "আমি .....মানুষ পছন্দ করি না"
+    },
+    {
+      "id": 24,
+      "jp": "いじわるな",
+      "kanji": "意地悪な",
+      "romaji": "ijiwaru na",
+      "english": "Mean",
+      "bangla": "পাজী / দুষ্ট"
+    },
+    {
+      "id": 25,
+      "jp": "いじわるをする",
+      "kanji": "意地悪をする",
+      "romaji": "ijiwaru o suru",
+      "english": "Be nasty",
+      "bangla": "বিরক্ত করা"
+    },
+    {
+      "id": 26,
+      "jp": "うそをつく",
+      "kanji": "嘘をつく",
+      "romaji": "uso o tsuku",
+      "english": "Lie (v)",
+      "bangla": "মিথ্যা বলা"
+    },
+    {
+      "id": 27,
+      "jp": "うそつき",
+      "kanji": "嘘つき",
+      "romaji": "usotsuki",
+      "english": "Lair (n)",
+      "bangla": "মিথ্যাবাদী"
+    },
+    {
+      "id": 28,
+      "jp": "ずるい",
+      "kanji": "狡い",
+      "romaji": "zurui",
+      "english": "Dishonest",
+      "bangla": "অসৎ"
+    },
+    {
+      "id": 29,
+      "jp": "ずるい",
+      "kanji": "狡い",
+      "romaji": "zurui",
+      "english": "Not fair",
+      "bangla": "এটা ঠিক না"
+    },
+    {
+      "id": 30,
+      "jp": "ずうずうしい",
+      "kanji": "図々しい",
+      "romaji": "zūzūshii",
+      "english": "Insolent",
+      "bangla": "দাপ্তিক"
+    },
+    {
+      "id": 31,
+      "jp": "しつこい",
+      "kanji": "しつこい",
+      "romaji": "shitsukoi",
+      "english": "Pesky",
+      "bangla": "বিরক্ত করা"
+    },
+    {
+      "id": 32,
+      "jp": "しつこくちゅういする",
+      "kanji": "しつこく注意する",
+      "romaji": "shitsukoku chūi suru",
+      "english": "Warm persistently",
+      "bangla": "অবিরাম সর্তক করা"
+    },
+    {
+      "id": 33,
+      "jp": "だらしない",
+      "kanji": "だらし無い",
+      "romaji": "darashinai",
+      "english": "Sloppy",
+      "bangla": "ঢালু"
+    },
+    {
+      "id": 34,
+      "jp": "けちな",
+      "kanji": "ケチな",
+      "romaji": "kechi na",
+      "english": "Stingy",
+      "bangla": "কৃপণ"
+    },
+    {
+      "id": 35,
+      "jp": "いいかげんな／むせきせんな",
+      "kanji": "いい加減な／無責任な",
+      "romaji": "iikagen na / musekinin na",
+      "english": "Irresponsible",
+      "bangla": "দায়িত্বজ্ঞানহীন"
+    },
+    {
+      "id": 36,
+      "jp": "いいかげんなことをいう",
+      "kanji": "いい加減なことを言う",
+      "romaji": "iikagen na koto o iu",
+      "english": "Talk nonsense",
+      "bangla": "দায়িত্বজ্ঞানহীন কথা বলা"
+    },
+    {
+      "id": 37,
+      "jp": "いいかげんにしろ",
+      "kanji": "いい加減にしろ",
+      "romaji": "iikagen ni shiro",
+      "english": "Enough nonsense",
+      "bangla": "যথেষ্ট হয়েছে (কথা বলার ক্ষেত্রে)"
+    }
+  ]
+}

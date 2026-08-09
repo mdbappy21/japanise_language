@@ -1,0 +1,516 @@
+{
+  "lessonId": 118,
+  "title": "選挙権・著作権",
+  "week": 7,
+  "day": 4,
+  "theme": "選挙権・著作権 (Suffixes in Kanji)",
+  "themeEn": "Suffixes in Kanji",
+  "themeBn": "কানজির প্রত্যয় বা পরপদসমূহ",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 2794,
+      "kanji": "銀行員",
+      "meaning": "ব্যাংক কর্মী",
+      "meaningEn": "A bank clerk",
+      "kunyomi": "",
+      "onyomi": "ぎんこういん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "作業員",
+          "reading": "さぎょういん",
+          "meaning": "a worker"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "彼は地元の銀行員として働いている。",
+          "reading": "かれ は じもと の ぎんこういん として はたらいて いる。",
+          "bn": "সে স্থানীয় একটি ব্যাংকের কর্মী হিসেবে কাজ করছে।"
+        }
+      ]
+    },
+    {
+      "id": 2795,
+      "kanji": "会議室",
+      "meaning": "মিটিং রুম, সম্মেলন কক্ষ",
+      "meaningEn": "A meeting room",
+      "kunyomi": "",
+      "onyomi": "かいぎしつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "休憩室",
+          "reading": "きゅうけいしつ",
+          "meaning": "a lounge"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "午後から新しい企画についての会議室で話し合う。",
+          "reading": "ごご から あたらしい きかく について の かいぎしつ で はなしあう。",
+          "bn": "দুপুর থেকে নতুন পরিকল্পনা নিয়ে মিটিং রুমে আলোচনা করব।"
+        }
+      ]
+    },
+    {
+      "id": 2796,
+      "kanji": "経済界",
+      "meaning": "অর্থনৈতিক জগত, ব্যবসায়িক ক্ষেত্র",
+      "meaningEn": "A business community",
+      "kunyomi": "",
+      "onyomi": "けいざいかい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "芸能界",
+          "reading": "げいのうかい",
+          "meaning": "the entertainment industry"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "彼は日本の経済界で重要な役割を果たしている。",
+          "reading": "かれ は にほん の けいざいかい で じゅうような やくわり を はたして いる。",
+          "bn": "তিনি জাপানের অর্থনৈতিক জগতে গুরুত্বপূর্ণ ভূমিকা পালন করছেন।"
+        }
+      ]
+    },
+    {
+      "id": 2797,
+      "kanji": "製造業",
+      "meaning": "পণ্য উৎপাদন শিল্প",
+      "meaningEn": "The manufacturing industry",
+      "kunyomi": "",
+      "onyomi": "せいぞうぎょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "運送業",
+          "reading": "うんそうぎょう",
+          "meaning": "the transportation industry"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "この地域は製造業を中心に発展してきた。",
+          "reading": "この ちいき は せいぞうぎょう を ちゅうしん に はってん してきた。",
+          "bn": "এই অঞ্চলটি উৎপাদন শিল্পকে কেন্দ্র করে গড়ে উঠেছে।"
+        }
+      ]
+    },
+    {
+      "id": 2798,
+      "kanji": "理解力",
+      "meaning": "বোঝার ক্ষমতা, বোধশক্তি",
+      "meaningEn": "Ability to understand",
+      "kunyomi": "",
+      "onyomi": "りかいりょく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "集中力",
+          "reading": "しゅうちゅうりょく",
+          "meaning": "the ability to concentrate"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "新しいプログラミング言語を学ぶには高い理解力が必要だ。",
+          "reading": "あたらしい プログラミングげんご を まなぶ に は たかい りかいりょく が ひつよう だ。",
+          "bn": "নতুন প্রোগ্রামিং ভাষা শেখার জন্য উচ্চ বোধশক্তি প্রয়োজন।"
+        }
+      ]
+    },
+    {
+      "id": 2799,
+      "kanji": "天然色",
+      "meaning": "প্রাকৃতিক রঙ",
+      "meaningEn": "Natural colour",
+      "kunyomi": "",
+      "onyomi": "てんねんしょく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "国際色",
+          "reading": "こくさいしょく",
+          "meaning": "international atmosphere"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "その映画は鮮やかな天然色で撮影されていた。",
+          "reading": "その えいが は あざやかな てんねんしょく で さつえい されていた。",
+          "bn": "চলচ্চিত্রটি উজ্জ্বল প্রাকৃতিক রঙে ধারণ করা হয়েছিল।"
+        }
+      ]
+    },
+    {
+      "id": 2800,
+      "kanji": "駐車場",
+      "meaning": "গাড়ি পার্কিংয়ের স্থান",
+      "meaningEn": "A parking lot",
+      "kunyomi": "",
+      "onyomi": "ちゅうしゃじょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "運動場",
+          "reading": "うんどうじょう",
+          "meaning": "a playground"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "スーパーの大きな駐車場に車を止めた。",
+          "reading": "スーパー の おおきな ちゅうしゃじょう に くるま を とめた。",
+          "bn": "সুপারমার্কেটের বড় পার্কিং লটে গাড়িটি রাখলাম।"
+        }
+      ]
+    },
+    {
+      "id": 2801,
+      "kanji": "喫煙所",
+      "meaning": "ধূমপানের স্থান",
+      "meaningEn": "A smoking room",
+      "kunyomi": "",
+      "onyomi": "きつえんじょ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "営業所",
+          "reading": "えいぎょうしょ",
+          "meaning": "sales branch office"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "ビルの中にある指定された喫煙所でタバコを吸う。",
+          "reading": "ビル の なか に ある していされた きつえんじょ で タバコ を すう。",
+          "bn": "বিল্ডিংয়ের ভেতরে নির্দিষ্ট ধূমপানের স্থানে সিগারেট খাচ্ছি।"
+        }
+      ]
+    },
+    {
+      "id": 2802,
+      "kanji": "選挙権",
+      "meaning": "ভোট দেওয়ার অধিকার",
+      "meaningEn": "The right to vote",
+      "kunyomi": "",
+      "onyomi": "せんきょけん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "著作権",
+          "reading": "ちょさくけん",
+          "meaning": "copyright"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "18歳以上の国民には選挙権が与えられる。",
+          "reading": "18さい いじょう の こくみん に は せんきょけん があたえられる。",
+          "bn": "১৮ বছর বা তার বেশি বয়সি নাগরিকদের ভোটাধিকার দেওয়া হয়।"
+        }
+      ]
+    },
+    {
+      "id": 2803,
+      "kanji": "洗濯機",
+      "meaning": "ওয়াশিং মেশিন, কাপড় ধোয়ার যন্ত্র",
+      "meaningEn": "A washing machine",
+      "kunyomi": "",
+      "onyomi": "せんたくき",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "掃除機",
+          "reading": "そうじき",
+          "meaning": "a vacuum cleaner"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "新しい洗濯機を買ってから毎日の洗濯が楽になった。",
+          "reading": "あたらしい せんたくき を かって から まいにち の せんたく が らく に なった。",
+          "bn": "নতুন ওয়াশিং মেশিন কেনার পর থেকে প্রতিদিনের কাপড় ধোয়া সহজ হয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 2804,
+      "kanji": "看護師",
+      "meaning": "নার্স, সেবিকা",
+      "meaningEn": "A nurse",
+      "kunyomi": "",
+      "onyomi": "かんごし",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "薬剤師",
+          "reading": "やくざいし",
+          "meaning": "a pharmacist"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "病院で患者の世話をする優しい看護師に出会った。",
+          "reading": "びょういん で かんじゃ の せわ を する やさしい かんごし に であった。",
+          "bn": "হাসপাতালে রোগীদের যত্ন নেওয়া এক দয়ালু নার্সের দেখা পেলাম।"
+        }
+      ]
+    },
+    {
+      "id": 2805,
+      "kanji": "補聴器",
+      "meaning": "শুনতে সাহায্যকারী যন্ত্র, হিয়ারিং এইড",
+      "meaningEn": "A hearing aid",
+      "kunyomi": "",
+      "onyomi": "ほちょうき",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "聴診器",
+          "reading": "ちょうしんき",
+          "meaning": "stethoscope"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "祖父は耳が少し遠くなったので補聴器を使っている。",
+          "reading": "そふ は みみ が すこし とおくなった ので ほちょうき を つかって いる。",
+          "bn": "দাদুর কান কিছুটা ভারী হয়ে যাওয়ায় তিনি হিয়ারিং এইড ব্যবহার করেন।"
+        }
+      ]
+    },
+    {
+      "id": 2806,
+      "kanji": "日本式",
+      "meaning": "জাপানি পদ্ধতি বা স্টাইল",
+      "meaningEn": "Japanese style",
+      "kunyomi": "",
+      "onyomi": "にほんしき",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "電動式",
+          "reading": "でんどうしき",
+          "meaning": "operating electrically"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "その部屋は伝統的な日本式の内装になっていた。",
+          "reading": "その へや は でんとうてきな にほんしき の ないそう に なっていた。",
+          "bn": "ঘরটির ভেতরের সাজসজ্জা ঐতিহ্যবাহী জাপানি স্টাইলে করা হয়েছিল।"
+        }
+      ]
+    },
+    {
+      "id": 2807,
+      "kanji": "日本流",
+      "meaning": "জাপানি উপায় বা নিজস্ব ধারা",
+      "meaningEn": "Japanese way",
+      "kunyomi": "",
+      "onyomi": "にほんりゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "自己流",
+          "reading": "じこりゅう",
+          "meaning": "one's own way"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "茶道には日本流の細かいマナーや作法がある。",
+          "reading": "さどう に は にほんりゅう の こ細かい マナー や さほう が ある。",
+          "bn": "চায়ের অনুষ্ঠানে জাপানি পদ্ধতির নিখুঁত শিষ্টাচার ও নিয়মকানুন রয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 2808,
+      "kanji": "右側",
+      "meaning": "ডান দিক",
+      "meaningEn": "The right side",
+      "kunyomi": "",
+      "onyomi": "みぎがわ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "内側",
+          "reading": "うちがわ",
+          "meaning": "the inside"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "歩道を歩くときは右側通行を守りましょう。",
+          "reading": "ほどう を あるく とき は みぎがわつうこう を まもりましょう。",
+          "bn": "ফুটপাতে হাঁটার সময় ডান দিক দিয়ে চলাচলের নিয়ম মেনে চলুন।"
+        }
+      ]
+    },
+    {
+      "id": 2809,
+      "kanji": "疲労感",
+      "meaning": "ক্লান্তি ভাব",
+      "meaningEn": "Fatigue",
+      "kunyomi": "",
+      "onyomi": "ひろうかん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "達成感",
+          "reading": "たっせいかん",
+          "meaning": "feeling of achievement"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "一日中働き通したので激しい疲労感を覚えた。",
+          "reading": "いちにちじゅう はたらきとおした ので はげしい ひろうかん を おぼえた。",
+          "bn": "সারাদিন একটানা কাজ করায় তীব্র ক্লান্তি অনুভব করলাম।"
+        }
+      ]
+    },
+    {
+      "id": 2810,
+      "kanji": "植物園",
+      "meaning": "বোটানিক্যাল গার্ডেন, উদ্যান",
+      "meaningEn": "A botanical garden",
+      "kunyomi": "",
+      "onyomi": "しょくぶつえん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "動物園",
+          "reading": "どうぶつえん",
+          "meaning": "zoo"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "週末に家族と一緒に大きな植物園を訪れた。",
+          "reading": "しゅうまつ に かぞく と いっしょ に おおきな しょくぶつえん を おとずれた。",
+          "bn": "সপ্তাহের ছুটিতে পরিবারের সাথে একটি বড় বোটানিক্যাল গার্ডেন পরিদর্শনে গেলাম।"
+        }
+      ]
+    },
+    {
+      "id": 2811,
+      "kanji": "市営住宅",
+      "meaning": "সিটি কর্পোরেশনের আবাসন",
+      "meaningEn": "Public housing run by the city",
+      "kunyomi": "",
+      "onyomi": "しえいじゅうたく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "都営地下鉄",
+          "reading": "とえいちかてつ",
+          "meaning": "the Metropolitan subway"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "彼は家賃が安い市営住宅に住んでいる。",
+          "reading": "かれ は やちん が やすい しえいじゅうたく に すんで いる。",
+          "bn": "সে কম ভাড়ার মিউনিসিপ্যাল বা সিটি কর্পোরেশনের হাউজিংয়ে থাকে।"
+        }
+      ]
+    },
+    {
+      "id": 2812,
+      "kanji": "地下街",
+      "meaning": "ভূগর্ভস্থ বিপণিবিতান বা মল",
+      "meaningEn": "An underground mall",
+      "kunyomi": "",
+      "onyomi": "ちかがい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "繁華街",
+          "reading": "はんかがい",
+          "meaning": "a downtown"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "雨が降っていたので地下街を通って駅に向かった。",
+          "reading": "あめ が ふっていた ので ちかがい を とおって えき に むかった。",
+          "bn": "বৃষ্টি হচ্ছিল বলে ভূগর্ভস্থ মল দিয়ে স্টেশনের দিকে গেলাম।"
+        }
+      ]
+    },
+    {
+      "id": 2813,
+      "kanji": "首都圏",
+      "meaning": "রাজধানী অঞ্চল ও তার আশপাশ",
+      "meaningEn": "A metropolitan area",
+      "kunyomi": "",
+      "onyomi": "しゅとけん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "大気圏",
+          "reading": "たいきけん",
+          "meaning": "the atmosphere"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "首都圏の人口は年々増え続けている。",
+          "reading": "しゅとけん の じんこう は ねんねん ふえつづけて いる。",
+          "bn": "রাজধানী এলাকার জনসংখ্যা দিন দিন বেড়েই চলেছে।"
+        }
+      ]
+    },
+    {
+      "id": 2814,
+      "kanji": "消化剤",
+      "meaning": "হজমকারী ওষুধ",
+      "meaningEn": "A digestive",
+      "kunyomi": "",
+      "onyomi": "しょうかざい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "除草剤",
+          "reading": "じょそうざい",
+          "meaning": "an herbicide"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "食べ過ぎて胃がもたれたので消化剤を飲んだ。",
+          "reading": "たべすぎて い が もたれた ので しょうかざい を のんだ。",
+          "bn": "অতিরিক্ত খাওয়ার কারণে পেট ভারী হয়ে যাওয়ায় হজমের ওষুধ খেলাম।"
+        }
+      ]
+    }
+  ]
+}

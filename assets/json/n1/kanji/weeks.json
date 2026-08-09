@@ -1,0 +1,79 @@
+{
+  "jlptLevel": "N1",
+  "totalWeeks": 7,
+  "totalLessons": 42,
+  "totalKanji": 1368,
+  "practiceDays": 6,
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Week 1",
+      "theme": "Human Relationships & Feelings ①",
+      "themeEn": "Human Relationships & Feelings ①",
+      "themeBn": "মানুষের সম্পর্ক ও অনুভূতি ①",
+      "lessonCount": 6,
+      "kanjiCount": 80,
+      "file": "week_1/week.json"
+    },
+    {
+      "week": 2,
+      "title": "Week 2",
+      "theme": "Kanji with Similar Components and Readings ②",
+      "themeEn": "Kanji with Similar Components and Readings ②",
+      "themeBn": "একই উপাদান ও উচ্চারণের কাঞ্জি ②",
+      "lessonCount": 6,
+      "kanjiCount": 182,
+      "file": "week_2/week.json"
+    },
+    {
+      "week": 3,
+      "title": "第3週",
+      "theme": "訓読みを覚えよう",
+      "themeEn": "Kun-readings (Verbs)",
+      "themeBn": "কুন-ইওমি (ক্রিয়াপদ)",
+      "lessonCount": 6,
+      "kanjiCount": 102,
+      "file": "week_3/week.json"
+    },
+    {
+      "week": 4,
+      "title": "Week 4",
+      "theme": "難しい読みを覚えよう",
+      "themeEn": "Let's Memorize Difficult Readings",
+      "themeBn": "কঠিন উচ্চারণগুলো আয়ত্ত করি",
+      "lessonCount": 6,
+      "kanjiCount": 125,
+      "file": "week_4/week.json"
+    },
+    {
+      "week": 5,
+      "title": "Week 5",
+      "theme": "同音異義語② (Homophones 2)",
+      "themeEn": "Homophones 2",
+      "themeBn": "সমোচ্চারিত ভিন্নার্থক শব্দ ২",
+      "lessonCount": 6,
+      "kanjiCount": 501,
+      "file": "week_5/week.json"
+    },
+    {
+      "week": 6,
+      "title": "Week 6",
+      "theme": "語彙・表現・反対語・四字熟語",
+      "themeEn": "Vocabulary, Expressions, Antonyms, Yojijukugo",
+      "themeBn": "শব্দভাণ্ডার, অভিব্যক্তি, বিপরীত শব্দ ও চার-অক্ষরের ইডিওম",
+      "lessonCount": 6,
+      "kanjiCount": 199,
+      "file": "week_6/week.json"
+    },
+    {
+      "week": 7,
+      "title": "Week 7",
+      "theme": "漢字・語彙・表現",
+      "themeEn": "Kanji, Vocabulary and Expressions",
+      "themeBn": "কানজি, শব্দভাণ্ডার ও অভিব্যক্তি",
+      "lessonCount": 6,
+      "kanjiCount": 179,
+      "file": "week_7/week.json"
+    }
+  ]
+}

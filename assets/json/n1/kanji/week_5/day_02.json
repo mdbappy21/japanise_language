@@ -1,0 +1,614 @@
+{
+  "lessonId": 104,
+  "title": "Tsutomeru, Taeru, Taeru (Homophones / Words with the Same Kunyomi)",
+  "week": 5,
+  "day": 2,
+  "theme": "Tsutomeru, Taeru, Taeru (Words sharing the same reading with different kanji/meanings)",
+  "themeEn": "Tsutomeru, Taeru, Taeru (Words sharing the same reading with different kanji/meanings)",
+  "themeBn": "সুতমেরু, তায়েরু, তায়েরু (একই উচ্চারণের ভিন্ন কানজি ও অর্থ)",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 2082,
+      "kanji": "勤める",
+      "meaning": "কোম্পানিতে চাকরি করা",
+      "meaningEn": "Work for a company",
+      "kunyomi": "つと.める",
+      "onyomi": "キン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "会社に勤める",
+          "reading": "かいしゃにつとめる",
+          "meaning": "work for a company"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2085,
+      "kanji": "務める",
+      "meaning": "অনুষ্ঠানের হোস্ট বা এমসি হওয়া, মূল চরিত্রে অভিনয় করা",
+      "meaningEn": "Serve as, Play a role",
+      "kunyomi": "つと.める",
+      "onyomi": "ム",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "司会を務める",
+          "reading": "しかいをつとめる",
+          "meaning": "serve as a master of ceremonies"
+        },
+        {
+          "word": "主役を務める",
+          "reading": "しゅやくをつとめる",
+          "meaning": "play a main role"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2088,
+      "kanji": "努める",
+      "meaning": "সমস্যা সমাধানে প্রচেষ্টা চালানো বা চেষ্টা করা",
+      "meaningEn": "Strive to, Try hard",
+      "kunyomi": "つと.める",
+      "onyomi": "ドリュウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "問題の解決に努める",
+          "reading": "もんだいのかいけつにつとめる",
+          "meaning": "strive to overcome a problem"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2091,
+      "kanji": "絶える",
+      "meaning": "যোগাযোগ বিচ্ছিন্ন হওয়া, কোনো প্রজাতির বিলুপ্তি ঘটা",
+      "meaningEn": "Die out, Become extinct, Cut off",
+      "kunyomi": "た.える",
+      "onyomi": "ゼツ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "連絡が絶える",
+          "reading": "れんらくがたえる",
+          "meaning": "lose contact"
+        },
+        {
+          "word": "種が絶える",
+          "reading": "たねがたえる",
+          "meaning": "a species becomes extinct"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2094,
+      "kanji": "耐える",
+      "meaning": "তীব্র আবহাওয়া বা ঝড়ঝাপ্টা সহ্য করা, ভূমিকম্প সহ্য করা",
+      "meaningEn": "Endure, Weather, Bear",
+      "kunyomi": "た.える",
+      "onyomi": "タイ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "風雪に耐える",
+          "reading": "ふうせつにたえる",
+          "meaning": "is weathered"
+        },
+        {
+          "word": "地震に耐える",
+          "reading": "じしんにたえる",
+          "meaning": "endure an earthquake"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2097,
+      "kanji": "堪える",
+      "meaning": "শুনতে না পারা বা সহ্য করার অতীত হওয়া, চোখে দেখা যায় না এমন বা সহ্য করা কঠিন হওয়া",
+      "meaningEn": "Cannot bear, Unbearable",
+      "kunyomi": "こた.える",
+      "onyomi": "カン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "聞くに堪えない話",
+          "reading": "きくにたえないはなし",
+          "meaning": "an unbearable story"
+        },
+        {
+          "word": "見るに堪えない",
+          "reading": "みるにたえない",
+          "meaning": "cannot bear to watch"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2100,
+      "kanji": "澄む",
+      "meaning": "নদীর জল পরিষ্কার বা স্বচ্ছ হওয়া, মেঘমুক্ত পরিষ্কার আকাশ",
+      "meaningEn": "Clear, Become clear",
+      "kunyomi": "す.む",
+      "onyomi": "チョウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "川の水が澄む",
+          "reading": "かわのみずがすむ",
+          "meaning": "the river water becomes clear"
+        },
+        {
+          "word": "澄んだ空",
+          "reading": "すんだそら",
+          "meaning": "a clear sky"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2103,
+      "kanji": "住む",
+      "meaning": "জাপানে বসবাস করা",
+      "meaningEn": "Live, Reside",
+      "kunyomi": "す.む",
+      "onyomi": "ジュウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "日本に住む",
+          "reading": "にほんにすむ",
+          "meaning": "live in Japan"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2106,
+      "kanji": "済む",
+      "meaning": "কাজ শেষ হওয়া, খাওয়া দাওয়া শেষ হওয়া",
+      "meaningEn": "Finish, Complete",
+      "kunyomi": "す.む",
+      "onyomi": "サイ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "用事が済む",
+          "reading": "ようじがすむ",
+          "meaning": "finish a task"
+        },
+        {
+          "word": "食事室が済む",
+          "reading": "しょくじがすむ",
+          "meaning": "finish a meal"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2109,
+      "kanji": "扇ぐ",
+      "meaning": "পাখা বা হাতপাখা দিয়ে বাতাস করা",
+      "meaningEn": "Fan oneself",
+      "kunyomi": "あお.ぐ",
+      "onyomi": "セン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "うちわや扇子で扇ぐ",
+          "reading": "うちわやせんすであおぐ",
+          "meaning": "fan oneself"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2112,
+      "kanji": "仰ぐ",
+      "meaning": "আকাশের দিকে তাকানো, নির্দেশনা চাওয়া",
+      "meaningEn": "Look up at, Ask for instructions",
+      "kunyomi": "あお.ぐ",
+      "onyomi": "ギョウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "空を仰ぐ",
+          "reading": "そらをあおぐ",
+          "meaning": "look up at the sky"
+        },
+        {
+          "word": "指示を仰ぐ",
+          "reading": "しじをあおぐ",
+          "meaning": "ask for instructions"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2115,
+      "kanji": "打つ",
+      "meaning": "পেকে পেরেক ঠোকা, ড্রাম বা বাদ্যযন্ত্র বাজানো",
+      "meaningEn": "Pound, Beat",
+      "kunyomi": "う.つ",
+      "onyomi": "ダ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "釘を打つ",
+          "reading": "くぎをうつ",
+          "meaning": "pound a nail"
+        },
+        {
+          "word": "太鼓を打つ",
+          "reading": "たいこをうつ",
+          "meaning": "beat a drum"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2118,
+      "kanji": "撃つ",
+      "meaning": "বন্দুক দিয়ে লক্ষ্যবস্তুতে গুলি করা",
+      "meaningEn": "Fire a gun at",
+      "kunyomi": "う.つ",
+      "onyomi": "ゲキ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "銃で的を撃つ",
+          "reading": "じゅうでまとをうつ",
+          "meaning": "fire a gun at a target"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2121,
+      "kanji": "討つ",
+      "meaning": "শত্রুকে আক্রমণ করা বা পরাজিত করা",
+      "meaningEn": "Attack an enemy, Defeat",
+      "kunyomi": "う.つ",
+      "onyomi": "トウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "敵を討つ",
+          "reading": "てきをうつ",
+          "meaning": "attack an enemy"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2124,
+      "kanji": "謝る",
+      "meaning": "ভুল কথা বলে বা স্লিপ অফ টাং এর জন্য ক্ষমা চাওয়া",
+      "meaningEn": "Apologize",
+      "kunyomi": "あやま.る",
+      "onyomi": "シャ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "失言を謝る",
+          "reading": "しつげんをあやまる",
+          "meaning": "apologize for a gaffe"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2127,
+      "kanji": "誤る",
+      "meaning": "ভুল পছন্দ বা নির্বাচন করা, ড্রাইভিং এ ভুল করা",
+      "meaningEn": "Make a mistake",
+      "kunyomi": "あやま.る",
+      "onyomi": "ゴ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "選択を誤る",
+          "reading": "せんたくをあやまる",
+          "meaning": "make a wrong choice"
+        },
+        {
+          "word": "運転を誤る",
+          "reading": "うんてんをあやまる",
+          "meaning": "make a driving mistake"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2130,
+      "kanji": "尋ねる",
+      "meaning": "পথ বা দিক সম্পর্কে জিজ্ঞেস করা",
+      "meaningEn": "Ask for directions",
+      "kunyomi": "たず.ねる",
+      "onyomi": "ジン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "道を尋ねる",
+          "reading": "みちをたずねる",
+          "meaning": "ask for directions"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2133,
+      "kanji": "訪ねる",
+      "meaning": "ঐতিহাসিক স্থান পরিদর্শন করা, আত্মীয়দের বাড়িতে যাওয়া",
+      "meaningEn": "Visit",
+      "kunyomi": "たず.ねる",
+      "onyomi": "ホウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "史跡を訪ねる",
+          "reading": "しせきをたずねる",
+          "meaning": "visit a historic site"
+        },
+        {
+          "word": "親戚を訪ねる",
+          "reading": "しんせきをたずねる",
+          "meaning": "visit a relative"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2136,
+      "kanji": "取る",
+      "meaning": "হাত দিয়ে কিছু তোলা, ড্রাইভিং লাইসেন্স অর্জন করা",
+      "meaningEn": "Take, Pick up, Get",
+      "kunyomi": "と.る",
+      "onyomi": "シュ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "手にとる",
+          "reading": "てにとる",
+          "meaning": "pick something up and look at it"
+        },
+        {
+          "word": "免許を取る",
+          "reading": "めんきょをとる",
+          "meaning": "get a driver's license"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2139,
+      "kanji": "捕る",
+      "meaning": "প্রাণী বা মাছ ধরা",
+      "meaningEn": "Catch (animals, fish)",
+      "kunyomi": "と.る",
+      "onyomi": "ホ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "動物や魚を捕る",
+          "reading": "どうぶつやさかなをとる",
+          "meaning": "catch animals and fish"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2142,
+      "kanji": "採る",
+      "meaning": "পোকামাকড় বা উদ্ভিদ সংগ্রহ করা, রক্তের নমুনা নেওয়া, কর্মী নিয়োগ করা",
+      "meaningEn": "Collect, Take (blood), Hire",
+      "kunyomi": "と.る",
+      "onyomi": "サイ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "昆虫や植物を採る",
+          "reading": "こんちゅうやしょくぶつをとる",
+          "meaning": "collect insects and plants"
+        },
+        {
+          "word": "血を採る",
+          "reading": "ちをとる",
+          "meaning": "take a blood sample"
+        },
+        {
+          "word": "人を採る",
+          "reading": "ひとをとる",
+          "meaning": "recruit someone"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2145,
+      "kanji": "撮る",
+      "meaning": "ছবি বা ভিডিও তোলা",
+      "meaningEn": "Take a picture/video",
+      "kunyomi": "と.る",
+      "onyomi": "サツ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "写真・映画・ビデオを撮る",
+          "reading": "しゃしん・えいが・びでをとる",
+          "meaning": "take a picture/movie/video"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2148,
+      "kanji": "執る",
+      "meaning": "কলম ধরে লেখা (যেমন执笔)",
+      "meaningEn": "Take command, Write",
+      "kunyomi": "と.る",
+      "onyomi": "シツ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "筆を執る",
+          "reading": "ふでをとる",
+          "meaning": "write"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2151,
+      "kanji": "避ける",
+      "meaning": "সংঘর্ষ এড়ানো, বিপদ বা কষ্ট এড়ানো",
+      "meaningEn": "Avoid, Evade",
+      "kunyomi": "さ.ける",
+      "onyomi": "ヒ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "衝突を避ける",
+          "reading": "しょうとつをさける",
+          "meaning": "avoid a collision"
+        },
+        {
+          "word": "難を避ける",
+          "reading": "なんをさける",
+          "meaning": "take refuge"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2154,
+      "kanji": "裂ける",
+      "meaning": "কাপড় বা কাপড়চোপড় ছিঁড়ে যাওয়া",
+      "meaningEn": "Split, Tear",
+      "kunyomi": "さ.ける",
+      "onyomi": "レツ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "布が裂ける",
+          "reading": "ぬのがさける",
+          "meaning": "a fabric tears"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2157,
+      "kanji": "納める",
+      "meaning": "কর পরিশোধ করা বা জমা দেওয়া, পণ্য সরবরাহ করা",
+      "meaningEn": "Pay (taxes), Supply goods",
+      "kunyomi": "おさ.める",
+      "onyomi": "ノウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "税金を納める",
+          "reading": "ぜいきんをおさめる",
+          "meaning": "pay one's taxes"
+        },
+        {
+          "word": "品物を納める",
+          "reading": "しなものをおさめる",
+          "meaning": "supply goods"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2160,
+      "kanji": "収める",
+      "meaning": "লাভ অর্জন করা, ইতিবাচক ফলাফল বা সাফল্য অর্জন করা",
+      "meaningEn": "Obtain, Achieve, Make a profit",
+      "kunyomi": "おさ.める",
+      "onyomi": "シュウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "利益を収める",
+          "reading": "りえきをおさめる",
+          "meaning": "make a profit"
+        },
+        {
+          "word": "成果を収める",
+          "reading": "せいかをおさめる",
+          "meaning": "achieve positive results"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2163,
+      "kanji": "治める",
+      "meaning": "দেশ শাসন করা বা পরিচালনা করা",
+      "meaningEn": "Govern a country",
+      "kunyomi": "おさ.める",
+      "onyomi": "ジ・チ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "国を治める",
+          "reading": "くにをおさめる",
+          "meaning": "govern a country"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2166,
+      "kanji": "修める",
+      "meaning": "একাডেমিক পড়াশোনা বা পড়ালেখা সম্পন্ন করা",
+      "meaningEn": "Complete studies",
+      "kunyomi": "おさ.める",
+      "onyomi": "シュウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "学業を修める",
+          "reading": "がくぎょうをおさめる",
+          "meaning": "complete one's studies"
+        }
+      ],
+      "examples": []
+    }
+  ]
+}

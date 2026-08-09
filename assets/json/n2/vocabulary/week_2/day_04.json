@@ -1,0 +1,247 @@
+{
+  "id": 4,
+  "lesson": 2,
+  "title": "Day 4 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "フロントガラス",
+      "kanji": "フロントガラス",
+      "romaji": "furonto garasu",
+      "english": "Windshield",
+      "bangla": "গাড়ির সামনে গ্লাস"
+    },
+    {
+      "id": 2,
+      "jp": "ワイパ",
+      "kanji": "ワイパー",
+      "romaji": "waipa",
+      "english": "Wiper",
+      "bangla": "ওয়াইপার/ গ্লাস পরিষ্কার করার যন্ত্র"
+    },
+    {
+      "id": 3,
+      "jp": "ボンネット",
+      "kanji": "ボンネット",
+      "romaji": "bonnetto",
+      "english": "Bonnet / hood",
+      "bangla": "বনেট"
+    },
+    {
+      "id": 4,
+      "jp": "ライト",
+      "kanji": "ライト",
+      "romaji": "raito",
+      "english": "Headlamp / Light",
+      "bangla": "লাইট"
+    },
+    {
+      "id": 5,
+      "jp": "バックミラ",
+      "kanji": "バックミラー",
+      "romaji": "bakkumira",
+      "english": "Rearview mirror",
+      "bangla": "পিছনে দেখার আয়না"
+    },
+    {
+      "id": 6,
+      "jp": "トランク",
+      "kanji": "トランク",
+      "romaji": "toranku",
+      "english": "Trunk",
+      "bangla": "ট্রাঙ্ক / ব্যাকডালা"
+    },
+    {
+      "id": 7,
+      "jp": "タイヤ",
+      "kanji": "タイヤ",
+      "romaji": "taiya",
+      "english": "Tire",
+      "bangla": "টায়ার"
+    },
+    {
+      "id": 8,
+      "jp": "サイドミラ",
+      "kanji": "サイドミラー",
+      "romaji": "saidomira",
+      "english": "Sideview mirror",
+      "bangla": "সাইডে দেখার গ্লাস"
+    },
+    {
+      "id": 9,
+      "jp": "カーナビ",
+      "kanji": "カーナビ",
+      "romaji": "kānabi",
+      "english": "Car-nevigation system",
+      "bangla": "গাড়ির দিকে নির্দেশনা যন্ত্র, নেভিগেটর"
+    },
+    {
+      "id": 10,
+      "jp": "ハンドル",
+      "kanji": "ハンドル",
+      "romaji": "handoru",
+      "english": "Steering wheel",
+      "bangla": "স্টিয়ারিং হুইল"
+    },
+    {
+      "id": 11,
+      "jp": "キ",
+      "kanji": "キー",
+      "romaji": "kī",
+      "english": "Car key",
+      "bangla": "চাবি"
+    },
+    {
+      "id": 12,
+      "jp": "じょしゅせき",
+      "kanji": "助手席",
+      "romaji": "joshuseki",
+      "english": "Passenger seat",
+      "bangla": "যাত্রীর আসন"
+    },
+    {
+      "id": 13,
+      "jp": "うんてんせき",
+      "kanji": "運転席",
+      "romaji": "untenseki",
+      "english": "Driver's seat",
+      "bangla": "চালকের আসন"
+    },
+    {
+      "id": 14,
+      "jp": "うんてんめんきょしょう",
+      "kanji": "運転免許証",
+      "romaji": "unten menkyoshō",
+      "english": "Driver license",
+      "bangla": "গাড়ী চালানোর লাইসেন্স"
+    },
+    {
+      "id": 15,
+      "jp": "ドライブをする",
+      "kanji": "ドライブをする",
+      "romaji": "doraibu o suru",
+      "english": "Drive",
+      "bangla": "গাড়ী চালানো"
+    },
+    {
+      "id": 16,
+      "jp": "レンタクをかりる",
+      "kanji": "レンタカーを借りる",
+      "romaji": "rentakā o kariru",
+      "english": "Rent a car",
+      "bangla": "গাড়ী ভাড়া করা"
+    },
+    {
+      "id": 17,
+      "jp": "トランクににもつをつむ",
+      "kanji": "トランクに荷物を積む",
+      "romaji": "toranku ni nimotsu o tsumu",
+      "english": "Put luggage in the trunk",
+      "bangla": "ব্যাকডালায় লাগেজ রাখা"
+    },
+    {
+      "id": 18,
+      "jp": "ひとをのせる",
+      "kanji": "人を乗せる",
+      "romaji": "hito o noseru",
+      "english": "Give someone a ride",
+      "bangla": "কাউকে গাড়ীতে চড়ানো"
+    },
+    {
+      "id": 19,
+      "jp": "シートベルトをしめる",
+      "kanji": "シートベルトを締める",
+      "romaji": "shīto beruto o shimeru",
+      "english": "Fasten one's seatbelt",
+      "bangla": "সিট বেল্ট লাগানো"
+    },
+    {
+      "id": 20,
+      "jp": "エンジンをかける",
+      "kanji": "エンジンをかける",
+      "romaji": "enjin o kakeru",
+      "english": "Start a car",
+      "bangla": "ইঞ্জিন চালু করা"
+    },
+    {
+      "id": 21,
+      "jp": "バックミラーでかくにんをする",
+      "kanji": "バックミラーで確認をする",
+      "romaji": "bakkumirā de kakunin o suru",
+      "english": "Check behind through the rearview mirror",
+      "bangla": "পিছনে দেখার আয়না দিয়ে চেক করা"
+    },
+    {
+      "id": 22,
+      "jp": "ハンドルをにぎる",
+      "kanji": "ハンドルを握る",
+      "romaji": "handoru o nigiru",
+      "english": "Take the wheel",
+      "bangla": "স্টিয়ারিং হুইলের দায়িত্ব নেওয়া"
+    },
+    {
+      "id": 23,
+      "jp": "アクセルをふむ",
+      "kanji": "アクセルを踏む",
+      "romaji": "akuseru o fumu",
+      "english": "Step on the accelerator",
+      "bangla": "এক্সজিলারেটরে পা বাড়ানো"
+    },
+    {
+      "id": 24,
+      "jp": "ブレーキをかける",
+      "kanji": "ブレーキをかける",
+      "romaji": "burēki o kakeru",
+      "english": "Step on the brakes",
+      "bangla": "ব্রেক করা"
+    },
+    {
+      "id": 25,
+      "jp": "きゅうブレーキをかける",
+      "kanji": "急ブレーキをかける",
+      "romaji": "kyū burēki o kakeru",
+      "english": "A sudden stop",
+      "bangla": "হঠাৎ ব্রেক করা"
+    },
+    {
+      "id": 26,
+      "jp": "ライトをつける",
+      "kanji": "ライトをつける",
+      "romaji": "raito o tsukeru",
+      "english": "Turn on the headlamp",
+      "bangla": "লাইট জ্বালানো"
+    },
+    {
+      "id": 27,
+      "jp": "ワイパをうごかす",
+      "kanji": "ワイパーを動かす",
+      "romaji": "waipā o ugokasu",
+      "english": "Turn on the wiper",
+      "bangla": "ওয়াইপার চালু করা"
+    },
+    {
+      "id": 28,
+      "jp": "ガソリンスタンドによる",
+      "kanji": "ガソリンスタンド寄る",
+      "romaji": "gasorin sutando ni yoru",
+      "english": "Stop at a gas station",
+      "bangla": "পেট্রোল পাম্পে থামা"
+    },
+    {
+      "id": 29,
+      "jp": "こうそくどうろにのる",
+      "kanji": "高速道路に乗る",
+      "romaji": "kōsoku dōro ni noru",
+      "english": "Get on a freeway",
+      "bangla": "হাইওয়েতে যাওয়া"
+    },
+    {
+      "id": 30,
+      "jp": "タイヤがパンクする",
+      "kanji": "タイヤがパンクする",
+      "romaji": "taiya ga panku suru",
+      "english": "Have a flat tire",
+      "bangla": "টায়ার পাংচার হওয়া"
+    }
+  ]
+}

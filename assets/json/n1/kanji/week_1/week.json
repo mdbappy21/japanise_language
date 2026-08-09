@@ -1,0 +1,82 @@
+{
+  "week": 1,
+  "title": "Week 1",
+
+  "theme": "Human Relationships & Feelings ①",
+  "themeEn": "Human Relationships & Feelings ①",
+  "themeBn": "মানrelationship ও অনুভূতি ①",
+
+  "jlptLevel": "N1",
+
+  "totalDays": 6,
+  "totalKanji": 80,
+
+  "days": [
+    {
+      "lessonId": 1,
+      "day": 1,
+      "title": "Human Relationships",
+      "titleEn": "Human Relationships & Interactions",
+      "titleBn": "মানুষের সম্পর্ক ও মিথস্ক্রিয়া",
+      "kanjiStart": 1,
+      "kanjiEnd": 14,
+      "kanjiCount": 14,
+      "file": "week_1/day_01.json"
+    },
+    {
+      "lessonId": 2,
+      "day": 2,
+      "title": "Personality & Traits",
+      "titleEn": "Personality & Character",
+      "titleBn": "ব্যক্তিত্ব ও চরিত্র",
+      "kanjiStart": 15,
+      "kanjiEnd": 27,
+      "kanjiCount": 13,
+      "file": "week_1/day_02.json"
+    },
+    {
+      "lessonId": 3,
+      "day": 3,
+      "title": "Emotions & Mindset",
+      "titleEn": "Emotions & Mental States",
+      "titleBn": "আবেগ ও মানসিক অবস্থা",
+      "kanjiStart": 28,
+      "kanjiEnd": 40,
+      "kanjiCount": 13,
+      "file": "week_1/day_03.json"
+    },
+    {
+      "lessonId": 4,
+      "day": 4,
+      "title": "Attitude & Behavior",
+      "titleEn": "Attitude & Mannerisms",
+      "titleBn": "মনোভাব ও আচরণ",
+      "kanjiStart": 41,
+      "kanjiEnd": 54,
+      "kanjiCount": 14,
+      "file": "week_1/day_04.json"
+    },
+    {
+      "lessonId": 5,
+      "day": 5,
+      "title": "Speech & Expression",
+      "titleEn": "Speech, Words & Communication",
+      "titleBn": "কথা, শব্দ ও যোগাযোগ",
+      "kanjiStart": 55,
+      "kanjiEnd": 67,
+      "kanjiCount": 13,
+      "file": "week_1/day_05.json"
+    },
+    {
+      "lessonId": 6,
+      "day": 6,
+      "title": "Social Interaction",
+      "titleEn": "Social Life & Greetings",
+      "titleBn": "সামাজিক জীবন ও সৌজন্যতা",
+      "kanjiStart": 68,
+      "kanjiEnd": 80,
+      "kanjiCount": 13,
+      "file": "week_1/day_06.json"
+    }
+  ]
+}

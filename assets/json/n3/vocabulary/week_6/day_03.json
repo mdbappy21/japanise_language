@@ -1,0 +1,399 @@
+{
+  "id": 21,
+  "lesson": 34,
+  "title": "Day 3 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "きもち——",
+      "kanji": "気持ち——",
+      "romaji": "kimochi——",
+      "english": "Feelings----",
+      "bangla": "অনুভূতি-----"
+    },
+    {
+      "id": 2,
+      "jp": "どきどきする",
+      "kanji": "どきどきする",
+      "romaji": "dokidoki suru",
+      "english": "Chest tightness",
+      "bangla": "বুক ধড়ফড় করা"
+    },
+    {
+      "id": 3,
+      "jp": "むねがどきどきする",
+      "kanji": "胸がどきどきする",
+      "romaji": "mune ga dokidoki suru",
+      "english": "My heart is pounding",
+      "bangla": "বুক ধড়ফড় করা"
+    },
+    {
+      "id": 4,
+      "jp": "めんせつでどきどきする",
+      "kanji": "面接でどきどきする",
+      "romaji": "mensetsu de dokidoki suru",
+      "english": "Feel nervous during the interview",
+      "bangla": "সাক্ষাৎকারের সময় বুক ধড়ফড় করা"
+    },
+    {
+      "id": 5,
+      "jp": "いらいらする",
+      "kanji": "いらいらする",
+      "romaji": "iraira suru",
+      "english": "Bother",
+      "bangla": "বিরক্ত হওয়া"
+    },
+    {
+      "id": 6,
+      "jp": "じゅうたいでいらいらする",
+      "kanji": "渋滞でいらいらする",
+      "romaji": "jūtai de iraira suru",
+      "english": "Feel frustrated in the traffic jam",
+      "bangla": "ট্রাফিক জ্যামে বিরক্ত হওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "ひとやもののようす——",
+      "kanji": "人やものの様子——",
+      "romaji": "hito ya mono no yōsu——",
+      "english": "Like people and things----",
+      "bangla": "মানুষ ও বস্তুর অবস্থা-------"
+    },
+    {
+      "id": 8,
+      "jp": "はきはきする",
+      "kanji": "はきはきする",
+      "romaji": "hakihaki suru",
+      "english": "Be agile",
+      "bangla": "চটপটে হওয়া"
+    },
+    {
+      "id": 9,
+      "jp": "はきはき（と）こたえる",
+      "kanji": "はきはき（と）答える",
+      "romaji": "hakihaki (to) kotaeru",
+      "english": "Answer the questions promptly and clearly",
+      "bangla": "দ্রুত এবং স্পষ্টভাবে উত্তর দেওয়া"
+    },
+    {
+      "id": 10,
+      "jp": "かのじょははきはきしてかんじがいい",
+      "kanji": "彼女ははきはきして感じがいい",
+      "romaji": "kanojo wa hakihaki shite kanji ga ii",
+      "english": "She is brisk and pleasant",
+      "bangla": "গার্লফ্রেন্ড চটপটে ও ভালো অনুভূতির"
+    },
+    {
+      "id": 11,
+      "jp": "ぶつぶつする",
+      "kanji": "ぶつぶつする",
+      "romaji": "butsubutsu suru",
+      "english": "Mumble",
+      "bangla": "অস্পষ্টভাবে বলা/ বিড়বিড় করা"
+    },
+    {
+      "id": 12,
+      "jp": "ぶつぶつもんくをいう",
+      "kanji": "ぶつぶつ文句を言う",
+      "romaji": "butsubutsu monku o iu",
+      "english": "Murmur at ....",
+      "bangla": "অনুচ্চস্বরে অভিযোগ প্রকাশ করা"
+    },
+    {
+      "id": 13,
+      "jp": "かれはなにかぶつぶついっている",
+      "kanji": "彼は何かぶつぶつ言っている",
+      "romaji": "kare wa nanika butsubutsu itte iru",
+      "english": "He is mumbling to himself",
+      "bangla": "সে বিড়বিড় করে কিছু বলছে"
+    },
+    {
+      "id": 14,
+      "jp": "うろうろする",
+      "kanji": "うろうろする",
+      "romaji": "urōro suru",
+      "english": "Wandering",
+      "bangla": "ঘুরে বেড়ানো"
+    },
+    {
+      "id": 15,
+      "jp": "へんなおとこがうろうろしている",
+      "kanji": "変な男がうろうろしている",
+      "romaji": "hen na otoko ga urōro shite iru",
+      "english": "A weird guy is wandering around",
+      "bangla": "এক অদ্ভুত মানুষ ঘুরে বেড়াচ্ছে"
+    },
+    {
+      "id": 16,
+      "jp": "ぶらぶらする",
+      "kanji": "ぶらぶらする",
+      "romaji": "burabura suru",
+      "english": "Hang out",
+      "bangla": "ঝুলা/ ঘুরে বেড়ানো"
+    },
+    {
+      "id": 17,
+      "jp": "まちをぶらぶらする",
+      "kanji": "街をぶらぶらする",
+      "romaji": "machi o burabura suru",
+      "english": "Wander around the downtown",
+      "bangla": "শহরের চারপাশ ঘুরে বেড়ান"
+    },
+    {
+      "id": 18,
+      "jp": "ものがぶらぶらゆれる",
+      "kanji": "物がぶらぶら揺れる",
+      "romaji": "mono ga burabura yureru",
+      "english": "Dangling",
+      "bangla": "জিনিস-পত্র এলোমেলো ঝুলে আছে"
+    },
+    {
+      "id": 19,
+      "jp": "ぎりぎり",
+      "kanji": "ぎりぎり",
+      "romaji": "girigiri",
+      "english": "Just in time/last time",
+      "bangla": "ঠিক সময়ে/ শেষ সময়ে"
+    },
+    {
+      "id": 20,
+      "jp": "ぎりぎりでさいしゅうでんしゃにまにあった",
+      "kanji": "ぎりぎりで最終電車に間に合った",
+      "romaji": "girigiri de saishū densha ni maniatta",
+      "english": "I barely made the last train",
+      "bangla": "ঠিক শেষ সময়ে শেষ ট্রেনে পৌঁছেছিলাম"
+    },
+    {
+      "id": 21,
+      "jp": "しめきりぎりぎりにがんしょをだした",
+      "kanji": "締め切りぎりぎりに願書を出した",
+      "romaji": "shimekiri girigiri ni gansho o dashita",
+      "english": "I submitted an application just before the deadline",
+      "bangla": "সময়সীমার ঠিক আগে আবেদন জমা দিয়েছিলাম"
+    },
+    {
+      "id": 22,
+      "jp": "ぴかぴか",
+      "kanji": "ぴかぴか",
+      "romaji": "pikapika",
+      "english": "Shiny",
+      "bangla": "চকচকে"
+    },
+    {
+      "id": 23,
+      "jp": "くつをぴかぴかにみがく",
+      "kanji": "靴をぴかぴかに磨く",
+      "romaji": "kutsu o pikapika ni migaku",
+      "english": "Polish the shoes well",
+      "bangla": "জুতা চকচকে পলিশ করা"
+    },
+    {
+      "id": 24,
+      "jp": "のろのろ",
+      "kanji": "のろのろ",
+      "romaji": "noronoro",
+      "english": "Slow",
+      "bangla": "খুব ধীরে"
+    },
+    {
+      "id": 25,
+      "jp": "でんしゃがのろのろはしっている",
+      "kanji": "電車がのろのろ走っている",
+      "romaji": "densha ga noronoro hashitte iru",
+      "english": "The train is moving very slowly",
+      "bangla": "ট্রেন খুব ধীরে চলছে"
+    },
+    {
+      "id": 26,
+      "jp": "ぺらぺら",
+      "kanji": "ぺらぺら",
+      "romaji": "perapera",
+      "english": "Fluent",
+      "bangla": "অনর্গল/ বাকপটু"
+    },
+    {
+      "id": 27,
+      "jp": "ひみつをぺらぺらししゃべる",
+      "kanji": "秘密をぺらぺらしゃべる",
+      "romaji": "himitsu o perapera shaberu",
+      "english": "Let out secrets with no hesitation",
+      "bangla": "সাবলীলভাবে গোপন কথা বলা"
+    },
+    {
+      "id": 28,
+      "jp": "たなかさんはえいごがぺらぺらだ",
+      "kanji": "田中さんは英語がぺらぺらだ",
+      "romaji": "Tanaka-san wa eigo ga perapera da",
+      "english": "Tanaka-san speaks fluent English",
+      "bangla": "মিঃ তানাকা ইংরেজিতে অনর্গল"
+    },
+    {
+      "id": 29,
+      "jp": "ぺらぺらのかみ",
+      "kanji": "ぺらぺらの紙",
+      "romaji": "perapera no kami",
+      "english": "A thin piece of paper",
+      "bangla": "কাগজের একটি পাতলা টুকরা"
+    },
+    {
+      "id": 30,
+      "jp": "ぺこぺこ",
+      "kanji": "ぺこぺこ",
+      "romaji": "pekopeko",
+      "english": "Be very hungry",
+      "bangla": "ক্ষুধার্থ"
+    },
+    {
+      "id": 31,
+      "jp": "おなかがぺこぺこだ",
+      "kanji": "おなかがぺこぺこだ",
+      "romaji": "onaka ga pekopeko da",
+      "english": "I am famished",
+      "bangla": "আমি ক্ষুধার্ত"
+    },
+    {
+      "id": 32,
+      "jp": "ますますする",
+      "kanji": "ますますする",
+      "romaji": "masumasu suru",
+      "english": "More and more",
+      "bangla": "অধিক পরিমাণে"
+    },
+    {
+      "id": 33,
+      "jp": "ぶっかはますますあがるだろう",
+      "kanji": "物価はますます上がるだろう",
+      "romaji": "bukka wa masumasu agaru darō",
+      "english": "The cost of living will go up more and more",
+      "bangla": "দাম অধিক পরিমাণে বাড়বে মনে হয়"
+    },
+    {
+      "id": 34,
+      "jp": "だんだん",
+      "kanji": "だんだん",
+      "romaji": "dandan",
+      "english": "Gradually",
+      "bangla": "আস্তে আস্তে"
+    },
+    {
+      "id": 35,
+      "jp": "だんだんさむくなりますね",
+      "kanji": "だんだん寒くなりますね",
+      "romaji": "dandan samuku narimasu ne",
+      "english": "It is getting cold",
+      "bangla": "আস্তে আস্তে ঠান্ডা হবে"
+    },
+    {
+      "id": 36,
+      "jp": "どんどん",
+      "kanji": "どんどん",
+      "romaji": "dondon",
+      "english": "Rapidly",
+      "bangla": "দ্রুত"
+    },
+    {
+      "id": 37,
+      "jp": "かれのにほんごはどんどんじょうたつしている",
+      "kanji": "彼の日本語はどんどん上達している",
+      "romaji": "kare no nihongo ga dondon jōtatsu shite iru",
+      "english": "His Japanese is improving rapidly",
+      "bangla": "তার জাপানিজ ক্রমাগত উন্নতি হচ্ছে"
+    },
+    {
+      "id": 38,
+      "jp": "へんかのていど——",
+      "kanji": "変化の程度——",
+      "romaji": "henka no teido——",
+      "english": "Changes quantity and efficiency---- পরিমাণ ও দক্ষতার পরিবর্তন",
+      "bangla": "পরিমাণ ও দক্ষতার পরিবর্তন"
+    },
+    {
+      "id": 39,
+      "jp": "そろそろ",
+      "kanji": "そろそろ",
+      "romaji": "sorosoro",
+      "english": "Soon",
+      "bangla": "শীঘ্রই"
+    },
+    {
+      "id": 40,
+      "jp": "そろそろはじめましょう",
+      "kanji": "そろそろ始めましょう",
+      "romaji": "sorosoro hajimemashō",
+      "english": "Shall we start?",
+      "bangla": "চলো শুরু করি"
+    },
+    {
+      "id": 41,
+      "jp": "もともと",
+      "kanji": "もともと",
+      "romaji": "motomoto",
+      "english": "Originally",
+      "bangla": "মূলত"
+    },
+    {
+      "id": 42,
+      "jp": "かれはもともときのよわいひとだった",
+      "kanji": "彼はもともと気の弱い人だった",
+      "romaji": "kare wa motomoto ki no yowai hito datta",
+      "english": "He was always a timid person.",
+      "bangla": "সে মূলত একজন ভীতু ব্যক্তি ছিলেন"
+    },
+    {
+      "id": 43,
+      "jp": "このとけいはもともとやすかったから、こわれてもししかたがない",
+      "kanji": "この時計はもともと安かったから、壊れてもしかたがない",
+      "romaji": "kono tokei wa motomoto yasukatta kara, kowarete mo shikata ga nai",
+      "english": "Even though my watch broke, it doesn't matter because I didn't pay much for it in the first place.",
+      "bangla": "এই ঘড়িটি মূলত সস্তা ছিল তাই ভেঙে গেলেও কোন ব্যাপার না"
+    },
+    {
+      "id": 44,
+      "jp": "たまたま",
+      "kanji": "たまたま",
+      "romaji": "tamatama",
+      "english": "By chance",
+      "bangla": "ভাগ্য/ ভাগ্যক্রমে"
+    },
+    {
+      "id": 45,
+      "jp": "たまたまこうこうじだいのゆうじんにあった",
+      "kanji": "たまたま高校時代の友人に会った",
+      "romaji": "tamatama kōkō jidai no yūjin ni atta",
+      "english": "I happened to run into a friend from high school.",
+      "bangla": "ভাগ্যক্রমে উচ্চ মাধ্যমিক বিদ্যালয়ের বন্ধুর সাথে দেখা হয়েছিল"
+    },
+    {
+      "id": 46,
+      "jp": "まあまあ",
+      "kanji": "まあまあ",
+      "romaji": "māmaa",
+      "english": "All right",
+      "bangla": "ঠিক আছে"
+    },
+    {
+      "id": 47,
+      "jp": "しけんのけっかはまあまあだった",
+      "kanji": "試験の結果はまあまあだった",
+      "romaji": "shiken no kekka wa māmaa datta",
+      "english": "The result of the exam was so-so",
+      "bangla": "পরীক্ষার ফলাফল ঠিক ছিল"
+    },
+    {
+      "id": 48,
+      "jp": "さまざま",
+      "kanji": "様々",
+      "romaji": "samazama",
+      "english": "Various",
+      "bangla": "বিভিন্ন"
+    },
+    {
+      "id": 49,
+      "jp": "さまざまなしょうひん",
+      "kanji": "様々な商品",
+      "romaji": "samazama na shōhin",
+      "english": "Various products",
+      "bangla": "বিভিন্ন পণ্য"
+    }
+  ]
+}

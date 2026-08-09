@@ -1,0 +1,732 @@
+{
+  "lessonId": 119,
+  "title": "1羽・1個・1軒",
+  "week": 7,
+  "day": 5,
+  "theme": "1羽・1個・1軒 (Counters in Kanji)",
+  "themeEn": "Counters in Kanji",
+  "themeBn": "কানজির গণনাকারী এককসমূহ",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 2815,
+      "kanji": "通",
+      "meaning": "চিঠি বা দলিল গণনার একক",
+      "meaningEn": "Counter for letters, documents",
+      "kunyomi": "とう",
+      "onyomi": "ツウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "通る",
+          "reading": "とおる",
+          "meaning": "অতিক্রান্ত হওয়া"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "証明書を1通発行する。",
+          "reading": "しょうめいしょ を いつつう はっこう する。",
+          "bn": "একটি সার্টিফিকেট ইস্যু করা হয়।"
+        }
+      ]
+    },
+    {
+      "id": 2816,
+      "kanji": "本",
+      "meaning": "লম্বা ও পাতলা জিনিস, ভিডিও, চলচ্চিত্র, ট্রেনের যাতায়াত সংখ্যা গণনার একক",
+      "meaningEn": "Counter for long thin objects, films, runs",
+      "kunyomi": "ほん",
+      "onyomi": "ホン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "本",
+          "reading": "ほん",
+          "meaning": "বই"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "映画を2本続けて見る。",
+          "reading": "えいが を にほん つづけて みる。",
+          "bn": "পরপর দুটি সিনেমা দেখি।"
+        }
+      ]
+    },
+    {
+      "id": 2817,
+      "kanji": "部",
+      "meaning": "খবরের কাগজ, দলিল বা বুকলেটের সেট গণনার একক",
+      "meaningEn": "Counter for copies, sets of documents",
+      "kunyomi": "",
+      "onyomi": "ブ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "部分",
+          "reading": "ぶぶん",
+          "meaning": "অংশ"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "書類のコピーを10部用意する。",
+          "reading": "しょるい の コピー を じゅうぶ ようい する。",
+          "bn": "নথিপত্র ১০ কপি প্রস্তুত রাখুন।"
+        }
+      ]
+    },
+    {
+      "id": 2818,
+      "kanji": "着",
+      "meaning": "পোশাক বা জামাকাপড় গণনার একক",
+      "meaningEn": "Counter for clothes",
+      "kunyomi": "",
+      "onyomi": "チャク",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "着る",
+          "reading": "きる",
+          "meaning": "পরিধান করা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "スーツが2着で1万円。",
+          "reading": "スーツ が にちゃく で いちまんえん。",
+          "bn": "দুটি স্যুট ১০,০০০ ইয়েন।"
+        }
+      ]
+    },
+    {
+      "id": 2819,
+      "kanji": "足",
+      "meaning": "জুতো বা মোজার জোড়া গণনার একক",
+      "meaningEn": "Counter for pairs of footwear",
+      "kunyomi": "あし",
+      "onyomi": "ソク",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "足",
+          "reading": "あし",
+          "meaning": "পা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "靴下が3足980円、運動靴が1足2,000円。",
+          "reading": "くつした が さんそく きゅうひゃくはちじゅうえん、 うんどうぐつ が いっそく にせんえん。",
+          "bn": "৩ জোড়া মোজা ৯৮০ ইয়েন এবং ১ জোড়া কেডস ২,০০০ ইয়েন।"
+        }
+      ]
+    },
+    {
+      "id": 2820,
+      "kanji": "頭",
+      "meaning": "গরু, ঘোড়া ইত্যাদির মতো বড় প্রাণী গণনার একক",
+      "meaningEn": "Counter for large animals",
+      "kunyomi": "とう",
+      "onyomi": "トウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "頭",
+          "reading": "あたま",
+          "meaning": "মাথা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "中国から2頭のパンダが来た。",
+          "reading": "ちゅうごく から にとう の パンダ が きた。",
+          "bn": "চীন থেকে দুটি পান্ডা এসেছে।"
+        }
+      ]
+    },
+    {
+      "id": 2821,
+      "kanji": "台",
+      "meaning": "গাড়ি, টেলিভিশন, কম্পিউটার বা যন্ত্রপাতির একক",
+      "meaningEn": "Counter for vehicles, machines",
+      "kunyomi": "",
+      "onyomi": "ダイ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "台風",
+          "reading": "たいふう",
+          "meaning": "ঘূর্ণিঝড়"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "うちにはパソコンが3台あります。",
+          "reading": "うち に は パソコン が さんだい あります。",
+          "bn": "আমাদের বাড়িতে ৩টি কম্পিউটার আছে।"
+        }
+      ]
+    },
+    {
+      "id": 2822,
+      "kanji": "画",
+      "meaning": "কানজির স্ট্রোক বা রেখা গণনার একক",
+      "meaningEn": "Counter for character strokes",
+      "kunyomi": "",
+      "onyomi": "カク",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "映画",
+          "reading": "えいが",
+          "meaning": "সিনেমা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "「川」という漢字の画数は3画です。",
+          "reading": "「かわ」 という かんじ の かくすう は さんかく です。",
+          "bn": "\"কাওয়া\" কানজিটির স্ট্রোক সংখ্যা ৩।"
+        }
+      ]
+    },
+    {
+      "id": 2823,
+      "kanji": "羽",
+      "meaning": "পাখি এবং খরগোশ গণনার একক",
+      "meaningEn": "Counter for birds and rabbits",
+      "kunyomi": "わ",
+      "onyomi": "ハウ",
+      "mnemonic": "",
+      "note": "「3羽」は「さんば」と読む。",
+      "vocabulary": [
+        {
+          "word": "羽",
+          "reading": "はね",
+          "meaning": "ডানা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "庭に小鳥が2羽止まっている。",
+          "reading": "にわ に ことり が にわ とまっている。",
+          "bn": "বাগানে দুটি ছোট পাখি বসে আছে।"
+        }
+      ]
+    },
+    {
+      "id": 2824,
+      "kanji": "個",
+      "meaning": "আপেল, কমলালেবু, বল বা পাথরের মতো বস্তু গণনার একক",
+      "meaningEn": "Counter for small round objects",
+      "kunyomi": "",
+      "onyomi": "コ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "個人",
+          "reading": "こじん",
+          "meaning": "ব্যক্তিগত"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "レモンを1個とじゃがいもを3個ください。",
+          "reading": "レモン を いっこ と じゃがいも を さんこ ください。",
+          "bn": "একটি লেবু এবং তিনটি আলু দিন।"
+        }
+      ]
+    },
+    {
+      "id": 2825,
+      "kanji": "軒",
+      "meaning": "বাড়ি, দোকান বা রেস্তোরাঁ গণনার একক",
+      "meaningEn": "Counter for houses, shops, restaurants",
+      "kunyomi": "けん",
+      "onyomi": "ケン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "軒",
+          "reading": "きょん",
+          "meaning": "ইভস / বাড়ির ছাদের বাড়তি অংশ"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "3軒隣の家",
+          "reading": "さんげんとなり の いえ",
+          "bn": "তিন বাড়ির পরের ঘর"
+        }
+      ]
+    },
+    {
+      "id": 2826,
+      "kanji": "件",
+      "meaning": "ঘটনা, বার্তা বা ইমেইল গণনার একক",
+      "meaningEn": "Counter for matters, messages, emails",
+      "kunyomi": "くだん",
+      "onyomi": "ケン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "事件",
+          "reading": "じけん",
+          "meaning": "ঘটনা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "交通事故が1件・伝言が3件",
+          "reading": "こうつうじこ が いっけん ・ でんごん が さんけん",
+          "bn": "১টি সড়ক দুর্ঘটনা ও ৩টি বার্তা"
+        }
+      ]
+    },
+    {
+      "id": 2827,
+      "kanji": "匹",
+      "meaning": "কুকুর, বিড়াল, মাছ বা পোকামাকড় গণনার একক",
+      "meaningEn": "Counter for small animals, fish, insects",
+      "kunyomi": "ひき",
+      "onyomi": "ヒツ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "匹",
+          "reading": "ひき",
+          "meaning": "ছোট প্রাণী গণনার একক"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "犬を1匹とネコを2匹飼っている。",
+          "reading": "いぬ を いっぴき と ネコ を にひき かって いる。",
+          "bn": "একটি কুকুর ও দুটি বিড়াল পুষছি।"
+        }
+      ]
+    },
+    {
+      "id": 2828,
+      "kanji": "杯",
+      "meaning": "পাত্রে রাখা তরল পদার্থ গণনার একক",
+      "meaningEn": "Counter for cupfuls, glassfuls",
+      "kunyomi": "はい",
+      "onyomi": "ハイ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "一杯",
+          "reading": "いっぱい",
+          "meaning": "এক কাপ / পূর্ণ"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "ビールをグラスで3杯・水をバケツで5杯",
+          "reading": "ビール を グラス で さんばい ・ みず を バケツ で ごはい",
+          "bn": "গ্লাসে ৩ কাপ বিয়ার ও বালতিতে ৫ বালতি জল"
+        }
+      ]
+    },
+    {
+      "id": 2829,
+      "kanji": "位",
+      "meaning": "র‍্যাঙ্কিং বা গ্রেড গণনার একক",
+      "meaningEn": "Counter for ranks, grades",
+      "kunyomi": "くらい",
+      "onyomi": "イ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "位置",
+          "reading": "いち",
+          "meaning": "অবস্থান"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "6位に入賞する",
+          "reading": "ろくい に にゅうしょう する",
+          "bn": "ষষ্ঠ স্থান অধিকার করা"
+        }
+      ]
+    },
+    {
+      "id": 2830,
+      "kanji": "巻",
+      "meaning": "সিরিজ বইয়ের খণ্ড বা ক্রমিক সংখ্যা গণনার একক",
+      "meaningEn": "Counter for volumes of books",
+      "kunyomi": "まき",
+      "onyomi": "カン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "巻く",
+          "reading": "まく",
+          "meaning": "পেঁচানো"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "全10巻の漫画の7巻まで読む",
+          "reading": "ぜんじゅっかん の まんが の ななかん まで よむ",
+          "bn": "মোট ১০ খণ্ডের মাঙ্গার ৭ খণ্ড পর্যন্ত পড়া"
+        }
+      ]
+    },
+    {
+      "id": 2831,
+      "kanji": "階",
+      "meaning": "বিল্ডিংয়ের তলা বা ফ্লোর গণনার একক",
+      "meaningEn": "Counter for building floors",
+      "kunyomi": "かい",
+      "onyomi": "カイ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "階段",
+          "reading": "かいだん",
+          "meaning": "সিঁড়ি"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "3階建てのアパートの1階の部屋に住む",
+          "reading": "さんがいだて の アパート の いっかい の へや に すむ",
+          "bn": "তিন তলা বিশিষ্ট অ্যাপার্টমেন্টের নিচতলার ঘরে বসবাস করা"
+        }
+      ]
+    },
+    {
+      "id": 2832,
+      "kanji": "枚",
+      "meaning": "কাগজ, বোর্ড বা থালার মতো পাতলা ও সমতল বস্তু গণনার একক",
+      "meaningEn": "Counter for flat, thin objects",
+      "kunyomi": "",
+      "onyomi": "マイ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "枚数",
+          "reading": "まいすう",
+          "meaning": "পাতার সংখ্যা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "80円切手10枚とはがきを2枚ください。",
+          "reading": "はちじゅうえんきって じゅうまい と はがき を にまい ください。",
+          "bn": "৮০ ইয়েনের ১০টি ডাকটিকিট এবং দুটি পোস্টকার্ড দিন।"
+        }
+      ]
+    },
+    {
+      "id": 2833,
+      "kanji": "冊",
+      "meaning": "ম্যাগাজিন বা বই গণনার একক",
+      "meaningEn": "Counter for books, magazines",
+      "kunyomi": "",
+      "onyomi": "サツ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "冊子",
+          "reading": "さっし",
+          "meaning": "বুকলেট"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "試験の問題集を5冊勉強しました。",
+          "reading": "しけん の もんだいしゅう を ごさつ べんきょう しました。",
+          "bn": "পরীক্ষার ৫টি প্রশ্নব্যাংক অধ্যয়ন করেছি।"
+        }
+      ]
+    },
+    {
+      "id": 2834,
+      "kanji": "泊",
+      "meaning": "থাকার রাতের সংখ্যা গণনার একক",
+      "meaningEn": "Counter for overnight stays",
+      "kunyomi": "とまる",
+      "onyomi": "ハク",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "泊まる",
+          "reading": "とまる",
+          "meaning": "থাকা / রাত্রিযাপন করা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "2泊3日の旅行",
+          "reading": "にはくみっか の りょこう",
+          "bn": "দুই রাত তিন দিনের ভ্রমণ"
+        }
+      ]
+    },
+    {
+      "id": 2835,
+      "kanji": "畳",
+      "meaning": "ঘরের আয়তন বা তাতার মাদুর প্রকাশের একক",
+      "meaningEn": "Counter for tatami mats (room size)",
+      "kunyomi": "たたみ",
+      "onyomi": "ジョウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "畳",
+          "reading": "たたみ",
+          "meaning": "তাতামি মাদুর"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "四畳半の部屋",
+          "reading": "よじょうはん の へや",
+          "bn": "চার ও আধা তাতার মাদুরের ঘর (ছোট রুম)"
+        }
+      ]
+    },
+    {
+      "id": 2836,
+      "kanji": "割",
+      "meaning": "অনুপাত বা শতাংশ প্রকাশের একক (১割 = ১/১০ = ১০%)",
+      "meaningEn": "Unit for proportion (10%)",
+      "kunyomi": "わり",
+      "onyomi": "カツ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "割合",
+          "reading": "わりあい",
+          "meaning": "অনুপাত"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "4割引",
+          "reading": "よんわりびき",
+          "bn": "চল্লিশ শতাংশ ছাড়"
+        }
+      ]
+    },
+    {
+      "id": 2837,
+      "kanji": "斤",
+      "meaning": "পাউরুটি পরিমাপের একক (৩৫০–৪০০ গ্রাম)",
+      "meaningEn": "Unit of weight for bread (350-400g)",
+      "kunyomi": "",
+      "onyomi": "キン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "食パン",
+          "reading": "しょくぱん",
+          "meaning": "সাদা পাউরুটি"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "食パンを1斤買う",
+          "reading": "しょくぱん を いっきん かう",
+          "bn": "এক কিন পাউরুটি কেনা"
+        }
+      ]
+    },
+    {
+      "id": 2838,
+      "kanji": "隻",
+      "meaning": "ট্যাঙ্কার, সাবমেরিন বা বড় জাহাজ গণনার একক",
+      "meaningEn": "Counter for large ships",
+      "kunyomi": "",
+      "onyomi": "セキ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "軍艦",
+          "reading": "ぐんかん",
+          "meaning": "যুদ্ধজাহাজ"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "大型漁船が2隻出港した。",
+          "reading": "おおがたぎょせん が にせき しゅっこう した。",
+          "bn": "দুটি বড় মাছ ধরার ট্রলার বন্দর ছেড়ে গেছে।"
+        }
+      ]
+    },
+    {
+      "id": 2839,
+      "kanji": "脚",
+      "meaning": "চেয়ার বা টেবিলের পা যুক্ত জিনিস গণনার একক",
+      "meaningEn": "Counter for items with legs (chairs, desks)",
+      "kunyomi": "あし",
+      "onyomi": "キャク",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "脚",
+          "reading": "あし",
+          "meaning": "পা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "パイプ椅子を50脚並べてください。",
+          "reading": "パイプいす を ごじゅっきゃく ならべて ください。",
+          "bn": "৫০টি পাইপের চেয়ার সারিবদ্ধভাবে সাজিয়ে রাখুন।"
+        }
+      ]
+    },
+    {
+      "id": 2840,
+      "kanji": "錠",
+      "meaning": "ওষুধের বড়ি বা পিল গণনার একক",
+      "meaningEn": "Counter for pills, tablets",
+      "kunyomi": "くすり",
+      "onyomi": "ジョウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "薬",
+          "reading": "くすり",
+          "meaning": "ওষুধ"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "毎食後1回2錠お飲みください。",
+          "reading": "まいしょくご いっかい にじょう おのみ ください。",
+          "bn": "প্রতি খাবারের পর ১ বার করে ২টি করে বড়ি খাবেন।"
+        }
+      ]
+    },
+    {
+      "id": 2841,
+      "kanji": "遍",
+      "meaning": "ক্রিয়া বা কাজের পুনরাবৃত্তির সংখ্যা",
+      "meaningEn": "Counter for occurrences, times",
+      "kunyomi": "へん",
+      "onyomi": "ヘン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "遍",
+          "reading": "へん",
+          "meaning": "বার / বারসংখ্যা"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "何遍も同じことを言う。",
+          "reading": "なんべん も おなじ こと を いう。",
+          "bn": "কতবার একই কথা বলা।"
+        }
+      ]
+    },
+    {
+      "id": 2842,
+      "kanji": "箇所",
+      "meaning": "নির্দিষ্ট অংশ বা স্থান গণনার একক",
+      "meaningEn": "Counter for places, passages",
+      "kunyomi": "ところ",
+      "onyomi": "カショ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "場所",
+          "reading": "ばしょ",
+          "meaning": "স্থান"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "間違いが1箇所ある。",
+          "reading": "まちがい が いかしょ ある。",
+          "bn": "একটি ভুল রয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 2843,
+      "kanji": "坪",
+      "meaning": "জমি বা ভবনের আয়তন পরিমাপের একক",
+      "meaningEn": "Unit of land area (approx. 3.3 sq meters)",
+      "kunyomi": "つぼ",
+      "onyomi": "ツボ",
+      "mnemonic": "",
+      "note": "1坪はほぼ3.3平方米",
+      "vocabulary": [
+        {
+          "word": "土地",
+          "reading": "とち",
+          "meaning": "জমি"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "1坪は約3.3㎡で、畳2畳ぐらいの広さ。",
+          "reading": "いっぽう は やく さんてんさん へいほうメートル で、 たたみ にじょう ぐらい の ひろさ。",
+          "bn": "১ সুবো প্রায় ৩.৩ বর্গমিটার, যা দুটি তাতামি মাদুরের সমান।"
+        }
+      ]
+    },
+    {
+      "id": 2844,
+      "kanji": "升",
+      "meaning": "চাল, মদ বা সয়াসসের পরিমাণ পরিমাপের একক",
+      "meaningEn": "Unit of volume (approx. 1.8 liters)",
+      "kunyomi": "ます",
+      "onyomi": "ショウ",
+      "mnemonic": "",
+      "note": "1升はほぼ1.8リットル",
+      "vocabulary": [
+        {
+          "word": "酒",
+          "reading": "さけ",
+          "meaning": "মদ / জাপানি অ্যালকোহল"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "一升瓶",
+          "reading": "いっしょうびん",
+          "bn": "এক শোর বোতল (প্রায় ১.৮ লিটারের বোতল)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": 1,
+  "lesson": 2,
+  "title": "Day 1 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "おととい／いっさくじつ",
+      "kanji": "一昨日",
+      "romaji": "ototoi / issakujitsu",
+      "english": "Day before yesterday",
+      "bangla": "গত পরশু"
+    },
+    {
+      "id": 2,
+      "jp": "さきおととい",
+      "kanji": "さきおととい",
+      "romaji": "sakiototoi",
+      "english": "Three days ago",
+      "bangla": "গত পরশুর আগের দিন"
+    },
+    {
+      "id": 3,
+      "jp": "さくじつ／きのう",
+      "kanji": "昨日",
+      "romaji": "sakujitsu / kinou",
+      "english": "Yesterday",
+      "bangla": "গতকাল"
+    },
+    {
+      "id": 4,
+      "jp": "きょう",
+      "kanji": "今日",
+      "romaji": "kyou",
+      "english": "Today",
+      "bangla": "আজ"
+    },
+    {
+      "id": 5,
+      "jp": "あす／あした",
+      "kanji": "明日",
+      "romaji": "asu / ashita",
+      "english": "Tomorrow",
+      "bangla": "আগামীকাল"
+    },
+    {
+      "id": 6,
+      "jp": "あさって",
+      "kanji": "明後日",
+      "romaji": "asatte",
+      "english": "Day after tomorrow",
+      "bangla": "আগামী পরশু"
+    },
+    {
+      "id": 7,
+      "jp": "しあさって",
+      "kanji": "しあさって",
+      "romaji": "shiasatte",
+      "english": "Three days from now",
+      "bangla": "আগামী পরশুর পরের দিন"
+    },
+    {
+      "id": 8,
+      "jp": "がんじつ／がんたん／いちがつついたち",
+      "kanji": "元日／元旦／1月1日",
+      "romaji": "ganjitsu / gantan / ichigatsu tsuitachi",
+      "english": "New years day",
+      "bangla": "মাসের প্রথম দিন"
+    },
+    {
+      "id": 9,
+      "jp": "じょうじゅん／しょじゅん",
+      "kanji": "上旬／初旬",
+      "romaji": "joujun / shojun",
+      "english": "The first 10 day of the month",
+      "bangla": "মাসের প্রথম ১০ দিন"
+    },
+    {
+      "id": 10,
+      "jp": "ちゅうじゅん",
+      "kanji": "中旬",
+      "romaji": "chuujun",
+      "english": "The middle 10 day of the month",
+      "bangla": "মাসের মাঝের ১০ দিন"
+    },
+    {
+      "id": 11,
+      "jp": "げじゅん",
+      "kanji": "下旬",
+      "romaji": "gejun",
+      "english": "The last 10 day of the month",
+      "bangla": "মাসের শেষ ১০ দিন"
+    },
+    {
+      "id": 12,
+      "jp": "げつまつ",
+      "kanji": "月末",
+      "romaji": "getsumatsu",
+      "english": "The end of the month",
+      "bangla": "মাসের শেষ দিন"
+    },
+    {
+      "id": 13,
+      "jp": "へいじつ",
+      "kanji": "平日",
+      "romaji": "heijitsu",
+      "english": "Weekday",
+      "bangla": "কর্ম দিবস"
+    },
+    {
+      "id": 14,
+      "jp": "しゅくじつ／さいじつ",
+      "kanji": "祝日／祭日",
+      "romaji": "shukujitsu / saijitsu",
+      "english": "National holiday",
+      "bangla": "জাতীয় ছুটির দিন"
+    },
+    {
+      "id": 15,
+      "jp": "さくねん／きょねん",
+      "kanji": "昨年／去年",
+      "romaji": "sakunen / kyonen",
+      "english": "Last year",
+      "bangla": "গত বছর"
+    },
+    {
+      "id": 16,
+      "jp": "いっさくねん／おととし",
+      "kanji": "一昨年",
+      "romaji": "issakunen / ototoshi",
+      "english": "The year before last year",
+      "bangla": "গত বছরের আগের বছর"
+    },
+    {
+      "id": 17,
+      "jp": "さらいねん",
+      "kanji": "再来年",
+      "romaji": "sarainen",
+      "english": "The year after next",
+      "bangla": "সামনের বছরের পরের বছর"
+    },
+    {
+      "id": 18,
+      "jp": "せんせんげつ",
+      "kanji": "先々月",
+      "romaji": "sensengetsu",
+      "english": "The month before last",
+      "bangla": "গত মাসের আগের মাস"
+    },
+    {
+      "id": 19,
+      "jp": "せんせんしゅう",
+      "kanji": "先々週",
+      "romaji": "sensenshuu",
+      "english": "The week before last",
+      "bangla": "গত সপ্তাহের আগের সপ্তাহ"
+    },
+    {
+      "id": 20,
+      "jp": "さらいげつ",
+      "kanji": "再来月",
+      "romaji": "saraigetsu",
+      "english": "The month after next",
+      "bangla": "সামনের মাসের পরের মাস"
+    },
+    {
+      "id": 21,
+      "jp": "さらいしゅう",
+      "kanji": "再来週",
+      "romaji": "saraishuu",
+      "english": "The week after next",
+      "bangla": "সামনের সপ্তাহের পরের সপ্তাহ"
+    },
+    {
+      "id": 22,
+      "jp": "せんじつ",
+      "kanji": "先日",
+      "romaji": "senjitsu",
+      "english": "The other day",
+      "bangla": "অন্য দিন"
+    },
+    {
+      "id": 23,
+      "jp": "ねんまつねんし",
+      "kanji": "年末年始",
+      "romaji": "nenmatsunenshi",
+      "english": "Toward the year-end & at the beginning of the year",
+      "bangla": "বছরের শুরু এবং শেষ হওয়ার সময়"
+    },
+    {
+      "id": 24,
+      "jp": "くれ",
+      "kanji": "暮れ",
+      "romaji": "kure",
+      "english": "At the end of year",
+      "bangla": "বছরের শেষের সময়"
+    },
+    {
+      "id": 25,
+      "jp": "りょこうがいしゃにもうしこむ",
+      "kanji": "旅行会社に申し込む",
+      "romaji": "ryokou gaisha ni moushikomu",
+      "english": "Ask a travel agent to arrange a trip",
+      "bangla": "ট্র্যাভেল এজেন্সিতে আবেদন করা"
+    },
+    {
+      "id": 26,
+      "jp": "よやくをとりけす／キャンセルする",
+      "kanji": "予約を取り消す／キャンセルする",
+      "romaji": "yoyaku o torikesu / kyanseru suru",
+      "english": "Cancel reservation",
+      "bangla": "রিজার্ভেশন বাতিল করা"
+    },
+    {
+      "id": 27,
+      "jp": "にもつをつめる",
+      "kanji": "荷物を詰める",
+      "romaji": "nimotsu o tsumeru",
+      "english": "Pack for the trip",
+      "bangla": "ভ্রমণের জন্য ব্যাগ গোছানো"
+    },
+    {
+      "id": 28,
+      "jp": "かいがいりょこう",
+      "kanji": "海外旅行",
+      "romaji": "kaigai ryokou",
+      "english": "Foreign travel",
+      "bangla": "বিদেশে ভ্রমণ"
+    },
+    {
+      "id": 29,
+      "jp": "こくないりょこう",
+      "kanji": "国内旅行",
+      "romaji": "kokunai ryokou",
+      "english": "Domestic travel",
+      "bangla": "দেশের ভিতরে ভ্রমণ"
+    },
+    {
+      "id": 30,
+      "jp": "はくみっかでふじさんにおんせんに行く",
+      "kanji": "一泊三日で温泉に行く",
+      "romaji": "ippaku mikka de onsen ni iku",
+      "english": "Go on a three-day trip to a hot spring",
+      "bangla": "৩ দিনের জন্য অনসেন ভ্রমণে যাওয়া"
+    },
+    {
+      "id": 31,
+      "jp": "ひかえりでおんせんにいく",
+      "kanji": "日帰りで温泉に行く",
+      "romaji": "higaeri de onsen ni iku",
+      "english": "Go on a day trip to hot spring",
+      "bangla": "১ দিনের জন্য অনসেন ভ্রমণে যাওয়া"
+    },
+    {
+      "id": 32,
+      "jp": "りょかんにしゅくはくする",
+      "kanji": "旅館に宿泊する",
+      "romaji": "ryokan ni shukuhaku suru",
+      "english": "Stay at Japanese inn",
+      "bangla": "জাপানি হোটেলে অবস্থান করা"
+    }
+  ]
+}

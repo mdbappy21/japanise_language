@@ -1,0 +1,78 @@
+{
+  "week": 6,
+  "title": "Week 6",
+  "theme": "語彙・表現・反対語・四字熟語",
+  "themeEn": "Vocabulary, Expressions, Antonyms, Yojijukugo",
+  "themeBn": "শব্দভাণ্ডার, অভিব্যক্তি, বিপরীত শব্দ ও চার-অক্ষরের ইডিওম",
+  "jlptLevel": "N1",
+  "totalDays": 6,
+  "totalKanji": 199,
+  "days": [
+    {
+      "lessonId": 109,
+      "day": 1,
+      "title": "弓・矢・盾",
+      "titleEn": "Bow, Arrow, Shield, etc.",
+      "titleBn": "ধনু, তীর, ঢাল ইত্যাদি",
+      "kanjiStart": 2500,
+      "kanjiEnd": 2533,
+      "kanjiCount": 34,
+      "file": "week_6/day_01.json"
+    },
+    {
+      "lessonId": 110,
+      "day": 2,
+      "title": "返済・返却・返還",
+      "titleEn": "Repayment, Return, Restoration, etc.",
+      "titleBn": "পরিশোধ, ফেরত দেওয়া, প্রত্যর্পণ ইত্যাদি",
+      "kanjiStart": 2534,
+      "kanjiEnd": 2567,
+      "kanjiCount": 34,
+      "file": "week_6/day_02.json"
+    },
+    {
+      "lessonId": 111,
+      "day": 3,
+      "title": "分解・分析・分類・分配",
+      "titleEn": "Decomposition, Analysis, Classification, Distribution",
+      "titleBn": "বিচ্ছেদ, বিশ্লেষণ, শ্রেণীবিন্যাস, বণ্টন",
+      "kanjiStart": 2568,
+      "kanjiEnd": 2603,
+      "kanjiCount": 36,
+      "file": "week_6/day_03.json"
+    },
+    {
+      "lessonId": 112,
+      "day": 4,
+      "title": "融通が利く・便宜を図る",
+      "titleEn": "Be Adaptable, Facilitate, etc.",
+      "titleBn": "নমনীয় হওয়া, সুবিধা করে দেওয়া ইত্যাদি",
+      "kanjiStart": 2604,
+      "kanjiEnd": 2634,
+      "kanjiCount": 31,
+      "file": "week_6/day_04.json"
+    },
+    {
+      "lessonId": 113,
+      "day": 5,
+      "title": "天国 ⇄ 地獄",
+      "titleEn": "Heaven ⇄ Hell (Antonyms)",
+      "titleBn": "স্বর্গ ⇄ নরক (বিপরীত শব্দসমূহ)",
+      "kanjiStart": 2635,
+      "kanjiEnd": 2666,
+      "kanjiCount": 32,
+      "file": "week_6/day_05.json"
+    },
+    {
+      "lessonId": 114,
+      "day": 6,
+      "title": "単刀直入・一言一句",
+      "titleEn": "Four-character Idioms (Yojijukugo)",
+      "titleBn": "চার অক্ষরের প্রবচন বা ইডিওম (Yojijukugo)",
+      "kanjiStart": 2667,
+      "kanjiEnd": 2698,
+      "kanjiCount": 32,
+      "file": "week_6/day_06.json"
+    }
+  ]
+}

@@ -1,0 +1,688 @@
+{
+  "lessonId": 107,
+  "title": "Hin난, Futuu, etc. (Homophones / Words with the Same Onyomi)",
+  "week": 5,
+  "day": 5,
+  "theme": "Hin난, Futuu, etc. (Words sharing the same Onyomi reading with different kanji/meanings)",
+  "themeEn": "Hin난, Futuu, etc. (Words sharing the same Onyomi reading with different kanji/meanings)",
+  "themeBn": "হিনান, ফুতুউ ইত্যাদি (একই ওনিওমি উচ্চারণের ভিন্ন কানজি ও অর্থ)",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 2347,
+      "kanji": "非難",
+      "meaning": "মানুষ বা শিল্পকর্মের সমালোচনা করা",
+      "meaningEn": "Criticize people/artworks",
+      "kunyomi": "",
+      "onyomi": "ひなん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "人や作品を非難する",
+          "reading": "ひとやさくひんをひなんする",
+          "meaning": "criticize people/artworks"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2350,
+      "kanji": "避難",
+      "meaning": "বিপদ এড়াতে বা দুর্যোগের সময় নিরাপদ স্থানে আশ্রয় নেওয়া",
+      "meaningEn": "Evacuation, Taking refuge",
+      "kunyomi": "",
+      "onyomi": "ひなん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "避難訓練",
+          "reading": "ひなんくんれん",
+          "meaning": "an evacuation drill"
+        },
+        {
+          "word": "避難場所",
+          "reading": "ひなんばしょ",
+          "meaning": "an evacuation area"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2353,
+      "kanji": "普通",
+      "meaning": "সাধারণ বা লোকাল ট্রেন",
+      "meaningEn": "Ordinary, Local train",
+      "kunyomi": "",
+      "onyomi": "ふつう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "普通電車（＝各駅停車）",
+          "reading": "ふつうでんしゃ",
+          "meaning": "a local train"
+        },
+        {
+          "word": "普通",
+          "reading": "ふつう",
+          "meaning": "ordinary"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2356,
+      "kanji": "不通",
+      "meaning": "ট্রেন চলাচল স্থগিত হওয়া বা যোগাযোগ বিচ্ছিন্ন থাকা",
+      "meaningEn": "Suspension (of service), Interruption",
+      "kunyomi": "",
+      "onyomi": "ふつう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "電車が不通になる",
+          "reading": "でんしゃがふつうになる",
+          "meaning": "train has been suspended"
+        },
+        {
+          "word": "音信不通",
+          "reading": "おんしんふつう",
+          "meaning": "no contact for a long time"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2359,
+      "kanji": "保険",
+      "meaning": "স্বাস্থ্য বীমা বা জীবন বীমা",
+      "meaningEn": "Insurance",
+      "kunyomi": "",
+      "onyomi": "ほけん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "健康保険証",
+          "reading": "けんこうほけんしょう",
+          "meaning": "a health insurance card"
+        },
+        {
+          "word": "生命保険",
+          "reading": "せいめいほけん",
+          "meaning": "life insurance"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2362,
+      "kanji": "保健",
+      "meaning": "জনস্বাস্থ্য কেন্দ্র বা স্বাস্থ্যরক্ষা",
+      "meaningEn": "Health preservation, Public health",
+      "kunyomi": "",
+      "onyomi": "ほけん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "保健所",
+          "reading": "ほけんじょ",
+          "meaning": "a public health center"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2365,
+      "kanji": "形成",
+      "meaning": "ব্যক্তিত্ব গঠন বা বিকাশ",
+      "meaningEn": "Formation, Development",
+      "kunyomi": "",
+      "onyomi": "けいせい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "人格形成",
+          "reading": "じんかくけいせい",
+          "meaning": "personality development"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2368,
+      "kanji": "形势",
+      "meaning": "প্রতিকূল পরিস্থিতি বা পরিস্থিতির হঠাৎ পরিবর্তন",
+      "meaningEn": "Situation, Tide",
+      "kunyomi": "",
+      "onyomi": "けいせい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "形势不利",
+          "reading": "けいせいふり",
+          "meaning": "against the tide"
+        },
+        {
+          "word": "形势逆転",
+          "reading": "けいせいぎゃくてん",
+          "meaning": "reversal of a situation"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2371,
+      "kanji": "衛生",
+      "meaning": "স্বাস্থ্যসেবা ও পরিচ্ছন্নতা রক্ষা",
+      "meaningEn": "Sanitation, Hygiene",
+      "kunyomi": "",
+      "onyomi": "えいせい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "保健衛生",
+          "reading": "ほけんえいせい",
+          "meaning": "sanitation"
+        },
+        {
+          "word": "衛生的",
+          "reading": "えいせいてき",
+          "meaning": "hygienic"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2374,
+      "kanji": "衛星",
+      "meaning": "কৃত্রিম উপগ্রহ বা স্যাটেলাইট সম্প্রচার",
+      "meaningEn": "Satellite",
+      "kunyomi": "",
+      "onyomi": "えいせい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "衛星放送",
+          "reading": "えいせいほうそう",
+          "meaning": "satellite broadcasting"
+        },
+        {
+          "word": "人工衛星",
+          "reading": "じんこうえいせい",
+          "meaning": "a satellite"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2377,
+      "kanji": "支給",
+      "meaning": "যাতায়াত ভাতা প্রদান করা",
+      "meaningEn": "Supply, Allowance, Pay",
+      "kunyomi": "",
+      "onyomi": "しきゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "交通費を支給する",
+          "reading": "こうつうひをしきゅうする",
+          "meaning": "pay a transportation fee"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2380,
+      "kanji": "至急",
+      "meaning": "খুব দ্রুত বা জরুরি পদক্ষেপ নেওয়া",
+      "meaningEn": "Urgent, As soon as possible",
+      "kunyomi": "",
+      "onyomi": "しきゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "至急を要する",
+          "reading": "しきゅうをようする",
+          "meaning": "require urgent attention"
+        },
+        {
+          "word": "大至急",
+          "reading": "だいしきゅう",
+          "meaning": "most urgent"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2383,
+      "kanji": "企画",
+      "meaning": "ইভেন্ট বা পরিকল্পনা তৈরি করা",
+      "meaningEn": "Planning, Project",
+      "kunyomi": "",
+      "onyomi": "きかく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "イベントの企画",
+          "reading": "いべんとのかかく",
+          "meaning": "planning of an event"
+        },
+        {
+          "word": "企画書",
+          "reading": "きかくしょ",
+          "meaning": "a planning document"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2386,
+      "kanji": "規格",
+      "meaning": "নির্দিষ্ট মানদণ্ড বা স্ট্যান্ডার্ড মেনে চলা পণ্য",
+      "meaningEn": "Standard, Norm",
+      "kunyomi": "",
+      "onyomi": "きかく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "規格に合う製品",
+          "reading": "きかくにあうせいひん",
+          "meaning": "a product which meets a standard"
+        },
+        {
+          "word": "規格外",
+          "reading": "きかくがい",
+          "meaning": "out of standard"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2389,
+      "kanji": "敬意",
+      "meaning": "শ্রদ্ধা নিবেদন করা",
+      "meaningEn": "Respect, Honor",
+      "kunyomi": "",
+      "onyomi": "けいい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "敬意を表する",
+          "reading": "けいいをひょうする",
+          "meaning": "pay respect"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2392,
+      "kanji": "経緯",
+      "meaning": "ঘটনার পেছনের ইতিহাস বা বিশদ বিবরণ ব্যাখ্যা করা",
+      "meaningEn": "Details, How it came about, Circumstances",
+      "kunyomi": "",
+      "onyomi": "けいい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "経緯を説明する",
+          "reading": "けいいをせつめいする",
+          "meaning": "explain how it came about"
+        },
+        {
+          "word": "事件の経緯",
+          "reading": "じけんのけいい",
+          "meaning": "circumstances of a crime"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2395,
+      "kanji": "公害",
+      "meaning": "দূষণ সমস্যা বা পরিবেশগত বিপর্যয়",
+      "meaningEn": "Public nuisance, Pollution",
+      "kunyomi": "",
+      "onyomi": "こうがい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "公害問題",
+          "reading": "こうがいもんだい",
+          "meaning": "a pollution problem"
+        },
+        {
+          "word": "公害訴訟",
+          "reading": "こうがいそしょう",
+          "meaning": "a lawsuit on pollution"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2398,
+      "kanji": "郊外",
+      "meaning": "শহরের উপকণ্ঠে বা বাইরে বসবাস করা",
+      "meaningEn": "Suburbs, Outskirts",
+      "kunyomi": "",
+      "onyomi": "こうがい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "郊外に住む",
+          "reading": "こうがいにすむ",
+          "meaning": "live in the suburbs"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2401,
+      "kanji": "指示",
+      "meaning": "দায়িত্বপ্রাপ্ত ব্যক্তির নির্দেশনা অনুসরণ করা",
+      "meaningEn": "Direction, Instruction",
+      "kunyomi": "",
+      "onyomi": "しじ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "係員の指示に従う",
+          "reading": "かかりいんのしじに従う",
+          "meaning": "follow the directions of the person in charge"
+        },
+        {
+          "word": "指示する",
+          "reading": "しじする",
+          "meaning": "direct"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2404,
+      "kanji": "支持",
+      "meaning": "রাজনৈতিক দলকে সমর্থন করা বা সমর্থন হার",
+      "meaningEn": "Support, Backing",
+      "kunyomi": "",
+      "onyomi": "しじ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "政党を支持する",
+          "reading": "せいとうをしじする",
+          "meaning": "support a political party"
+        },
+        {
+          "word": "支持率",
+          "reading": "しじりつ",
+          "meaning": "approval rate"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2407,
+      "kanji": "以前",
+      "meaning": "পূর্বে বসবাস করা এলাকা",
+      "meaningEn": "Previously, Ago, Former",
+      "kunyomi": "",
+      "onyomi": "いぜん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "以前住んでいた町",
+          "reading": "いぜんすんでいたまち",
+          "meaning": "a town where I used to live"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2410,
+      "kanji": "依然",
+      "meaning": "অপরিবর্তিত থাকা বা আগের মতোই থাকা",
+      "meaningEn": "Still, As yet",
+      "kunyomi": "",
+      "onyomi": "いぜん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "依然として変わらない",
+          "reading": "いぜんとしてかわらない",
+          "meaning": "yet to change"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2413,
+      "kanji": "意義",
+      "meaning": "অর্থপূর্ণ কাজ বা গুরুত্ব",
+      "meaningEn": "Significance, Meaning",
+      "kunyomi": "",
+      "onyomi": "いぎ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "意義のある仕事",
+          "reading": "いぎのあるしごと",
+          "meaning": "an important job"
+        },
+        {
+          "word": "有意義な",
+          "reading": "ゆういぎな",
+          "meaning": "meaningful"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2416,
+      "kanji": "異議",
+      "meaning": "আপত্তি তোলা বা কোনো দ্বিমত পোষণ না করা",
+      "meaningEn": "Objection, Dissent",
+      "kunyomi": "",
+      "onyomi": "いぎ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "異議を唱える",
+          "reading": "いぎをとなえる",
+          "meaning": "object to"
+        },
+        {
+          "word": "異議なし",
+          "reading": "いぎなし",
+          "meaning": "no objection"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2419,
+      "kanji": "同音異義語",
+      "meaning": "সমোচ্চারিত ভিন্নার্থক শব্দ (হোমোগ্রাফ/হোমোফোন)",
+      "meaningEn": "Homonym",
+      "kunyomi": "",
+      "onyomi": "どうおんいぎご",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "同音異義語",
+          "reading": "どうおんいぎご",
+          "meaning": "a homonym"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2422,
+      "kanji": "感覚",
+      "meaning": "রঙের অনুভূতি বা অর্থের অনুভূতি",
+      "meaningEn": "Sense, Sensation",
+      "kunyomi": "",
+      "onyomi": "かんかく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "色彩感覚",
+          "reading": "しきさいかんかく",
+          "meaning": "colour sense"
+        },
+        {
+          "word": "金銭感覚",
+          "reading": "きんせんかんかく",
+          "meaning": "money sense"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2425,
+      "kanji": "間隔",
+      "meaning": "ব্যবধান তৈরি করা বা ১ মিটার দূরত্ব",
+      "meaningEn": "Interval, Space",
+      "kunyomi": "",
+      "onyomi": "かんかく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "間隔を空ける",
+          "reading": "かんかくをあける",
+          "meaning": "leave a time/space"
+        },
+        {
+          "word": "1m間隔",
+          "reading": "いちめーとるかんかく",
+          "meaning": "at one-meter intervals"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2428,
+      "kanji": "操作",
+      "meaning": "যন্ত্রপাতি পরিচালনা করা",
+      "meaningEn": "Operation, Handling",
+      "kunyomi": "",
+      "onyomi": "そうさ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "機械の操作",
+          "reading": "きかいのそうさ",
+          "meaning": "handling of a machine"
+        },
+        {
+          "word": "ハンドル操作",
+          "reading": "はんどるそうさ",
+          "meaning": "steering"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2431,
+      "kanji": "捜査",
+      "meaning": "অপরাধের তদন্ত করা",
+      "meaningEn": "Investigation (of a crime)",
+      "kunyomi": "",
+      "onyomi": "そうさ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "事件の捜査",
+          "reading": "じけんのそうさ",
+          "meaning": "investigation of a crime"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2434,
+      "kanji": "公演",
+      "meaning": "নিয়মিত পারফর্ম বা টোকিওতে পারফর্ম করা",
+      "meaningEn": "Public performance",
+      "kunyomi": "",
+      "onyomi": "こうえん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "定期公演",
+          "reading": "ていきこうえん",
+          "meaning": "a regular performance"
+        },
+        {
+          "word": "東京公演",
+          "reading": "とうきょうこうえん",
+          "meaning": "a performance in Tokyo"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2437,
+      "kanji": "講演",
+      "meaning": "প্রফেসরকে লেকচার দেওয়ার জন্য অনুরোধ করা",
+      "meaningEn": "Lecture, Address",
+      "kunyomi": "",
+      "onyomi": "こうえん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "教授に講演を依頼する",
+          "reading": "きょうじゅにこうえんをいらいする",
+          "meaning": "ask a professor to give a lecture"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2440,
+      "kanji": "後援",
+      "meaning": "সমর্থনকারী অফিস বা পৃষ্ঠপোষকতা করা",
+      "meaningEn": "Backing, Sponsorship, Support",
+      "kunyomi": "",
+      "onyomi": "こうえん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "後援会事務所",
+          "reading": "こうえんかいじむしょ",
+          "meaning": "a support office"
+        }
+      ],
+      "examples": []
+    }
+  ]
+}

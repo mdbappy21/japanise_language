@@ -1,0 +1,255 @@
+{
+  "id": 2,
+  "lesson": 3,
+  "title": "Day 2 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "ひたい",
+      "kanji": "額",
+      "romaji": "hitai",
+      "english": "Forehead",
+      "bangla": "কপাল"
+    },
+    {
+      "id": 2,
+      "jp": "まつげ",
+      "kanji": "睫毛",
+      "romaji": "matsuge",
+      "english": "Eyelash",
+      "bangla": "চোখের পাপড়ি"
+    },
+    {
+      "id": 3,
+      "jp": "まゆ／まゆげ",
+      "kanji": "眉／眉毛",
+      "romaji": "mayu / mayuge",
+      "english": "Eyebrow",
+      "bangla": "চোখের ভ্রু"
+    },
+    {
+      "id": 4,
+      "jp": "まぶた",
+      "kanji": "瞼",
+      "romaji": "mabuta",
+      "english": "Eyelid",
+      "bangla": "চোখের পাতা"
+    },
+    {
+      "id": 5,
+      "jp": "ほお／ほほ",
+      "kanji": "頬／ほほ",
+      "romaji": "hō / hoho",
+      "english": "Cheek",
+      "bangla": "গাল"
+    },
+    {
+      "id": 6,
+      "jp": "イヤリング",
+      "kanji": "イヤリング",
+      "romaji": "iyaringu",
+      "english": "Earings",
+      "bangla": "কানের রিং"
+    },
+    {
+      "id": 7,
+      "jp": "ネックレス",
+      "kanji": "ネックレス",
+      "romaji": "nekkuresu",
+      "english": "Necklace",
+      "bangla": "নেকলেস / গলার হার"
+    },
+    {
+      "id": 8,
+      "jp": "くちびる",
+      "kanji": "唇",
+      "romaji": "kuchibiru",
+      "english": "Lips",
+      "bangla": "ঠোঁট"
+    },
+    {
+      "id": 9,
+      "jp": "ベルト",
+      "kanji": "ベルト",
+      "romaji": "beruto",
+      "english": "Belt",
+      "bangla": "বেল্ট"
+    },
+    {
+      "id": 10,
+      "jp": "パンツ",
+      "kanji": "パンツ",
+      "romaji": "pantsu",
+      "english": "Undershorts (for man) / Panties (for women)",
+      "bangla": "ছোট প্যান্ট / অন্তর্বাস"
+    },
+    {
+      "id": 11,
+      "jp": "あさのしたくをする",
+      "kanji": "朝の支度をする",
+      "romaji": "asa no shitaku o suru",
+      "english": "Get ready to go to work / school",
+      "bangla": "সকালে স্কুল / কাজের জন্য প্রস্তুত হওয়া"
+    },
+    {
+      "id": 12,
+      "jp": "シャワをあびる",
+      "kanji": "シャワーを浴びる",
+      "romaji": "shawā o abiru",
+      "english": "Take a shower",
+      "bangla": "গোসল করা"
+    },
+    {
+      "id": 13,
+      "jp": "したぎ",
+      "kanji": "下着",
+      "romaji": "shitagi",
+      "english": "Underwear",
+      "bangla": "অন্তর্বাস"
+    },
+    {
+      "id": 14,
+      "jp": "うわぎ",
+      "kanji": "上着",
+      "romaji": "uwagi",
+      "english": "Jacket",
+      "bangla": "জ্যাকেট"
+    },
+    {
+      "id": 15,
+      "jp": "はをみがく",
+      "kanji": "歯を磨く",
+      "romaji": "ha o migaku",
+      "english": "Brush one's teeth",
+      "bangla": "দাঁত ব্রাশ করা"
+    },
+    {
+      "id": 16,
+      "jp": "はみがく",
+      "kanji": "歯磨く",
+      "romaji": "hamigaku",
+      "english": "Tooth brushing",
+      "bangla": "দাঁত ব্রাশ"
+    },
+    {
+      "id": 17,
+      "jp": "はみがきこをつける",
+      "kanji": "歯磨き粉をつける",
+      "romaji": "hamigakiko o tsukeru",
+      "english": "Put toothpaste on one's brush",
+      "bangla": "টুথপেস্ট লাগানো"
+    },
+    {
+      "id": 18,
+      "jp": "ひげをそる",
+      "kanji": "髭を剃る",
+      "romaji": "hige o soru",
+      "english": "shave",
+      "bangla": "দাড়ি ছাঁচা"
+    },
+    {
+      "id": 19,
+      "jp": "ドライヤでかみをかわかす",
+      "kanji": "ドライヤーで髪を乾かす",
+      "romaji": "doraiyā de kami o kawakasu",
+      "english": "Dry one's hair with a dryer",
+      "bangla": "ড্রায়ার দিয়ে চুল শুকানো"
+    },
+    {
+      "id": 20,
+      "jp": "かみをとく／とかす",
+      "kanji": "髪を解く／梳かす",
+      "romaji": "kami o toku / tokasu",
+      "english": "Brush / comb one's hair",
+      "bangla": "চুল আচড়ানো"
+    },
+    {
+      "id": 21,
+      "jp": "けしょうをする",
+      "kanji": "化粧をする",
+      "romaji": "keshō o suru",
+      "english": "Put a make-up on",
+      "bangla": "মেকাপ করা"
+    },
+    {
+      "id": 22,
+      "jp": "くちべにをぬる／つける",
+      "kanji": "口紅を塗る／付ける",
+      "romaji": "kuchibeni o nuru / tsukeru",
+      "english": "Put on lipstick",
+      "bangla": "লিপস্টিক দেওয়া"
+    },
+    {
+      "id": 23,
+      "jp": "ふくをきがえる",
+      "kanji": "服を着替える",
+      "romaji": "fuku o kigaeru",
+      "english": "Change one's clothes",
+      "bangla": "কাপড় পরিবর্তন করা"
+    },
+    {
+      "id": 24,
+      "jp": "きがえ",
+      "kanji": "着替え",
+      "romaji": "kigae",
+      "english": "Spare clothes",
+      "bangla": "অতিরিক্ত কাপড়"
+    },
+    {
+      "id": 25,
+      "jp": "おしゃれをする",
+      "kanji": "おしゃれをする",
+      "romaji": "oshare o suru",
+      "english": "Get dressed up",
+      "bangla": "সুন্দর পোষাক পড়া"
+    },
+    {
+      "id": 26,
+      "jp": "おしゃれなひと",
+      "kanji": "おしゃれな人",
+      "romaji": "oshare na hito",
+      "english": "Smartly dressed person",
+      "bangla": "সুন্দর কাপড় পড়া ব্যক্তি"
+    },
+    {
+      "id": 27,
+      "jp": "ひもをむすぶ",
+      "kanji": "紐を結ぶ",
+      "romaji": "himo o musubu",
+      "english": "Tie a string",
+      "bangla": "দড়ি বাধা"
+    },
+    {
+      "id": 28,
+      "jp": "ひもをほどく",
+      "kanji": "紐を解く",
+      "romaji": "himo o hodoku",
+      "english": "untie",
+      "bangla": "দড়ি খোলা"
+    },
+    {
+      "id": 29,
+      "jp": "マフラをまく／する",
+      "kanji": "マフラーを巻く／する",
+      "romaji": "mafurā o maku / suru",
+      "english": "Warp a muffler around the neck",
+      "bangla": "মাফলার পড়া"
+    },
+    {
+      "id": 30,
+      "jp": "てぶくろをはめる／する",
+      "kanji": "手袋をはめる／する",
+      "romaji": "tebukuro o hameru / suru",
+      "english": "Put on gloves",
+      "bangla": "হাত মোজা পড়া"
+    },
+    {
+      "id": 31,
+      "jp": "ゆびわをはめる／する",
+      "kanji": "指輪をはめる／する",
+      "romaji": "yubiwa o hameru / suru",
+      "english": "Wear aring",
+      "bangla": "হাতের আংটি পড়া"
+    }
+  ]
+}

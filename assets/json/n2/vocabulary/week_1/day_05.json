@@ -1,0 +1,215 @@
+{
+  "id": 5,
+  "lesson": 1,
+  "title": "Day 5 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "せんたくものがーー",
+      "kanji": "洗濯物がーー",
+      "romaji": "sentakumono ga --",
+      "english": "Dirty cloth-----",
+      "bangla": "ময়লা কাপড় -----"
+    },
+    {
+      "id": 2,
+      "jp": "たまる",
+      "kanji": "たまる",
+      "romaji": "tamaru",
+      "english": "Piles up (laundry)",
+      "bangla": "জমে যাওয়া"
+    },
+    {
+      "id": 3,
+      "jp": "ぬれている",
+      "kanji": "濡れている",
+      "romaji": "nurete iru",
+      "english": "Wet",
+      "bangla": "ভেকানো আছে"
+    },
+    {
+      "id": 4,
+      "jp": "しめっている",
+      "kanji": "湿っている",
+      "romaji": "shimette iru",
+      "english": "Not dry",
+      "bangla": "শুষ্ক নাই / অল্প ভেজা"
+    },
+    {
+      "id": 5,
+      "jp": "かわく",
+      "kanji": "乾く",
+      "romaji": "kawaku",
+      "english": "Dry",
+      "bangla": "শুকানো"
+    },
+    {
+      "id": 6,
+      "jp": "まっしろにしあがる",
+      "kanji": "真っ白に仕上がる",
+      "romaji": "masshiro ni shiagaru",
+      "english": "Comes out pure white",
+      "bangla": "ধবধবে সাদা হওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "せんたくものをーー",
+      "kanji": "洗濯物をーー",
+      "romaji": "sentakumono o --",
+      "english": "Dirty cloth-----",
+      "bangla": "ময়লা কাপড় -----"
+    },
+    {
+      "id": 8,
+      "jp": "ためる",
+      "kanji": "ためる",
+      "romaji": "tameru",
+      "english": "Let it pile up",
+      "bangla": "জমানো"
+    },
+    {
+      "id": 9,
+      "jp": "ぬらす",
+      "kanji": "濡らす",
+      "romaji": "nurasu",
+      "english": "Wet",
+      "bangla": "ভেজানো"
+    },
+    {
+      "id": 10,
+      "jp": "ほす",
+      "kanji": "干す",
+      "romaji": "hosu",
+      "english": "Put it out for drying",
+      "bangla": "শুকাতে দেওয়া"
+    },
+    {
+      "id": 11,
+      "jp": "かんそうきでかわかす",
+      "kanji": "乾燥機で乾かす",
+      "romaji": "kansouki de kawakasu",
+      "english": "Dry in the dryer",
+      "bangla": "মেশিনের মাধ্যমে শুকানো"
+    },
+    {
+      "id": 12,
+      "jp": "たたむ",
+      "kanji": "畳む",
+      "romaji": "tatamu",
+      "english": "Fold",
+      "bangla": "ভাঁজ করা"
+    },
+    {
+      "id": 13,
+      "jp": "ふくをよごす",
+      "kanji": "服を汚す",
+      "romaji": "fuku o yogosu",
+      "english": "Get one's clothes dirty",
+      "bangla": "কাপড় ময়লা করা"
+    },
+    {
+      "id": 14,
+      "jp": "そでがまっくろによごれる",
+      "kanji": "袖が真っ黒に汚れる",
+      "romaji": "sode ga makkuro ni yogoreru",
+      "english": "The cuffs have become very dirty",
+      "bangla": "হাতা কুচকুচে কালো হওয়া"
+    },
+    {
+      "id": 15,
+      "jp": "よごれ",
+      "kanji": "汚れ",
+      "romaji": "yogore",
+      "english": "Dirt",
+      "bangla": "ময়লা"
+    },
+    {
+      "id": 16,
+      "jp": "せんたくようせんざいをいれる",
+      "kanji": "洗濯用洗剤を入れる",
+      "romaji": "sentaku you senzai o ireru",
+      "english": "Add detergent",
+      "bangla": "কাপড় ধোয়ার ডিটারজেন্ট দেওয়া"
+    },
+    {
+      "id": 17,
+      "jp": "だいどころようせんざい",
+      "kanji": "台所用洗剤",
+      "romaji": "daidokoro you senzai",
+      "english": "Dish soap",
+      "bangla": "থালা-বাসন ধোয়ার ডিটারজেন্ট"
+    },
+    {
+      "id": 18,
+      "jp": "スーツをクリーニングだす",
+      "kanji": "スーツをクリーニングに出す",
+      "romaji": "suutsu o kuriiningu ni dasu",
+      "english": "Send a suit to the dry cleaners",
+      "bangla": "স্যুট লন্ডিতে দেওয়া"
+    },
+    {
+      "id": 19,
+      "jp": "コインランドリーでせんたくをする",
+      "kanji": "コインランドリーで洗濯をする",
+      "romaji": "koin randorii de sentaku o suru",
+      "english": "Wash the laundry in a Laundromat",
+      "bangla": "পয়সা দিয়ে অটোমেটিক মেশিনে কাপড় ধোয়া"
+    },
+    {
+      "id": 20,
+      "jp": "タオルをほす",
+      "kanji": "タオルを干す",
+      "romaji": "taoru o hosu",
+      "english": "Dry a towel",
+      "bangla": "তাওয়াল শুকাতে দেওয়া"
+    },
+    {
+      "id": 21,
+      "jp": "ふくをつるす",
+      "kanji": "服をつるす",
+      "romaji": "fuku o tsurusu",
+      "english": "Hang an outfit",
+      "bangla": "কাপড় ঝুলিয়ে দেওয়া"
+    },
+    {
+      "id": 22,
+      "jp": "ワイシャツにアイロンをかける",
+      "kanji": "ワイシャツにアイロンをかける",
+      "romaji": "waishatsu ni airon o kakeru",
+      "english": "Iron a shirt",
+      "bangla": "ফরমাল শার্ট ইস্ত্রি করা"
+    },
+    {
+      "id": 23,
+      "jp": "しわをのばす",
+      "kanji": "しわを伸ばす",
+      "romaji": "shiwa o nobasu",
+      "english": "Take the creases out",
+      "bangla": "ভাঁজ টেনে ঠিক করা"
+    },
+    {
+      "id": 24,
+      "jp": "ウールのセータがちぢむ",
+      "kanji": "ウールのセーターが縮む",
+      "romaji": "uuru no seetaa ga chijimu",
+      "english": "The woolen sweater has shurnk",
+      "bangla": "উলের সোয়েটার সংকুচিত হওয়া"
+    },
+    {
+      "id": 25,
+      "jp": "ジーンズのいろがおちる",
+      "kanji": "ジーンズの色が落ちる",
+      "romaji": "jiinzu no iro ga ochiru",
+      "english": "A pair of jeans has faded",
+      "bangla": "জিন্স প্যান্টের রং উঠে যাওয়া"
+    },
+    {
+      "id": 26,
+      "jp": "しわがのびる",
+      "kanji": "しわが伸びる",
+      "romaji": "shiwa ga nobiru",
+      "english": "The creases have been smoothed out",
+      "bangla": "ভাঁজ সোজা থাকা / হওয়া"
+    }
+  ]
+}

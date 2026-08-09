@@ -1,0 +1,743 @@
+{
+  "lessonId": 103,
+  "title": "Kawa, Su (Homophones / Words with the Same Kunyomi)",
+  "week": 5,
+  "day": 1,
+  "theme": "Kawa, Su (Words sharing the same reading with different kanji/meanings)",
+  "themeEn": "Kawa, Su (Words sharing the same reading with different kanji/meanings)",
+  "themeBn": "কাওয়া, সু (একই উচ্চারণের ভিন্ন কানজি ও অর্থ)",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 1988,
+      "kanji": "皮",
+      "meaning": "ফল বা বস্তুর খোসা, পশম",
+      "meaningEn": "Skin, Peel, Fur",
+      "kunyomi": "かわ",
+      "onyomi": "ヒ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "果物の皮",
+          "reading": "くだもののかわ",
+          "meaning": "fruit peel"
+        },
+        {
+          "word": "毛皮",
+          "reading": "けがわ",
+          "meaning": "fur"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 1991,
+      "kanji": "革",
+      "meaning": "চামড়া, চামড়ার ব্যাগ, চামড়ার পণ্য",
+      "meaningEn": "Leather",
+      "kunyomi": "かわ",
+      "onyomi": "カク",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "革の財布",
+          "reading": "かわのさいふ",
+          "meaning": "leather wallet"
+        },
+        {
+          "word": "革製品",
+          "reading": "かわせいひん",
+          "meaning": "leather goods"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 1994,
+      "kanji": "酢",
+      "meaning": "ভিনেগার, ভিনেগারে চুবানো",
+      "meaningEn": "Vinegar",
+      "kunyomi": "す",
+      "onyomi": "サク",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "酢で味をつける",
+          "reading": "すであじをつける",
+          "meaning": "flavour with vinegar"
+        },
+        {
+          "word": "酢で漬ける",
+          "reading": "すでつける",
+          "meaning": "pickle with vinegar"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 1997,
+      "kanji": "巣",
+      "meaning": "পাখির বাসা, খালি বাসা / চোর বা অপরাধীর আস্তানা",
+      "meaningEn": "Nest",
+      "kunyomi": "す",
+      "onyomi": "ソウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "鳥の巣",
+          "reading": "とりのす",
+          "meaning": "a bird nest"
+        },
+        {
+          "word": "空き巣",
+          "reading": "あきす",
+          "meaning": "sneak thief"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2000,
+      "kanji": "墨",
+      "meaning": "কালো কালি, কালি দিয়ে লেখা",
+      "meaningEn": "Black ink",
+      "kunyomi": "すみ",
+      "onyomi": "ボク",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "墨と筆",
+          "reading": "すみとふで",
+          "meaning": "black ink and a writing brush"
+        },
+        {
+          "word": "墨で書く",
+          "reading": "すみでかく",
+          "meaning": "write in black ink"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2003,
+      "kanji": "隅",
+      "meaning": "ঘরের কোণ",
+      "meaningEn": "Corner",
+      "kunyomi": "すみ",
+      "onyomi": "グウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "部屋の隅",
+          "reading": "へやのすみ",
+          "meaning": "the corner of a room"
+        },
+        {
+          "word": "隅っこ",
+          "reading": "すみっこ",
+          "meaning": "a corner"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2006,
+      "kanji": "炭",
+      "meaning": "কাঠকয়লা, বারবিকিউ",
+      "meaningEn": "Charcoal",
+      "kunyomi": "すみ",
+      "onyomi": "タン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "炭",
+          "reading": "すみ",
+          "meaning": "charcoal"
+        },
+        {
+          "word": "炭火焼き",
+          "reading": "すみびやき",
+          "meaning": "charcoal barbecuing"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2009,
+      "kanji": "影",
+      "meaning": "ছায়া বা প্রতিচ্ছবি পড়া, সিল্যুয়েট",
+      "meaningEn": "Shadow, Silhouette",
+      "kunyomi": "かげ",
+      "onyomi": "エイ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "影が映る",
+          "reading": "かげがうつる",
+          "meaning": "cast a shadow"
+        },
+        {
+          "word": "人影",
+          "reading": "ひとかげ",
+          "meaning": "a silhouette"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2012,
+      "kanji": "陰",
+      "meaning": "ছায়া এবং রোদ, লুকিয়ে থাকার জায়গা",
+      "meaningEn": "Shade, Hiding place",
+      "kunyomi": "かげ",
+      "onyomi": "イン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "陰と日なた",
+          "reading": "かげとひなた",
+          "meaning": "shadow and sunshine"
+        },
+        {
+          "word": "物陰",
+          "reading": "ものかげ",
+          "meaning": "a hiding place"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2015,
+      "kanji": "油",
+      "meaning": "রান্নার তেল, ডুবোতে ভাজা",
+      "meaningEn": "Oil",
+      "kunyomi": "あぶら",
+      "onyomi": "ユ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "食用の油",
+          "reading": "しょくようのあぶら",
+          "meaning": "cooking oil"
+        },
+        {
+          "word": "油で揚げる",
+          "reading": "あぶらであげる",
+          "meaning": "deep-fry"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2018,
+      "kanji": "脂",
+      "meaning": "চর্বিযুক্ত মাছ, চর্বিযুক্ত মাংস",
+      "meaningEn": "Fat, Tallow",
+      "kunyomi": "あぶら",
+      "onyomi": "シ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "脂ののった魚",
+          "reading": "あぶらののったさかな",
+          "meaning": "oil rich fish"
+        },
+        {
+          "word": "脂っこい肉",
+          "reading": "あぶらっこいにく",
+          "meaning": "greasy meat"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2021,
+      "kanji": "暑い",
+      "meaning": "গরম দিন",
+      "meaningEn": "Hot (weather)",
+      "kunyomi": "あつ.い",
+      "onyomi": "ショ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "暑い日",
+          "reading": "あついひ",
+          "meaning": "a hot day"
+        },
+        {
+          "word": "暑い時期",
+          "reading": "あついじき",
+          "meaning": "a hot season"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2024,
+      "kanji": "熱い",
+      "meaning": "গরম জল, উষ্ণ প্লেট",
+      "meaningEn": "Hot (touch/liquid)",
+      "kunyomi": "あつ.い",
+      "onyomi": "ネツ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "熱い湯",
+          "reading": "あついゆ",
+          "meaning": "hot water"
+        },
+        {
+          "word": "熱い器",
+          "reading": "あついうつわ",
+          "meaning": "a warm plate"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2027,
+      "kanji": "厚い",
+      "meaning": "মোটা বই, মোটা স্লাইস করা রুটি",
+      "meaningEn": "Thick",
+      "kunyomi": "あつ.い",
+      "onyomi": "コウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "厚い本",
+          "reading": "あついほん",
+          "meaning": "a thick book"
+        },
+        {
+          "word": "厚切りのパン",
+          "reading": "あつぎりのぱん",
+          "meaning": "thickly sliced bread"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2030,
+      "kanji": "固い",
+      "meaning": "শক্ত মাথা / একগুঁয়ে, গভীর বন্ধুত্ব",
+      "meaningEn": "Stiff, Stubborn, Solid",
+      "kunyomi": "かた.い",
+      "onyomi": "コ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "頭が固い",
+          "reading": "あたまがかたい",
+          "meaning": "stubborn"
+        },
+        {
+          "word": "固い友情",
+          "reading": "かたいゆうじょう",
+          "meaning": "close friendship"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2033,
+      "kanji": "硬い",
+      "meaning": "কঠিন বাক্য বা লেখা, শক্ত পেন্সিল",
+      "meaningEn": "Hard, Stiff",
+      "kunyomi": "かた.い",
+      "onyomi": "コウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "硬い文章",
+          "reading": "かたいぶんしょう",
+          "meaning": "a stiff style"
+        },
+        {
+          "word": "硬い鉛筆",
+          "reading": "かたいえんぴつ",
+          "meaning": "a hard lead pencil"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2036,
+      "kanji": "堅い",
+      "meaning": "মুখ শক্ত করে রাখা / চুপ থাকা, নিরাপদ ব্যবসা",
+      "meaningEn": "Firm, Tight, Safe",
+      "kunyomi": "かた.い",
+      "onyomi": "ケン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "口が堅い",
+          "reading": "くちがかたい",
+          "meaning": "tight-lipped"
+        },
+        {
+          "word": "堅い商売",
+          "reading": "かたいしょうばい",
+          "meaning": "a safe business"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2039,
+      "kanji": "荒い",
+      "meaning": "উগ্র মেজাজ, উত্তাল ঢেউ",
+      "meaningEn": "Rough, Wild",
+      "kunyomi": "あら.い",
+      "onyomi": "コウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "気が荒い",
+          "reading": "きがあらい",
+          "meaning": "have a violent temper"
+        },
+        {
+          "word": "荒い波",
+          "reading": "あらいなみ",
+          "meaning": "rough waves"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2042,
+      "kanji": "粗い",
+      "meaning": "জালের ফাক বড় হওয়া, দানার আকার বড় বা স্থূল হওয়া",
+      "meaningEn": "Coarse, Rough",
+      "kunyomi": "あら.い",
+      "onyomi": "ソ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "網目が粗い",
+          "reading": "あみめがあらい",
+          "meaning": "a large-meshed net"
+        },
+        {
+          "word": "粒が粗い",
+          "reading": "つぶがあらい",
+          "meaning": "coarse grains"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2045,
+      "kanji": "移す",
+      "meaning": "অন্য স্থানে সরিয়ে নেওয়া, ঠিকানা পরিবর্তন করা",
+      "meaningEn": "Move, Transfer",
+      "kunyomi": "うつ.す",
+      "onyomi": "イ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "場所を移す",
+          "reading": "ばしょをうつす",
+          "meaning": "move to a different site"
+        },
+        {
+          "word": "住所を移す",
+          "reading": "じゅうしょをうつす",
+          "meaning": "change one's address"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2048,
+      "kanji": "写す",
+      "meaning": "ছবি তোলা, নোট খাতায় টুকে নেওয়া",
+      "meaningEn": "Copy, Photograph",
+      "kunyomi": "うつ.す",
+      "onyomi": "シャ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "写真を写す",
+          "reading": "しゃしんをうつす",
+          "meaning": "take a picture"
+        },
+        {
+          "word": "ノートを写す",
+          "reading": "ノートをうつす",
+          "meaning": "copy someone's notebook"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2051,
+      "kanji": "映す",
+      "meaning": "সিনেমা দেখানো, আয়নায় প্রতিবিম্ব ফুটিয়ে তোলা",
+      "meaningEn": "Reflect, Project",
+      "kunyomi": "うつ.す",
+      "onyomi": "エイ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "映画を映す",
+          "reading": "えいがをうつす",
+          "meaning": "show a movie"
+        },
+        {
+          "word": "鏡に映す",
+          "reading": "かがみにうつす",
+          "meaning": "reflect in the mirror"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2054,
+      "kanji": "聞く",
+      "meaning": "পথ বা দিক সম্পর্কে জিজ্ঞেস করা, লেকচার শোনা, বাবা-মায়ের কথা শোনা",
+      "meaningEn": "Hear, Listen, Ask",
+      "kunyomi": "き.く",
+      "onyomi": "ブン・モン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "道を聞く",
+          "reading": "みちをきく",
+          "meaning": "ask for directions"
+        },
+        {
+          "word": "講義を聴く",
+          "reading": "こうぎをきく",
+          "meaning": "listen to a lecture"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2057,
+      "kanji": "効く",
+      "meaning": "ওষুধ কাজ করা বা কার্যকর হওয়া",
+      "meaningEn": "Be effective",
+      "kunyomi": "き.く",
+      "onyomi": "コウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "薬が効く",
+          "reading": "くすりがきく",
+          "meaning": "medicine works"
+        },
+        {
+          "word": "効き目がない",
+          "reading": "ききめがない",
+          "meaning": "not effective"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2060,
+      "kanji": "利く",
+      "meaning": "বুদ্ধিমান বা বিচক্ষণ হওয়া (যেমন হাত-পা বা ইন্দ্রিয় ভালোভাবে কাজ করা)",
+      "meaningEn": "Work well, Be clever",
+      "kunyomi": "き.く",
+      "onyomi": "リ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "気が利く",
+          "reading": "きがきく",
+          "meaning": "smart and considerate"
+        },
+        {
+          "word": "左利き",
+          "reading": "ひだりきき",
+          "meaning": "left-handed"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2063,
+      "kanji": "止まる",
+      "meaning": "ট্রেন থেমে যাওয়া, ঘড়ি বন্ধ হয়ে যাওয়া",
+      "meaningEn": "Stop, Halt",
+      "kunyomi": "と.まる",
+      "onyomi": "シ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "電車が止まる",
+          "reading": "でんしゃがとまる",
+          "meaning": "a train stops"
+        },
+        {
+          "word": "時計が止まる",
+          "reading": "とけいがとまる",
+          "meaning": "a clock stops"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2066,
+      "kanji": "泊まる",
+      "meaning": "বন্ধুর বাড়িতে রাত কাটানো, বন্দরে জাহাজ নোঙর করা",
+      "meaningEn": "Stay overnight, Anchor",
+      "kunyomi": "と.まる",
+      "onyomi": "ハク",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "友人宅に泊まる",
+          "reading": "ゆうじんたくにとまる",
+          "meaning": "stay overnight at a friend's house"
+        },
+        {
+          "word": "船が港に泊まる",
+          "reading": "ふねがみなにとまる",
+          "meaning": "a boat is at anchor in the harbour"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2069,
+      "kanji": "捜す",
+      "meaning": "অপরাধী বা হারিয়ে যাওয়া শিশুকে খোঁজা",
+      "meaningEn": "Search for (missing item/person)",
+      "kunyomi": "さが.す",
+      "onyomi": "ソウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "犯人を捜す",
+          "reading": "はんにんをさがす",
+          "meaning": "look for a suspect"
+        },
+        {
+          "word": "迷子を捜す",
+          "reading": "まいごをさがす",
+          "meaning": "look for a missing child"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2072,
+      "kanji": "探す",
+      "meaning": "চাকরি খোঁজা, বাড়ি বা ঘর খোঁজা",
+      "meaningEn": "Search for (general things/job)",
+      "kunyomi": "さが.す",
+      "onyomi": "タン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "職を探す",
+          "reading": "しょくをさがす",
+          "meaning": "look for a job"
+        },
+        {
+          "word": "家を探す",
+          "reading": "いえをさがす",
+          "meaning": "look for a house"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2075,
+      "kanji": "表す",
+      "meaning": "भावना বা আবেগ প্রকাশ করা, কথায় ব্যক্ত করা",
+      "meaningEn": "Express, Show",
+      "kunyomi": "あらわ.す",
+      "onyomi": "ヒョウ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "感情を表す",
+          "reading": "かんじょうをあらわす",
+          "meaning": "show emotion"
+        },
+        {
+          "word": "言葉に表す",
+          "reading": "ことばにあらわす",
+          "meaning": "put into words"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2078,
+      "kanji": "現す",
+      "meaning": "আকৃতি বা চেহারা প্রকাশ করা, আসল রূপ বা পরিচয় উন্মোচন করা",
+      "meaningEn": "Reveal, Appear",
+      "kunyomi": "あらわ.す",
+      "onyomi": "ゲン",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "姿を現す",
+          "reading": "すがたをあらわす",
+          "meaning": "appear"
+        },
+        {
+          "word": "正体を現す",
+          "reading": "しょうたいをあらわす",
+          "meaning": "unmask"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2081,
+      "kanji": "著す",
+      "meaning": "বই লেখা বা প্রকাশ করা",
+      "meaningEn": "Write a book, Author",
+      "kunyomi": "あらわ.す",
+      "onyomi": "チョ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "書物を著す",
+          "reading": "しょ物をあらわす",
+          "meaning": "write a book"
+        }
+      ],
+      "examples": []
+    }
+  ]
+}

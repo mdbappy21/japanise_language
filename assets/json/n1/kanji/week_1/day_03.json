@@ -1,0 +1,721 @@
+{
+  "lessonId": 81,
+  "title": "Day 03",
+  "week": 1,
+  "day": 3,
+  "theme": "講・構・購",
+  "themeEn": "Kanji with similar components and On-readings 3",
+  "themeBn": "একই অংশ ও সমোচ্চারিত কানজি ৩",
+  "kanjis": [
+    {
+      "id": 1232,
+      "kanji": "験",
+      "meaning": "পরীক্ষা, অভিজ্ঞতা",
+      "meaningEn": "Test, Experience",
+      "kunyomi": "",
+      "onyomi": "ケン、ゲン",
+      "mnemonic": "পরীক্ষা বা অভিজ্ঞতার মাধ্যমে সত্যি জানা।",
+      "note": "অভিজ্ঞতা (体験) বা পরীক্ষা/গবেষণা (実験) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "体験", "reading": "たいけん", "meaning": "বাস্তব অভিজ্ঞতা / Personal experience" },
+        { "word": "実験", "reading": "じっけん", "meaning": "পরীক্ষা/গবেষণা / Experiment" }
+      ],
+      "examples": [
+        {
+          "jp": "貴重な体験をする。",
+          "reading": "きちょうな たいけん を する。",
+          "bn": "মূল্যবান অভিজ্ঞতা অর্জন করা।"
+        }
+      ]
+    },
+    {
+      "id": 1233,
+      "kanji": "険",
+      "meaning": "বিপদ, খাড়া",
+      "meaningEn": "Dangerous, Steep",
+      "kunyomi": "けわ・しい",
+      "onyomi": "ケン",
+      "mnemonic": "পাহাড়ের খাড়া পথ যা বিপজ্জনক।",
+      "note": "বিপদ (危険) বা উগ্র/ভয়ংকর অবস্থা (険悪) বোঝায়।",
+      "vocabulary": [
+        { "word": "危険な", "reading": "きけんな", "meaning": "বিপজ্জনক / Dangerous" },
+        { "word": "険悪な", "reading": "けんあくな", "meaning": "ভয়ংকর/উগ্র / Fierce, Hostile" }
+      ],
+      "examples": [
+        {
+          "jp": "険悪な雰囲気が漂う。",
+          "reading": "けんあくな ふんいき が ただよう。",
+          "bn": "ভয়ংকর পরিবেশ বিরাজ করছে।"
+        }
+      ]
+    },
+    {
+      "id": 1234,
+      "kanji": "検",
+      "meaning": "পরীক্ষা, যাচাই",
+      "meaningEn": "Examine, Inspect",
+      "kunyomi": "",
+      "onyomi": "ケン",
+      "mnemonic": "নথি বা জিনিসপত্র খুঁটিয়ে যাচাই করা।",
+      "note": "পরীক্ষা (検査) বা পরিদর্শন/চেক (点検) বোঝাতে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "検査", "reading": "けんさ", "meaning": "পরীক্ষা/যাচাই / Examination, Inspection" },
+        { "word": "点検", "reading": "てんけん", "meaning": "পরিদর্শন/চেকআপ / Inspection, Check" }
+      ],
+      "examples": [
+        {
+          "jp": "手荷物検査を受ける。",
+          "reading": "てにもつけんさ を うける。",
+          "bn": "হাতের লাগেজ পরীক্ষা করানো。"
+        }
+      ]
+    },
+    {
+      "id": 1235,
+      "kanji": "剣",
+      "meaning": "তরবারি, তলোয়ার",
+      "meaningEn": "Sword",
+      "kunyomi": "つるぎ",
+      "onyomi": "ケン",
+      "mnemonic": "ধারালো ধাতব তলোয়ার।",
+      "note": "গম্ভীর/আন্তরিক (真剣) বা তলোয়ার খেলা (剣道) বোঝায়।",
+      "vocabulary": [
+        { "word": "真剣な", "reading": "しんけんな", "meaning": "আন্তরিক/গম্ভীর / Serious, Earnest" },
+        { "word": "剣道", "reading": "けんど", "meaning": "জাপানি তলোয়ার যুদ্ধবিদ্যা / Kendo" }
+      ],
+      "examples": [
+        {
+          "jp": "真剣な表情で話を聞く。",
+          "reading": "しんけんな ひょうじょう で はなし を きく。",
+          "bn": "গম্ভীর ভঙ্গিমায় কথা শোনা।"
+        }
+      ]
+    },
+    {
+      "id": 1236,
+      "kanji": "倹",
+      "meaning": "মিতব্যয়ী, সঞ্চয়ী",
+      "meaningEn": "Frugal, Economical",
+      "kunyomi": "つま・しい",
+      "onyomi": "ケン",
+      "mnemonic": "মানুষ যখন হিসেব করে পরিমিত খরচ করে।",
+      "note": "মিতব্যয়িতা/সঞ্চয় (倹約) বোঝাতে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "倹約", "reading": "けんやく", "meaning": "মিতব্যয়িতা/সঞ্চয় / Frugality, Economy" }
+      ],
+      "examples": [
+        {
+          "jp": "無駄遣いをやめて倹約する。",
+          "reading": "むだづかい を やめて けんやく する。",
+          "bn": "অপচয় বন্ধ করে মিতব্যয়ী হওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1237,
+      "kanji": "講",
+      "meaning": "বক্তৃতা, ক্লাস",
+      "meaningEn": "Lecture, Study",
+      "kunyomi": "",
+      "onyomi": "コウ",
+      "mnemonic": "শিক্ষক যখন কোনো বিষয়ে বক্তৃতা প্রদান করেন।",
+      "note": "লেকচার/ক্লাস (講義) বা লেকচার শোনা (聴講) বোঝায়।",
+      "vocabulary": [
+        { "word": "講義", "reading": "こうぎ", "meaning": "লেকচার/পাঠদান / Lecture" },
+        { "word": "聴講する", "reading": "ちょうこうする", "meaning": "লেকচারে উপস্থিত থাকা/শোনা / Attend a lecture" }
+      ],
+      "examples": [
+        {
+          "jp": "大学で心理学の講義を受ける。",
+          "reading": "だいがく で しんりがく の こうぎ を うける。",
+          "bn": "বিশ্ববিদ্যালয়ে মনোবিজ্ঞানের লেকচার নেওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1238,
+      "kanji": "構",
+      "meaning": "গঠন, তোয়াক্কা করা",
+      "meaningEn": "Structure, Mind, Posture",
+      "kunyomi": "かま・える、かま・う",
+      "onyomi": "コウ",
+      "mnemonic": "কাঠ দিয়ে ফ্রেম বা কাঠামো তৈরি করা।",
+      "note": "গঠন/উপাদান (構成) বা অবকাঠামো (構造) বোঝাতে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "構成", "reading": "こうせい", "meaning": "গঠন/সংগঠন / Composition, Organization" },
+        { "word": "構造", "reading": "こうぞう", "meaning": "অবকাঠামো/কাঠামো / Structure" }
+      ],
+      "examples": [
+        {
+          "jp": "文章の構成を考える。",
+          "reading": "ぶんしょう の こうせい を かんがえる。",
+          "bn": "লেখার গঠন বা বিন্যাস নিয়ে চিন্তা করা।"
+        }
+      ]
+    },
+    {
+      "id": 1239,
+      "kanji": "購",
+      "meaning": "কেনা, ক্রয় করা",
+      "meaningEn": "Buy, Purchase",
+      "kunyomi": "",
+      "onyomi": "コウ",
+      "mnemonic": "অর্থ দিয়ে কোনো জিনিস কেনা।",
+      "note": "ক্রয় (購買 / 購入) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "購買", "reading": "こうばい", "meaning": "ক্রয়/কেনাকাটা / Purchasing, Buying" },
+        { "word": "購入", "reading": "こうにゅう", "meaning": "ক্রয় করা / Purchase" }
+      ],
+      "examples": [
+        {
+          "jp": "新しい車を購入する。",
+          "reading": "あたらしい くるま を こうにゅう する。",
+          "bn": "নতুন একটি গাড়ি কেনা।"
+        }
+      ]
+    },
+    {
+      "id": 1240,
+      "kanji": "溝",
+      "meaning": "নালা, ড্রেন, দূরত্ব",
+      "meaningEn": "Ditch, Drain, Gap",
+      "kunyomi": "みぞ",
+      "onyomi": "コウ",
+      "mnemonic": "পানির প্রবাহের জন্য তৈরি সরু ড্রেন বা নালা।",
+      "note": "পাশের নালা (側溝) বা পানি নিষ্কাশন নালা (排水溝) বোঝায়।",
+      "vocabulary": [
+        { "word": "側溝", "reading": "そっこう", "meaning": "পাশের নালা/ড্রেন / Side ditch" },
+        { "word": "排水溝", "reading": "はいすいこう", "meaning": "পানি নিষ্কাশনের ড্রেন / Drain" }
+      ],
+      "examples": [
+        {
+          "jp": "排水溝の掃除をする。",
+          "reading": "はいすいこう の そうじ を する。",
+          "bn": "পানি নিষ্কাশনের ড্রেন পরিষ্কার করা।"
+        }
+      ]
+    },
+    {
+      "id": 1241,
+      "kanji": "標",
+      "meaning": "চিহ্ন, লক্ষ্য",
+      "meaningEn": "Signpost, Target, Mark",
+      "kunyomi": "しるべ",
+      "onyomi": "ヒョウ",
+      "mnemonic": "কাঠের তৈরি নির্দেশক বা লক্ষ্যের চিহ্ন।",
+      "note": "লক্ষ্য (目標) বা মানদণ্ড/স্ট্যান্ডার্ড (標準) বোঝায়।",
+      "vocabulary": [
+        { "word": "目標", "reading": "もくひょう", "meaning": "লক্ষ্য/উদ্দেশ্য / Target, Aim" },
+        { "word": "標準", "reading": "ひょうじゅん", "meaning": "মানদণ্ড/স্ট্যান্ডার্ড / Standard" }
+      ],
+      "examples": [
+        {
+          "jp": "今年度の目標を設定する。",
+          "reading": "こんねんど の もくひょう を せってい する。",
+          "bn": "চলতি বছরের লক্ষ্য নির্ধারণ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1242,
+      "kanji": "票",
+      "meaning": "ভোট, টিকিট",
+      "meaningEn": "Vote, Ticket, Ballot",
+      "kunyomi": "",
+      "onyomi": "ヒョウ",
+      "mnemonic": "কাগজের টিকিট বা ভোটের ব্যালট।",
+      "note": "ভোট (票) বা ভোটদান (投票) বোঝাতে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "票", "reading": "ひょう", "meaning": "ভোট/ব্যালট / Vote, Ballot" },
+        { "word": "投票", "reading": "とうひょう", "meaning": "ভোটদান / Voting" }
+      ],
+      "examples": [
+        {
+          "jp": "選挙で投票に行く。",
+          "reading": "せんきょ で とうひょう に いく。",
+          "bn": "নির্বাচনে ভোট দিতে যাওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1243,
+      "kanji": "漂",
+      "meaning": "ভাসা, ব্লিচ করা",
+      "meaningEn": "Drift, Bleach",
+      "kunyomi": "ただよ・う",
+      "onyomi": "ヒョウ",
+      "mnemonic": "পানির ওপর ভেসে থাকা বা সাদা করা।",
+      "note": "ভেসে চলা (漂流) বা ব্লিচিং পাউডার (漂白剤) বোঝায়।",
+      "vocabulary": [
+        { "word": "漂流", "reading": "ひょうりゅう", "meaning": "ভেসে চলা/ভাসমান / Drift" },
+        { "word": "漂白剤", "reading": "ひょうはくざい", "meaning": "ব্লিচিং এজেন্ট/সাদা করার কেমিক্যাল / Bleach" }
+      ],
+      "examples": [
+        {
+          "jp": "漂白剤でふきんを真っ白にする。",
+          "reading": "ひょうはくざい で ふきん を まっしろ に する。",
+          "bn": "ব্লিচ ব্যবহার করে ডাস্টার সম্পূর্ণ সাদা করা।"
+        }
+      ]
+    },
+    {
+      "id": 1244,
+      "kanji": "低",
+      "meaning": "কম, নিচু",
+      "meaningEn": "Low, Short",
+      "kunyomi": "ひく・い",
+      "onyomi": "テイ",
+      "mnemonic": "মানুষের উচ্চতা বা মাত্রা কম হওয়া।",
+      "note": "হ্রাস পাওয়া (低下) বা নিম্নচাপ (低気圧) বোঝায়।",
+      "vocabulary": [
+        { "word": "低下", "reading": "ていか", "meaning": "পতন/হ্রাস পাওয়া / Decline, Drop" },
+        { "word": "低気圧", "reading": "ていきあつ", "meaning": "নিম্নচাপ / Low atmospheric pressure" }
+      ],
+      "examples": [
+        {
+          "jp": "体力が低下している。",
+          "reading": "たいりょく が ていか している。",
+          "bn": "শারীরিক শক্তি হ্রাস পাচ্ছে।"
+        }
+      ]
+    },
+    {
+      "id": 1245,
+      "kanji": "底",
+      "meaning": "তলদেশ, তলানি",
+      "meaningEn": "Bottom, Sole",
+      "kunyomi": "そこ",
+      "onyomi": "テイ",
+      "mnemonic": "কোনো কিছু বা জলাশয়ের সর্বনিম্ন অংশ।",
+      "note": "সমুদ্রের তলদেশ (海底) বা পুঙ্খানুপুঙ্খ/সম্পূর্ণ (徹底) বোঝায়।",
+      "vocabulary": [
+        { "word": "海底", "reading": "かいてい", "meaning": "সমুদ্রের তলদেশ / Sea bottom" },
+        { "word": "徹底", "reading": "てってい", "meaning": "পুঙ্খানুপুঙ্খ/সম্পূর্ণ / Thoroughness" }
+      ],
+      "examples": [
+        {
+          "jp": "安全管理を徹底する。",
+          "reading": "あんぜんかんり を てってい する。",
+          "bn": "নিরাপত্তা ব্যবস্থাপনা পুঙ্খানুপুঙ্খভাবে নিশ্চিত করা।"
+        }
+      ]
+    },
+    {
+      "id": 1246,
+      "kanji": "抵",
+      "meaning": "বাধা, প্রতিরোধ",
+      "meaningEn": "Resist, Touch",
+      "kunyomi": "",
+      "onyomi": "テイ",
+      "mnemonic": "হাত দিয়ে চেপে বা ঠেলে বাধা দেওয়া।",
+      "note": "প্রতিরোধ/বাধা (抵抗) বা অধিকাংশ (大抵) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "抵抗", "reading": "ていこう", "meaning": "প্রতিরোধ/বাধা / Resistance" },
+        { "word": "大抵の", "reading": "たいていの", "meaning": "অধিকাংশ/সাধারণত / Mostly, Generally" }
+      ],
+      "examples": [
+        {
+          "jp": "新しい提案に抵抗を感じる。",
+          "reading": "あたらしい ていあん に ていこう を かんじる。",
+          "bn": "নতুন প্রস্তাবে দ্বিধা বা বাধা অনুভব করা।"
+        }
+      ]
+    },
+    {
+      "id": 1247,
+      "kanji": "邸",
+      "meaning": "মহল, বাসস্থান",
+      "meaningEn": "Residence, Mansion",
+      "kunyomi": "",
+      "onyomi": "テイ",
+      "mnemonic": "অভিজাত পরিবারের বড় বাসস্থান।",
+      "note": "বিশাল প্রাসাদ/বাসভবন (邸宅) বা সরকারি বাসভবন (官邸) বোঝায়।",
+      "vocabulary": [
+        { "word": "邸宅", "reading": "ていたく", "meaning": "বিশাল বাসভবন/মহল / Mansion" },
+        { "word": "官邸", "reading": "かんてい", "meaning": "সরকারি বাসভবন / Official residence" }
+      ],
+      "examples": [
+        {
+          "jp": "首相官邸で記者会見が行われた。",
+          "reading": "しゅしょうかんてい で きしゃかいけん が おこなわれた。",
+          "bn": "প্রধানমন্ত্রীর সরকারি বাসভবনে সংবাদ সম্মেলন অনুষ্ঠিত হয়।"
+        }
+      ]
+    },
+    {
+      "id": 1248,
+      "kanji": "菜",
+      "meaning": "সবজি, শাকসবজি",
+      "meaningEn": "Vegetables, Greens",
+      "kunyomi": "な",
+      "onyomi": "サイ",
+      "mnemonic": "গাছগাছালি থেকে সংগৃহীত ভোজ্য শাকসবজি।",
+      "note": "শাকসবজি (野菜) বা নিরামিষাশী মতবাদ (菜食主義) বোঝায়।",
+      "vocabulary": [
+        { "word": "野菜", "reading": "やさい", "meaning": "শাকসবজি / Vegetables" },
+        { "word": "菜食主義", "reading": "さいしょくしゅぎ", "meaning": "নিরামিষাশী মতবাদ/ভেজিটেরিয়ানিজম / Vegetarianism" }
+      ],
+      "examples": [
+        {
+          "jp": "新鮮な野菜を食べる。",
+          "reading": "しんせんな やさい を たべる。",
+          "bn": "তাজা শাকসবজি খাওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1249,
+      "kanji": "採",
+      "meaning": "সংগ্রহ করা, গ্রহণ করা",
+      "meaningEn": "Pick, Take, Adopt",
+      "kunyomi": "と・る",
+      "onyomi": "サイ",
+      "mnemonic": "হাত দিয়ে বেছে বেছে গ্রহণ করা।",
+      "note": "নিয়োগ/গ্রহণ (採用) বা লাভ-ক্ষতি হিসাব (採算) বোঝায়।",
+      "vocabulary": [
+        { "word": "採用", "reading": "さいよう", "meaning": "নিয়োগ/গ্রহণ / Adoption, Employment" },
+        { "word": "採算", "reading": "さいさん", "meaning": "লাভজনকতা/লাভের হিসাব / Profit" }
+      ],
+      "examples": [
+        {
+          "jp": "新しいアイデアを採用する。",
+          "reading": "あたらしい あいであ を さいよう する。",
+          "bn": "নতুন ধারণা বা আইডিয়া গ্রহণ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1250,
+      "kanji": "彩",
+      "meaning": "রং, সৌন্দর্য",
+      "meaningEn": "Color, Paint",
+      "kunyomi": "いろど・る",
+      "onyomi": "サイ",
+      "mnemonic": "বিভিন্ন সুন্দর রঙের সমাহার।",
+      "note": "রং/বর্ণালী (色彩) বা বর্ণিল/রঙিন (多彩な) বোঝাতে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "色彩", "reading": "しきさい", "meaning": "রং/রঙের বিন্যাস / Color, Hue" },
+        { "word": "多彩な", "reading": "たさいな", "meaning": "বর্ণিল/রঙিন/বহুমুখী / Colorful, Diverse" }
+      ],
+      "examples": [
+        {
+          "jp": "多彩な才能を持つ人物。",
+          "reading": "たさいな さいのう を もつ じんぶつ。",
+          "bn": "বহুমুখী মেধার অধিকারী ব্যক্তি।"
+        }
+      ]
+    },
+    {
+      "id": 1251,
+      "kanji": "同",
+      "meaning": "একই, সমান",
+      "meaningEn": "Same, Agree",
+      "kunyomi": "おな・じ",
+      "onyomi": "ドウ",
+      "mnemonic": "সবার জন্য একই কথা বা সমভাব।",
+      "note": "একমত হওয়া (同意) বা সহানুভুতি/সমবেদনা (同情) বোঝায়।",
+      "vocabulary": [
+        { "word": "同意", "reading": "どうい", "meaning": "সম্মতি/একমত / Agreement, Consent" },
+        { "word": "同情", "reading": "どうじょう", "meaning": "সমবেদনা/সহানুভূতি / Sympathy" }
+      ],
+      "examples": [
+        {
+          "jp": "彼の意見に同意する。",
+          "reading": "かれ の いけん に どうい する。",
+          "bn": "তার মতামতের সাথে একমত হওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1252,
+      "kanji": "銅",
+      "meaning": "তামা, ব্রোঞ্জ",
+      "meaningEn": "Copper, Bronze",
+      "kunyomi": "",
+      "onyomi": "ドウ",
+      "mnemonic": "তামা বা ব্রোঞ্জের তৈরি বস্তু।",
+      "note": "তামার মূর্তি (銅像) বা ব্রোঞ্জ পদক (銅メダル) বোঝায়।",
+      "vocabulary": [
+        { "word": "銅像", "reading": "どうぞう", "meaning": "তামার মূর্তি / Bronze statue" },
+        { "word": "銅メダル", "reading": "どうめだる", "meaning": "ব্রোঞ্জ পদক / Bronze medal" }
+      ],
+      "examples": [
+        {
+          "jp": "駅前に偉人の銅像がある。",
+          "reading": "えきまえ に いじん の どうぞう が ある。",
+          "bn": "স্টেশনের সামনে মহাপুরুষের তামা নির্মিত মূর্তি রয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 1253,
+      "kanji": "胴",
+      "meaning": "ধড়, শরীরের মধ্যভাগ",
+      "meaningEn": "Trunk, Torso, Body",
+      "kunyomi": "",
+      "onyomi": "ドウ",
+      "mnemonic": "শরীরের মাথা ও হাত-পা বাদে মধ্যবর্তী অংশ।",
+      "note": "ধড় (胴) বা শরীরের কাঠামোগত অংশ (胴体) বোঝায়।",
+      "vocabulary": [
+        { "word": "胴", "reading": "どう", "meaning": "ধড়/শরীরের প্রধান অংশ / Trunk, Torso" },
+        { "word": "胴体", "reading": "どうたい", "meaning": "শরীরের মধ্যভাগ/দেহের মূল অংশ / Body, Fuselage" }
+      ],
+      "examples": [
+        {
+          "jp": "飛行機の胴体部分。",
+          "reading": "ひこうき の どうたい ぶぶん。",
+          "bn": "উড়োজাহাজের মূল কায়া অংশ।"
+        }
+      ]
+    },
+    {
+      "id": 1254,
+      "kanji": "歴",
+      "meaning": "ইতিহাস, অভিজ্ঞতা",
+      "meaningEn": "Continuation, Passage of time",
+      "kunyomi": "",
+      "onyomi": "レキ",
+      "mnemonic": "সময়ের সাথে সাথে জমে থাকা ঘটনাপঞ্জি।",
+      "note": "জীবনবৃত্তান্ত (履歴) বা কাজের অভিজ্ঞতা/ক্যারিয়ার (経歴) বোঝায়।",
+      "vocabulary": [
+        { "word": "履歴", "reading": "りれき", "meaning": "পূর্ব ইতিহাস/ব্যক্তিগত তথ্য / Personal history" },
+        { "word": "経歴", "reading": "けいれき", "meaning": "কর্মজীবন/ক্যারিয়ার / Career, Background" }
+      ],
+      "examples": [
+        {
+          "jp": "履歴書を提出する。",
+          "reading": "りれきしょ を ていしゅつ する。",
+          "bn": "জীবনবৃত্তান্ত (সিভি) জমা দেওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1255,
+      "kanji": "暦",
+      "meaning": "ক্যালেন্ডার, বর্ষপঞ্জি",
+      "meaningEn": "Calendar, Almanac",
+      "kunyomi": "こよみ",
+      "onyomi": "レキ",
+      "mnemonic": "সূর্য ও সময় হিসাব করে তৈরি ক্যালেন্ডার।",
+      "note": "খ্রিস্টাব্দ (西暦) বা ষাট বছর পূর্তি (還暦) বোঝাতে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "西暦", "reading": "せいれき", "meaning": "খ্রিস্টাব্দ/ঈসায়ী সাল / Common Era, AD" },
+        { "word": "還暦", "reading": "かんれき", "meaning": "৬০ বছর বয়সে পদার্পণ उत्सव / Sixtieth birthday" }
+      ],
+      "examples": [
+        {
+          "jp": "西暦2000年に生まれた。",
+          "reading": "せいれき にせんねん に うまれた。",
+          "bn": "২০০০ খ্রিস্টাব্দে জন্মগ্রহণ করেছিলাম।"
+        }
+      ]
+    },
+    {
+      "id": 1256,
+      "kanji": "県",
+      "meaning": "জেলা, প্রশাসনিক অঞ্চল",
+      "meaningEn": "Prefecture",
+      "kunyomi": "",
+      "onyomi": "ケン",
+      "mnemonic": "দেশের নির্দিষ্ট প্রশাসনিক বিভাগ।",
+      "note": "প্রাদেশিক প্রশাসনিক দপ্তর (県庁) বা প্রশাসনিক অঞ্চলসমূহ (都道府県) বোঝায়।",
+      "vocabulary": [
+        { "word": "県庁", "reading": "けんちょう", "meaning": "প্রাদেশিক প্রশাসনিক কার্যালয় / Prefectural office" },
+        { "word": "都道府県", "reading": "とどうふけん", "meaning": "জাপানের প্রশাসনিক অঞ্চলসমূহ / Prefectures of Japan" }
+      ],
+      "examples": [
+        {
+          "jp": "県庁に書類を出しに行く。",
+          "reading": "けんちょう に しょるい を だし に いく。",
+          "bn": "প্রাদেশিক দপ্তরে কাগজপত্র জমা দিতে যাওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1257,
+      "kanji": "懸",
+      "meaning": "ঝুলানো, প্রাণপণ চেষ্টা",
+      "meaningEn": "Suspend, Hang, Offer",
+      "kunyomi": "か・ける、か・かる",
+      "onyomi": "ケン、ケ",
+      "mnemonic": "মন প্রাণ ঝুলিয়ে দিয়ে কঠোর পরিশ্রম করা।",
+      "note": "প্রাণপণ/কঠোর (懸命な), পুরস্কারের ঘোষণা (懸賞), বা আশঙ্কা (懸念) বোঝায়।",
+      "vocabulary": [
+        { "word": "懸命な", "reading": "けんめいな", "meaning": "প্রাণপণ/কঠোর / Eager, Try very hard" },
+        { "word": "懸賞", "reading": "けんしょう", "meaning": "পুরস্কার/উপহারের ঘোষণা / Prize contest" },
+        { "word": "懸念", "reading": "けねん", "meaning": "আশঙ্কা/চিন্তা / Concern, Fear" }
+      ],
+      "examples": [
+        {
+          "jp": "将来についての懸念を抱く。",
+          "reading": "しょうらい について の けねん を いだく。",
+          "bn": "ভবিষ্যৎ নিয়ে আশঙ্কা লালন করা।"
+        }
+      ]
+    },
+    {
+      "id": 1258,
+      "kanji": "表",
+      "meaning": "পৃষ্ঠভাগ, প্রকাশ করা, তালিকা",
+      "meaningEn": "Surface, Express, Chart",
+      "kunyomi": "おもて、あらわ・す",
+      "onyomi": "ヒョウ",
+      "mnemonic": "বাইরের উপরিভাগ বা দৃশ্যমান তালিকা।",
+      "note": "সময়সূচি (時刻表) বা পদত্যাগপত্র (辞表) বোঝায়।",
+      "vocabulary": [
+        { "word": "時刻表", "reading": "じこくひょう", "meaning": "সময়সূচি / Timetable" },
+        { "word": "辞表", "reading": "じひょう", "meaning": "পদত্যাগপত্র / Letter of resignation" }
+      ],
+      "examples": [
+        {
+          "jp": "バスの時刻表を確認する。",
+          "reading": "ばす の じこくひょう を かくにん する。",
+          "bn": "বাসের সময়সূচি পরীক্ষা করা।"
+        }
+      ]
+    },
+    {
+      "id": 1259,
+      "kanji": "俵",
+      "meaning": "বস্তা, খড়ের চট",
+      "meaningEn": "Straw bag, Bale",
+      "kunyomi": "たわら",
+      "onyomi": "ヒョウ",
+      "mnemonic": "চাল বা শস্য রাখার জন্য বোনা খড়ের বস্তা।",
+      "note": "সুমো কুস্তির মঞ্চের সীমারেখা (土俵) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "土俵", "reading": "どひょう", "meaning": "সুমো কুস্তির রিং/মঞ্চ / Sumo ring" }
+      ],
+      "examples": [
+        {
+          "jp": "力士が土俵に上がる。",
+          "reading": "りきし が どひょう に あがる。",
+          "bn": "সুমো কুস্তিগীর রিঙে প্রবেশ করেন।"
+        }
+      ]
+    },
+    {
+      "id": 1260,
+      "kanji": "輸",
+      "meaning": "পরিবহন, রোপণ",
+      "meaningEn": "Transport, Send",
+      "kunyomi": "",
+      "onyomi": "ユ",
+      "mnemonic": "যানবাহন দিয়ে এক স্থান থেকে অন্য স্থানে পণ্য পাঠানো।",
+      "note": "আমদানি-রপ্তানি (輸出入) বা পরিবহন (運輸) বোঝায়।",
+      "vocabulary": [
+        { "word": "輸出入", "reading": "ゆしゅつにゅう", "meaning": "আমদানি ও রপ্তানি / Export and Import" },
+        { "word": "運輸", "reading": "うんゆ", "meaning": "পরিবহন / Transportation" }
+      ],
+      "examples": [
+        {
+          "jp": "貿易会社で輸出入の業務を行う。",
+          "reading": "ぼうえきがいしゃ で ゆしゅつにゅう の ぎょうむ を おこなう。",
+          "bn": "ট্রেডিং কোম্পানিতে আমদানি-রপ্তানির কাজ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1261,
+      "kanji": "愉",
+      "meaning": "আনন্দদায়ক, সুখকর",
+      "meaningEn": "Pleasant, Delightful",
+      "kunyomi": "たの・しい",
+      "onyomi": "ユ",
+      "mnemonic": "মন থেকে আনন্দ ও প্রফুল্লতা অনুভব করা।",
+      "note": "আনন্দদায়ক/সুখকর (愉快な) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "愉快な", "reading": "ゆかいな", "meaning": "আনন্দদায়ক/মজার / Pleasant, Cheerful" }
+      ],
+      "examples": [
+        {
+          "jp": "愉快な仲間たちと話す。",
+          "reading": "ゆかいな なかまたち と はなす。",
+          "bn": "মজার সঙ্গীদের সাথে গল্প করা।"
+        }
+      ]
+    },
+    {
+      "id": 1262,
+      "kanji": "癒",
+      "meaning": "রোগমুক্তি, নিরাময়",
+      "meaningEn": "Heal, Cure",
+      "kunyomi": "い・やす、い・える",
+      "onyomi": "ユ",
+      "mnemonic": "অসুস্থতা বা কষ্ট থেকে মুক্তি ও সুস্থতা।",
+      "note": "চিকিৎসা/রোগমুক্তি (治癒) বা জোড়া লাগা/সংলগ্ন হওয়া (癒着) বোঝায়।",
+      "vocabulary": [
+        { "word": "治癒", "reading": "ちゆ", "meaning": "আরোগ্য/রোগমুক্তি / Healing, Cure" },
+        { "word": "癒着", "reading": "ゆちゃく", "meaning": "সংলগ্নতা/অনৈতিক আঁতাত / Adhesion, Collusion" }
+      ],
+      "examples": [
+        {
+          "jp": "傷が完全に治癒する。",
+          "reading": "きず が かんぜんに ちゆ する。",
+          "bn": "ক্ষত সম্পূর্ণরূপে আরোগ্য লাভ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1263,
+      "kanji": "諭",
+      "meaning": "উপদেশ দেওয়া, বুঝানো",
+      "meaningEn": "Admonish, Instruct",
+      "kunyomi": "さと・す",
+      "onyomi": "ユ",
+      "mnemonic": "কথার মাধ্যমে কাউকে ভালো নীতি বা উপদেশ দেওয়া।",
+      "note": "ধর্মীয়/নৈতিক শিক্ষা (教諭) বোঝায়।",
+      "vocabulary": [
+        { "word": "教諭", "reading": "きょうゆ", "meaning": "শিক্ষক/প্রশিক্ষক / Teacher, Instructor" }
+      ],
+      "examples": [
+        {
+          "jp": "小学校の教諭として働く。",
+          "reading": "しょうがっこう の きょうゆ として はたらく。",
+          "bn": "প্রাথমিক বিদ্যালয়ের শিক্ষক হিসেবে কাজ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1264,
+      "kanji": "倉",
+      "meaning": "গুদাম, ভাঁড়ার",
+      "meaningEn": "Storehouse, Warehouse",
+      "kunyomi": "くら",
+      "onyomi": "ソウ",
+      "mnemonic": "পণ্য ও শস্য নিরাপদে সংরক্ষণ করার স্থান।",
+      "note": "পণ্যগার/গুদাম (倉庫) বোঝায়।",
+      "vocabulary": [
+        { "word": "倉庫", "reading": "そうこ", "meaning": "গুদাম/পণ্যগার / Warehouse, Storehouse" }
+      ],
+      "examples": [
+        {
+          "jp": "荷物を倉庫にしまう。",
+          "reading": "にもつ を そうこ に しまう。",
+          "bn": "পণ্য গুদামে জমা রাখা।"
+        }
+      ]
+    },
+    {
+      "id": 1265,
+      "kanji": "創",
+      "meaning": "সৃষ্টি করা, সূচনা",
+      "meaningEn": "Create, Establish",
+      "kunyomi": "つく・る",
+      "onyomi": "ソウ",
+      "mnemonic": "নতুন কিছু ধারালো উপায়ে গড়ে তোলা।",
+      "note": "সৃজনশীল কাজ (創作) বা প্রতিষ্ঠান প্রতিষ্ঠা (創立) বোঝায়।",
+      "vocabulary": [
+        { "word": "創作", "reading": "そうさく", "meaning": "সৃষ্টি/রচনা / Creation, Production" },
+        { "word": "創立", "reading": "そうりつ", "meaning": "প্রতিষ্ঠা করা / Founding, Establishment" }
+      ],
+      "examples": [
+        {
+          "jp": "会社を創立する。",
+          "reading": "かいしゃ を そうりつ する。",
+          "bn": "একটি কোম্পানি প্রতিষ্ঠা করা।"
+        }
+      ]
+    }
+  ]
+}

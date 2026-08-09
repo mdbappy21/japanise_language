@@ -1,0 +1,231 @@
+{
+  "id": 3,
+  "lesson": 2,
+  "title": "Day 3 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "プラットホームがこんざつしている",
+      "kanji": "ホームが混雑している",
+      "romaji": "purattohōmu ga konzatsu shite iru",
+      "english": "The platform is crowded",
+      "bangla": "জনাকীর্ণ প্ল্যাটফর্ম"
+    },
+    {
+      "id": 2,
+      "jp": "はくせん／きいろいせんのうちがわにさがる",
+      "kanji": "白線／黄色い線の内側に下がる",
+      "romaji": "hakusen / kiiroi sen no uchigawa ni sagaru",
+      "english": "Stand back at the white/yellow line",
+      "bangla": "সাদা/ হলুদ দাগের ভিতর থাকা"
+    },
+    {
+      "id": 3,
+      "jp": "そとがわ",
+      "kanji": "外側",
+      "romaji": "sotogawa",
+      "english": "Outside",
+      "bangla": "বাহির দিক"
+    },
+    {
+      "id": 4,
+      "jp": "とっきゅうがつつうかする",
+      "kanji": "特急が通過する",
+      "romaji": "tokkyū ga tsūka suru",
+      "english": "The super express train doesn't stop here",
+      "bangla": "সুপার এক্সপ্রেস ট্রেন এখানে থামবে না"
+    },
+    {
+      "id": 5,
+      "jp": "じょうしゃする",
+      "kanji": "乗車する",
+      "romaji": "jōsha suru",
+      "english": "Get on the train",
+      "bangla": "ট্রেনে ওঠা"
+    },
+    {
+      "id": 6,
+      "jp": "げしゃする",
+      "kanji": "下車する",
+      "romaji": "gesha suru",
+      "english": "Get off the train",
+      "bangla": "ট্রেন থেকে নামা"
+    },
+    {
+      "id": 7,
+      "jp": "はっしゃする",
+      "kanji": "発車する",
+      "romaji": "hassha suru",
+      "english": "Leave",
+      "bangla": "ট্রেন ছেড়ে যাওয়া/ত্যাগ করা"
+    },
+    {
+      "id": 8,
+      "jp": "でんしゃのなかはがらがらだ／からっぽだ",
+      "kanji": "電車の中はガラガラだ／からっぽだ",
+      "romaji": "densha no naka wa garagara da / karappo da",
+      "english": "The train is empty",
+      "bangla": "ট্রেনের ভিতর খালি"
+    },
+    {
+      "id": 9,
+      "jp": "まんいんでんしゃでつうきんする",
+      "kanji": "満員電車で通勤する",
+      "romaji": "man'in densha de tsūkin suru",
+      "english": "Commute in a packed train",
+      "bangla": "জনাকীর্ণ ট্রেনে যাতায়াত করা"
+    },
+    {
+      "id": 10,
+      "jp": "でんしゃがゆれる",
+      "kanji": "電車が揺れる",
+      "romaji": "densha ga yureru",
+      "english": "The train joggles",
+      "bangla": "ট্রেনের ঝাঁকুনি"
+    },
+    {
+      "id": 11,
+      "jp": "しはつでんしゃ",
+      "kanji": "始発電車",
+      "romaji": "shihatsu densha",
+      "english": "The first train of the day",
+      "bangla": "দিনের প্রথম ট্রেন"
+    },
+    {
+      "id": 12,
+      "jp": "しゅうでん",
+      "kanji": "終電",
+      "romaji": "shūden",
+      "english": "The last train of the day",
+      "bangla": "দিনের শেষ ট্রেন"
+    },
+    {
+      "id": 13,
+      "jp": "しはつえきからのぼる",
+      "kanji": "始発駅から乗る",
+      "romaji": "shihatsu eki kara noru",
+      "english": "Get on a train at the point of origin",
+      "bangla": "প্রথমে স্টেশন থেকে চড়া"
+    },
+    {
+      "id": 14,
+      "jp": "しゅうてんでおりる",
+      "kanji": "終点で降りる",
+      "romaji": "shūten de oriru",
+      "english": "Get off at the last station",
+      "bangla": "সর্ব শেষ স্টেশনে নামা"
+    },
+    {
+      "id": 15,
+      "jp": "きゅうこうからかくえきていしゃにのりかえる",
+      "kanji": "急行から各駅停車に乗り換える",
+      "romaji": "kyūkō kara kakueki teisha ni norikaeru",
+      "english": "Change from an express train to a local train",
+      "bangla": "এক্সপ্রেস ট্রেন পরিবর্তন করে সাধারণ ট্রেনে চড়া"
+    },
+    {
+      "id": 16,
+      "jp": "のりかえ",
+      "kanji": "乗り換え",
+      "romaji": "norikae",
+      "english": "Change trains",
+      "bangla": "ট্রেন পরিবর্তন"
+    },
+    {
+      "id": 17,
+      "jp": "のおくれる",
+      "kanji": "乗り遅れる",
+      "romaji": "nookureru",
+      "english": "Miss the train",
+      "bangla": "ট্রেনে চড়তে না পারা / মিস করা"
+    },
+    {
+      "id": 18,
+      "jp": "のりすごす",
+      "kanji": "乗り過ごす",
+      "romaji": "norisugosu",
+      "english": "Miss the stop",
+      "bangla": "নির্ধারিত স্টেশনে নামতে না পারা"
+    },
+    {
+      "id": 19,
+      "jp": "のりこす",
+      "kanji": "乗り越す",
+      "romaji": "norikosu",
+      "english": "Pass my station",
+      "bangla": "নিজ স্টেশন পার হয়ে যাওয়া"
+    },
+    {
+      "id": 20,
+      "jp": "のりこし",
+      "kanji": "乗り越し",
+      "romaji": "norikoshi",
+      "english": "Travelling beyond the destination on one's ticket",
+      "bangla": "এক টিকিটে গন্তব্যের বেশি ভ্রমণ"
+    },
+    {
+      "id": 21,
+      "jp": "うんちんをせいさんする",
+      "kanji": "運賃を精算する",
+      "romaji": "unchin o seisan suru",
+      "english": "Adjust the fare",
+      "bangla": "ভাড়া সমন্বয় করা"
+    },
+    {
+      "id": 22,
+      "jp": "しゃしょうがないあいなうそすをする",
+      "kanji": "車掌が車内アナウンスをする",
+      "romaji": "shashō ga shanai anaunsu o suru",
+      "english": "The conductor makes an announcement to the passengers",
+      "bangla": "কনডাক্টির যাত্রীদের উদ্দেশ্যে একটি ঘোষণা দেয়"
+    },
+    {
+      "id": 23,
+      "jp": "けいたいでんわのしようをひかえる",
+      "kanji": "携帯電話の使用を控える",
+      "romaji": "keitai denwa no shiyō ohikaeru",
+      "english": "Refrain from using a cell phone",
+      "bangla": "মোবাইল ফোন ব্যবহার থেকে বিরত থাকা"
+    },
+    {
+      "id": 24,
+      "jp": "おとしよりやからだのふじゆうなひとにせきをゆずる",
+      "kanji": "お年寄りや体の不自由な人に席を譲る",
+      "romaji": "otoshiyori ya karada no fujiyū na hito ni seki o yuzuru",
+      "english": "Give a seat to an elderly person",
+      "bangla": "বয়স্ক ব্যক্তিকে সিট দেওয়া"
+    },
+    {
+      "id": 25,
+      "jp": "ゆうせんせき",
+      "kanji": "優先席",
+      "romaji": "yūsenseki",
+      "english": "A priority seat",
+      "bangla": "অগ্রাধিকার আসন"
+    },
+    {
+      "id": 26,
+      "jp": "からだのふじゆうなひと",
+      "kanji": "体の不自由な人",
+      "romaji": "karada no fujiyū na hito",
+      "english": "A physically handicapped person",
+      "bangla": "প্রতিবন্ধী মানুষ"
+    },
+    {
+      "id": 27,
+      "jp": "ちかんにあう",
+      "kanji": "痴漢にあう",
+      "romaji": "chikan ni au",
+      "english": "Be sexually harassed",
+      "bangla": "শ্লীলতাহানির শিকার হওয়া"
+    },
+    {
+      "id": 28,
+      "jp": "えきのばいてん",
+      "kanji": "駅の売店",
+      "romaji": "eki no baiten",
+      "english": "A station kisok",
+      "bangla": "স্টেশনের দোকান"
+    }
+  ]
+}

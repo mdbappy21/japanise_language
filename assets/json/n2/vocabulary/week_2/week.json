@@ -1,0 +1,39 @@
+{
+  "week": 2,
+  "title": "Week 2",
+  "theme": "交通・銀行",
+  "themeEn": "Transportation & Banking",
+  "themeBn": "যাতায়াত ও ব্যাংকিং",
+  "days": [
+    {
+      "day": 1,
+      "title": "Day 1",
+      "file": "day_01.json"
+    },
+    {
+      "day": 2,
+      "title": "Day 2",
+      "file": "day_02.json"
+    },
+    {
+      "day": 3,
+      "title": "Day 3",
+      "file": "day_03.json"
+    },
+    {
+      "day": 4,
+      "title": "Day 4",
+      "file": "day_04.json"
+    },
+    {
+      "day": 5,
+      "title": "Day 5",
+      "file": "day_05.json"
+    },
+    {
+      "day": 6,
+      "title": "Day 6",
+      "file": "day_06.json"
+    }
+  ]
+}

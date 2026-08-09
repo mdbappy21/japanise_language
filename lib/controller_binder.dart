@@ -46,7 +46,6 @@ class ControllerBinder extends Bindings {
     Get.lazyPut(() => KanjiDayController(Get.find()),fenix: true);
 
     Get.lazyPut<VocabularyRepository>(() => VocabularyRepository((Get.find())),fenix: true);
-
     Get.lazyPut<VocabularyController>(() => VocabularyController(Get.find<VocabularyRepository>()),fenix: true);
 
     Get.lazyPut(() => GrammarRepository(Get.find<AssetService>()),fenix: true);

@@ -1,0 +1,255 @@
+{
+  "id": 10,
+  "lesson": 10,
+  "title": "Day 4 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "レストランでバイト／アルバイト",
+      "kanji": "レストランでバイト／アルバイト",
+      "romaji": "resutoran de baito / arubaito",
+      "english": "Work part-time at a restaurant",
+      "bangla": "হোটেলে পার্ট টাইম কাজ করি"
+    },
+    {
+      "id": 2,
+      "jp": "こうじょうでパート",
+      "kanji": "工場でパート",
+      "romaji": "kōjō de pāto",
+      "english": "Work part-time at a factory",
+      "bangla": "কারখানার পার্ট-টাইম কাজ করি"
+    },
+    {
+      "id": 3,
+      "jp": "コンビニのていん",
+      "kanji": "コンビニの店員",
+      "romaji": "konbini no tein",
+      "english": "Convenient store staff",
+      "bangla": "সুপারশপের কাজ করি"
+    },
+    {
+      "id": 4,
+      "jp": "えいかいわこうし",
+      "kanji": "英会話講師",
+      "romaji": "eikaiwa kōshi",
+      "english": "An English teacher",
+      "bangla": "ইংরেজি শিক্ষক"
+    },
+    {
+      "id": 5,
+      "jp": "ほんやくのしごと",
+      "kanji": "翻訳の仕事",
+      "romaji": "hon'yaku no shigoto",
+      "english": "Work as a translator",
+      "bangla": "অনুবাদকের কাজ করি"
+    },
+    {
+      "id": 6,
+      "jp": "ほんやくする",
+      "kanji": "翻訳する",
+      "romaji": "hon'yaku suru",
+      "english": "Translate",
+      "bangla": "অনুবাদ করা"
+    },
+    {
+      "id": 7,
+      "jp": "つうやくのしごと",
+      "kanji": "通訳の仕事",
+      "romaji": "tsūyaku no shigoto",
+      "english": "Work as an interpreter",
+      "bangla": "দোভাষীর কাজ করি"
+    },
+    {
+      "id": 8,
+      "jp": "つうやくする",
+      "kanji": "通訳する",
+      "romaji": "tsūyaku suru",
+      "english": "Interpret",
+      "bangla": "অনুবাদ করা"
+    },
+    {
+      "id": 9,
+      "jp": "じむのてつだい",
+      "kanji": "事務の手伝い",
+      "romaji": "jimu no tetsudai",
+      "english": "Office assistant",
+      "bangla": "অফিস সহকারির কাজ করি"
+    },
+    {
+      "id": 10,
+      "jp": "ホームヘルパー",
+      "kanji": "ホームヘルパー",
+      "romaji": "hōmuherupā",
+      "english": "Helper in the house",
+      "bangla": "বাড়ির কাজের সহকারী"
+    },
+    {
+      "id": 11,
+      "jp": "しごとをさがす",
+      "kanji": "仕事を探す",
+      "romaji": "shigoto o sagasu",
+      "english": "Look for a job",
+      "bangla": "কাজ খোঁজা"
+    },
+    {
+      "id": 12,
+      "jp": "りれきしょをかく",
+      "kanji": "履歴書を書く",
+      "romaji": "rirekisho o kaku",
+      "english": "Write a CV",
+      "bangla": "বায়োডাটা লেখা"
+    },
+    {
+      "id": 13,
+      "jp": "めんせつをする",
+      "kanji": "面接をする",
+      "romaji": "mensetsu o suru",
+      "english": "Have an interview",
+      "bangla": "সাক্ষাৎকার দেওয়া"
+    },
+    {
+      "id": 14,
+      "jp": "ホテルのじゅうぎょういん",
+      "kanji": "ホテルの従業員",
+      "romaji": "hoteru no jūgyōin",
+      "english": "A hotel worker",
+      "bangla": "হোটেলের কর্মচারী"
+    },
+    {
+      "id": 15,
+      "jp": "しごとなかま",
+      "kanji": "仕事仲間",
+      "romaji": "shigoto nakama",
+      "english": "Colleague",
+      "bangla": "সহকর্মী"
+    },
+    {
+      "id": 16,
+      "jp": "きゅうりょう",
+      "kanji": "給料",
+      "romaji": "kyūryō",
+      "english": "Wage",
+      "bangla": "বেতন"
+    },
+    {
+      "id": 17,
+      "jp": "じきゅう１２００えん",
+      "kanji": "時給1200円",
+      "romaji": "jikyū sen-ni-hyaku en",
+      "english": "1200 yen an hour",
+      "bangla": "প্রতি ঘণ্টা ১২০০ ইয়েন"
+    },
+    {
+      "id": 18,
+      "jp": "ボーナス",
+      "kanji": "ボーナス",
+      "romaji": "bōnasu",
+      "english": "Bonus",
+      "bangla": "বোনাস"
+    },
+    {
+      "id": 19,
+      "jp": "こうつうひがでる",
+      "kanji": "交通費が出る",
+      "romaji": "kōtsūhi ga deru",
+      "english": "Be paid transportation fees",
+      "bangla": "যাতায়াত ভাড়া দেওয়া"
+    },
+    {
+      "id": 20,
+      "jp": "きんむじかん",
+      "kanji": "勤務時間",
+      "romaji": "kinmu jikan",
+      "english": "Works hour",
+      "bangla": "কাজের ঘন্টা"
+    },
+    {
+      "id": 21,
+      "jp": "やとう",
+      "kanji": "雇う",
+      "romaji": "yatou",
+      "english": "Hired",
+      "bangla": "কাউকে কাজে নেওয়া"
+    },
+    {
+      "id": 22,
+      "jp": "やとわれる",
+      "kanji": "雇われる",
+      "romaji": "yatowareru",
+      "english": "Be hired",
+      "bangla": "কাজে নেওয়া হয়েছে"
+    },
+    {
+      "id": 23,
+      "jp": "きつい／つらいしごと",
+      "kanji": "きつい／つらい仕事",
+      "romaji": "kitsui / tsurai shigoto",
+      "english": "Hard work",
+      "bangla": "কঠিন কাজ"
+    },
+    {
+      "id": 24,
+      "jp": "おかねをかせぐ",
+      "kanji": "お金を稼ぐ",
+      "romaji": "okane o kasegu",
+      "english": "Make money",
+      "bangla": "অর্থ উপার্জন করা"
+    },
+    {
+      "id": 25,
+      "jp": "おかねをもうける",
+      "kanji": "お金を儲ける",
+      "romaji": "okane o mōkeru",
+      "english": "Make a lot of money",
+      "bangla": "অনেক অর্থ উপার্জন করা"
+    },
+    {
+      "id": 26,
+      "jp": "おかねがもうかる",
+      "kanji": "お金が儲かる",
+      "romaji": "okane ga mōkaru",
+      "english": "Make money",
+      "bangla": "অনেক অর্থ জমা আছে"
+    },
+    {
+      "id": 27,
+      "jp": "しごとをすすすめる／すませる",
+      "kanji": "仕事を進める／済ませる",
+      "romaji": "shigoto o susumeru / sumaseru",
+      "english": "Finish the work",
+      "bangla": "কাজ শেষ করা"
+    },
+    {
+      "id": 28,
+      "jp": "しごとをなまける",
+      "kanji": "仕事を怠ける",
+      "romaji": "shigoto o namakeru",
+      "english": "Be lazy in your work",
+      "bangla": "কাজে অলসতা করা"
+    },
+    {
+      "id": 29,
+      "jp": "なまけもの",
+      "kanji": "怠け者",
+      "romaji": "namakemono",
+      "english": "Lazy person",
+      "bangla": "অলস ব্যক্তি"
+    },
+    {
+      "id": 30,
+      "jp": "はたらきもの",
+      "kanji": "働き者",
+      "romaji": "hatarakimono",
+      "english": "Hardworking person",
+      "bangla": "কর্মঠ ব্যক্তি"
+    },
+    {
+      "id": 31,
+      "jp": "くびになる／やめさせられる",
+      "kanji": "首になる／辞めさせられる",
+      "romaji": "kubi ni naru / yamesaseraru",
+      "english": "Be fired",
+      "bangla": "কাজ থেকে বহিষ্কার হওয়া"
+    }
+  ]
+}

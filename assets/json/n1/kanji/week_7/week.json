@@ -1,0 +1,78 @@
+{
+  "week": 7,
+  "title": "Week 7",
+  "theme": "漢字・語彙・表現",
+  "themeEn": "Kanji, Vocabulary and Expressions",
+  "themeBn": "কানজি, শব্দভাণ্ডার ও অভিব্যক্তি",
+  "jlptLevel": "N1",
+  "totalDays": 6,
+  "totalKanji": 179,
+  "days": [
+    {
+      "lessonId": 115,
+      "day": 1,
+      "title": "困る・原因・囚人",
+      "titleEn": "Confusing Similar Kanji",
+      "titleBn": "সদৃশ কানজি বা দেখতে একইরকম শব্দসমূহ",
+      "kanjiStart": 2699,
+      "kanjiEnd": 2734,
+      "kanjiCount": 36,
+      "file": "week_7/day_01.json"
+    },
+    {
+      "lessonId": 116,
+      "day": 2,
+      "title": "隠れる・穏やか",
+      "titleEn": "Confusing Similar Kanji",
+      "titleBn": "সদৃশ কানজি বা দেখতে একইরকম শব্দসমূহ",
+      "kanjiStart": 2735,
+      "kanjiEnd": 2761,
+      "kanjiCount": 27,
+      "file": "week_7/day_02.json"
+    },
+    {
+      "lessonId": 117,
+      "day": 3,
+      "title": "再検査・再編成",
+      "titleEn": "Prefixes in Kanji",
+      "titleBn": "কানজির উপসর্গ বা পূর্বপদসমূহ",
+      "kanjiStart": 2762,
+      "kanjiEnd": 2793,
+      "kanjiCount": 32,
+      "file": "week_7/day_03.json"
+    },
+    {
+      "lessonId": 118,
+      "day": 4,
+      "title": "選挙権・著作権",
+      "titleEn": "Suffixes in Kanji",
+      "titleBn": "কানজির প্রত্যয় বা পরপদসমূহ",
+      "kanjiStart": 2794,
+      "kanjiEnd": 2814,
+      "kanjiCount": 21,
+      "file": "week_7/day_04.json"
+    },
+    {
+      "lessonId": 119,
+      "day": 5,
+      "title": "1羽・1個・1軒",
+      "titleEn": "Counters in Kanji",
+      "titleBn": "কানজির গণনাকারী এককসমূহ",
+      "kanjiStart": 2815,
+      "kanjiEnd": 2844,
+      "kanjiCount": 30,
+      "file": "week_7/day_05.json"
+    },
+    {
+      "lessonId": 37,
+      "day": 6,
+      "title": "Day 6",
+      "titleEn": "Learning On-yomi and Kun-yomi Together",
+      "titleBn": "অন-ইয়মি এবং কুন-ইয়মি একসাথে শেখা",
+      "kanjiStart": 2845,
+      "kanjiEnd": 2877,
+      "kanjiCount": 33,
+      "file": "week_7/day_06.json"
+    }
+  ]
+}

@@ -1,0 +1,690 @@
+{
+  "lessonId": 83,
+  "title": "Day 05",
+  "week": 1,
+  "day": 5,
+  "theme": "麻・磨・摩・魔",
+  "themeEn": "Kanji with subtle visual differences 1",
+  "themeBn": "সূক্ষ্ম পার্থক্যযুক্ত কানজি ১",
+  "kanjis": [
+    {
+      "id": 1300,
+      "kanji": "療",
+      "meaning": "চিকিৎসা, আরোগ্য",
+      "meaningEn": "Treatment, Heal",
+      "kunyomi": "",
+      "onyomi": "リョウ",
+      "mnemonic": "অসুস্থতা নিরাময়ের চিকিৎসা ব্যবস্থা।",
+      "note": "চিকিৎসা (治療) বা বিশ্রাম ও সেবা (療養) বোঝায়।",
+      "vocabulary": [
+        { "word": "治療", "reading": "ちりょう", "meaning": "চিকিৎসা / Medical treatment" },
+        { "word": "療養", "reading": "りょうよう", "meaning": "চিকিৎসা ও বিশ্রাম / Medical treatment and recuperation" }
+      ],
+      "examples": [
+        {
+          "jp": "病院で病気の治療を受ける。",
+          "reading": "びょういん で びょうき の ちりょう を うける。",
+          "bn": "হাসপাতালে রোগের চিকিৎসা নেওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1301,
+      "kanji": "僚",
+      "meaning": "সহকর্মী, সহচর",
+      "meaningEn": "Colleague, Companion",
+      "kunyomi": "",
+      "onyomi": "リョウ",
+      "mnemonic": "একই প্রতিষ্ঠানে কাজ করা সহকর্মী।",
+      "note": "সহকর্মী (同僚) বা সরকারি কর্মকর্তা (官僚) বোঝায়。",
+      "vocabulary": [
+        { "word": "同僚", "reading": "どうりょう", "meaning": "সহকর্মী / Colleague" },
+        { "word": "官僚", "reading": "かんりょう", "meaning": "সরকারি কর্মকর্তা / Government official" }
+      ],
+      "examples": [
+        {
+          "jp": "会社の同僚と仕事帰りに食事する。",
+          "reading": "かいしゃ の どうりょう と しごとがえり に しょくじ する。",
+          "bn": "কাজ শেষে কোম্পানির সহকর্মীর সাথে খাবার খাওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1302,
+      "kanji": "寮",
+      "meaning": "ছাত্রাবাস, হোস্টেল",
+      "meaningEn": "Dormitory",
+      "kunyomi": "",
+      "onyomi": "リョウ",
+      "mnemonic": "শিক্ষার্থী বা কর্মীদের যৌথ বসবাসের স্থান।",
+      "note": "ডরমিটরি/হোস্টেল (寮) বোঝায়।",
+      "vocabulary": [
+        { "word": "寮", "reading": "りょう", "meaning": "ছাত্রাবাস/ডরমিটরি / Dormitory" }
+      ],
+      "examples": [
+        {
+          "jp": "大学の寮で生活する。",
+          "reading": "だいがく の りょう で せいかつ する。",
+          "bn": "বিশ্ববিদ্যালয়ের হোস্টেলে বসবাস করা।"
+        }
+      ]
+    },
+    {
+      "id": 1303,
+      "kanji": "麻",
+      "meaning": "পাট, অবশ ভাব",
+      "meaningEn": "Hemp, Paralysis",
+      "kunyomi": "あさ",
+      "onyomi": "マ",
+      "mnemonic": "গাছের আঁশ দিয়ে তৈরি সুতা বা অনুভূতিহীন অবস্থা।",
+      "note": "অ্যানাস্থেসিয়া/অচেতন করা (麻酔) বা মাদক (麻薬) বোঝায়।",
+      "vocabulary": [
+        { "word": "麻酔", "reading": "ますい", "meaning": "অ্যানাস্থেসিয়া/অবেদন / Anesthesia" },
+        { "word": "麻薬", "reading": "まやく", "meaning": "মাদকদ্রব্য / Drug, Narcotic" }
+      ],
+      "examples": [
+        {
+          "jp": "局所麻酔をして手術を行う。",
+          "reading": "きょくしょますい を して しゅじゅつ を おこなう。",
+          "bn": "লোকাল অ্যানাস্থেসিয়া দিয়ে অস্ত্রোপচার করা।"
+        }
+      ]
+    },
+    {
+      "id": 1304,
+      "kanji": "磨",
+      "meaning": "মাজা, পালিশ করা",
+      "meaningEn": "Polish, Brush, Grind",
+      "kunyomi": "みが・く",
+      "onyomi": "マ",
+      "mnemonic": "পাথর বা পৃষ্ঠ ঘষে মসৃণ ও চকচকে করা।",
+      "note": "ঘষে পালিশ করার উপাদান (研磨剤) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "研磨剤", "reading": "けんまざい", "meaning": "ঘষে পরিষ্কার/পালিশ করার পাউডার / Abrasive, Polisher" }
+      ],
+      "examples": [
+        {
+          "jp": "研磨剤を使って金属を磨く。",
+          "reading": "けんまざい を つかって きんぞく を みがく。",
+          "bn": "পালিশিং এজেন্ট ব্যবহার করে ধাতু ঘষে পরিষ্কার করা।"
+        }
+      ]
+    },
+    {
+      "id": 1305,
+      "kanji": "摩",
+      "meaning": "ঘর্ষণ, ঘষা",
+      "meaningEn": "Friction, Rub",
+      "kunyomi": "す・る",
+      "onyomi": "マ",
+      "mnemonic": "হাত দিয়ে ঘষে উত্তাপ বা বাধা তৈরি করা।",
+      "note": "ঘর্ষণ (摩擦) বোঝাতে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "摩擦", "reading": "まさつ", "meaning": "ঘর্ষণ/সংঘর্ষ / Friction" }
+      ],
+      "examples": [
+        {
+          "jp": "摩擦によって熱が発生する。",
+          "reading": "まさつ に よって ねつ が はっせい する。",
+          "bn": "ঘর্ষণের ফলে তাপ উৎপন্ন হয়।"
+        }
+      ]
+    },
+    {
+      "id": 1306,
+      "kanji": "魔",
+      "meaning": "দৈত্য, জাদু, বাধা",
+      "meaningEn": "Demon, Evil spirit, Magic",
+      "kunyomi": "",
+      "onyomi": "マ",
+      "mnemonic": "অদৃশ্য ক্ষমতার ক্ষতিকারক বা জাদুকরী রূপ।",
+      "note": "উপদ্রব/বাধা (邪魔な) বা জাদু (魔法) বোঝায়।",
+      "vocabulary": [
+        { "word": "邪魔な", "reading": "じゃまな", "meaning": "উপদ্রব/বাধা / Nuisance, Obstruction" },
+        { "word": "魔法", "reading": "まほう", "meaning": "জাদু/ম্যাজিক / Magic" }
+      ],
+      "examples": [
+        {
+          "jp": "作業の邪魔をしないようにする。",
+          "reading": "さぎょう の じゃま を しない ように する。",
+          "bn": "কাজে যাতে ব্যাঘাত না ঘটে তা নিশ্চিত করা।"
+        }
+      ]
+    },
+    {
+      "id": 1307,
+      "kanji": "慢",
+      "meaning": "অহংকার, আলস্য",
+      "meaningEn": "Arrogant, Careless",
+      "kunyomi": "",
+      "onyomi": "マン",
+      "mnemonic": "নিজের অর্জনে গর্বিত হওয়া বা আলস্য প্রকাশ।",
+      "note": "অহংকার/গর্ব (自慢) বা সহ্য করা/ধৈর্য (我慢) বোঝায়।",
+      "vocabulary": [
+        { "word": "自慢", "reading": "じまん", "meaning": "অহংকার/গর্ব / Pride, Boasting" },
+        { "word": "我慢", "reading": "がまん", "meaning": "সহ্য করা/ধৈর্য / Patience, Endurance" }
+      ],
+      "examples": [
+        {
+          "jp": "痛みを我慢して耐える。",
+          "reading": "いたみ を がまん して たえる。",
+          "bn": "ব্যথা সহ্য করে ধৈর্য ধরা।"
+        }
+      ]
+    },
+    {
+      "id": 1308,
+      "kanji": "漫",
+      "meaning": "অবিন্যস্ত, কার্টুন",
+      "meaningEn": "Loose, Cartoon, Involuntary",
+      "kunyomi": "",
+      "onyomi": "マン",
+      "mnemonic": "মুক্তভাবে চিন্তাভাবনা বা ছবি আঁকা।",
+      "note": "কমিক্স/কার্টুন (漫画) বা ছড়ানো-ছিটানো/অগোছালো (散漫な) বোঝায়।",
+      "vocabulary": [
+        { "word": "漫画", "reading": "まんが", "meaning": "কমিক্স/কার্টুন / Comics, Manga" },
+        { "word": "散漫な", "reading": "さんまんな", "meaning": "অগোছালো/মনোযোগহীন / Loose, Distracted" }
+      ],
+      "examples": [
+        {
+          "jp": "注意力が散漫になる。",
+          "reading": "ちゅういりょく が さんまん に なる。",
+          "bn": "মনোযোগ বিচ্ছিন্ন বা বিক্ষিপ্ত হওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1309,
+      "kanji": "観",
+      "meaning": "দেখা, দৃষ্টিভঙ্গি",
+      "meaningEn": "Observe, View",
+      "kunyomi": "み・る",
+      "onyomi": "カン",
+      "mnemonic": "মনোযোগ দিয়ে পর্যবেক্ষণ বা দৃষ্টিভঙ্গি তৈরি।",
+      "note": "পর্যবেক্ষণ (観察) বা মূল্যবোধ/জীবনবোধ (価値観) বোঝায়।",
+      "vocabulary": [
+        { "word": "観察", "reading": "かんさつ", "meaning": "পর্যবেক্ষণ / Observation" },
+        { "word": "価値観", "reading": "かちかん", "meaning": "মূল্যবোধ / Values, Sense of values" }
+      ],
+      "examples": [
+        {
+          "jp": "人それぞれ価値観が異なる。",
+          "reading": "ひと それぞれ かちかん が ことなる。",
+          "bn": "একেক মানুষের মূল্যবোধ একেক রকম।"
+        }
+      ]
+    },
+    {
+      "id": 1310,
+      "kanji": "歓",
+      "meaning": "আনন্দ, অভ্যর্থনা",
+      "meaningEn": "Delight, Joy, Welcome",
+      "kunyomi": "",
+      "onyomi": "カン",
+      "mnemonic": "আনন্দে মুখ ফুটে চিৎকার করা।",
+      "note": "স্বাগতম/অভ্যর্থনা (歓迎) বা উল্লাস ধ্বনি (歓声) বোঝায়।",
+      "vocabulary": [
+        { "word": "歓迎", "reading": "かんげい", "meaning": "স্বাগতম/অভ্যর্থনা / Welcome" },
+        { "word": "歓声", "reading": "かんせい", "meaning": "আনন্দের চিৎকার/উল্লাস / Cheer, Joyful shout" }
+      ],
+      "examples": [
+        {
+          "jp": "新メンバーを心から歓迎する。",
+          "reading": "しんめんばー を こころ から かんげい する。",
+          "bn": "নতুন সদস্যকে আন্তরিকভাবে স্বাগত জানানো।"
+        }
+      ]
+    },
+    {
+      "id": 1311,
+      "kanji": "勧",
+      "meaning": "উৎসাহিত করা, পরামর্শ দেওয়া",
+      "meaningEn": "Persuade, Recommend",
+      "kunyomi": "すす・める",
+      "onyomi": "カン",
+      "mnemonic": "কাউকে ভালো কাজে উৎসাহিত বা পরামর্শ দেওয়া।",
+      "note": "আমন্ত্রণ/আহ্বান (勧誘) বা আনুষ্ঠানিক পরমর্শ (勧告) বোঝায়।",
+      "vocabulary": [
+        { "word": "勧誘", "reading": "かんゆう", "meaning": "উৎসাহিত করা/আহ্বান / Invitation, Solicitation" },
+        { "word": "勧告", "reading": "かんこく", "meaning": "উপদেশ/পরামর্শ / Recommendation, Advice" }
+      ],
+      "examples": [
+        {
+          "jp": "サークルの勧誘を受ける。",
+          "reading": "さーくる の かんゆう を うける。",
+          "bn": "ক্লাবে যোগদানের আমন্ত্রণ পাওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1212,
+      "kanji": "譲",
+      "meaning": "হস্তান্তর, ছাড় দেওয়া",
+      "meaningEn": "Transfer, Concede",
+      "kunyomi": "ゆず・る",
+      "onyomi": "ジョウ",
+      "mnemonic": "কথার মাধ্যমে অন্যের অধিকার মেনে নিয়ে ছাড় দেওয়া।",
+      "note": "হস্তান্তর (譲渡) বা আপস/ছাড় (譲歩) বোঝায়।",
+      "vocabulary": [
+        { "word": "譲渡", "reading": "じょうと", "meaning": "হস্তান্তর/মালিকানা দান / Transfer, Assignment" },
+        { "word": "譲歩", "reading": "じょうほ", "meaning": "আপস/ছাড় দেওয়া / Concession, Compromise" }
+      ],
+      "examples": [
+        {
+          "jp": "お互いに譲歩して解決策を探す。",
+          "reading": "おたがいに じょうほ して かいけつさく を さがす。",
+          "bn": "উভয়ে ছাড় দিয়ে সমাধানের পথ খোঁজা।"
+        }
+      ]
+    },
+    {
+      "id": 1313,
+      "kanji": "嬢",
+      "meaning": "মেয়ে, তরুণী",
+      "meaningEn": "Young lady, Daughter",
+      "kunyomi": "",
+      "onyomi": "ジョウ",
+      "mnemonic": "সম্মানীয় সম্ভ্রান্ত পরিবারের কন্যা।",
+      "note": "অভিজাত পরিবারের তরুণী (お嬢さん) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "お嬢さん", "reading": "おじょうさん", "meaning": "তরুণী/কন্যা / Young lady" }
+      ],
+      "examples": [
+        {
+          "jp": "社長のお嬢さんにお会いする。",
+          "reading": "しゃちょう の おじょうさん に おあい する。",
+          "bn": "কোম্পানির প্রেসিডেন্টের কন্যার সাথে সাক্ষাৎ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1314,
+      "kanji": "壌",
+      "meaning": "মাটি, উর্বর জমি",
+      "meaningEn": "Soil, Earth",
+      "kunyomi": "",
+      "onyomi": "ジョウ",
+      "mnemonic": "ফসল উৎপাদনের উপযোগী মাটি।",
+      "note": "মাটি/মৃত্তিকা (土壤) বোঝাতে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "土壤", "reading": "どじょう", "meaning": "মাটি/মৃত্তিকা / Soil" }
+      ],
+      "examples": [
+        {
+          "jp": "肥沃な土壤で野菜を育てる。",
+          "reading": "ひよく な どじょう で やさい を そだてげる。",
+          "bn": "উর্বর মাটিতে শাকসবজি চাষ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1315,
+      "kanji": "醸",
+      "meaning": "মদ তৈরি, গাঁাজন",
+      "meaningEn": "Brew, Ferment",
+      "kunyomi": "かも・す",
+      "onyomi": "ジョウ",
+      "mnemonic": "পাত্রে শস্য পচিয়ে সুরা তৈরি করা।",
+      "note": "মদ প্রস্তুত করা (醸造) বোঝায়।",
+      "vocabulary": [
+        { "word": "醸造", "reading": "じょうぞう", "meaning": "মদ প্রস্তুত/গাঁজন / Brewing, Fermentation" }
+      ],
+      "examples": [
+        {
+          "jp": "伝統的な方法で酒を醸造する。",
+          "reading": "でんとうてき な ほうほう で さけ を じょうぞう する。",
+          "bn": "ঐতিহ্যবাহী পদ্ধতিতে মদ তৈরি করা।"
+        }
+      ]
+    },
+    {
+      "id": 1316,
+      "kanji": "組",
+      "meaning": "সংগঠন, দল, একত্র করা",
+      "meaningEn": "Assemble, Group, Team",
+      "kunyomi": "く・む、くみ",
+      "onyomi": "ソ",
+      "mnemonic": "সুতা পেঁচিয়ে বা অংশগুলো মিলিয়ে গ্রুপ করা।",
+      "note": "সংগঠন (組織) বা মন্ত্রিসভা গঠন (組閣) বোঝায়।",
+      "vocabulary": [
+        { "word": "組織", "reading": "そしき", "meaning": "সংগঠন/কাঠামো / Organization" },
+        { "word": "組閣", "reading": "そかく", "meaning": "মন্ত্রিসভা গঠন / Cabinet formation" }
+      ],
+      "examples": [
+        {
+          "jp": "新しい組織を立ち上げる。",
+          "reading": "あたらしい そしき を たちあげる。",
+          "bn": "একটি নতুন সংগঠন চালু করা।"
+        }
+      ]
+    },
+    {
+      "id": 1317,
+      "kanji": "祖",
+      "meaning": "পূর্বপুরুষ, প্রতিষ্ঠাতা",
+      "meaningEn": "Ancestor, Founder",
+      "kunyomi": "",
+      "onyomi": "ソ",
+      "mnemonic": "বংশের একদম শুরুর মানুষ বা পূর্বপুরুষ।",
+      "note": "দাদা-দাদি/নানা-নানি (祖父母) বা পূর্বপুরুষ (祖先) বোঝায়।",
+      "vocabulary": [
+        { "word": "祖父母", "reading": "そふぼ", "meaning": "দাদা-দাদি / Grandparents" },
+        { "word": "祖先", "reading": "そせん", "meaning": "পূর্বপুরুষ / Ancestors" }
+      ],
+      "examples": [
+        {
+          "jp": "祖先を敬い墓参りをする。",
+          "reading": "そせん を うやまい はかまいり を する。",
+          "bn": "পূর্বপুরুষদের শ্রদ্ধা করে কবর জিয়ারত করা।"
+        }
+      ]
+    },
+    {
+      "id": 1318,
+      "kanji": "阻",
+      "meaning": "বাধা দেওয়া, প্রতিরোধ",
+      "meaningEn": "Obstruct, Block",
+      "kunyomi": "はば・む",
+      "onyomi": "ソ",
+      "mnemonic": "সামনে দেয়াল তৈরি করে পথ আটকানো।",
+      "note": "বাধা দেওয়া/আটকানো (阻止する) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "阻止する", "reading": "そしする", "meaning": "বাধা দেওয়া/আটকানো / Obstruct, Block" }
+      ],
+      "examples": [
+        {
+          "jp": "計画の進行を阻止する。",
+          "reading": "けいかく の しんこう を そし する。",
+          "bn": "পরিকল্পনার অগ্রগতি আটকে দেওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1319,
+      "kanji": "粗",
+      "meaning": "মোটা, অপরিশোধিত, নগণ্য",
+      "meaningEn": "Coarse, Crude, Small gift",
+      "kunyomi": "あら・い",
+      "onyomi": "ソ",
+      "mnemonic": "চাল ছাঁকার পর থেকে যাওয়া মোটা অংশ।",
+      "note": "ছোট উপহার (粗品) বা নিম্নমানের (粗悪な) বোঝায়।",
+      "vocabulary": [
+        { "word": "粗品", "reading": "そしな", "meaning": "ছোট উপহার/নগণ্য উপহার / Small present, Token" },
+        { "word": "粗悪な", "reading": "そあくな", "meaning": "নিম্নমানের/বাজে / Crude, Inferior quality" }
+      ],
+      "examples": [
+        {
+          "jp": "ご来店の方に粗品を贈呈する。",
+          "reading": "ごらいてん の かた に そしな を ぞうてい する。",
+          "bn": "আগত গ্রাহকদের একটি ছোট উপহার প্রদান করা।"
+        }
+      ]
+    },
+    {
+      "id": 1320,
+      "kanji": "租",
+      "meaning": "কর, খাজনা",
+      "meaningEn": "Tax, Duty",
+      "kunyomi": "",
+      "onyomi": "ソ",
+      "mnemonic": "ফসলের অংশ হিসেবে প্রদানকৃত খাজনা।",
+      "note": "কর/খাজনা (租税) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "租税", "reading": "そぜい", "meaning": "কর/খাজনা / Taxes, Duty" }
+      ],
+      "examples": [
+        {
+          "jp": "国家の運営には租税が必要だ。",
+          "reading": "こっか の うんえい に は そぜい が ひつよう だ。",
+          "bn": "রাষ্ট্র পরিচালনার জন্য রাজস্ব বা কর প্রয়োজন।"
+        }
+      ]
+    },
+    {
+      "id": 1321,
+      "kanji": "編",
+      "meaning": "সম্পাদনা, সেলাই, রচনা",
+      "meaningEn": "Edit, Knit, Volume",
+      "kunyomi": "あ・む",
+      "onyomi": "ヘン",
+      "mnemonic": "সুতা দিয়ে বুনন বা লেখা গুছিয়ে বই তৈরি।",
+      "note": "সম্পাদনা (編集) বা দীর্ঘ উপন্যাস/লেখা (長編) বোঝায়।",
+      "vocabulary": [
+        { "word": "編集", "reading": "へんしゅう", "meaning": "সম্পাদনা / Editing" },
+        { "word": "長編", "reading": "ちょうへん", "meaning": "দীর্ঘ রচনা/উপন্যাস / Long work" }
+      ],
+      "examples": [
+        {
+          "jp": "雑誌の編集に携わる。",
+          "reading": "ざっし の へんしゅう に たずさわる。",
+          "bn": "ম্যাগাজিনের সম্পাদনার সাথে জড়িত থাকা।"
+        }
+      ]
+    },
+    {
+      "id": 1322,
+      "kanji": "遍",
+      "meaning": "সর্বত্র, ছড়ানো",
+      "meaningEn": "Everywhere, Pervasive",
+      "kunyomi": "あまね・く",
+      "onyomi": "ヘン",
+      "mnemonic": "চলার পথে সর্বত্র সমানভাবে বিস্তৃত হওয়া।",
+      "note": "সর্বজনীন/সর্বব্যাপী (普遍の) বোঝায়।",
+      "vocabulary": [
+        { "word": "普遍の", "reading": "ふへんの", "meaning": "সর্বজনীন/সর্বব্যাপী / Universal" }
+      ],
+      "examples": [
+        {
+          "jp": "普遍の真理を探求する。",
+          "reading": "ふへん の しんり を たんきゅう する。",
+          "bn": "সর্বজনীন সত্য অনুসন্ধান করা।"
+        }
+      ]
+    },
+    {
+      "id": 1323,
+      "kanji": "偏",
+      "meaning": "একপেশে, পক্ষপাত",
+      "meaningEn": "Partial, Biased, Lean",
+      "kunyomi": "かたよ・る",
+      "onyomi": "ヘン",
+      "mnemonic": "মানুষের দৃষ্টিভঙ্গি একদিকে ঝুঁকে পড়া।",
+      "note": "পক্ষপাত/কুসংস্কার (偏見) বা স্ট্যান্ডার্ড বিচ্যুতি মান (偏差値) বোঝায়।",
+      "vocabulary": [
+        { "word": "偏見", "reading": "へんけん", "meaning": "পক্ষপাত/কুসংস্কার / Prejudice, Bias" },
+        { "word": "偏差値", "reading": "へんさち", "meaning": "স্ট্যান্ডার্ড স্কোর/মেধার মানদণ্ড / Standard score" }
+      ],
+      "examples": [
+        {
+          "jp": "偏見を持たずに人と接する。",
+          "reading": "へんけん を もたずに ひと と せっする。",
+          "bn": "পক্ষপাতহীনভাবে মানুষের সাথে মেলামেশা করা।"
+        }
+      ]
+    },
+    {
+      "id": 1324,
+      "kanji": "噴",
+      "meaning": "উদ্‌গিরণ, নির্গমন",
+      "meaningEn": "Spout, Erupt",
+      "kunyomi": "ふ・く",
+      "onyomi": "フン",
+      "mnemonic": "মুখ দিয়ে সজোরে তরল বা বাষ্প বের হওয়া।",
+      "note": "ঝরনা (噴水) বা অগ্ন্যুৎপাত (噴火) বোঝায়।",
+      "vocabulary": [
+        { "word": "噴水", "reading": "ふんすい", "meaning": "ঝরনা/ওয়াটার ফাউন্টেন / Fountain" },
+        { "word": "噴火", "reading": "ふんか", "meaning": "অগ্ন্যুৎপাত / Eruption" }
+      ],
+      "examples": [
+        {
+          "jp": "公園の噴水で遊ぶ。",
+          "reading": "こうえん の ふんすい で あそぶ。",
+          "bn": "পার্কের ঝরনার পাশে খেলাধুলা করা।"
+        }
+      ]
+    },
+    {
+      "id": 1325,
+      "kanji": "憤",
+      "meaning": "ক্ষোভ, রাগ",
+      "meaningEn": "Indignant, Angry",
+      "kunyomi": "いきどお・る",
+      "onyomi": "フン",
+      "mnemonic": "মনের মধ্যে প্রচণ্ড রাগ ও অসন্তোষ সৃষ্টি হওয়া।",
+      "note": "ক্ষোভ/প্রচণ্ড রাগ (憤慨) প্রকাশে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "憤慨", "reading": "ふんがい", "meaning": "ক্ষোভ/ক্রোধ / Indignation, Anger" }
+      ],
+      "examples": [
+        {
+          "jp": "不正な行為に対して憤慨する。",
+          "reading": "ふせい な こうい に たいして ふんがい する。",
+          "bn": "অন্যায় আচরণের বিরুদ্ধে ক্ষোভ প্রকাশ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1326,
+      "kanji": "墳",
+      "meaning": "সমাধি, ঢিবি",
+      "meaningEn": "Tomb, Mound",
+      "kunyomi": "",
+      "onyomi": "フン",
+      "mnemonic": "মাটি উঁচু করে তৈরি করা সমাধিস্থল।",
+      "note": "প্রাচীন সমাধি/কবর (古墳) বোঝায়।",
+      "vocabulary": [
+        { "word": "古墳", "reading": "こふん", "meaning": "প্রাচীন সমাধি ঢিবি / Ancient tomb" }
+      ],
+      "examples": [
+        {
+          "jp": "歴史的な古墳を調査する。",
+          "reading": "れきしてき な こふん を ちょうさ する。",
+          "bn": "ঐতিহাসিক প্রাচীন সমাধি পরীক্ষা করে দেখা।"
+        }
+      ]
+    },
+    {
+      "id": 1327,
+      "kanji": "獲",
+      "meaning": "শিকার করা, অর্জন",
+      "meaningEn": "Capture, Obtain",
+      "kunyomi": "え・る、と・る",
+      "onyomi": "カク",
+      "mnemonic": "পশু শিকার করে আয়ত্তে আনা।",
+      "note": "অর্জন (獲得) বা ধরা/গ্রেপ্তার (捕獲) বোঝায়।",
+      "vocabulary": [
+        { "word": "獲得", "reading": "かくとく", "meaning": "অর্জন/লাভ / Acquisition, Obtaining" },
+        { "word": "捕獲", "reading": "ほかく", "meaning": "ধরা/গ্রেপ্তার / Capture, Seizure" }
+      ],
+      "examples": [
+        {
+          "jp": "金メダルを獲得する。",
+          "reading": "きんめだる を かくとく する。",
+          "bn": "স্বর্ণপদক অর্জন করা।"
+        }
+      ]
+    },
+    {
+      "id": 1328,
+      "kanji": "穫",
+      "meaning": "ফসল কাটা, সংগ্রহ",
+      "meaningEn": "Harvest, Reap",
+      "kunyomi": "",
+      "onyomi": "カク",
+      "mnemonic": "পেকে যাওয়া ধান বা ফসল কেটে ঘরে তোলা।",
+      "note": "ফসল সংগ্রহ/তোলা (収穫) বোঝায়।",
+      "vocabulary": [
+        { "word": "収穫", "reading": "しゅうかく", "meaning": "ফসল সংগ্রহ/মাঠের ফসল তোলা / Harvest" }
+      ],
+      "examples": [
+        {
+          "jp": "秋に秋用の野菜を収穫する。",
+          "reading": "あき に あきよう の やさい を しゅうかく する。",
+          "bn": "শরতে হেমন্তকালীন শাকসবজি তোলা।"
+        }
+      ]
+    },
+    {
+      "id": 1329,
+      "kanji": "僕",
+      "meaning": "আমি (পুরুষ বা ছেলেদের ব্যবহৃত), সেবক",
+      "meaningEn": "I (male), Servant",
+      "kunyomi": "しもべ",
+      "onyomi": "ボク",
+      "mnemonic": "বিনয়ের সাথে নিজের পরিচয় দেওয়া।",
+      "note": "আমি/নিজের পরিচয় (僕) বোঝায়।",
+      "vocabulary": [
+        { "word": "僕", "reading": "ぼく", "meaning": "আমি (পুরুষদের ব্যবহৃত) / I (male)" }
+      ],
+      "examples": [
+        {
+          "jp": "僕の考えを述べる。",
+          "reading": "ぼく の かんがえ を のべる。",
+          "bn": "আমার চিন্তা তুলে ধরা।"
+        }
+      ]
+    },
+    {
+      "id": 1330,
+      "kanji": "撲",
+      "meaning": "আঘাত করা, ধ্বংস",
+      "meaningEn": "Slap, Strike, Beat",
+      "kunyomi": "",
+      "onyomi": "ボク",
+      "mnemonic": "হাত দিয়ে আঘাত করা বা নির্মূল করা।",
+      "note": "নির্মূল/উচ্ছেদ (撲滅) বা থেঁতলে যাওয়া/জখম (打撲) বোঝায়।",
+      "vocabulary": [
+        { "word": "撲滅", "reading": "ぼくめつ", "meaning": "নির্মূল/উচ্ছেদ / Eradication" },
+        { "word": "打撲", "reading": "だぼく", "meaning": "আঘাত/জখম / Bruise, Blow" }
+      ],
+      "examples": [
+        {
+          "jp": "犯罪の撲滅を目指す。",
+          "reading": "はんざい の ぼくめつ を めざす。",
+          "bn": "অপরাধ নির্মূলের লক্ষ্যে কাজ করা।"
+        }
+      ]
+    },
+    {
+      "id": 1331,
+      "kanji": "粋",
+      "meaning": "খাঁটি, মার্জিত, স্টাইলিশ",
+      "meaningEn": "Pure, Chic, Style",
+      "kunyomi": "いき",
+      "onyomi": "スイ",
+      "mnemonic": "চাল ছাঁকার পর বিশুদ্ধ রূপ।",
+      "note": "খাঁটি/বিশুদ্ধ (純粋な) বোঝাতে ব্যবহৃত।",
+      "vocabulary": [
+        { "word": "純粋な", "reading": "じゅんすいな", "meaning": "খাঁটি/বিশুদ্ধ / Pure, Genuine" }
+      ],
+      "examples": [
+        {
+          "jp": "純粋な心を持つ。",
+          "reading": "じゅんすい な こころ を もつ。",
+          "bn": "একটি খাঁটি বা নিষ্কলঙ্ক হৃদয়ের অধিকারী হওয়া।"
+        }
+      ]
+    },
+    {
+      "id": 1332,
+      "kanji": "枠",
+      "meaning": "ফ্রেম, সীমানা, বাজেট",
+      "meaningEn": "Frame, Limit, Budget",
+      "kunyomi": "わく",
+      "onyomi": "",
+      "mnemonic": "কাঠ দিয়ে তৈরি ফ্রেম বা নির্ধারিত সীমারেখা।",
+      "note": "কাঠামো (枠組み) বা বাজেটের সীমা (予算の枠) বোঝায়।",
+      "vocabulary": [
+        { "word": "枠組み", "reading": "わくぐみ", "meaning": "কাঠামো/ফ্রেমওয়ার্ক / Framework, Structure" },
+        { "word": "枠", "reading": "わく", "meaning": "সীমানা/বাজেট সীমা / Frame, Limit" }
+      ],
+      "examples": [
+        {
+          "jp": "予算の枠内で収める。",
+          "reading": "よさん の わくない で おさめる。",
+          "bn": "বাজেটের সীমার মধ্যে রাখা।"
+        }
+      ]
+    }
+  ]
+}

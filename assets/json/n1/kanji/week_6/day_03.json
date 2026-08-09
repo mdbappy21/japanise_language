@@ -1,0 +1,680 @@
+{
+  "lessonId": 111,
+  "title": "分解・分析・分類・分配",
+  "week": 6,
+  "day": 3,
+  "theme": "分解・分析・分類・分配 (Decomposition, Analysis, Classification, Distribution)",
+  "themeEn": "Decomposition, Analysis, Classification, Distribution",
+  "themeBn": "বিচ্ছেদ, বিশ্লেষণ, শ্রেণীবিন্যাস, বন্টন",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 2568,
+      "kanji": "了解",
+      "meaning": "বোঝাবুঝি বা সম্মতি",
+      "meaningEn": "Understanding, Agreement",
+      "kunyomi": "",
+      "onyomi": "りょうかい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "了解しました",
+          "reading": "りょうかいしました",
+          "meaning": "understood"
+        },
+        {
+          "word": "了解",
+          "reading": "りょうかい",
+          "meaning": "roger, understood"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2569,
+      "kanji": "承諾",
+      "meaning": "অনুমোদন বা সম্মতি দেওয়া",
+      "meaningEn": "Consent",
+      "kunyomi": "",
+      "onyomi": "しょうだく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "依頼・要求を承諾する",
+          "reading": "いらい・ようきゅうをしょうだくする",
+          "meaning": "consent to a request or demand"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2570,
+      "kanji": "了承",
+      "meaning": "সম্মতি দেওয়া বা জ্ঞাত থাকা",
+      "meaningEn": "Consent, Approval",
+      "kunyomi": "",
+      "onyomi": "りょうしょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "予めご了承ください",
+          "reading": "あらかじめごりょうしょうください",
+          "meaning": "please understand in advance"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2571,
+      "kanji": "認証",
+      "meaning": "অনুমোদন বা সত্যতা যাচাই (অথেন্টিকেশন)",
+      "meaningEn": "Authentication",
+      "kunyomi": "",
+      "onyomi": "にんしょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "本人であることを認証する",
+          "reading": "ほんにんであることをにんしょうする",
+          "meaning": "authenticate that one is the person"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2572,
+      "kanji": "分解",
+      "meaning": "যন্ত্রপাতি খুলে ফেলা বা ভেঙে ফেলা",
+      "meaningEn": "Decomposition",
+      "kunyomi": "",
+      "onyomi": "ぶんかい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "機械を分解する",
+          "reading": "きかいをぶんかいする",
+          "meaning": "disassemble a machine"
+        },
+        {
+          "word": "組み立てる",
+          "reading": "くみたてる",
+          "meaning": "assemble"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2573,
+      "kanji": "分析",
+      "meaning": "বিশ্লেষণ করা",
+      "meaningEn": "Analysis",
+      "kunyomi": "",
+      "onyomi": "ぶんせき",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "実験結果を分析する",
+          "reading": "じっけんけっかをぶんせきする",
+          "meaning": "analyze experimental results"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2574,
+      "kanji": "分類",
+      "meaning": "শ্রেণীবিন্যাস করা",
+      "meaningEn": "Classification",
+      "kunyomi": "",
+      "onyomi": "ぶんるい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "図書を分類する",
+          "reading": "としょをぶんるいする",
+          "meaning": "classify books"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2575,
+      "kanji": "分配",
+      "meaning": "লাভ বা জিনিসপত্র বণ্টন করা",
+      "meaningEn": "Distribution",
+      "kunyomi": "",
+      "onyomi": "ぶんぱい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "利益を分配する",
+          "reading": "りえきをぶんぱいする",
+          "meaning": "distribute profits"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2576,
+      "kanji": "観覧",
+      "meaning": "প্রদর্শন বা দেখা (যেমন চড়কিখানা)",
+      "meaningEn": "Viewing",
+      "kunyomi": "",
+      "onyomi": "かんらん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "遊園地の観覧車",
+          "reading": "ゆうえんちのかんらんしゃ",
+          "meaning": "amusement park Ferris wheel"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2577,
+      "kanji": "回覧",
+      "meaning": "সার্কুলেশন বা ঘুরিয়ে দেখা",
+      "meaningEn": "Circulation",
+      "kunyomi": "",
+      "onyomi": "かいらん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "自治会の回覧板",
+          "reading": "じちかいのかいらんばん",
+          "meaning": "neighborhood association circular board"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2578,
+      "kanji": "閲覧",
+      "meaning": "গ্রন্থাগারে বই বা নথি পড়া",
+      "meaningEn": "Perusal, Reading",
+      "kunyomi": "",
+      "onyomi": "えつらん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "図書館の閲覧室",
+          "reading": "としょかんのえつらんしつ",
+          "meaning": "library reading room"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2579,
+      "kanji": "展覧",
+      "meaning": "প্রদর্শনী করা",
+      "meaningEn": "Exhibition",
+      "kunyomi": "",
+      "onyomi": "てんらん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "絵画の展覧会",
+          "reading": "かいがのてんらんかい",
+          "meaning": "painting exhibition"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2580,
+      "kanji": "沈没",
+      "meaning": "জাহাজ ডুবে যাওয়া",
+      "meaningEn": "Sinking",
+      "kunyomi": "",
+      "onyomi": "ちんぼつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "船が沈没する",
+          "reading": "ふねがちんぼつする",
+          "meaning": "a ship sinks"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2581,
+      "kanji": "没落",
+      "meaning": "বংশ বা পরিবার পতন হওয়া",
+      "meaningEn": "Collapse, Downfall",
+      "kunyomi": "",
+      "onyomi": "ぼつらく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "代々続いた名家が没落する",
+          "reading": "だいだいつづいためいかがぼつらくする",
+          "meaning": "a long-standing distinguished family collapses"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2582,
+      "kanji": "没収",
+      "meaning": "সম্পদ বাজোপ্ত করা",
+      "meaningEn": "Confiscation",
+      "kunyomi": "",
+      "onyomi": "ぼっしゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "資産を没収する",
+          "reading": "しさんをぼっしゅうする",
+          "meaning": "confiscate assets"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2583,
+      "kanji": "埋没",
+      "meaning": "মাটিচাপা পড়া বা কাজের ভিড়ে হারিয়ে যাওয়া",
+      "meaningEn": "Burying, Obsolescence",
+      "kunyomi": "",
+      "onyomi": "まいぼつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "土砂で家が埋没する",
+          "reading": "どしゃでいえがまいぼつする",
+          "meaning": "a house is buried in mud/earth"
+        },
+        {
+          "word": "業績が埋没する",
+          "reading": "ぎょうせきがまいぼつする",
+          "meaning": "performance/business results are buried/obscured"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2584,
+      "kanji": "交渉",
+      "meaning": "দরকষাকষি বা আলোচনা করা",
+      "meaningEn": "Negotiation",
+      "kunyomi": "",
+      "onyomi": "こうしょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "値段の交渉をする",
+          "reading": "ねだんのこうしょうをする",
+          "meaning": "negotiate the price"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2585,
+      "kanji": "干渉",
+      "meaning": "হস্তক্ষেপ করা",
+      "meaningEn": "Interference",
+      "kunyomi": "",
+      "onyomi": "かんしょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "親が子どもに干渉する",
+          "reading": "おやがこどもにかんしょうする",
+          "meaning": "parents interfere with their children"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2586,
+      "kanji": "交際",
+      "meaning": "মেলামেশা বা প্রেম করা",
+      "meaningEn": "Association, Company, Dating",
+      "kunyomi": "",
+      "onyomi": "こうさい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "特定の異性と交際する",
+          "reading": "とくていのいせいとこうさいする",
+          "meaning": "go out with a specific person of the opposite sex"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2587,
+      "kanji": "交流",
+      "meaning": "সাংস্কৃতিক বা সামাজিক বিনিময়/বিনিময়মূলক মেলামেশা",
+      "meaningEn": "Exchange, Interchange",
+      "kunyomi": "",
+      "onyomi": "こうりゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "異文化の人々と交流する",
+          "reading": "いぶんかのひとびととこうりゅうする",
+          "meaning": "interact with people from different cultures"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2588,
+      "kanji": "墜落",
+      "meaning": "উড়োজাহাজ বা কিছু নিচে পড়ে ভেঙে পড়া",
+      "meaningEn": "Crash, Fall",
+      "kunyomi": "",
+      "onyomi": "ついらく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "飛行機が墜落する",
+          "reading": "ひこうきがついらくする",
+          "meaning": "an airplane crashes"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2589,
+      "kanji": "堕落",
+      "meaning": "রাজনৈতিক বা নৈতিক অবক্ষয় হওয়া",
+      "meaningEn": "Corruption, Degeneration",
+      "kunyomi": "",
+      "onyomi": "だらく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "政治や生活などが堕落する",
+          "reading": "せいじやせいかつなどがだらくする",
+          "meaning": "politics, lifestyle, etc. become corrupt"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2590,
+      "kanji": "転落",
+      "meaning": "পাহাড়ে খাদে পড়া বা ব্যবসায় ব্যর্থ হয়ে পতন হওয়া",
+      "meaningEn": "Fall, Descent",
+      "kunyomi": "",
+      "onyomi": "てんらく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "崖から転落する",
+          "reading": "がけからてんらくする",
+          "meaning": "fall off a cliff"
+        },
+        {
+          "word": "事業に失敗し、転落する",
+          "reading": "じぎょうにしっぱいし、てんらくする",
+          "meaning": "fail in business and fall from grace"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2591,
+      "kanji": "暴落",
+      "meaning": "শেয়ারবাজার বা দাম হঠাৎ হুড়মুড়িয়ে কমে যাওয়া",
+      "meaningEn": "Sudden fall, Slump",
+      "kunyomi": "",
+      "onyomi": "ぼうらく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "株価が暴落する",
+          "reading": "かぶかがぼうらくする",
+          "meaning": "stock prices plummet"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2592,
+      "kanji": "緊急",
+      "meaning": "জরুরি বা জরুরি অবস্থা",
+      "meaningEn": "Emergency, Urgency",
+      "kunyomi": "",
+      "onyomi": "きんきゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "緊急連絡",
+          "reading": "きんきゅうれんらく",
+          "meaning": "emergency contact"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2593,
+      "kanji": "至急",
+      "meaning": "তাত্ক্ষণিকভাবে বা অতিসত্বর",
+      "meaningEn": "Urgent, Immediate",
+      "kunyomi": "",
+      "onyomi": "しきゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "至急お越しください",
+          "reading": "しきゅうおこしください",
+          "meaning": "please come immediately"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2594,
+      "kanji": "応急",
+      "meaning": "জরুরি বা তাৎক্ষণিক চিকিৎসা বা ব্যবস্থা",
+      "meaningEn": "Emergency treatment, Makeshift",
+      "kunyomi": "",
+      "onyomi": "おうきゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "応急処置",
+          "reading": "おうきゅうしょち",
+          "meaning": "emergency treatment, first aid"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2595,
+      "kanji": "早急",
+      "meaning": "খুব দ্রুত বা অবিলম্বে কিছু করা",
+      "meaningEn": "Immediate, Prompt",
+      "kunyomi": "",
+      "onyomi": "そうきゅう, さっきゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "早急な対処",
+          "reading": "さっきゅうなたいしょ",
+          "meaning": "prompt action"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2596,
+      "kanji": "原点",
+      "meaning": "মূল বিন্দু বা শুরু করার স্থান",
+      "meaningEn": "Origin, Starting point",
+      "kunyomi": "",
+      "onyomi": "げんてん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "原点に戻る",
+          "reading": "げんてんにもどる",
+          "meaning": "return to the starting point"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2597,
+      "kanji": "焦点",
+      "meaning": "ফোকাস বা মূল বিষয়",
+      "meaningEn": "Focus",
+      "kunyomi": "",
+      "onyomi": "しょうてん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "焦点を合わせる",
+          "reading": "しょうてんをあわせる",
+          "meaning": "focus, adjust focus"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2598,
+      "kanji": "視点",
+      "meaning": "দৃষ্টিভঙ্গি বা দৃষ্টিভঙ্গির কোণ",
+      "meaningEn": "Perspective, Point of view",
+      "kunyomi": "",
+      "onyomi": "してん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "視点を変える",
+          "reading": "してんを変える",
+          "meaning": "change one's perspective"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2599,
+      "kanji": "盲点",
+      "meaning": "ব্লাইন্ড স্পট বা চোখ এড়িয়ে যাওয়া বিষয়",
+      "meaningEn": "Blind spot, Loophole",
+      "kunyomi": "",
+      "onyomi": "もうてん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "盲点を突く",
+          "reading": "もうてんをつく",
+          "meaning": "hit a blind spot"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2600,
+      "kanji": "静脈",
+      "meaning": "শিরা (রক্তনালী)",
+      "meaningEn": "Vein",
+      "kunyomi": "",
+      "onyomi": "じょうみゃく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "動脈",
+          "reading": "どうみゃく",
+          "meaning": "artery"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2601,
+      "kanji": "文脈",
+      "meaning": "প্রসঙ্গ বা কনটেক্সট",
+      "meaningEn": "Context",
+      "kunyomi": "",
+      "onyomi": "ぶんみゃく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "文脈によって意味が変わる",
+          "reading": "ぶんみゃくによっていみがかわる",
+          "meaning": "the meaning changes depending on the context"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2602,
+      "kanji": "人脈",
+      "meaning": "মানব সংযোগ বা সম্পর্কের নেটওয়ার্ক",
+      "meaningEn": "Network of contacts",
+      "kunyomi": "",
+      "onyomi": "じんみゃく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "彼は政界に人脈がある",
+          "reading": "かれはせいかいにじんみゃくがある",
+          "meaning": "he has a network of contacts in the political world"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2603,
+      "kanji": "山脈",
+      "meaning": "পর্বতমালা",
+      "meaningEn": "Mountain range",
+      "kunyomi": "",
+      "onyomi": "さんみゃく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "美しい山脈の写真",
+          "reading": "うつくしいさんみゃくの写真",
+          "meaning": "a photo of a beautiful mountain range"
+        }
+      ],
+      "examples": []
+    }
+  ]
+}

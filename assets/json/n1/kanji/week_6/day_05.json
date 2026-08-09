@@ -1,0 +1,588 @@
+{
+  "lessonId": 113,
+  "title": "天国 ⇄ 地獄",
+  "week": 6,
+  "day": 5,
+  "theme": "天国 ⇄ 地獄 (Opposites / Antonyms)",
+  "themeEn": "Heaven ⇄ Hell (Antonyms)",
+  "themeBn": "স্বর্গ ⇄ নরক (বিপরীত শব্দসমূহ)",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 2635,
+      "kanji": "勇敢な",
+      "meaning": "সাহসী",
+      "meaningEn": "Brave",
+      "kunyomi": "",
+      "onyomi": "ゆうかんな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "臆病な",
+          "reading": "おくびょうな",
+          "meaning": "timid, cowardly"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2636,
+      "kanji": "敏感な",
+      "meaning": "সংবেদনশীল",
+      "meaningEn": "Sensitive",
+      "kunyomi": "",
+      "onyomi": "びんかんな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "鈍感な",
+          "reading": "どんかんな",
+          "meaning": "insensitive, thick-skinned"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2637,
+      "kanji": "大胆な",
+      "meaning": "সাহসী, বেপরোয়া বা বড়সড়",
+      "meaningEn": "Bold, Fearless",
+      "kunyomi": "",
+      "onyomi": "だいたんな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "慎重な",
+          "reading": "しんちょうな",
+          "meaning": "careful, cautious"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2638,
+      "kanji": "質素な",
+      "meaning": "সাদাসিধে বা মিতব্যয়ী",
+      "meaningEn": "Frugal, Plain",
+      "kunyomi": "",
+      "onyomi": "しっそな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "豪華な",
+          "reading": "ごうかな",
+          "meaning": "gorgeous, luxurious"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2639,
+      "kanji": "頑固な",
+      "meaning": "একগুঁয়ে, জেদি",
+      "meaningEn": "Stubborn",
+      "kunyomi": "",
+      "onyomi": "がんこな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "柔軟な",
+          "reading": "じゅうなんな",
+          "meaning": "flexible, supple"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2640,
+      "kanji": "寛容な",
+      "meaning": "উদার, ক্ষমাশীল",
+      "meaningEn": "Permissive, Tolerant",
+      "kunyomi": "",
+      "onyomi": "かんような",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "厳格な",
+          "reading": "げんかくな",
+          "meaning": "strict"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2641,
+      "kanji": "迅速な",
+      "meaning": "দ্রুতগতি সম্পন্ন",
+      "meaningEn": "Quick, Speedy",
+      "kunyomi": "",
+      "onyomi": "じんそくな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "悠長な",
+          "reading": "ゆうちょうな",
+          "meaning": "leisurely, slow and calm"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2642,
+      "kanji": "淡泊な",
+      "meaning": "হালকা (স্বাদে বা ব্যক্তিত্বে নির্লিপ্ত)",
+      "meaningEn": "Bland, Plain, Uninterested",
+      "kunyomi": "",
+      "onyomi": "たんぱくな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "濃厚な",
+          "reading": "のうこうな",
+          "meaning": "thick, strong, rich"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2643,
+      "kanji": "愚かな",
+      "meaning": "বোকা, নির্বোধ",
+      "meaningEn": "Foolish",
+      "kunyomi": "",
+      "onyomi": "おろかな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "賢い",
+          "reading": "かしこい",
+          "meaning": "smart, wise"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2644,
+      "kanji": "几帳面な",
+      "meaning": "পরিপাটি, খুঁতখুঁতে নিয়মনিষ্ঠ",
+      "meaningEn": "Methodical, Punctual",
+      "kunyomi": "",
+      "onyomi": "きちょうめんな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "大雑把な",
+          "reading": "おおざっぱな",
+          "meaning": "rough, general, careless"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2645,
+      "kanji": "冷酷な",
+      "meaning": "নিষ্ঠুর, হৃদয়হীন",
+      "meaningEn": "Cruel, Coldhearted",
+      "kunyomi": "",
+      "onyomi": "れいこくな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "慈悲深い",
+          "reading": "じひぶかい",
+          "meaning": "benevolent, merciful"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2646,
+      "kanji": "没落",
+      "meaning": "পতন, দেউলিয়া হওয়া",
+      "meaningEn": "Downfall, Collapse",
+      "kunyomi": "",
+      "onyomi": "ぼつらく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "繁栄",
+          "reading": "はんえい",
+          "meaning": "prosperity"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2647,
+      "kanji": "膨張",
+      "meaning": "প্রসারণ হওয়া",
+      "meaningEn": "Expansion",
+      "kunyomi": "",
+      "onyomi": "ぼうちょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "収縮",
+          "reading": "しゅうしゅく",
+          "meaning": "contraction"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2648,
+      "kanji": "縮める",
+      "meaning": "ছোট করা",
+      "meaningEn": "Shorten",
+      "kunyomi": "ちぢめる",
+      "onyomi": "しゅく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "伸ばす",
+          "reading": "のばす",
+          "meaning": "lengthen, stretch"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2649,
+      "kanji": "一括",
+      "meaning": "একত্রে, একলপ্তে",
+      "meaningEn": "A bundle, All together",
+      "kunyomi": "",
+      "onyomi": "いっかつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "分割",
+          "reading": "ぶんかつ",
+          "meaning": "split, division"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2650,
+      "kanji": "天国",
+      "meaning": "স্বর্গ",
+      "meaningEn": "Heaven",
+      "kunyomi": "",
+      "onyomi": "てんごく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "地獄",
+          "reading": "じごく",
+          "meaning": "hell"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2651,
+      "kanji": "吉",
+      "meaning": "শুভ",
+      "meaningEn": "Good luck",
+      "kunyomi": "",
+      "onyomi": "きち",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "凶",
+          "reading": "きょう",
+          "meaning": "bad luck"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2652,
+      "kanji": "善",
+      "meaning": "কল্যাণ, ভালো",
+      "meaningEn": "Good",
+      "kunyomi": "",
+      "onyomi": "ぜん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "悪",
+          "reading": "あく",
+          "meaning": "evil, badness"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2653,
+      "kanji": "嫁",
+      "meaning": "বউ, পুত্রবধূ",
+      "meaningEn": "Daughter-in-law, Bride",
+      "kunyomi": "よめ",
+      "onyomi": "か",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "婿",
+          "reading": "むこ",
+          "meaning": "son-in-law, groom"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2654,
+      "kanji": "肯定",
+      "meaning": "হ্যাঁ বা স্বীকৃতি জানানো",
+      "meaningEn": "Affirmation",
+      "kunyomi": "",
+      "onyomi": "こうてい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "否定",
+          "reading": "ひてい",
+          "meaning": "negation, denial"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2655,
+      "kanji": "理論",
+      "meaning": "তত্ত্ব",
+      "meaningEn": "Theory",
+      "kunyomi": "",
+      "onyomi": "りろん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "実践",
+          "reading": "じっせん",
+          "meaning": "practice, implementation"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2656,
+      "kanji": "虚偽",
+      "meaning": "মিথ্যা",
+      "meaningEn": "Falsehood",
+      "kunyomi": "",
+      "onyomi": "きょぎ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "真実",
+          "reading": "しんじつ",
+          "meaning": "truth"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2657,
+      "kanji": "喜び",
+      "meaning": "আনন্দ",
+      "meaningEn": "Joy",
+      "kunyomi": "よろこび",
+      "onyomi": "き",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "憂い",
+          "reading": "うれい",
+          "meaning": "grief, sorrow, anxiety"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2658,
+      "kanji": "喜劇",
+      "meaning": "কমেডি নাটক",
+      "meaningEn": "Comedy",
+      "kunyomi": "",
+      "onyomi": "きげき",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "悲劇",
+          "reading": "ひげき",
+          "meaning": "tragedy"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2659,
+      "kanji": "傑作",
+      "meaning": "মাস্টারপিস, শ্রেষ্ঠ শিল্পকর্ম",
+      "meaningEn": "Masterpiece",
+      "kunyomi": "",
+      "onyomi": "けっさく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "駄作",
+          "reading": "ださく",
+          "meaning": "trashy work, poor piece of work"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2660,
+      "kanji": "酷評",
+      "meaning": "কঠোর সমালোচনা",
+      "meaningEn": "Severe criticism",
+      "kunyomi": "",
+      "onyomi": "こくひょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "絶賛",
+          "reading": "ぜっさん",
+          "meaning": "high praise, rave review"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2661,
+      "kanji": "劣等感",
+      "meaning": "হীনমন্যতাবোধ",
+      "meaningEn": "Inferiority complex",
+      "kunyomi": "",
+      "onyomi": "れっとうかん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "優越感",
+          "reading": "ゆうえつかん",
+          "meaning": "superiority complex"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2662,
+      "kanji": "酸性",
+      "meaning": "অম্লীয় বা এসিডিক",
+      "meaningEn": "Acidity",
+      "kunyomi": "",
+      "onyomi": "さんせい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "アルカリ性",
+          "reading": "あるかりせい",
+          "meaning": "alkalinity"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2663,
+      "kanji": "陰性",
+      "meaning": "নেগেটিভ (পরীক্ষায়)",
+      "meaningEn": "Negative",
+      "kunyomi": "",
+      "onyomi": "いんせい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "陽性",
+          "reading": "ようせい",
+          "meaning": "positive"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2664,
+      "kanji": "慢性",
+      "meaning": "দীর্ঘস্থায়ী বা ক্রনিক",
+      "meaningEn": "Chronic",
+      "kunyomi": "",
+      "onyomi": "まんせい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "急性",
+          "reading": "きゅうせい",
+          "meaning": "acute"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2665,
+      "kanji": "紫外線",
+      "meaning": "অতিবেগুনি রশ্মি (UV)",
+      "meaningEn": "Ultraviolet rays",
+      "kunyomi": "",
+      "onyomi": "しがいせん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "赤外線",
+          "reading": "せきがいせん",
+          "meaning": "infrared rays"
+        }
+      ],
+      "examples": []
+    },
+    {
+      "id": 2666,
+      "kanji": "清音",
+      "meaning": "অঘোষ বর্ণ (যেমন হ, ত, স ইত্যাদি)",
+      "meaningEn": "Voiceless sound",
+      "kunyomi": "",
+      "onyomi": "せいおん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "濁音",
+          "reading": "だくおん",
+          "meaning": "voiced sound"
+        }
+      ],
+      "examples": []
+    }
+  ]
+}

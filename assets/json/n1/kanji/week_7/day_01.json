@@ -1,0 +1,991 @@
+{
+  "lessonId": 115,
+  "title": "困る・原因・囚人",
+  "week": 7,
+  "day": 1,
+  "theme": "困る・原因・囚人 (Confusing Similar Kanji)",
+  "themeEn": "Confusing Similar Kanji",
+  "themeBn": "সদৃশ কানজি বা দেখতে একইরকম শব্দসমূহ",
+  "jlptLevel": "N1",
+  "kanjis": [
+    {
+      "id": 2699,
+      "kanji": "力",
+      "meaning": "শক্তি",
+      "meaningEn": "Force, Power",
+      "kunyomi": "ちから",
+      "onyomi": "りょく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "力量",
+          "reading": "りきりょう",
+          "meaning": "capability, ability"
+        },
+        {
+          "word": "学力",
+          "reading": "がくりょく",
+          "meaning": "academic ability"
+        },
+        {
+          "word": "力士",
+          "reading": "りきし",
+          "meaning": "sumo wrestler"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "彼の力量はチーム全体で高く評価されている。",
+          "reading": "かれ の りきりょう は チーム ぜんたい で たかく ひょうか されている。",
+          "bn": "তাঁর দক্ষতা পুরো দলের কাছে উচ্চ মূল্যায়িত।"
+        }
+      ]
+    },
+    {
+      "id": 2700,
+      "kanji": "刀",
+      "meaning": "তরবারি, তলোয়ার",
+      "meaningEn": "Sword",
+      "kunyomi": "かたな",
+      "onyomi": "とう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "日本刀",
+          "reading": "にほんとう",
+          "meaning": "Japanese sword"
+        },
+        {
+          "word": "竹刀",
+          "reading": "しない",
+          "meaning": "bamboo sword (used in kendo)"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "展示室には見事な日本刀が飾られていた。",
+          "reading": "てんじしつ に は みごと な にほんとう が かざられて いた。",
+          "bn": "প্রদর্শনী কক্ষে চমৎকার একটি জাপানি তলোয়ার সাজিয়ে রাখা ছিল।"
+        }
+      ]
+    },
+    {
+      "id": 2701,
+      "kanji": "刃",
+      "meaning": "ধারালো অংশ, ব্লেড",
+      "meaningEn": "Blade, Edge",
+      "kunyomi": "は",
+      "onyomi": "じん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "包丁の刃",
+          "reading": "ほうちょうのは",
+          "meaning": "kitchen knife blade"
+        },
+        {
+          "word": "ひげ剃りの刃",
+          "reading": "ひげそりのは",
+          "meaning": "shaver blade"
+        },
+        {
+          "word": "刃物",
+          "reading": "はもの",
+          "meaning": "edged tool, cutlery"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "包丁の刃が少し鈍くなってきたので研ぎ直した。",
+          "reading": "ほうちょう の は が すこし にぶく なってきた ので とぎなおした。",
+          "bn": "বটি বা ছুড়ির ধার কিছুটা কমে যাওয়ায় এটি আবার শানিয়ে নিয়েছি।"
+        }
+      ]
+    },
+    {
+      "id": 2702,
+      "kanji": "困る",
+      "meaning": "অসুবিধায় পড়া, বিপদে পড়া",
+      "meaningEn": "To be in trouble",
+      "kunyomi": "こまる",
+      "onyomi": "こん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "困惑する",
+          "reading": "こんわくする",
+          "meaning": "to be perplexed"
+        },
+        {
+          "word": "困難な",
+          "reading": "こんなんな",
+          "meaning": "difficult"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "急な雨に降られて本当に困る。",
+          "reading": "きゅう な あめ に ふられて ほんとう に こまる。",
+          "bn": "হঠাৎ বৃষ্টিতে ভিজে সত্যিই বিপদে পড়েছি।"
+        }
+      ]
+    },
+    {
+      "id": 2703,
+      "kanji": "原因",
+      "meaning": "কারণ",
+      "meaningEn": "Cause",
+      "kunyomi": "",
+      "onyomi": "げんいん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "要因",
+          "reading": "よういん",
+          "meaning": "factor, primary cause"
+        },
+        {
+          "word": "因縁",
+          "reading": "いんねん",
+          "meaning": "fate, karma, history"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "事故の原因を警察が詳しく調べている。",
+          "reading": "じこ の げんいん を けいさつ が くわしく しらべて いる。",
+          "bn": "পুলিশ দুর্ঘটনার কারণ বিস্তারিতভাবে তদন্ত করছে।"
+        }
+      ]
+    },
+    {
+      "id": 2704,
+      "kanji": "囚人",
+      "meaning": "কৈদি, বন্দী",
+      "meaningEn": "Prisoner",
+      "kunyomi": "",
+      "onyomi": "しゅうじん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "死刑囚",
+          "reading": "しけいしゅう",
+          "meaning": "condemned criminal, death row inmate"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "その刑務所には多くの囚人が収容されている。",
+          "reading": "その けいむしょ に は おおく の しゅうじん が しゅうよう されている。",
+          "bn": "ওই কারাগারে অনেক বন্দীকে আটকে রাখা হয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 2705,
+      "kanji": "考える",
+      "meaning": "চিন্তা করা",
+      "meaningEn": "To think",
+      "kunyomi": "かんがえる",
+      "onyomi": "こう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "選考",
+          "reading": "せんこう",
+          "meaning": "selection, screening"
+        },
+        {
+          "word": "思考",
+          "reading": "しこう",
+          "meaning": "thought, thinking"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "将来の進路についてじっくり考える。",
+          "reading": "しょうらい の しんろ について じっくり かんがえる。",
+          "bn": "ভবিষ্যতের ক্যারিয়ার নিয়ে গভীরভাবে চিন্তা করছি।"
+        }
+      ]
+    },
+    {
+      "id": 2706,
+      "kanji": "老人",
+      "meaning": "বৃদ্ধ ব্যক্তি, প্রবীণ",
+      "meaningEn": "Elderly person",
+      "kunyomi": "ろうじん",
+      "onyomi": "ろう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "老いる",
+          "reading": "おいる",
+          "meaning": "to grow old"
+        },
+        {
+          "word": "老ける",
+          "reading": "ふける",
+          "meaning": "to age, look older"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "その老人は毎日公園を散歩している。",
+          "reading": "その ろうじん は まいにち こうえん を さんぽ している。",
+          "bn": "ওই বৃদ্ধ ব্যক্তিটি প্রতিদিন পার্কে হাঁটেন।"
+        }
+      ]
+    },
+    {
+      "id": 2707,
+      "kanji": "親孝行",
+      "meaning": "মাতাপিতার প্রতি অনুগত বা সেবাযত্নকারী",
+      "meaningEn": "Filial piety, Dutiful to one's parents",
+      "kunyomi": "",
+      "onyomi": "おやこうこう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "親不孝",
+          "reading": "おやふこう",
+          "meaning": "undutiful to one's parents"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "親孝行のために旅行をプレゼントした。",
+          "reading": "おやこうこう の ため に りょこう を プレゼント した。",
+          "bn": "বাবা-মায়ের প্রতি কৃতজ্ঞতাবশত তাদের একটি ভ্রমণের উপহার দিয়েছি।"
+        }
+      ]
+    },
+    {
+      "id": 2708,
+      "kanji": "定期券",
+      "meaning": "ট্রেন বা বাসের সিজন টিকিট বা পাস",
+      "meaningEn": "Commuter pass",
+      "kunyomi": "",
+      "onyomi": "ていきけん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "回数券",
+          "reading": "かいすうけん",
+          "meaning": "book of commuter tickets"
+        },
+        {
+          "word": "旅券",
+          "reading": "りょけん",
+          "meaning": "passport"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "毎日の通勤に定期券を使っている。",
+          "reading": "まいにち の つうきん に ていきけん を つかって いる。",
+          "bn": "প্রতিদিনের যাতায়াতের জন্য আমি কমিউটার পাস ব্যবহার করি।"
+        }
+      ]
+    },
+    {
+      "id": 2709,
+      "kanji": "巻く",
+      "meaning": "পেঁচানো বা গোটানো",
+      "meaningEn": "To roll up, wrap",
+      "kunyomi": "まく",
+      "onyomi": "かん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "取り巻く",
+          "reading": "とりまく",
+          "meaning": "to surround, encircle"
+        },
+        {
+          "word": "～巻",
+          "reading": "かん",
+          "meaning": "volume (of a book)"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "寒かったので、首にマフラーを巻いた。",
+          "reading": "さむかった ので、 くび に マフラー を まいた。",
+          "bn": "ঠান্ডা থাকায় গলায় মাফলার পেঁচিয়ে নিলাম।"
+        }
+      ]
+    },
+    {
+      "id": 2710,
+      "kanji": "緑色",
+      "meaning": "সবুজ রং",
+      "meaningEn": "Green color",
+      "kunyomi": "",
+      "onyomi": "りょくしょく / みどりいろ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "新緑",
+          "reading": "しんりょく",
+          "meaning": "fresh greenery"
+        },
+        {
+          "word": "緑茶",
+          "reading": "りょくちゃ",
+          "meaning": "green tea"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "公園の木々が美しい緑色に染まっている。",
+          "reading": "こうえん の きぎ が うつくしい みどりいろ に そまって いる。",
+          "bn": "পারկের গাছপালাগুলো সুন্দর সবুজ রঙে সেজে উঠেছে।"
+        }
+      ]
+    },
+    {
+      "id": 2711,
+      "kanji": "記録",
+      "meaning": "রেকর্ড, নথিভুক্তকরণ",
+      "meaningEn": "Record",
+      "kunyomi": "",
+      "onyomi": "きろく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "登録",
+          "reading": "とうろく",
+          "meaning": "registration"
+        },
+        {
+          "word": "録画",
+          "reading": "ろくが",
+          "meaning": "video recording"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "彼はマラソン大会で新しい記録を作った。",
+          "reading": "かれ は マラソンたいかい で あたらしい きろく を つくった。",
+          "bn": "সে ম্যারাথন প্রতিযোগিতায় নতুন রেকর্ড গড়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 2712,
+      "kanji": "縁がある",
+      "meaning": "সম্পর্ক বা যোগাযোগ থাকা, ভাগ্য থাকা",
+      "meaningEn": "To have a chance/bond",
+      "kunyomi": "",
+      "onyomi": "えんがある",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "額縁",
+          "reading": "がくぶち",
+          "meaning": "picture frame"
+        },
+        {
+          "word": "縁取り",
+          "reading": "ふちどり",
+          "meaning": "border, trimming"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "この街と私には不思議な縁がある。",
+          "reading": "この まち と わたし に は ふしぎ な えん が ある。",
+          "bn": "এই শহরের সাথে আমার এক অদ্ভুত আত্মিক বা ভাগ্যের যোগ রয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 2713,
+      "kanji": "委員",
+      "meaning": "কমিটি মেম্বার, সদস্য",
+      "meaningEn": "Committee member",
+      "kunyomi": "",
+      "onyomi": "いいん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "委託",
+          "reading": "いたく",
+          "meaning": "entrusting (something to a person)"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "クラスの代表として委員に選ばれた。",
+          "reading": "クラス の だいひょう として いいん に えらばれた。",
+          "bn": "ক্লাসের প্রতিনিধি হিসেবে আমাকে কমিটির সদস্য নির্বাচিত করা হয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 2714,
+      "kanji": "季節",
+      "meaning": "ঋতু",
+      "meaningEn": "Season",
+      "kunyomi": "",
+      "onyomi": "きせつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "四季",
+          "reading": "しき",
+          "meaning": "four seasons"
+        },
+        {
+          "word": "季刊",
+          "reading": "きかん",
+          "meaning": "quarterly publication"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "日本の四季はそれぞれの美しさがある。",
+          "reading": "にほん の しき は それぞれ の うつくしさ が ある。",
+          "bn": "জাপানের চারটি ঋতুর প্রতিটিরই আলাদা সৌন্দর্য রয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": 2715,
+      "kanji": "優秀な",
+      "meaning": "মেধাবী, চমৎকার",
+      "meaningEn": "Excellent",
+      "kunyomi": "",
+      "onyomi": "ゆうしゅうな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "秀才",
+          "reading": "しゅうさい",
+          "meaning": "bright person, prodigy"
+        },
+        {
+          "word": "秀でる",
+          "reading": "ひでる",
+          "meaning": "to excel, stand out"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "彼は優秀な成績で大学を卒業した。",
+          "reading": "かれ は ゆうしゅうな せいせき で だいがく を そつぎょう した。",
+          "bn": "সে চমৎকার ফলাফলের সাথে বিশ্ববিদ্যালয় থেকে পাশ করেছে।"
+        }
+      ]
+    },
+    {
+      "id": 2716,
+      "kanji": "住む",
+      "meaning": "বাস করা",
+      "meaningEn": "To live",
+      "kunyomi": "すむ",
+      "onyomi": "じゅう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "住まい",
+          "reading": "すまい",
+          "meaning": "housing, residence"
+        },
+        {
+          "word": "衣食住",
+          "reading": "いしょくじゅう",
+          "meaning": "food, clothing, and shelter"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "私は東京の静かな住宅街に住んでいる。",
+          "reading": "わたし は とうきょう の しずかな じゅうたくがい に すんで いる。",
+          "bn": "আমি টোকিওর একটি শান্ত আবাসিক এলাকায় বসবাস করি।"
+        }
+      ]
+    },
+    {
+      "id": 2717,
+      "kanji": "往復",
+      "meaning": "আসা-যাওয়া, রাউন্ড ট্রিপ",
+      "meaningEn": "Round trip",
+      "kunyomi": "",
+      "onyomi": "おうふく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "立ち往生",
+          "reading": "たちおうじょう",
+          "meaning": "standstill, deadlock"
+        },
+        {
+          "word": "往診",
+          "reading": "おうしん",
+          "meaning": "house calls (by a doctor)"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "駅までの往復切符を購入した。",
+          "reading": "えき まで の おうふくきっぷ を こうにゅう した。",
+          "bn": "স্টেশন পর্যন্ত যাওয়া-আসার টিকিট কিনেছি।"
+        }
+      ]
+    },
+    {
+      "id": 2718,
+      "kanji": "墓",
+      "meaning": "কবর, সমাধি",
+      "meaningEn": "Grave, Tomb",
+      "kunyomi": "はか",
+      "onyomi": "ぼ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "墓参り",
+          "reading": "はかまいり",
+          "meaning": "visiting a grave"
+        },
+        {
+          "word": "墓地",
+          "reading": "ぼち",
+          "meaning": "graveyard, cemetery"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "お盆休みには家族でお墓参りに行く。",
+          "reading": "おぼんやすみ に は かぞく で おはかまいり に いく。",
+          "bn": "ওবোন ছুটির সময়ে পরিবারসহ কবর জিয়ারত করতে যাই।"
+        }
+      ]
+    },
+    {
+      "id": 2719,
+      "kanji": "お歳暮",
+      "meaning": "বছরের শেষের উপহার",
+      "meaningEn": "Year-end gift",
+      "kunyomi": "",
+      "onyomi": "おせいぼ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "夕暮れ",
+          "reading": "ゆうぐれ",
+          "meaning": "dusk, evening"
+        },
+        {
+          "word": "暮らし",
+          "reading": "くらし",
+          "meaning": "living, life"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "お世話になった方にお歳暮を贈る。",
+          "reading": "おせわ に なった かた に おせいぼ を おくる。",
+          "bn": "যাঁরা আমাকে সাহায্য করেছেন, তাঁদের বছরের শেষের উপহার পাঠাই।"
+        }
+      ]
+    },
+    {
+      "id": 2720,
+      "kanji": "募金",
+      "meaning": "তহবিল সংগ্রহ, চাঁদা তোলা",
+      "meaningEn": "Fundraising",
+      "kunyomi": "",
+      "onyomi": "ぼきん",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "募る",
+          "reading": "つのる",
+          "meaning": "to raise, invite, gather"
+        },
+        {
+          "word": "応募",
+          "reading": "おうぼ",
+          "meaning": "application, entry"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "災害支援のために街頭で募金を呼びかけた。",
+          "reading": "さいがいしえん の ため に がいとう で ぼきん を よびかけた。",
+          "bn": "দুর্যোগ সহায়তার জন্য রাস্তায় নেমে ফান্ড তোলার আহ্বান জানিয়েছি।"
+        }
+      ]
+    },
+    {
+      "id": 2721,
+      "kanji": "慕う",
+      "meaning": "শ্রদ্ধা করা, গভীরভাবে ভালোবাসা বা স্মরণ করা",
+      "meaningEn": "To adore, yearn for",
+      "kunyomi": "したう",
+      "onyomi": "ぼ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [],
+      "examples": [
+        {
+          "jp": "彼は多くの部下に慕われている。",
+          "reading": "かれ は おおく の ぶか に したわれて いる。",
+          "bn": "তিনি অনেক অধস্তন কর্মকর্তার কাছে অত্যন্ত শ্রদ্ধার পাত্র।"
+        }
+      ]
+    },
+    {
+      "id": 2722,
+      "kanji": "幕",
+      "meaning": "পর্দা (নাটকের)",
+      "meaningEn": "Curtain",
+      "kunyomi": "まく",
+      "onyomi": "まく / ばく",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "開幕",
+          "reading": "かいまく",
+          "meaning": "an opening (of a play, etc.)"
+        },
+        {
+          "word": "字幕",
+          "reading": "じまく",
+          "meaning": "subtitles"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "舞台の幕が上がると、観客から拍手が起こった。",
+          "reading": "ぶたい の まく が あがると、 かんきゃく から はくしゅ が おこった。",
+          "bn": "মঞ্চের পর্দা উঠতেই দর্শকরা হাততালি দিয়ে ওঠে।"
+        }
+      ]
+    },
+    {
+      "id": 2723,
+      "kanji": "卒業",
+      "meaning": "গ্র্যাজুয়েশন, পড়াশোনা শেষ করা",
+      "meaningEn": "Graduation",
+      "kunyomi": "",
+      "onyomi": "そつぎょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "新卒",
+          "reading": "しんそつ",
+          "meaning": "new graduate"
+        },
+        {
+          "word": "脳卒中",
+          "reading": "のうそっちゅう",
+          "meaning": "stroke (medical)"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "彼は今年、無事に大学を卒業した。",
+          "reading": "かれ は ことし、 ぶじ に だいがく を そつぎょう した。",
+          "bn": "সে চলতি বছর সফলভাবে বিশ্ববিদ্যালয় সম্পন্ন করেছে।"
+        }
+      ]
+    },
+    {
+      "id": 2724,
+      "kanji": "率いる",
+      "meaning": "নেতৃত্ব দেওয়া, পরিচালনা করা",
+      "meaningEn": "To lead, command",
+      "kunyomi": "ひきいる",
+      "onyomi": "そつ / りつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "能率",
+          "reading": "のうりつ",
+          "meaning": "efficiency"
+        },
+        {
+          "word": "率直な",
+          "reading": "そっちょくな",
+          "meaning": "frank, candid"
+        },
+        {
+          "word": "引率する",
+          "reading": "いんそつする",
+          "meaning": "to lead, guide"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "彼はチームを率いて優勝を果たした。",
+          "reading": "かれ は チーム を ひきいて ゆうしょう を はたした。",
+          "bn": "সে দলকে নেতৃত্ব দিয়ে জয় ছিনিয়ে এনেছে।"
+        }
+      ]
+    },
+    {
+      "id": 2725,
+      "kanji": "氷",
+      "meaning": "বরফ",
+      "meaningEn": "Ice",
+      "kunyomi": "こおり",
+      "onyomi": "ひょう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "氷山",
+          "reading": "ひょうざん",
+          "meaning": "iceberg"
+        },
+        {
+          "word": "氷河",
+          "reading": "ひょうが",
+          "meaning": "glacier"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "グラスに氷を入れて冷たいお茶を飲んだ。",
+          "reading": "グラス に こおり を いれて つめたい おちゃ を のんだ。",
+          "bn": "গ্লাসে বরফ দিয়ে ঠান্ডা চা পান করলাম।"
+        }
+      ]
+    },
+    {
+      "id": 2726,
+      "kanji": "永い",
+      "meaning": "দীর্ঘ (সময়)",
+      "meaningEn": "Long (time)",
+      "kunyomi": "ながい",
+      "onyomi": "えい",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "永遠",
+          "reading": "えいえん",
+          "meaning": "eternity"
+        },
+        {
+          "word": "永久",
+          "reading": "えいきゅう",
+          "meaning": "permanency"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "彼は永い眠りについた。",
+          "reading": "かれ は ながい ねむり に ついた。",
+          "bn": "তিনি চিরনিদ্রায় শায়িত হলেন।"
+        }
+      ]
+    },
+    {
+      "id": 2727,
+      "kanji": "祈る",
+      "meaning": "প্রার্থনা করা",
+      "meaningEn": "To pray",
+      "kunyomi": "いのる",
+      "onyomi": "き",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "祈り",
+          "reading": "いのり",
+          "meaning": "prayer"
+        },
+        {
+          "word": "祈願",
+          "reading": "きがん",
+          "meaning": "prayer, wish"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "試験の合格を神社で祈った。",
+          "reading": "しけん の ごうかく を じんじゃ で いのった。",
+          "bn": "পরীক্ষায় পাসের জন্য মন্দিরে প্রার্থনা করেছি।"
+        }
+      ]
+    },
+    {
+      "id": 2728,
+      "kanji": "折る",
+      "meaning": "ভাঙ্গা, ভাঁজ করা",
+      "meaningEn": "To fold, break",
+      "kunyomi": "おる",
+      "onyomi": "せつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "折り紙",
+          "reading": "おりがみ",
+          "meaning": "origami"
+        },
+        {
+          "word": "屈折",
+          "reading": "くっせつ",
+          "meaning": "refraction"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "紙をきれいに折って鶴を作った。",
+          "reading": "かみ を きれい に おって つる を つくった。",
+          "bn": "কাগজ সুন্দর করে ভাঁজ করে একটি সারস পাখি বানালাম।"
+        }
+      ]
+    },
+    {
+      "id": 2729,
+      "kanji": "技術",
+      "meaning": "প্রযুক্তি, দক্ষতা",
+      "meaningEn": "Technology, skill",
+      "kunyomi": "",
+      "onyomi": "ぎじゅつ",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [],
+      "examples": [
+        {
+          "jp": "日本の先端技術は世界で高く評価されている。",
+          "reading": "にほん の せんたんぎじゅつ は せかい で たかく ひょうか されている。",
+          "bn": "জাপানের অত্যাধুনিক প্রযুক্তি বিশ্বে অত্যন্ত প্রশংসিত।"
+        }
+      ]
+    },
+    {
+      "id": 2730,
+      "kanji": "枝",
+      "meaning": "ডালপালা, শাখা",
+      "meaningEn": "Branch",
+      "kunyomi": "えだ",
+      "onyomi": "し",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "小枝",
+          "reading": "こえだ",
+          "meaning": "twig, stick"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "強い風で木の枝が折れてしまった。",
+          "reading": "つよい かぜ で き の えだ が おれて しまった。",
+          "bn": "প্রবল বাতাসে গাছের ডাল ভেঙে গেছে।"
+        }
+      ]
+    },
+    {
+      "id": 2731,
+      "kanji": "選択肢",
+      "meaning": "বিকল্প বা অপশন",
+      "meaningEn": "Choice, alternative",
+      "kunyomi": "",
+      "onyomi": "せんたくし",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [],
+      "examples": [
+        {
+          "jp": "将来のために多くの選択肢を持っておきたい。",
+          "reading": "しょうらい の ため に おおく の せんたくし を もって おきたい。",
+          "bn": "ভবিষ্যতের কথা ভেবে আমি অনেকগুলো বিকল্প হাতে রাখতে চাই।"
+        }
+      ]
+    },
+    {
+      "id": 2732,
+      "kanji": "牧場",
+      "meaning": "রঞ্চ, গবাদিপশুর খামার",
+      "meaningEn": "Ranch, pasture",
+      "kunyomi": "まきば",
+      "onyomi": "ぼくじょう / ぼくば",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [
+        {
+          "word": "牧師",
+          "reading": "ぼくし",
+          "meaning": "pastor, minister"
+        }
+      ],
+      "examples": [
+        {
+          "jp": "牧場で牛や羊がのんびりと草を食べている。",
+          "reading": "ぼくじょう で うし や ひつじ が のんびり と くさ を たべて いる。",
+          "bn": "খামারে গরু ও ভেড়াগুলো অলসভাবে ঘাস খাচ্ছে।"
+        }
+      ]
+    },
+    {
+      "id": 2733,
+      "kanji": "枚数",
+      "meaning": "পাতার সংখ্যা বা গণনা",
+      "meaningEn": "Number of pages/sheets",
+      "kunyomi": "",
+      "onyomi": "まいすう",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [],
+      "examples": [
+        {
+          "jp": "コピーする書類の枚数を確認してください。",
+          "reading": "コピー する しょるい の まいすう を かくにん してください。",
+          "bn": "কপি করার কাগজগুলোর সংখ্যা দয়া করে মিলিয়ে নিন।"
+        }
+      ]
+    },
+    {
+      "id": 2734,
+      "kanji": "素朴な",
+      "meaning": "সহজ-সরল, অকৃত্রিম",
+      "meaningEn": "Simple, unsophisticated",
+      "kunyomi": "",
+      "onyomi": "そぼくな",
+      "mnemonic": "",
+      "note": "",
+      "vocabulary": [],
+      "examples": [
+        {
+          "jp": "彼は子どもらしい素朴な疑問を口にした。",
+          "reading": "かれ は こどもらしい そぼくな ぎもん を くち に した。",
+          "bn": "সে শিশুদের মতো একটি সহজ-সরল প্রশ্ন করল।"
+        }
+      ]
+    }
+  ]
+}

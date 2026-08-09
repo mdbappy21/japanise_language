@@ -1,0 +1,279 @@
+{
+  "id": 8,
+  "lesson": 1,
+  "title": "Day 8 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "エプロン",
+      "kanji": "エプロン",
+      "romaji": "epuron",
+      "english": "Apron",
+      "bangla": "এপ্রোন"
+    },
+    {
+      "id": 2,
+      "jp": "ほうき",
+      "kanji": "ほうき",
+      "romaji": "houki",
+      "english": "Broom",
+      "bangla": "ঝাড়ু"
+    },
+    {
+      "id": 3,
+      "jp": "ちりとり",
+      "kanji": "ちりとり",
+      "romaji": "chiritori",
+      "english": "Dust pan",
+      "bangla": "বেলচা"
+    },
+    {
+      "id": 4,
+      "jp": "ぞうきん",
+      "kanji": "ぞうきん",
+      "romaji": "zoukin",
+      "english": "Rag",
+      "bangla": "নেকরা / মোছার কাপড়"
+    },
+    {
+      "id": 5,
+      "jp": "バケツ",
+      "kanji": "バケツ",
+      "romaji": "baketsu",
+      "english": "Bucket",
+      "bangla": "বালতি"
+    },
+    {
+      "id": 6,
+      "jp": "エプロンをする／かける／つける",
+      "kanji": "エプロンをする／かける／つける",
+      "romaji": "epuron o suru / kakeru / tsukeru",
+      "english": "Put apron on",
+      "bangla": "এপ্রোন পরিধান করা"
+    },
+    {
+      "id": 7,
+      "jp": "ソファをどける",
+      "kanji": "ソファをどける",
+      "romaji": "sofa o dokeru",
+      "english": "Push the couch aside",
+      "bangla": "সোফা সরানো"
+    },
+    {
+      "id": 8,
+      "jp": "ソファがどく",
+      "kanji": "ソファがどく",
+      "romaji": "sofa ga doku",
+      "english": "Step side",
+      "bangla": "সোফা সরিয়ে রাখা আছে"
+    },
+    {
+      "id": 9,
+      "jp": "へやをちらかす",
+      "kanji": "部屋をちらかす",
+      "romaji": "heya o chirakasu",
+      "english": "Clutter the room",
+      "bangla": "ঘর নোংরা করা"
+    },
+    {
+      "id": 10,
+      "jp": "へやがちらかる",
+      "kanji": "部屋がちらかる",
+      "romaji": "heya ga chirakaru",
+      "english": "The room is cluttered",
+      "bangla": "নোংরা ঘর"
+    },
+    {
+      "id": 11,
+      "jp": "へやをかたづける",
+      "kanji": "部屋をかたづける",
+      "romaji": "heya o katazukeru",
+      "english": "Tidy up the room",
+      "bangla": "ঘর গোছানো"
+    },
+    {
+      "id": 12,
+      "jp": "へやがかたづく",
+      "kanji": "部屋がかたづく",
+      "romaji": "heya ga katazuku",
+      "english": "The room is tidied",
+      "bangla": "গোছানো ঘর"
+    },
+    {
+      "id": 13,
+      "jp": "ジュースをこぼす",
+      "kanji": "ジュースをこぼす",
+      "romaji": "juusu o kobosu",
+      "english": "Spill the juice",
+      "bangla": "জুস ফেলে দেওয়া"
+    },
+    {
+      "id": 14,
+      "jp": "ジュースがこぼれる",
+      "kanji": "ジュースがこぼれる",
+      "romaji": "juusu ga koboreru",
+      "english": "The juice is spilled",
+      "bangla": "জুস পরে যাওয়া"
+    },
+    {
+      "id": 15,
+      "jp": "ほこりがたまる",
+      "kanji": "ほこりがたまる",
+      "romaji": "hokori ga tamaru",
+      "english": "Collect dust",
+      "bangla": "ধুলো-বালি জমা হওয়া"
+    },
+    {
+      "id": 16,
+      "jp": "ほこりがつもる",
+      "kanji": "ほこりがつもる",
+      "romaji": "hokori ga tsumoru",
+      "english": "Covered with dust",
+      "bangla": "ধুলো-বালি দিয়ে ঢেকে যাওয়া"
+    },
+    {
+      "id": 17,
+      "jp": "ゆきがつもる",
+      "kanji": "雪が積もる",
+      "romaji": "yuki ga tsumoru",
+      "english": "Snow fall",
+      "bangla": "তুষার দিয়ে ঢেকে যাওয়া"
+    },
+    {
+      "id": 18,
+      "jp": "ほこりをとる",
+      "kanji": "ほこりをとる",
+      "romaji": "hokori o toru",
+      "english": "Dust",
+      "bangla": "ময়লা তোলা"
+    },
+    {
+      "id": 19,
+      "jp": "そうじきをかける",
+      "kanji": "掃除機をかける",
+      "romaji": "soujiki o kakeru",
+      "english": "Vacuum",
+      "bangla": "পরিষ্কার করার যন্ত্র চালু করা"
+    },
+    {
+      "id": 20,
+      "jp": "ほうきではく",
+      "kanji": "ほうきではく",
+      "romaji": "houki de haku",
+      "english": "Sweep",
+      "bangla": "ঝাড়ু দিয়ে ঝাড়ু দেয়া"
+    },
+    {
+      "id": 21,
+      "jp": "みずをくむ",
+      "kanji": "水をくむ",
+      "romaji": "mizu o kumu",
+      "english": "Fill with water",
+      "bangla": "পানি ভর্তি করা"
+    },
+    {
+      "id": 22,
+      "jp": "ぞうきんをぬらす",
+      "kanji": "ぞうきんをぬらす",
+      "romaji": "zoukin o nurasu",
+      "english": "Wet the rag",
+      "bangla": "কাপড় ভেজানো"
+    },
+    {
+      "id": 23,
+      "jp": "ぞうきんをしぼる",
+      "kanji": "ぞうきんをしぼる",
+      "romaji": "zoukin o shiboru",
+      "english": "Wring the rag",
+      "bangla": "কাপড় নিংড়ানো"
+    },
+    {
+      "id": 24,
+      "jp": "ゆかをふく",
+      "kanji": "床をふく",
+      "romaji": "yuka o fuku",
+      "english": "Wipe the floor",
+      "bangla": "মেঝে মোছা"
+    },
+    {
+      "id": 25,
+      "jp": "ふきんでしょっきをふく",
+      "kanji": "ふきんで食器をふく",
+      "romaji": "fukin de shokki o fuku",
+      "english": "Dry the dishes with a tea towel",
+      "bangla": "কাপড় দিয়ে থালা বাসন মোছা"
+    },
+    {
+      "id": 26,
+      "jp": "だいぶきんでテーブルをふく",
+      "kanji": "だいぶきんでテーブルをふく",
+      "romaji": "daibukin de teeburu o fuku",
+      "english": "Wipe the table with a cloth",
+      "bangla": "বড় কাপড় দিয়ে টেবিল মোছা"
+    },
+    {
+      "id": 27,
+      "jp": "かぐをみがく",
+      "kanji": "家具をみがく",
+      "romaji": "kagu o migaku",
+      "english": "Polish the furniture",
+      "bangla": "আসবাবপত্র পালিশ করা"
+    },
+    {
+      "id": 28,
+      "jp": "ブラスでこする",
+      "kanji": "ブラシでこする",
+      "romaji": "burasu de kosuru",
+      "english": "Scrub with a brush",
+      "bangla": "ব্রাশ দিয়ে ডলা"
+    },
+    {
+      "id": 29,
+      "jp": "なまゴミ",
+      "kanji": "生ゴミ",
+      "romaji": "namagomi",
+      "english": "Kitchen garbage",
+      "bangla": "রান্না ঘরের কাঁচা ময়লা"
+    },
+    {
+      "id": 30,
+      "jp": "もえるゴミ",
+      "kanji": "燃えるゴミ",
+      "romaji": "moeru gomi",
+      "english": "Burnable garbage",
+      "bangla": "দাহ্য ময়লা"
+    },
+    {
+      "id": 31,
+      "jp": "ゴミをわけるのはめんどうだ／めんどくさい",
+      "kanji": "ゴミをわけるのはめんどうだ／めんどくさい",
+      "romaji": "gomi o wakeru no wa mendou da / mendokusai",
+      "english": "Sorting garbage is a hassle",
+      "bangla": "ময়লা আলাদা করার ঝামেলা"
+    },
+    {
+      "id": 32,
+      "jp": "もえないゴミ",
+      "kanji": "燃えないゴミ",
+      "romaji": "moenai gomi",
+      "english": "Non-burnable garbage",
+      "bangla": "অদাহ্য পদার্থ"
+    },
+    {
+      "id": 33,
+      "jp": "スリッパをそろえる",
+      "kanji": "スリッパをそろえる",
+      "romaji": "surippa o soroeru",
+      "english": "Place the slippers nicely",
+      "bangla": "সিলিপার সাজিয়ে রাখা"
+    },
+    {
+      "id": 34,
+      "jp": "ものおきしまう",
+      "kanji": "物置にしまう",
+      "romaji": "monooki ni shimau",
+      "english": "Put it away in the storage",
+      "bangla": "স্টোর রুমে রেখে দেয়া"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "level": "N3",
+  "totalWeeks": 6,
+  "weeks": [
+    {
+      "week": 1,
+      "title": "Week 1",
+      "theme": "家事・生活①",
+      "themeEn": "Housework & Daily Life ①",
+      "themeBn": "গৃহস্থালী কাজ ও দৈনন্দিন জীবন ①",
+      "file": "week_1/week.json"
+    },
+    {
+      "week": 2,
+      "title": "Week 2",
+      "theme": "交通・銀行",
+      "themeEn": "Transportation & Banking",
+      "themeBn": "যাতায়াত ও ব্যাংকিং",
+      "file": "week_2/week.json"
+    },
+    {
+      "week": 3,
+      "title": "Week 3",
+      "theme": "買い物・食事・飲み会",
+      "themeEn": "Shopping, Dining & Drinking Party",
+      "themeBn": "কেনাকাটা, খাবার ও পানীয় পার্টি",
+      "file": "week_3/week.json"
+    },
+    {
+      "week": 4,
+      "title": "Week 4",
+      "theme": "学校・仕事",
+      "themeEn": "School & Work",
+      "themeBn": "স্কুল এবং কাজ",
+      "file": "week_4/week.json"
+    },
+    {
+      "week": 5,
+      "title": "Week 5",
+      "theme": "からだ・健康",
+      "themeEn": "Body & Health",
+      "themeBn": "শরীর এবং স্বাস্থ্য",
+      "file": "week_5/week.json"
+    },
+    {
+      "week": 6,
+      "title": "Week 6",
+      "theme": "からだ・健康",
+      "themeEn": "Body & Health",
+      "themeBn": "শরীর এবং স্বাস্থ্য",
+      "file": "week_6/week.json"
+    }
+  ]
+}

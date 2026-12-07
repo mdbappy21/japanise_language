@@ -1,0 +1,335 @@
+{
+  "id": 23,
+  "lesson": 36,
+  "title": "Day 5 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "だいがくをでる（そつぎょうする）",
+      "kanji": "大学を出る（卒業する）",
+      "romaji": "daigaku o deru (sotsugyō suru)",
+      "english": "Graduate from university",
+      "bangla": "বিশ্ববিদ্যালয় থেকে স্নাতক শেষ করা"
+    },
+    {
+      "id": 2,
+      "jp": "かいぎにでる（しゅっせきする）",
+      "kanji": "会議に出る（出席する）",
+      "romaji": "kaigi ni deru (shusseki suru)",
+      "english": "Attend a meeting",
+      "bangla": "মিটিংএ উপস্থিত হওয়া"
+    },
+    {
+      "id": 3,
+      "jp": "しょくじがでる",
+      "kanji": "食事が出る",
+      "romaji": "shokuji ga deru",
+      "english": "Be served",
+      "bangla": "খাবার পরিবেশন করা আছে"
+    },
+    {
+      "id": 4,
+      "jp": "しょくじをだす",
+      "kanji": "食事を出す",
+      "romaji": "shokuji o dasu",
+      "english": "Serve food",
+      "bangla": "খাবার পরিবেশন করা"
+    },
+    {
+      "id": 5,
+      "jp": "けつろんがでる",
+      "kanji": "結論が出る",
+      "romaji": "ketsuron ga deru",
+      "english": "Come to a conclusion",
+      "bangla": "সিদ্ধান্ত উপনীত হওয়া"
+    },
+    {
+      "id": 6,
+      "jp": "けつろんをだす",
+      "kanji": "結論を出す",
+      "romaji": "ketsuron o dasu",
+      "english": "Concluding",
+      "bangla": "সিদ্ধান্ত দেওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "げんきがでる",
+      "kanji": "元気が出る",
+      "romaji": "genki ga deru",
+      "english": "Feel energetic",
+      "bangla": "উজ্জীবিত হওয়া"
+    },
+    {
+      "id": 8,
+      "jp": "げんきをだす",
+      "kanji": "元気を出す",
+      "romaji": "genki o dasu",
+      "english": "To encourage",
+      "bangla": "উত্সাহিত করা"
+    },
+    {
+      "id": 9,
+      "jp": "しんせいひんがでる（はつばいいされる）",
+      "kanji": "新製品が出る（発売される）",
+      "romaji": "shinseihin ga deru (hatsubai sareru)",
+      "english": "Come up with a new product",
+      "bangla": "নতুন পন্য বের হওয়া/ প্রকাশ করা"
+    },
+    {
+      "id": 10,
+      "jp": "しんせいひんをだす",
+      "kanji": "新製品を出す",
+      "romaji": "shinseihin o dasu",
+      "english": "Introducing new products",
+      "bangla": "নতুন পণ্য চালু করা"
+    },
+    {
+      "id": 11,
+      "jp": "めがでる",
+      "kanji": "芽が出る",
+      "romaji": "me ga deru",
+      "english": "Buds coming out",
+      "bangla": "কুড়ি/ গজ বের হচ্ছে"
+    },
+    {
+      "id": 12,
+      "jp": "めをだす",
+      "kanji": "芽を出す",
+      "romaji": "me o dasu",
+      "english": "Shoot out",
+      "bangla": "অঙ্কুর বাহির হওয়া"
+    },
+    {
+      "id": 13,
+      "jp": "ボーナスがでる",
+      "kanji": "ボーナスが出る",
+      "romaji": "bōnasu ga deru",
+      "english": "Get a bonus",
+      "bangla": "বোনাস পাওয়া"
+    },
+    {
+      "id": 14,
+      "jp": "ボーナスをだす",
+      "kanji": "ボーナスを出す",
+      "romaji": "bōnasu o dasu",
+      "english": "Bonus paid",
+      "bangla": "বোনাস দেওয়া"
+    },
+    {
+      "id": 15,
+      "jp": "ゴキブリがでる（あらわれる）",
+      "kanji": "ゴキブリが出る（現れる）",
+      "romaji": "gokiburi ga deru (arawareru)",
+      "english": "Find cockroaches",
+      "bangla": "তেলাপোকা বেরিয়ে আসা"
+    },
+    {
+      "id": 16,
+      "jp": "しんぶんになまえがでる（のる）",
+      "kanji": "新聞に名前が出る（載る）",
+      "romaji": "shinbun ni namae ga deru (noru)",
+      "english": "Have your name appear in a newspaper",
+      "bangla": "পত্রিকায় নাম আসা"
+    },
+    {
+      "id": 17,
+      "jp": "かどをまがるとえきにでる",
+      "kanji": "角を曲がると駅に出る",
+      "romaji": "kado o magaru to eki ni deru",
+      "english": "Come to the station after turning a corner",
+      "bangla": "মোর ঘুরলে স্টেশনে পৌঁছাবেন"
+    },
+    {
+      "id": 18,
+      "jp": "さいふをとる（ぬすむ）",
+      "kanji": "財布を取る（盗む）",
+      "romaji": "saifu o toru (nusumu)",
+      "english": "Steel a wallet",
+      "bangla": "মানিব্যাগ চুরি হওয়া নেওয়া"
+    },
+    {
+      "id": 19,
+      "jp": "さいふをとりにくれる",
+      "kanji": "財布を取りに戻る",
+      "romaji": "saifu o tori ni modoru",
+      "english": "Go back to get your wallet",
+      "bangla": "মানিব্যাগ নেওয়ার জন্য ফিরে আসা"
+    },
+    {
+      "id": 20,
+      "jp": "うんてんめんきょをとる",
+      "kanji": "運転免許を取る",
+      "romaji": "unten menkyo o toru",
+      "english": "Get a driver’s licence",
+      "bangla": "ড্রাইভিং লাইসেন্স পাওয়া"
+    },
+    {
+      "id": 21,
+      "jp": "コピーをとる（コピーする）",
+      "kanji": "コピーを取る（コピーする）",
+      "romaji": "kopī o toru (kopī suru)",
+      "english": "Make a copy",
+      "bangla": "কপি করা"
+    },
+    {
+      "id": 22,
+      "jp": "しんぶんをとる",
+      "kanji": "新聞を取る",
+      "romaji": "shinbun o toru",
+      "english": "Subscribe to a newspaper",
+      "bangla": "পত্রিকা নেওয়া"
+    },
+    {
+      "id": 23,
+      "jp": "すいみんをとる（ねむる）",
+      "kanji": "睡眠を取る（眠る）",
+      "romaji": "suimin o toru (nemuru)",
+      "english": "Get some sleep",
+      "bangla": "ঘুমানো"
+    },
+    {
+      "id": 24,
+      "jp": "しゅっせきをとる",
+      "kanji": "出席を取る",
+      "romaji": "shusseki o toru",
+      "english": "Take attendance",
+      "bangla": "উপস্থিত হওয়া"
+    },
+    {
+      "id": 25,
+      "jp": "れんらくをとる（れんらくをする）",
+      "kanji": "連絡を取る（連絡をする）",
+      "romaji": "renraku o toru (renraku o suru)",
+      "english": "Contact",
+      "bangla": "যোগাযোগ করা"
+    },
+    {
+      "id": 26,
+      "jp": "れんらくがとれる",
+      "kanji": "連絡が取れる",
+      "romaji": "renraku ga toreru",
+      "english": "To be able to communicate",
+      "bangla": "যোগাযোগ করতে পারা"
+    },
+    {
+      "id": 27,
+      "jp": "いたみをとる",
+      "kanji": "痛みを取る",
+      "romaji": "itami o toru",
+      "english": "Remove the pain",
+      "bangla": "ব্যথা অপসারণ করা"
+    },
+    {
+      "id": 28,
+      "jp": "いたみがとれる",
+      "kanji": "痛みが取れる",
+      "romaji": "itami ga toreru",
+      "english": "Get rid of the pain",
+      "bangla": "ব্যথা থেকে মুক্তি পাওয়া"
+    },
+    {
+      "id": 29,
+      "jp": "ボタンがとれる",
+      "kanji": "ボタンが取れる",
+      "romaji": "botan ga toreru",
+      "english": "Have a new employee",
+      "bangla": "বোতাম খুলে যাওয়া"
+    },
+    {
+      "id": 30,
+      "jp": "しんにゅうしゃいんをとる（さいようする）",
+      "kanji": "新入社員を取る（採用する）",
+      "romaji": "shinnyū shain o toru (saiyō suru)",
+      "english": "Hire a new employee",
+      "bangla": "নতুন কর্মচারী নিয়োগ দেওয়া"
+    },
+    {
+      "id": 31,
+      "jp": "かぎがかかっている",
+      "kanji": "鍵がかかっている",
+      "romaji": "kagi ga kakatte iru",
+      "english": "Locked",
+      "bangla": "তালা লাগানো আছে"
+    },
+    {
+      "id": 32,
+      "jp": "かぎをかける",
+      "kanji": "鍵をかける",
+      "romaji": "kagi o kakeru",
+      "english": "Locked by key",
+      "bangla": "চাবি দিয়ে লাগানে"
+    },
+    {
+      "id": 33,
+      "jp": "びょうきにかかる／びょうきになる",
+      "kanji": "病気にかかる／病気になる",
+      "romaji": "byōki ni kakaru / byōki ni naru",
+      "english": "Get sick",
+      "bangla": "অসুস্থ হওয়া"
+    },
+    {
+      "id": 34,
+      "jp": "いしゃにかかる／しんさつしてもらう",
+      "kanji": "医者にかかる／診察してもらう",
+      "romaji": "isha ni kakaru / shinsatsu shite morau",
+      "english": "Go to see a doctor",
+      "bangla": "ডাক্তার দেখানো"
+    },
+    {
+      "id": 35,
+      "jp": "ボタンをかける",
+      "kanji": "ボタンをかける",
+      "romaji": "botan o kakeru",
+      "english": "Button / buttoing",
+      "bangla": "বেতাম লাগানো"
+    },
+    {
+      "id": 36,
+      "jp": "ボタンをはずす",
+      "kanji": "ボタンをはずす",
+      "romaji": "botan o hazusu",
+      "english": "Button open",
+      "bangla": "বোতাম খোলা"
+    },
+    {
+      "id": 37,
+      "jp": "CDをかける",
+      "kanji": "CDをかける",
+      "romaji": "CD o kakeru",
+      "english": "Play a CD",
+      "bangla": "সিডি চালু করা"
+    },
+    {
+      "id": 38,
+      "jp": "もうふをかける",
+      "kanji": "毛布をかける",
+      "romaji": "mōfu o kakeru",
+      "english": "Put a blanket on",
+      "bangla": "কম্বল গায়ে দেওয়া"
+    },
+    {
+      "id": 39,
+      "jp": "こえをかける",
+      "kanji": "声をかける",
+      "romaji": "koe o kakeru",
+      "english": "Say hi",
+      "bangla": "হাই বলা"
+    },
+    {
+      "id": 40,
+      "jp": "こえをかかる",
+      "kanji": "声がかかる",
+      "romaji": "koe ga kakaru",
+      "english": "Hi said",
+      "bangla": "হাই বলেছে"
+    },
+    {
+      "id": 41,
+      "jp": "しんぱいをかける／しんぱいさせる",
+      "kanji": "心配をかける／心配させる",
+      "romaji": "shinpai o kakeru / shinpai saseru",
+      "english": "Make someone worry",
+      "bangla": "কাউকে চিন্তায় ফেলা"
+    }
+  ]
+}

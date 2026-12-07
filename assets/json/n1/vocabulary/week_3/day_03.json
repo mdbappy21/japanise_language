@@ -1,0 +1,279 @@
+{
+  "id": 3,
+  "lesson": 3,
+  "title": "Day 3 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "そでなし",
+      "kanji": "袖無し",
+      "romaji": "sodenashi",
+      "english": "Sleeveless",
+      "bangla": "হাতা ছাড়া"
+    },
+    {
+      "id": 2,
+      "jp": "はんそで",
+      "kanji": "半袖",
+      "romaji": "hansode",
+      "english": "Sort sleeve",
+      "bangla": "হাফ হাতা"
+    },
+    {
+      "id": 3,
+      "jp": "ながそで",
+      "kanji": "長袖",
+      "romaji": "nagasode",
+      "english": "Long sleeve",
+      "bangla": "ফুল হাতা"
+    },
+    {
+      "id": 4,
+      "jp": "むじ",
+      "kanji": "無地",
+      "romaji": "muji",
+      "english": "Plain",
+      "bangla": "এক কালার"
+    },
+    {
+      "id": 5,
+      "jp": "がら／もよう",
+      "kanji": "柄／模様",
+      "romaji": "gara / moyō",
+      "english": "Pattern",
+      "bangla": "ডিজাইন করা"
+    },
+    {
+      "id": 6,
+      "jp": "しま",
+      "kanji": "縞",
+      "romaji": "shima",
+      "english": "Striped",
+      "bangla": "ডোরিকাটা"
+    },
+    {
+      "id": 7,
+      "jp": "みずたま",
+      "kanji": "水玉",
+      "romaji": "mizutama",
+      "english": "Polka dots",
+      "bangla": "বল প্রিন্ট"
+    },
+    {
+      "id": 8,
+      "jp": "はながら",
+      "kanji": "花柄",
+      "romaji": "hanagara",
+      "english": "Flower patterns",
+      "bangla": "ফুলের ডিজাইন"
+    },
+    {
+      "id": 9,
+      "jp": "にあう",
+      "kanji": "似合う",
+      "romaji": "niau",
+      "english": "Look good on someone",
+      "bangla": "সুন্দর দেখানো"
+    },
+    {
+      "id": 10,
+      "jp": "きにいらす",
+      "kanji": "気に入る",
+      "romaji": "ki ni iru",
+      "english": "Take a fancy to ....",
+      "bangla": "পছন্দ হওয়া"
+    },
+    {
+      "id": 11,
+      "jp": "おきにいり",
+      "kanji": "お気に入り",
+      "romaji": "okiniiri",
+      "english": "One's favorite",
+      "bangla": "কারো প্রিয়"
+    },
+    {
+      "id": 12,
+      "jp": "このむ",
+      "kanji": "好む",
+      "romaji": "konomu",
+      "english": "Like",
+      "bangla": "পছন্দ করা"
+    },
+    {
+      "id": 13,
+      "jp": "このみ",
+      "kanji": "好み",
+      "romaji": "konomi",
+      "english": "Ones's taste",
+      "bangla": "কারো পছন্দ"
+    },
+    {
+      "id": 14,
+      "jp": "めだついろ",
+      "kanji": "目立つ色",
+      "romaji": "medatsu iro",
+      "english": "A color that stands out",
+      "bangla": "চোখে পড়ার মত রং"
+    },
+    {
+      "id": 15,
+      "jp": "はでな",
+      "kanji": "派手な",
+      "romaji": "hade na",
+      "english": "Gaudy",
+      "bangla": "জমকালো"
+    },
+    {
+      "id": 16,
+      "jp": "じみな",
+      "kanji": "地味な",
+      "romaji": "jimi na",
+      "english": "Staid",
+      "bangla": "সাদামাটা"
+    },
+    {
+      "id": 17,
+      "jp": "にんきのあるデザイン",
+      "kanji": "人気のあるデザイン",
+      "romaji": "ninki no aru dezain",
+      "english": "A popular desgin",
+      "bangla": "জনপ্রিয় ডিজাইন"
+    },
+    {
+      "id": 18,
+      "jp": "はやっている",
+      "kanji": "流行っている",
+      "romaji": "hayatte iru",
+      "english": "In fashion",
+      "bangla": "প্রচলিত ফ্যাশন"
+    },
+    {
+      "id": 19,
+      "jp": "はやり／りゅうこう",
+      "kanji": "流行",
+      "romaji": "hayari / ryūkō",
+      "english": "Trend / fashion",
+      "bangla": "ফ্যাশন"
+    },
+    {
+      "id": 20,
+      "jp": "サイズがあう",
+      "kanji": "サイズが合う",
+      "romaji": "saizu ga au",
+      "english": "Size that fits",
+      "bangla": "সাইজ ঠিকমত হওয়া"
+    },
+    {
+      "id": 21,
+      "jp": "サイズをかくにんする／たしかめる",
+      "kanji": "サイズを確認する／確かめる",
+      "romaji": "saizu o kakunin suru / tashikameru",
+      "english": "Check the size",
+      "bangla": "সাইজ চেক করা"
+    },
+    {
+      "id": 22,
+      "jp": "ゆるい",
+      "kanji": "緩い",
+      "romaji": "yurui",
+      "english": "Loose",
+      "bangla": "ঢিলা"
+    },
+    {
+      "id": 23,
+      "jp": "きつい",
+      "kanji": "きつい",
+      "romaji": "kitsui",
+      "english": "Tight",
+      "bangla": "টাইট"
+    },
+    {
+      "id": 24,
+      "jp": "しなものをかごにいれる",
+      "kanji": "品物をかごに入れる",
+      "romaji": "shinamono o kago ni ireru",
+      "english": "Put it in the shopping car",
+      "bangla": "কেনাকাটার ঝুড়িতে জিনিস-পত্র রাখা"
+    },
+    {
+      "id": 25,
+      "jp": "セール／バーゲンでかう",
+      "kanji": "セール／バーゲンで買う",
+      "romaji": "sēru / bāgen de kau",
+      "english": "Buy it on sale",
+      "bangla": "বিশেষ ছাড়ে কেনা"
+    },
+    {
+      "id": 26,
+      "jp": "デパートのとくばいひん",
+      "kanji": "デパートの特売品",
+      "romaji": "depāto no tokubaihin",
+      "english": "A department store bargain",
+      "bangla": "ডিপার্টমেন্টাল স্টোরের বিশেষ ছাড়"
+    },
+    {
+      "id": 27,
+      "jp": "３０パーセント（％）オフ",
+      "kanji": "30パーセント（％）オフ",
+      "romaji": "sanjū pāsento ofu",
+      "english": "30% off the regular price",
+      "bangla": "৩০% ছাড়ে"
+    },
+    {
+      "id": 28,
+      "jp": "３０わりびき",
+      "kanji": "30割引",
+      "romaji": "sanjū waribiki",
+      "english": "30% off",
+      "bangla": "৩০% ছাড়ে"
+    },
+    {
+      "id": 29,
+      "jp": "うりきれる",
+      "kanji": "売り切れる",
+      "romaji": "urikireru",
+      "english": "Be sold out",
+      "bangla": "বিক্রি হয়ে যাওয়া"
+    },
+    {
+      "id": 30,
+      "jp": "うりきれ",
+      "kanji": "売り切れ",
+      "romaji": "urikire",
+      "english": "Sold out",
+      "bangla": "বিক্রি শেষ"
+    },
+    {
+      "id": 31,
+      "jp": "ほんもののダイヤモンド",
+      "kanji": "本物のダイヤモンド",
+      "romaji": "honmono no daiyamondo",
+      "english": "A real diamond",
+      "bangla": "আসল ডায়মন্ড"
+    },
+    {
+      "id": 32,
+      "jp": "にせもの",
+      "kanji": "偽物",
+      "romaji": "nisemono",
+      "english": "Fake",
+      "bangla": "নকল"
+    },
+    {
+      "id": 33,
+      "jp": "とくをする",
+      "kanji": "得をする",
+      "romaji": "toku o suru",
+      "english": "Come out ahead",
+      "bangla": "লাভ করা"
+    },
+    {
+      "id": 34,
+      "jp": "そんをする",
+      "kanji": "損をする",
+      "romaji": "son o suru",
+      "english": "Suffer a loss",
+      "bangla": "ক্ষতি হওয়া"
+    }
+  ]
+}

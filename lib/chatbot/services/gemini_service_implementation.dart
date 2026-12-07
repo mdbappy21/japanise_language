@@ -22,7 +22,7 @@ class GeminiServiceImpl implements GeminiService {
     }
 
     _model = GenerativeModel(
-      model: 'gemini-2.0-flash',
+      model: 'gemini-3.6-flash',
       apiKey: apiKey,
     );
   }

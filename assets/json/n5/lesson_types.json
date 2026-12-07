@@ -65,15 +65,6 @@
       "subtitle": "N5 লিসেনিং পরীক্ষা",
       "icon": "hearing",
       "isPremium": false
-    },
-    {
-      "order": 9,
-      "id": "full_mock_test",
-      "title": "পূর্ণাঙ্গ মকটেস্ট",
-      "subtitle": "JLPT/NAT স্ট্যান্ডার্ড পরীক্ষা",
-      "icon": "fact_check",
-      "isPremium": true,
-      "comingSoon": true
     }
   ]
 }

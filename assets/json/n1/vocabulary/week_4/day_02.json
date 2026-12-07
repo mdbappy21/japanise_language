@@ -1,0 +1,279 @@
+{
+  "id": 8,
+  "lesson": 8,
+  "title": "Day 2 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "がくぶ",
+      "kanji": "学部",
+      "romaji": "gakubu",
+      "english": "Faculty",
+      "bangla": "বিভাগ"
+    },
+    {
+      "id": 2,
+      "jp": "ぶんがくぶ",
+      "kanji": "文学部",
+      "romaji": "bungakubu",
+      "english": "Department of literature",
+      "bangla": "সাহিত্য বিভাগ"
+    },
+    {
+      "id": 3,
+      "jp": "けいざいがくぶ",
+      "kanji": "経済学部",
+      "romaji": "keizaigakubu",
+      "english": "Department of economics",
+      "bangla": "অর্থনীতি বিভাগ"
+    },
+    {
+      "id": 4,
+      "jp": "ほうがくぶ",
+      "kanji": "法学部",
+      "romaji": "hōgakubu",
+      "english": "Department of law",
+      "bangla": "আইন বিভাগ"
+    },
+    {
+      "id": 5,
+      "jp": "りこうがくぶ",
+      "kanji": "理工学部",
+      "romaji": "rikōgakubu",
+      "english": "Department of science and engineering",
+      "bangla": "বিজ্ঞান ও প্রকৌশলী বিভাগ"
+    },
+    {
+      "id": 6,
+      "jp": "いがくぶ",
+      "kanji": "医学部",
+      "romaji": "igakubu",
+      "english": "Department of medicine",
+      "bangla": "ঔষধ বিভাগ"
+    },
+    {
+      "id": 7,
+      "jp": "がっか",
+      "kanji": "学科",
+      "romaji": "gakka",
+      "english": "Faculty",
+      "bangla": "বিষয়"
+    },
+    {
+      "id": 8,
+      "jp": "けいざいがく",
+      "kanji": "経済学",
+      "romaji": "keizaigaku",
+      "english": "Economics",
+      "bangla": "অর্থনীতি"
+    },
+    {
+      "id": 9,
+      "jp": "せいじがく",
+      "kanji": "政治学",
+      "romaji": "seijigaku",
+      "english": "Political science",
+      "bangla": "রাষ্ট্রবিজ্ঞান"
+    },
+    {
+      "id": 10,
+      "jp": "しんりがく",
+      "kanji": "心理学",
+      "romaji": "shinrigaku",
+      "english": "Psychology",
+      "bangla": "মনোবিজ্ঞান"
+    },
+    {
+      "id": 11,
+      "jp": "げんごがく",
+      "kanji": "言語学",
+      "romaji": "gengogaku",
+      "english": "Linguistics",
+      "bangla": "ভাষাবিদ্যা"
+    },
+    {
+      "id": 12,
+      "jp": "ぶつりがく",
+      "kanji": "物理学",
+      "romaji": "butsurigaku",
+      "english": "Physics",
+      "bangla": "পদার্থ বিজ্ঞান"
+    },
+    {
+      "id": 13,
+      "jp": "セミをとる",
+      "kanji": "セミをとる",
+      "romaji": "semi o toru",
+      "english": "(take a) seminar",
+      "bangla": "সেমিনার করা"
+    },
+    {
+      "id": 14,
+      "jp": "たんいをとる",
+      "kanji": "単位をとる",
+      "romaji": "tan'i o toru",
+      "english": "(get) credits(s)",
+      "bangla": "ক্রেডিট নেওয়া / পাশ করা"
+    },
+    {
+      "id": 15,
+      "jp": "こうぎをうける",
+      "kanji": "講義を受ける",
+      "romaji": "kōgi o ukeru",
+      "english": "To attend a lecture",
+      "bangla": "সম্পূরক লেকচারে অংশগ্রহণ করা"
+    },
+    {
+      "id": 16,
+      "jp": "ほしゅうをうける",
+      "kanji": "補習を受ける",
+      "romaji": "hoshū o ukeru",
+      "english": "Supplementary class",
+      "bangla": "পরিপূরক ক্লাস"
+    },
+    {
+      "id": 17,
+      "jp": "ほうこうをうける",
+      "kanji": "補講を受ける",
+      "romaji": "hōkō o ukeru",
+      "english": "Supplementary lecture",
+      "bangla": "সম্পূরক লেকচারে অংশগ্রহণ করা"
+    },
+    {
+      "id": 18,
+      "jp": "しんがくをきほうする",
+      "kanji": "進学を希望する",
+      "romaji": "shingaku o kibō suru",
+      "english": "Wish to go to a high school / university",
+      "bangla": "স্কুল/ বিশ্ববিদ্যালয়ে যাওয়ার ইচ্ছা পোষণ করা"
+    },
+    {
+      "id": 19,
+      "jp": "ごうかくはつぴょうをみにいく",
+      "kanji": "合格発表を見に行く",
+      "romaji": "gōkaku happyō o mi ni iku",
+      "english": "Go to see the exam result",
+      "bangla": "পরীক্ষার ফলাফল দেখতে যাওয়া"
+    },
+    {
+      "id": 20,
+      "jp": "ごうかくする／うかる",
+      "kanji": "合格する／受かる",
+      "romaji": "gōkaku suru / ukaru",
+      "english": "Pass an exam",
+      "bangla": "পাশ করা"
+    },
+    {
+      "id": 21,
+      "jp": "ふごうかくになる／おちる",
+      "kanji": "不合格になる／落ちる",
+      "romaji": "fugōkaku ni naru / ochiru",
+      "english": "Fail an exam",
+      "bangla": "ফেল করা"
+    },
+    {
+      "id": 22,
+      "jp": "じゅぎょうりょう／がくひをはらう",
+      "kanji": "授業料／学費を払う",
+      "romaji": "jugyōryō / gakuhi o harau",
+      "english": "Pay for the tuition fees",
+      "bangla": "টিউশন ফি পরিশোধ করা"
+    },
+    {
+      "id": 23,
+      "jp": "しょうがくきんをもらう",
+      "kanji": "奨学金をもらう",
+      "romaji": "shōgakukin o morau",
+      "english": "Get a scholarship",
+      "bangla": "বৃত্তি পাওয়া"
+    },
+    {
+      "id": 24,
+      "jp": "だいがくきょうじゅ",
+      "kanji": "大学教授",
+      "romaji": "daigaku kyōju",
+      "english": "Professor",
+      "bangla": "অধ্যাপক"
+    },
+    {
+      "id": 25,
+      "jp": "がくしゃ",
+      "kanji": "学者",
+      "romaji": "gakusha",
+      "english": "Scholar",
+      "bangla": "বিশেষজ্ঞ"
+    },
+    {
+      "id": 26,
+      "jp": "こうぎにまにあう",
+      "kanji": "講義に間に合う",
+      "romaji": "kōgi ni maniau",
+      "english": "Be in time for the class",
+      "bangla": "ক্লাসে সময়মত পৌঁছানো"
+    },
+    {
+      "id": 27,
+      "jp": "こうぎにおくれる／ちこくする",
+      "kanji": "講義に遅れる／遅刻する",
+      "romaji": "kōgi ni okureru / chikoku suru",
+      "english": "Be late for the class",
+      "bangla": "ক্লাসে দেরি করা"
+    },
+    {
+      "id": 28,
+      "jp": "せいせきがいい",
+      "kanji": "成績が良い",
+      "romaji": "seiseki ga ii",
+      "english": "Good marks",
+      "bangla": "ভালো ফলাফল"
+    },
+    {
+      "id": 29,
+      "jp": "せいせきがわるい",
+      "kanji": "成績が悪い",
+      "romaji": "seiseki ga warui",
+      "english": "Bad marks",
+      "bangla": "খারাপ ফলাফল"
+    },
+    {
+      "id": 30,
+      "jp": "じゅぎょうちゅうにねむりをする",
+      "kanji": "授業中に居眠りをする",
+      "romaji": "jugyōchū ni inemuri o suru",
+      "english": "Sleep during the class",
+      "bangla": "ক্লাসে চলাকালীন সময়ে ক্লাসে ঘুমানো"
+    },
+    {
+      "id": 31,
+      "jp": "じゅぎょうがサボる",
+      "kanji": "授業をサボる",
+      "romaji": "jugyō ga saboru",
+      "english": "Skip a class",
+      "bangla": "ক্লাসে ফাঁকি দেওয়া"
+    },
+    {
+      "id": 32,
+      "jp": "たんいをおとす",
+      "kanji": "単位を落とす",
+      "romaji": "tan'i o otosu",
+      "english": "Fail a course",
+      "bangla": "কোর্সে ফেল করা"
+    },
+    {
+      "id": 33,
+      "jp": "きゅうがくする",
+      "kanji": "休学する",
+      "romaji": "kyūgaku suru",
+      "english": "Take leave from school",
+      "bangla": "স্কুল থেকে ছুটি নেওয়া"
+    },
+    {
+      "id": 34,
+      "jp": "りゅうがくする",
+      "kanji": "留学する",
+      "romaji": "ryūgaku suru",
+      "english": "Study abroad",
+      "bangla": "বিদেশে পড়তে যাওয়া"
+    }
+  ]
+}

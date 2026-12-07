@@ -62,6 +62,13 @@ flutter:
     - assets/json/n2/kanji/week_5/
     - assets/json/n2/kanji/week_6/
     - assets/json/n2/kanji/week_7/
+    - assets/json/n2/vocabulary/
+    - assets/json/n2/vocabulary/week_1/
+    - assets/json/n2/vocabulary/week_2/
+    - assets/json/n2/vocabulary/week_3/
+    - assets/json/n2/vocabulary/week_4/
+    - assets/json/n2/vocabulary/week_5/
+    - assets/json/n2/vocabulary/week_6/
     - assets/json/n2/reading/
     - assets/json/n3/
     - assets/json/n3/reading/

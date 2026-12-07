@@ -1,0 +1,207 @@
+{
+  "id": 11,
+  "lesson": 11,
+  "title": "Day 5 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "ノートパソコン",
+      "kanji": "ノートパソコン",
+      "romaji": "nōtopasokon",
+      "english": "Laptop",
+      "bangla": "ল্যাপটপ"
+    },
+    {
+      "id": 2,
+      "jp": "キーボード",
+      "kanji": "キーボード",
+      "romaji": "kībōdo",
+      "english": "Keyboard",
+      "bangla": "কিবোর্ড"
+    },
+    {
+      "id": 3,
+      "jp": "マウス",
+      "kanji": "マウス",
+      "romaji": "mausu",
+      "english": "Mouse",
+      "bangla": "মাউস"
+    },
+    {
+      "id": 4,
+      "jp": "デスクトップ（パソコン）",
+      "kanji": "デスクトップ（パソコン）",
+      "romaji": "desukutoppu (pasokon)",
+      "english": "Desktop computer",
+      "bangla": "ডেস্কটপ কম্পিউটার"
+    },
+    {
+      "id": 5,
+      "jp": "はじめてパソコンをさわる",
+      "kanji": "初めてパソコンをさわる",
+      "romaji": "hajimete pasokon o sawaru",
+      "english": "Use a computer for the first time",
+      "bangla": "প্রথমবার কম্পিউটার ব্যবহার করা"
+    },
+    {
+      "id": 6,
+      "jp": "しょしんしゃ",
+      "kanji": "初心者",
+      "romaji": "shoshinsha",
+      "english": "Beginner",
+      "bangla": "শিক্ষানবিস"
+    },
+    {
+      "id": 7,
+      "jp": "にゅうもんこうざをつうける",
+      "kanji": "入門講座を受ける",
+      "romaji": "nyūmon kōza o ukeru",
+      "english": "Attended an introductory course",
+      "bangla": "প্রাথমিক কোর্সে ভর্তি হওয়া"
+    },
+    {
+      "id": 8,
+      "jp": "パソコンなれる",
+      "kanji": "パソコン慣れる",
+      "romaji": "pasokon nareru",
+      "english": "Get used to a computer",
+      "bangla": "কম্পিউটার ব্যবহারে অভ্যস্ত হওয়া"
+    },
+    {
+      "id": 9,
+      "jp": "しんせいひん",
+      "kanji": "新製品",
+      "romaji": "shinseihin",
+      "english": "A new product",
+      "bangla": "নতুন পণ্য"
+    },
+    {
+      "id": 10,
+      "jp": "しんぴん",
+      "kanji": "新品",
+      "romaji": "shinpin",
+      "english": "New",
+      "bangla": "নতুন"
+    },
+    {
+      "id": 11,
+      "jp": "ちゅうこ",
+      "kanji": "中古",
+      "romaji": "chūko",
+      "english": "Used",
+      "bangla": "ব্যবহৃত"
+    },
+    {
+      "id": 12,
+      "jp": "がめんをみる",
+      "kanji": "画面を見る",
+      "romaji": "gamen o miru",
+      "english": "Look at the screen",
+      "bangla": "স্ক্রিন দেখা"
+    },
+    {
+      "id": 13,
+      "jp": "ソフト（ウィア）をインストールする",
+      "kanji": "ソフト（ウェア）をインストールする",
+      "romaji": "sofuto (wea) o insutōru suru",
+      "english": "Install software",
+      "bangla": "সফটওয়্যার ইন্সটল করা"
+    },
+    {
+      "id": 14,
+      "jp": "スタートボタンをクリックする",
+      "kanji": "スタートボタンをクリックする",
+      "romaji": "sutāto botan o kurikku suru",
+      "english": "Click on the start button",
+      "bangla": "স্টার্ট বাটন চাপ দেওয়া"
+    },
+    {
+      "id": 15,
+      "jp": "ファイルをひらく",
+      "kanji": "ファイルを開く",
+      "romaji": "fairu o hiraku",
+      "english": "Open the file",
+      "bangla": "ফাইল খোলা"
+    },
+    {
+      "id": 16,
+      "jp": "とじる",
+      "kanji": "閉じる",
+      "romaji": "tojiru",
+      "english": "Close",
+      "bangla": "বন্ধ করা"
+    },
+    {
+      "id": 17,
+      "jp": "ねんがじょうをつくる",
+      "kanji": "年賀状を作る",
+      "romaji": "nengajō o tsukuru",
+      "english": "Print new years cards",
+      "bangla": "নতুন বছরের শুভেচ্ছা কার্ড তৈরি করা"
+    },
+    {
+      "id": 18,
+      "jp": "（インタ）ネットにつなぐ",
+      "kanji": "（インタ）ネットにつなぐ",
+      "romaji": "(inta)netto ni tsunagu",
+      "english": "Get connected to the internet",
+      "bangla": "ইন্টারনেটে যুক্ত হওয়া"
+    },
+    {
+      "id": 19,
+      "jp": "せかいじゅうとつながる",
+      "kanji": "世界中とつながる",
+      "romaji": "sekaijū to tsunagaru",
+      "english": "Be connected to the world",
+      "bangla": "পৃথিবীর সাথে যুক্ত থাকা"
+    },
+    {
+      "id": 20,
+      "jp": "じょうほうをえる",
+      "kanji": "情報を得る",
+      "romaji": "jōhō o eru",
+      "english": "Get information",
+      "bangla": "তথ্য পাওয়া"
+    },
+    {
+      "id": 21,
+      "jp": "オークションにさんかする",
+      "kanji": "オークションに参加する",
+      "romaji": "ōkushon ni sanka suru",
+      "english": "Take part in an auction",
+      "bangla": "নিলামে অংশ গ্রহণ করা"
+    },
+    {
+      "id": 22,
+      "jp": "オークションにしなものをだす",
+      "kanji": "オークションに品物をだす",
+      "romaji": "ōkushon ni shinamono o dasu",
+      "english": "Put something on auction",
+      "bangla": "নিলামে পণ্য তোলা"
+    },
+    {
+      "id": 23,
+      "jp": "しゅっぴんする",
+      "kanji": "出品する",
+      "romaji": "shuppin suru",
+      "english": "Put something on display",
+      "bangla": "কোন কিছুর প্রদর্শনী করা"
+    },
+    {
+      "id": 24,
+      "jp": "ホームページをつくる",
+      "kanji": "ホームページを作る",
+      "romaji": "hōmupēji o tsukuru",
+      "english": "Create a website",
+      "bangla": "ওয়েব সাইড তৈরি করা"
+    },
+    {
+      "id": 25,
+      "jp": "ブログをはじめる",
+      "kanji": "ブログを始める",
+      "romaji": "burogu o hajimeru",
+      "english": "Create a blog",
+      "bangla": "ব্লগ তৈরি করা"
+    }
+  ]
+}

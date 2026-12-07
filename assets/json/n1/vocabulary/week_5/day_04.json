@@ -1,0 +1,295 @@
+{
+  "id": 16,
+  "lesson": 16,
+  "title": "Day 4 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "どうしましたか",
+      "kanji": "どうしましたか",
+      "romaji": "dōshimashita ka",
+      "english": "What happened?",
+      "bangla": "কি হয়েছে"
+    },
+    {
+      "id": 2,
+      "jp": "からだのちょうし（ぐあい）がわるい",
+      "kanji": "体の調子（具合）が悪い",
+      "romaji": "karada no chōshi (guai) ga warui",
+      "english": "Not feel well.",
+      "bangla": "শরীরের অবস্থা ভালো না"
+    },
+    {
+      "id": 3,
+      "jp": "めまいがする",
+      "kanji": "めまいがする",
+      "romaji": "memai ga suru",
+      "english": "Feel dizzy",
+      "bangla": "মাথা ঘোরানো"
+    },
+    {
+      "id": 4,
+      "jp": "ずつうがする",
+      "kanji": "頭痛がする",
+      "romaji": "zutsuu ga suru",
+      "english": "Have a headache",
+      "bangla": "মাথা ব্যাথা করা"
+    },
+    {
+      "id": 5,
+      "jp": "いがいたい",
+      "kanji": "胃が痛い",
+      "romaji": "i ga itai",
+      "english": "Have a stomachache",
+      "bangla": "পেট ব্যাথা করা"
+    },
+    {
+      "id": 6,
+      "jp": "こしがいたい",
+      "kanji": "腰が痛い",
+      "romaji": "koshi ga itai",
+      "english": "Have a back pain",
+      "bangla": "কোমর ব্যাথা করা"
+    },
+    {
+      "id": 7,
+      "jp": "いきがくるしい",
+      "kanji": "息が苦しい",
+      "romaji": "iki ga kurushii",
+      "english": "Feel suffocatted",
+      "bangla": "দম বন্ধ হয়ে আসা"
+    },
+    {
+      "id": 8,
+      "jp": "くるしむ",
+      "kanji": "苦しむ",
+      "romaji": "kurushimu",
+      "english": "Be in pain",
+      "bangla": "কষ্ট লাগা"
+    },
+    {
+      "id": 9,
+      "jp": "はながつまる",
+      "kanji": "鼻が詰まる",
+      "romaji": "hana ga tsumaru",
+      "english": "Be stuffed up",
+      "bangla": "নাক বন্ধ হয়ে আসা"
+    },
+    {
+      "id": 10,
+      "jp": "はなをかむ",
+      "kanji": "鼻をかむ",
+      "romaji": "hana o kamu",
+      "english": "Blow one's nose",
+      "bangla": "নাক ঝাড়া"
+    },
+    {
+      "id": 11,
+      "jp": "はきけがする",
+      "kanji": "吐き気がする",
+      "romaji": "hakike ga suru",
+      "english": "Vomit",
+      "bangla": "বমি বমি ভাব হওয়া"
+    },
+    {
+      "id": 12,
+      "jp": "きぶんがわるい",
+      "kanji": "気分が悪い",
+      "romaji": "kibun ga warui",
+      "english": "Feel sick",
+      "bangla": "শরীর খারাপ লাগা"
+    },
+    {
+      "id": 13,
+      "jp": "きもちがわるい",
+      "kanji": "気持ちが悪い",
+      "romaji": "kimochi ga warui",
+      "english": "Feel sick",
+      "bangla": "অনুভূতি খারাপ লাগা"
+    },
+    {
+      "id": 14,
+      "jp": "はく",
+      "kanji": "吐く",
+      "romaji": "haku",
+      "english": "Vomit",
+      "bangla": "বমি করা"
+    },
+    {
+      "id": 15,
+      "jp": "めがかゆい",
+      "kanji": "目がかゆい",
+      "romaji": "me ga kayui",
+      "english": "Have a itchy eye",
+      "bangla": "চোখ চুলকানো"
+    },
+    {
+      "id": 16,
+      "jp": "めをこする／かく",
+      "kanji": "目をこする／かく",
+      "romaji": "me o kosuru / kaku",
+      "english": "Rub one's eye",
+      "bangla": "চোখ ডলা"
+    },
+    {
+      "id": 17,
+      "jp": "かぜをひいてつらい",
+      "kanji": "風邪をひいてつらい",
+      "romaji": "kaze o hiite tsurai",
+      "english": "Feel terrible because of one's cool",
+      "bangla": "ঠান্ডা লেগে ভয়ানক অবস্থা"
+    },
+    {
+      "id": 18,
+      "jp": "アレルギーがある",
+      "kanji": "アレルギーがある",
+      "romaji": "arerugī ga aru",
+      "english": "Be allergic to ....",
+      "bangla": "এলার্জি আছে"
+    },
+    {
+      "id": 19,
+      "jp": "かんじゃ：おせわになりました",
+      "kanji": "患者：お世話になりました",
+      "romaji": "kanja: osewa ni narimashita",
+      "english": "Patient: Thank you for your kind help.",
+      "bangla": "রোগিঃ আপনার সহযোগিতার জন্য ধন্যবাদ"
+    },
+    {
+      "id": 20,
+      "jp": "かんごし：おだいじに",
+      "kanji": "看護師：お大事に",
+      "romaji": "kangoshi: odaiji ni",
+      "english": "Nurse: I hope you will get wll soon.",
+      "bangla": "সেবিকাঃ আপনার খেয়াল রাখবেন"
+    },
+    {
+      "id": 21,
+      "jp": "せんもんのいしにみてもらう",
+      "kanji": "専門の医師に見てもらう",
+      "romaji": "senmon no ishi ni mite morau",
+      "english": "See a specialist doctor",
+      "bangla": "বিশেষজ্ঞ ডাক্তার দেখানো"
+    },
+    {
+      "id": 22,
+      "jp": "いしのしんさつをうける",
+      "kanji": "医師の診察を受ける",
+      "romaji": "ishi no shinsatsu o ukeru",
+      "english": "See the doctor",
+      "bangla": "ডাক্তার দেখানো"
+    },
+    {
+      "id": 23,
+      "jp": "はいしゃにかかる",
+      "kanji": "歯医者にかかる",
+      "romaji": "haisha ni kakaru",
+      "english": "Go to see a dentist",
+      "bangla": "দাতের ডাক্তার দেখানো"
+    },
+    {
+      "id": 24,
+      "jp": "インフルエンザにかかる",
+      "kanji": "インフルエンザにかかる",
+      "romaji": "infuruenza ni kakaru",
+      "english": "Get a flu",
+      "bangla": "ফ্লু হওয়া"
+    },
+    {
+      "id": 25,
+      "jp": "びょうきのしょうじょう",
+      "kanji": "病気の症状",
+      "romaji": "byōki no shōjō",
+      "english": "Symptoms of a sickness",
+      "bangla": "অসুখের লক্ষণ"
+    },
+    {
+      "id": 26,
+      "jp": "ちゅうしゃをしてもらう",
+      "kanji": "注射をしてもらう",
+      "romaji": "chūsha o shite morau",
+      "english": "Get a shot",
+      "bangla": "ইনজেকশন নেওয়া"
+    },
+    {
+      "id": 27,
+      "jp": "しゅじゅつをうける",
+      "kanji": "手術を受ける",
+      "romaji": "shujutsu o ukeru",
+      "english": "Have an operation",
+      "bangla": "অগপচার করানো"
+    },
+    {
+      "id": 28,
+      "jp": "いたみをがまんする",
+      "kanji": "痛みを我慢する",
+      "romaji": "itami o gaman suru",
+      "english": "Endure pain",
+      "bangla": "ব্যাথা সহ্য করা"
+    },
+    {
+      "id": 29,
+      "jp": "かふんしょうになる",
+      "kanji": "花粉症になる",
+      "romaji": "kafunshō ni naru",
+      "english": "Suffer from a hay fever",
+      "bangla": "খড় জ্বরে আক্রান্ত হওয়া"
+    },
+    {
+      "id": 30,
+      "jp": "うがいをする",
+      "kanji": "うがいをする",
+      "romaji": "ugai o suru",
+      "english": "Gurgle",
+      "bangla": "কুলি করা"
+    },
+    {
+      "id": 31,
+      "jp": "けがをなおす",
+      "kanji": "けがを直す",
+      "romaji": "kega o naosu",
+      "english": "Take care of an injury",
+      "bangla": "আঘাতের যত্ন নেওয়া"
+    },
+    {
+      "id": 32,
+      "jp": "てのきず",
+      "kanji": "手の傷",
+      "romaji": "te no kizu",
+      "english": "A cut / wound on the hand",
+      "bangla": "হাতের ক্ষত"
+    },
+    {
+      "id": 33,
+      "jp": "やけどをする",
+      "kanji": "やけどをする",
+      "romaji": "yakedo o suru",
+      "english": "Get burned",
+      "bangla": "পুড়ে যাওয়া"
+    },
+    {
+      "id": 34,
+      "jp": "たいしたことがない",
+      "kanji": "大したことがない",
+      "romaji": "taishita koto ga nai",
+      "english": "Not a big deal",
+      "bangla": "দুশ্চিন্তার কারন নাই"
+    },
+    {
+      "id": 35,
+      "jp": "ましになる",
+      "kanji": "ましになる",
+      "romaji": "mashi ni naru",
+      "english": "Still bad but better",
+      "bangla": "ভালো না কিন্তু উন্নতি হচ্ছে"
+    },
+    {
+      "id": 36,
+      "jp": "おみまいにいく",
+      "kanji": "お見舞いに行く",
+      "romaji": "omimai ni iku",
+      "english": "Visit a sick person",
+      "bangla": "অসুস্থ ব্যাক্তিকে দেখতে যাওয়া"
+    }
+  ]
+}

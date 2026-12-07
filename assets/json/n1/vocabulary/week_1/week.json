@@ -1,0 +1,39 @@
+{
+  "week": 1,
+  "title": "Week 1",
+  "theme": "家事・生活①",
+  "themeEn": "Housework & Daily Life ①",
+  "themeBn": "গৃহস্থালী কাজ ও দৈনন্দিন জীবন ①",
+  "days": [
+    {
+      "day": 1,
+      "title": "Day 1",
+      "file": "day_01.json"
+    },
+    {
+      "day": 2,
+      "title": "Day 2",
+      "file": "day_02.json"
+    },
+    {
+      "day": 3,
+      "title": "Day 3",
+      "file": "day_03.json"
+    },
+    {
+      "day": 4,
+      "title": "Day 4",
+      "file": "day_04.json"
+    },
+    {
+      "day": 5,
+      "title": "Day 5",
+      "file": "day_05.json"
+    },
+    {
+      "day": 6,
+      "title": "Day 6",
+      "file": "day_06.json"
+    }
+  ]
+}

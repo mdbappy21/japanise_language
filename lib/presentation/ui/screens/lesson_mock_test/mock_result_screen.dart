@@ -17,6 +17,12 @@ class MockResultScreen extends GetView<MockExamController> {
       appBar: AppBar(
         automaticallyImplyLeading: false,
         title: const Text('Mock Test Result'),
+        actions: [
+          IconButton(onPressed: (){
+            Get.until((route) => route.isFirst);
+          }, icon: const Icon(Icons.home)),
+          const SizedBox(width: 8)
+        ],
       ),
       body: ListView(
         padding: const EdgeInsets.all(16),

@@ -49,15 +49,6 @@
       "subtitle": "N1 লিসেনিং পরীক্ষা",
       "icon": "hearing",
       "isPremium": true
-    },
-    {
-      "order": 7,
-      "id": "full_mock_test",
-      "title": "পূর্ণাঙ্গ মকটেস্ট",
-      "subtitle": "JLPT/NAT স্ট্যান্ডার্ড পরীক্ষা",
-      "icon": "fact_check",
-      "isPremium": true,
-      "comingSoon": true
     }
   ]
 }

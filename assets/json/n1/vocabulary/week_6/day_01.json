@@ -1,0 +1,223 @@
+{
+  "id": 19,
+  "lesson": 32,
+  "title": "Day 1 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "よく／だいたい",
+      "kanji": "よく／大体",
+      "romaji": "yoku / daitai",
+      "english": "Often / well",
+      "bangla": "প্রায়শই / ভালমতো"
+    },
+    {
+      "id": 2,
+      "jp": "よくこのレストランにきます",
+      "kanji": "よくこのレストランに来ます",
+      "romaji": "yoku kono resutoran ni kimasu",
+      "english": "I often come to this restaurant",
+      "bangla": "প্রায়ই এই হোটেলে আসি"
+    },
+    {
+      "id": 3,
+      "jp": "きのうは、よくねました",
+      "kanji": "昨日は、よく寝ました",
+      "romaji": "kinō wa, yoku nemashita",
+      "english": "I slept well last night.",
+      "bangla": "গতকাল ভাল ঘুমিয়েছি"
+    },
+    {
+      "id": 4,
+      "jp": "よくやった",
+      "kanji": "よくやった",
+      "romaji": "yoku yatta",
+      "english": "Well done!",
+      "bangla": "সাবাস / ভাল করে করেছো"
+    },
+    {
+      "id": 5,
+      "jp": "いつも／たいてい／ふだん／ふつう",
+      "kanji": "いつも／たいてい／普段／普通",
+      "romaji": "itsumo / taitei / fudan / futsū",
+      "english": "Generally",
+      "bangla": "সাধারণত / সবসময়"
+    },
+    {
+      "id": 6,
+      "jp": "たいていがいしょくします",
+      "kanji": "たいてい外食します",
+      "romaji": "taitei gaishoku shimasu",
+      "english": "I generally eat out",
+      "bangla": "সাধারণত বাইরে খাই"
+    },
+    {
+      "id": 7,
+      "jp": "ふだんは、おさけをのみません",
+      "kanji": "普段は、お酒を飲みません",
+      "romaji": "fudan wa, osake o nomimasen",
+      "english": "I usually do not drink",
+      "bangla": "সাধারণত পান করি না"
+    },
+    {
+      "id": 8,
+      "jp": "つゆのじき、ふつうはあめがおおい",
+      "kanji": "梅雨の時期、普通は雨が多い",
+      "romaji": "tsuyu no jiki, futsū wa ame ga ōi",
+      "english": "During the rainy season, it usually rains a lot",
+      "bangla": "বর্ষাকালে সাধারণত প্রচুর বৃষ্টি হয়"
+    },
+    {
+      "id": 9,
+      "jp": "たまにえいがにいきます",
+      "kanji": "たまに映画に行きます",
+      "romaji": "tamani eiga ni ikimasu",
+      "english": "I go to see a movie once in a while",
+      "bangla": "মাঝে মাঝে সিনেমা দেখতে যাই"
+    },
+    {
+      "id": 10,
+      "jp": "とても／かなり／けっこう／ものすごく／めちゃくちゃ／むちゃくちゃ",
+      "kanji": "とても／かなり／けっこう／ものすごく／めちゃくちゃ／むちゃくちゃ",
+      "romaji": "totemo / kanari / kekkō / monosugoku /메챠쿠챠 / muchakucha",
+      "english": "Many",
+      "bangla": "বেশি / অনেক"
+    },
+    {
+      "id": 11,
+      "jp": "かなりおおきいいえ",
+      "kanji": "かなり大きい家",
+      "romaji": "kanari ōkii ie",
+      "english": "A pretty big house",
+      "bangla": "অনেক বড় ঘর"
+    },
+    {
+      "id": 12,
+      "jp": "ひとがかなりいる",
+      "kanji": "人がかなりいる",
+      "romaji": "hito ga kanari iru",
+      "english": "There are quite a number of people",
+      "bangla": "অনেক মানুষ আছে"
+    },
+    {
+      "id": 13,
+      "jp": "いまのいえは、けっこうきにいっている",
+      "kanji": "今の家は、けっこう気に入っている",
+      "romaji": "ima no ie wa, kekkō ki niitte iru",
+      "english": "I quite like the house I live in",
+      "bangla": "এখনকার বাড়িটি আমার অনেক পছন্দ হয়েছে"
+    },
+    {
+      "id": 14,
+      "jp": "あしがものすごくいたい",
+      "kanji": "足がものすごく痛い",
+      "romaji": "ashi ga monosugoku itai",
+      "english": "The legs hurt a lot",
+      "bangla": "পায়ে অনেক ব্যথা করে"
+    },
+    {
+      "id": 15,
+      "jp": "めちゃくちゃやすい",
+      "kanji": "めちゃくちゃ安い",
+      "romaji": "mechakucha yasui",
+      "english": "Extremely cheap",
+      "bangla": "অনেক সস্তা"
+    },
+    {
+      "id": 16,
+      "jp": "じゅんばんがむちゃくちゃだ",
+      "kanji": "順番がむちゃくちゃだ",
+      "romaji": "junban ga muchakucha da",
+      "english": "The order is all messed up",
+      "bangla": "অর্ডার সব এলোমেলো হয়ে গেছে"
+    },
+    {
+      "id": 17,
+      "jp": "じこでくるまがめちゃくちゃにこわれた",
+      "kanji": "事故で車がめちゃくちゃに壊れた",
+      "romaji": "jiko de kuruma ga mechakucha ni kowareta",
+      "english": "The car has been totally wrecked",
+      "bangla": "দুর্ঘটনায় গাড়িটা একেবারে নষ্ট হয়ে গেছে"
+    },
+    {
+      "id": 18,
+      "jp": "きょうちょう／ぜひ／ぜひとも／どうか",
+      "kanji": "強調／是非／是非とも／どうか",
+      "romaji": "kyōchō / zehi / zehitomo / dōka",
+      "english": "By force / anyway",
+      "bangla": "জোর দিয়ে / যেকোনো ভাবে"
+    },
+    {
+      "id": 19,
+      "jp": "ぜひおこしください",
+      "kanji": "是非お越しください",
+      "romaji": "zehi okoshi kudasai",
+      "english": "Please come",
+      "bangla": "যেকোনো ভাবে বেড়াতে আসুন"
+    },
+    {
+      "id": 20,
+      "jp": "どうかおねがいします",
+      "kanji": "どうかお願いします",
+      "romaji": "dōka onegai shimasu",
+      "english": "Please help",
+      "bangla": "যেকোনো ভাবে সাহায্য করুন"
+    },
+    {
+      "id": 21,
+      "jp": "さいしょうに／まず／とにかく／ともかく",
+      "kanji": "最初に／まず／とにかく／ともかく",
+      "romaji": "saisho ni / mazu / tonikaku / tomokaku",
+      "english": "First",
+      "bangla": "প্রথমে"
+    },
+    {
+      "id": 22,
+      "jp": "かえったらまず（さいしょうに）おふろにはいる",
+      "kanji": "帰ったらまず（最初に）お風呂に入る",
+      "romaji": "kaettara mazu (saisho ni) ofuro ni hairu",
+      "english": "The first thing I do when I get home is to have a bath",
+      "bangla": "বাড়ি ফিরে প্রথমে গোসল করি"
+    },
+    {
+      "id": 23,
+      "jp": "いいわけなどしないで、とにかくべんきょうしなさい",
+      "kanji": "言い訳などしないで、とにかく勉強しなさい",
+      "romaji": "iiwake nado shinaide, tonikaku benkyō shinasai",
+      "english": "Stop making excuse, just study",
+      "bangla": "অজুহাত না দেখিয়ে প্রথমে পড়াশোনা করো"
+    },
+    {
+      "id": 24,
+      "jp": "いっしょに／いちどに／いっぺんに",
+      "kanji": "一緒に／一度に／いっぺんに",
+      "romaji": "issho ni / ichido ni / ippen ni",
+      "english": "Together / at once",
+      "bangla": "একসাথে / একবারে"
+    },
+    {
+      "id": 25,
+      "jp": "いちどにはながさく",
+      "kanji": "一度に花が咲く",
+      "romaji": "ichido ni hana ga saku",
+      "english": "Flowers bloom all at one",
+      "bangla": "একসাথে ফুল ফোটে"
+    },
+    {
+      "id": 26,
+      "jp": "たまったしゅくだいをいっぺんにかたづける",
+      "kanji": "たまった宿題をいっぺんに片付ける",
+      "romaji": "tamatta shukudai o ippen ni katazukeru",
+      "english": "Finish a pile of homework",
+      "bangla": "জমে যাওয়া বাড়ির কাজ একসাথে করব"
+    },
+    {
+      "id": 27,
+      "jp": "いっぺんにつかれがでた",
+      "kanji": "いっぺんに疲れが出た",
+      "romaji": "ippen ni tsukare ga deta",
+      "english": "I suddenly felt exhausted",
+      "bangla": "একেবারেই ক্লান্ত হয়ে পড়েছি"
+    }
+  ]
+}

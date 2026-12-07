@@ -1,0 +1,303 @@
+{
+  "id": 24,
+  "lesson": 37,
+  "title": "Day 6 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "せきをたつ",
+      "kanji": "席を立つ",
+      "romaji": "seki o tatsu",
+      "english": "To stand",
+      "bangla": "দাঁড়ানো"
+    },
+    {
+      "id": 2,
+      "jp": "すわる",
+      "kanji": "座る",
+      "romaji": "suwaru",
+      "english": "Sit down",
+      "bangla": "বসা"
+    },
+    {
+      "id": 3,
+      "jp": "じかんがたつ",
+      "kanji": "時間がたつ",
+      "romaji": "jikan ga tatsu",
+      "english": "Time passes",
+      "bangla": "সময় চলে যাওয়া"
+    },
+    {
+      "id": 4,
+      "jp": "うわさがたつ",
+      "kanji": "噂が立つ",
+      "romaji": "uwasa ga tatsu",
+      "english": "A rumor spreading",
+      "bangla": "গুজব ছড়ানো"
+    },
+    {
+      "id": 5,
+      "jp": "よていをたてる／けいかくする",
+      "kanji": "予定を立てる／計画する",
+      "romaji": "yotei o tateru / keikaku suru",
+      "english": "Plan",
+      "bangla": "পরিকল্পনা করা"
+    },
+    {
+      "id": 6,
+      "jp": "おとをたてる（だす）",
+      "kanji": "音を立てる（出す）",
+      "romaji": "oto o tateru (dasu)",
+      "english": "Make noise",
+      "bangla": "শব্দ করা"
+    },
+    {
+      "id": 7,
+      "jp": "あめがあがる（やむ）",
+      "kanji": "雨があがる（止む）",
+      "romaji": "ame ga agaru (yamu)",
+      "english": "Rain stopped",
+      "bangla": "বৃষ্টি থামা"
+    },
+    {
+      "id": 8,
+      "jp": "どうぞあがり（はいって）ください",
+      "kanji": "どうぞ上がり（入って）ください",
+      "romaji": "dōzo agari (haitte) kudasai",
+      "english": "Please come in",
+      "bangla": "অনুগ্রহ করে ভিতরে আসুন"
+    },
+    {
+      "id": 9,
+      "jp": "ふろからあがる（でる）",
+      "kanji": "風呂からあがる（出る）",
+      "romaji": "furo kara agaru (deru)",
+      "english": "Get out of the bath",
+      "bangla": "গোসল সেরে বের হওয়া"
+    },
+    {
+      "id": 10,
+      "jp": "ふっかがあがる",
+      "kanji": "物価があがる",
+      "romaji": "fukka ga agaru",
+      "english": "Cost of living goes up",
+      "bangla": "মূল্য বৃদ্ধি পাওয়া"
+    },
+    {
+      "id": 11,
+      "jp": "こうかがあがる",
+      "kanji": "効果があがる",
+      "romaji": "kōka ga agaru",
+      "english": "Be effective",
+      "bangla": "কার্যকরী হয়ে ওঠা"
+    },
+    {
+      "id": 12,
+      "jp": "こうかをあげる",
+      "kanji": "効果をあげる",
+      "romaji": "kōka o ageru",
+      "english": "Be effective",
+      "bangla": "কার্যকরী হওয়া"
+    },
+    {
+      "id": 13,
+      "jp": "はじめてのスピーチであがる（きんちょうする）",
+      "kanji": "初めてのスピーチであがる（緊張する）",
+      "romaji": "hajimete no supīchi de agaru (kinchō suru)",
+      "english": "Get very nervous from giving a speech for the first time",
+      "bangla": "প্রথমবার বক্তৃতা দিতে গিয়ে বিচলিত হওয়া"
+    },
+    {
+      "id": 14,
+      "jp": "れいをあげる（ならべる）",
+      "kanji": "例をあげる（並べる）",
+      "romaji": "rei o ageru (naraberu)",
+      "english": "Give an example",
+      "bangla": "উদাহরণ দেওয়া"
+    },
+    {
+      "id": 15,
+      "jp": "けっこんしきをあげる",
+      "kanji": "結婚式をあげる",
+      "romaji": "kekkonshiki o ageru",
+      "english": "Have a weeding ceremony",
+      "bangla": "বিবাহ অনুষ্ঠান করা"
+    },
+    {
+      "id": 16,
+      "jp": "ねつがさがる",
+      "kanji": "熱が下がる",
+      "romaji": "netsu ga sagaru",
+      "english": "Fever goes down",
+      "bangla": "জ্বর নেমে যাওয়া"
+    },
+    {
+      "id": 17,
+      "jp": "きいろいせんのうちがわまでさがる",
+      "kanji": "黄色い線の内側まで下がる",
+      "romaji": "kiiroi sen no uchigawa made sagaru",
+      "english": "Move back to the yellow line",
+      "bangla": "হলুদ লাইনের ভিতর যাওয়া"
+    },
+    {
+      "id": 18,
+      "jp": "ひょうばんがさがる（おちる）",
+      "kanji": "評判が下がる（落ちる）",
+      "romaji": "hyōban ga sagaru (ochiru)",
+      "english": "Decreased reputation",
+      "bangla": "খ্যাতি কমে যাওয়া"
+    },
+    {
+      "id": 19,
+      "jp": "ひょうばんをさげる",
+      "kanji": "評判を下げる",
+      "romaji": "hyōban o sageru",
+      "english": "Have a bad reputation",
+      "bangla": "খ্যাতি কমানো"
+    },
+    {
+      "id": 20,
+      "jp": "カーテンがさがる",
+      "kanji": "カーテンが下がる",
+      "romaji": "kāten ga sagaru",
+      "english": "Curtains are hanging (on the curtain rod)",
+      "bangla": "পর্দা নামানো আছে"
+    },
+    {
+      "id": 21,
+      "jp": "カーテンをさげる",
+      "kanji": "カーテンを下げる",
+      "romaji": "kāten o sageru",
+      "english": "Lower the curtains",
+      "bangla": "পর্দা নামিয়ে দেওয়া"
+    },
+    {
+      "id": 22,
+      "jp": "かいものかごをさげる",
+      "kanji": "買い物かごを下げる",
+      "romaji": "kaimono kago o sageru",
+      "english": "Carry a shopping bag",
+      "bangla": "শপিং ব্যাগ বহন করা"
+    },
+    {
+      "id": 23,
+      "jp": "いちじさげてかく",
+      "kanji": "一字下げて書く",
+      "romaji": "ichiji sagete kaku",
+      "english": "Put a space at the front of a sentence",
+      "bangla": "বাক্যের সামনে স্পেস দিয়ে লেখা"
+    },
+    {
+      "id": 24,
+      "jp": "テレビのおとをさげる（ちいさくする）",
+      "kanji": "テレビの音を下げる（小さくする）",
+      "romaji": "terebi no oto o sageru (chiisaku suru)",
+      "english": "turn down volume of the TV",
+      "bangla": "টিভির শব্দ কমিয়ে দেওয়া"
+    },
+    {
+      "id": 25,
+      "jp": "どろがつく",
+      "kanji": "泥がつく",
+      "romaji": "doro ga tsuku",
+      "english": "Get mud on",
+      "bangla": "কাদা লাগা"
+    },
+    {
+      "id": 26,
+      "jp": "きずがつく",
+      "kanji": "傷がつく",
+      "romaji": "kizu ga tsuku",
+      "english": "Damage",
+      "bangla": "আঁচড় লাগা"
+    },
+    {
+      "id": 27,
+      "jp": "きずをつける",
+      "kanji": "傷をつける",
+      "romaji": "kizu o tsukeru",
+      "english": "Damage",
+      "bangla": "আঁচড় দেওয়া"
+    },
+    {
+      "id": 28,
+      "jp": "れんらくがつく",
+      "kanji": "連絡がつく",
+      "romaji": "renraku ga tsuku",
+      "english": "Get a hold of",
+      "bangla": "যোগাযোগ পাওয়া"
+    },
+    {
+      "id": 29,
+      "jp": "れんらくをつける",
+      "kanji": "連絡をつける",
+      "romaji": "renraku o tsukeru",
+      "english": "To communicate",
+      "bangla": "যোগাযোগ করা"
+    },
+    {
+      "id": 30,
+      "jp": "つごうがつく",
+      "kanji": "都合がつく",
+      "romaji": "tsugō ga tsuku",
+      "english": "Convenient",
+      "bangla": "সুবিধাজনক"
+    },
+    {
+      "id": 31,
+      "jp": "つごうをつける",
+      "kanji": "都合をつける",
+      "romaji": "tsugō o tsukeru",
+      "english": "Be able to arrange",
+      "bangla": "নিজেকে অবসর রাখা"
+    },
+    {
+      "id": 32,
+      "jp": "おまけがつく",
+      "kanji": "おまけがつく",
+      "romaji": "omake ga tsuku",
+      "english": "Get a bonus",
+      "bangla": "বোনাস পাওয়া"
+    },
+    {
+      "id": 33,
+      "jp": "おまけをつける",
+      "kanji": "おまけをつける",
+      "romaji": "omake o tsukeru",
+      "english": "Add bonus",
+      "bangla": "বোনাস যোগ করা"
+    },
+    {
+      "id": 34,
+      "jp": "しるしをつける",
+      "kanji": "印をつける",
+      "romaji": "shirushi o tsukeru",
+      "english": "Mark",
+      "bangla": "ছাপ/ চিহ্ন দেওয়া"
+    },
+    {
+      "id": 35,
+      "jp": "たばこにひをつける",
+      "kanji": "たばこに火をつける",
+      "romaji": "tabako ni hi o tsukeru",
+      "english": "Light a cigarette",
+      "bangla": "সিগারেট জ্বালানো"
+    },
+    {
+      "id": 36,
+      "jp": "ひがつく",
+      "kanji": "火がつく",
+      "romaji": "hi ga tsuku",
+      "english": "There is a fire",
+      "bangla": "আগুন জ্বালানো আছে"
+    },
+    {
+      "id": 37,
+      "jp": "にっきをつける／かく",
+      "kanji": "日記をつける／書く",
+      "romaji": "nikki o tsukeru / kaku",
+      "english": "Keep a diary",
+      "bangla": "ডায়েরি লেখা"
+    }
+  ]
+}

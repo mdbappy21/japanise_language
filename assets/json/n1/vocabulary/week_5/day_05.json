@@ -1,0 +1,327 @@
+{
+  "id": 17,
+  "lesson": 17,
+  "title": "Day 5 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "むしば",
+      "kanji": "虫歯",
+      "romaji": "mushiba",
+      "english": "Cavity",
+      "bangla": "দাঁতের ক্ষয়"
+    },
+    {
+      "id": 2,
+      "jp": "にきび",
+      "kanji": "ニキビ",
+      "romaji": "nikibi",
+      "english": "Pimple",
+      "bangla": "ব্রণ"
+    },
+    {
+      "id": 3,
+      "jp": "しらが",
+      "kanji": "白髪",
+      "romaji": "shiraga",
+      "english": "Gray hair",
+      "bangla": "সাদা চুল"
+    },
+    {
+      "id": 4,
+      "jp": "しわ",
+      "kanji": "皺",
+      "romaji": "shiwa",
+      "english": "Wrinkle",
+      "bangla": "চামড়ায় ভাজ"
+    },
+    {
+      "id": 5,
+      "jp": "がでる",
+      "kanji": "が出る",
+      "romaji": "ga deru",
+      "english": "Come out",
+      "bangla": "বের হওয়া"
+    },
+    {
+      "id": 6,
+      "jp": "はなみず",
+      "kanji": "鼻水",
+      "romaji": "hanamizu",
+      "english": "Mucus",
+      "bangla": "নাকের পানি / সর্দি"
+    },
+    {
+      "id": 7,
+      "jp": "ためいき",
+      "kanji": "溜息",
+      "romaji": "tameiki",
+      "english": "Sigh",
+      "bangla": "দীর্ঘশ্বাস"
+    },
+    {
+      "id": 8,
+      "jp": "ためいきをつく",
+      "kanji": "溜息をつく",
+      "romaji": "tameiki o tsuku",
+      "english": "Sigh",
+      "bangla": "দীর্ঘশ্বাস ফেলা"
+    },
+    {
+      "id": 9,
+      "jp": "なみだ",
+      "kanji": "涙",
+      "romaji": "namida",
+      "english": "Tear",
+      "bangla": "চোখের জল"
+    },
+    {
+      "id": 10,
+      "jp": "なみだをながす",
+      "kanji": "涙を流す",
+      "romaji": "namida o nagasu",
+      "english": "Weep",
+      "bangla": "চোখের জল ফেলা"
+    },
+    {
+      "id": 11,
+      "jp": "あせ",
+      "kanji": "汗",
+      "romaji": "ase",
+      "english": "Sweat",
+      "bangla": "ঘাম"
+    },
+    {
+      "id": 12,
+      "jp": "あせをかく",
+      "kanji": "汗をかく",
+      "romaji": "ase o kaku",
+      "english": "Sweat",
+      "bangla": "ঘেমে যাওয়া"
+    },
+    {
+      "id": 13,
+      "jp": "あせくさい",
+      "kanji": "汗臭い",
+      "romaji": "asekusai",
+      "english": "Sweaty",
+      "bangla": "ঘর্মাক্ত"
+    },
+    {
+      "id": 14,
+      "jp": "よだれ",
+      "kanji": "涎",
+      "romaji": "yodare",
+      "english": "Saliva",
+      "bangla": "মুখের লালা"
+    },
+    {
+      "id": 15,
+      "jp": "がでる／をする",
+      "kanji": "が出る／をする",
+      "romaji": "ga deru / o suru",
+      "english": "To come out",
+      "bangla": "বাহিরে আসা"
+    },
+    {
+      "id": 16,
+      "jp": "せき",
+      "kanji": "咳",
+      "romaji": "seki",
+      "english": "Cough",
+      "bangla": "কাশি"
+    },
+    {
+      "id": 17,
+      "jp": "しゃっくり",
+      "kanji": "しゃっくり",
+      "romaji": "shakkuri",
+      "english": "Hiccup",
+      "bangla": "হেচকি"
+    },
+    {
+      "id": 18,
+      "jp": "くしゃみ",
+      "kanji": "くしゃみ",
+      "romaji": "kushami",
+      "english": "Sneeze",
+      "bangla": "হাচি"
+    },
+    {
+      "id": 19,
+      "jp": "あくび",
+      "kanji": "欠伸",
+      "romaji": "akubi",
+      "english": "Yawn",
+      "bangla": "হাই তোলা"
+    },
+    {
+      "id": 20,
+      "jp": "げっぷ",
+      "kanji": "げっぷ",
+      "romaji": "geppu",
+      "english": "Burp",
+      "bangla": "ঢেকুর"
+    },
+    {
+      "id": 21,
+      "jp": "おなら",
+      "kanji": "おなら",
+      "romaji": "onara",
+      "english": "Gas",
+      "bangla": "পেট ফাপা / পাদ দেওয়া"
+    },
+    {
+      "id": 22,
+      "jp": "たいじゅうがふえる",
+      "kanji": "体重が増える",
+      "romaji": "taijū ga fueru",
+      "english": "Get fat",
+      "bangla": "ওজন বেড়ে যাওয়া"
+    },
+    {
+      "id": 23,
+      "jp": "たいじゅうをふやす",
+      "kanji": "体重を増やす",
+      "romaji": "taijū o fuyasu",
+      "english": "Gain weight",
+      "bangla": "ওজন বাড়ানো"
+    },
+    {
+      "id": 24,
+      "jp": "たいじゅうがへる",
+      "kanji": "体重が減る",
+      "romaji": "taijū ga heru",
+      "english": "Get thin",
+      "bangla": "ওজন কমে যাওয়া"
+    },
+    {
+      "id": 25,
+      "jp": "たいじゅうをへらす",
+      "kanji": "体重を減らす",
+      "romaji": "taijū o herasu",
+      "english": "Lose weight (be on diet)",
+      "bangla": "ওজন কমানো"
+    },
+    {
+      "id": 26,
+      "jp": "ダイエットをする",
+      "kanji": "ダイエットをする",
+      "romaji": "daietto o suru",
+      "english": "Lose weight (be on diet)",
+      "bangla": "ওজন কমানো"
+    },
+    {
+      "id": 27,
+      "jp": "いびきをかく",
+      "kanji": "いびきをかく",
+      "romaji": "ibiki o kaku",
+      "english": "Snore",
+      "bangla": "নাক ডাকা"
+    },
+    {
+      "id": 28,
+      "jp": "あしがしびれる",
+      "kanji": "足が痺れる",
+      "romaji": "ashi ga shibureru",
+      "english": "One's leg goes to sleep",
+      "bangla": "পা ঝিন ঝিন করা / আচ্ছন্ন হওয়া"
+    },
+    {
+      "id": 29,
+      "jp": "からだがふるえる",
+      "kanji": "体が震える",
+      "romaji": "karada ga furueru",
+      "english": "One's body is trembling",
+      "bangla": "শরীর কাঁপা"
+    },
+    {
+      "id": 30,
+      "jp": "かたがこる",
+      "kanji": "肩が凝る",
+      "romaji": "kata ga koru",
+      "english": "Get a stiff shoulder",
+      "bangla": "ঘাড় শক্ত হয়ে যাওয়া"
+    },
+    {
+      "id": 31,
+      "jp": "くせがつく",
+      "kanji": "癖がつく",
+      "romaji": "kuse ga tsuku",
+      "english": "Fall into the habit of",
+      "bangla": "অভ্যাস হওয়া"
+    },
+    {
+      "id": 32,
+      "jp": "くせになる",
+      "kanji": "癖になる",
+      "romaji": "kuse ni naru",
+      "english": "Become a habit",
+      "bangla": "অভ্যাস করা"
+    },
+    {
+      "id": 33,
+      "jp": "ストレスがたまる",
+      "kanji": "ストレスがたまる",
+      "romaji": "sutoresu ga tamaru",
+      "english": "Get stressed out",
+      "bangla": "অবসাদ গ্রস্থ হওয়া / চাপে থাকা"
+    },
+    {
+      "id": 34,
+      "jp": "としをとる",
+      "kanji": "年を取る",
+      "romaji": "toshi o toru",
+      "english": "Get old",
+      "bangla": "বয়স বাড়া"
+    },
+    {
+      "id": 35,
+      "jp": "つめがのびる",
+      "kanji": "爪が伸びる",
+      "romaji": "tsume ga nobiru",
+      "english": "Nails grow",
+      "bangla": "নখ বড় হওয়া"
+    },
+    {
+      "id": 36,
+      "jp": "ひがはえる",
+      "kanji": "髭が生える",
+      "romaji": "hige ga haeru",
+      "english": "Beard grow",
+      "bangla": "দাড়ি বড় হওয়া"
+    },
+    {
+      "id": 37,
+      "jp": "はがはえる",
+      "kanji": "歯が生える",
+      "romaji": "ha ga haeru",
+      "english": "Teeth coming in",
+      "bangla": "দাঁত ওঠা"
+    },
+    {
+      "id": 38,
+      "jp": "かみのけがぬける",
+      "kanji": "髪の毛が抜ける",
+      "romaji": "kaminoke ga nukeru",
+      "english": "Lose hair",
+      "bangla": "চুল পড়া"
+    },
+    {
+      "id": 39,
+      "jp": "はげる",
+      "kanji": "禿げる",
+      "romaji": "hageru",
+      "english": "Go bald",
+      "bangla": "টাক হয়ে যাওয়া"
+    },
+    {
+      "id": 40,
+      "jp": "かみをそめる",
+      "kanji": "髪を染める",
+      "romaji": "kami o someru",
+      "english": "Dye one's hair",
+      "bangla": "চুল রং করা"
+    }
+  ]
+}

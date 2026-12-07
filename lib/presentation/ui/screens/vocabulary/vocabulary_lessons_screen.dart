@@ -25,7 +25,7 @@ class VocabularyLessonsScreen extends GetView<VocabularyController> {
         return Column(
           children: [
             Padding(
-              padding: const EdgeInsets.all(16),
+              padding: const EdgeInsets.all(12),
               child: Row(
                 children: [
                   Text(
@@ -41,8 +41,8 @@ class VocabularyLessonsScreen extends GetView<VocabularyController> {
 
             Expanded(
               child: GridView.builder(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 12,
+                padding: const EdgeInsets.only(
+                  left: 12,right: 12,bottom: 32
                 ),
                 itemCount: controller.lessons.length,
                 gridDelegate:

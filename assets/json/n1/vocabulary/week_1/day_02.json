@@ -1,0 +1,295 @@
+{
+  "id": 2,
+  "lesson": 1,
+  "title": "Day 2 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "にく",
+      "kanji": "肉",
+      "romaji": "niku",
+      "english": "Meat",
+      "bangla": "মাংস"
+    },
+    {
+      "id": 2,
+      "jp": "じゃがいも",
+      "kanji": "じゃがいも",
+      "romaji": "jagaimo",
+      "english": "Potato",
+      "bangla": "আলু"
+    },
+    {
+      "id": 3,
+      "jp": "ざいりょう",
+      "kanji": "材料",
+      "romaji": "zairyou",
+      "english": "Equipment/ingredients",
+      "bangla": "উপকরণ"
+    },
+    {
+      "id": 4,
+      "jp": "4にんぶん",
+      "kanji": "4人分",
+      "romaji": "yoninbun",
+      "english": "4 people",
+      "bangla": "৪ জন পরিমান"
+    },
+    {
+      "id": 5,
+      "jp": "ぎゅうにく200(グラモ)",
+      "kanji": "牛肉200(グラム)",
+      "romaji": "gyuuniku 200 (guramu)",
+      "english": "Beef (200 gram)",
+      "bangla": "গরুর মাংস (২০০ গ্রাম)"
+    },
+    {
+      "id": 6,
+      "jp": "じゃがいも(3こ)",
+      "kanji": "じゃがいも(3個)",
+      "romaji": "jagaimo (3 ko)",
+      "english": "Potato (3 pieces)",
+      "bangla": "আলু (৩টি)"
+    },
+    {
+      "id": 7,
+      "jp": "たまねぎ(2こ)",
+      "kanji": "玉ネギ(2個)",
+      "romaji": "tamanegi (2 ko)",
+      "english": "Onion (2 pieces)",
+      "bangla": "পেঁয়াজ (২টি)"
+    },
+    {
+      "id": 8,
+      "jp": "ちゅうみりょう",
+      "kanji": "調味料",
+      "romaji": "chuumiryou",
+      "english": "Spices/boiling/testes",
+      "bangla": "মর্লা/ফোড়ন/রুচিবোধক বস্তু"
+    },
+    {
+      "id": 9,
+      "jp": "みず(2カップ)",
+      "kanji": "水(2カップ)",
+      "romaji": "mizu (2 kappu)",
+      "english": "2 cups water",
+      "bangla": "পানি ২ কাপ"
+    },
+    {
+      "id": 10,
+      "jp": "さけ",
+      "kanji": "酒",
+      "romaji": "sake",
+      "english": "Alcohol 50 c.c",
+      "bangla": "অ্যালকোহল ৫০ সি.সি"
+    },
+    {
+      "id": 11,
+      "jp": "しょうゆ",
+      "kanji": "しょうゆ",
+      "romaji": "shouyu",
+      "english": "Soy sauce 50 c.c",
+      "bangla": "সয়াসস ৫০ সি.সি"
+    },
+    {
+      "id": 12,
+      "jp": "さとう(おおさじ3ぱい)",
+      "kanji": "砂糖(大さじ3杯)",
+      "romaji": "satou (oosaji 3-bai)",
+      "english": "Sugar (3 tablespoons)",
+      "bangla": "চিনি (৩ টেবিল চামচ)"
+    },
+    {
+      "id": 13,
+      "jp": "サラダゆ(しょうしょう)",
+      "kanji": "サラダ油(少々)",
+      "romaji": "sarada yu (shoushou)",
+      "english": "A little cooking oil",
+      "bangla": "রান্নার তেল (সামান্য)"
+    },
+    {
+      "id": 14,
+      "jp": "おおさじ",
+      "kanji": "大さじ",
+      "romaji": "oosaji",
+      "english": "Table spoon",
+      "bangla": "টেবিল চামচ"
+    },
+    {
+      "id": 15,
+      "jp": "こさじ",
+      "kanji": "小さじ",
+      "romaji": "kosaji",
+      "english": "Tea spoon",
+      "bangla": "চা চামচ"
+    },
+    {
+      "id": 16,
+      "jp": "1カップ",
+      "kanji": "1カップ",
+      "romaji": "1 kappu",
+      "english": "1 cup",
+      "bangla": "১ কাপ"
+    },
+    {
+      "id": 17,
+      "jp": "1リットル",
+      "kanji": "1リットル",
+      "romaji": "1 rittoru",
+      "english": "1 leter",
+      "bangla": "১ লিটার"
+    },
+    {
+      "id": 18,
+      "jp": "ほうちょう",
+      "kanji": "包丁",
+      "romaji": "houchou",
+      "english": "Kitchen knife",
+      "bangla": "রান্না ঘরে ব্যবহৃত ছুরি"
+    },
+    {
+      "id": 19,
+      "jp": "まないた",
+      "kanji": "まな板",
+      "romaji": "manaita",
+      "english": "Cutting board",
+      "bangla": "কাটিং বোর্ড"
+    },
+    {
+      "id": 20,
+      "jp": "100(グラモ)",
+      "kanji": "100(グラム)",
+      "romaji": "100 (guramu)",
+      "english": "100 gram",
+      "bangla": "১০০ গ্রাম"
+    },
+    {
+      "id": 21,
+      "jp": "はかり",
+      "kanji": "はかり",
+      "romaji": "hakari",
+      "english": "Scale",
+      "bangla": "মাপার যন্ত্র"
+    },
+    {
+      "id": 22,
+      "jp": "ゆうしょくのおかず",
+      "kanji": "夕食のおかず",
+      "romaji": "yuushoku no okazu",
+      "english": "Dish for an evening meal",
+      "bangla": "রাতের খাবারের তালিকা"
+    },
+    {
+      "id": 23,
+      "jp": "えいようのバランスをかんがえる",
+      "kanji": "栄養のバランスを考える",
+      "romaji": "eiyou no baransu o kangaeru",
+      "english": "Think about the nutritional balance",
+      "bangla": "সুষম খাদ্য নিয়ে চিন্তা করা"
+    },
+    {
+      "id": 24,
+      "jp": "カロリがたかいしょくひん",
+      "kanji": "カロリーが高い食品",
+      "romaji": "karorii ga takai shokuhin",
+      "english": "High calonic food",
+      "bangla": "উচ্চ শর্করাযুক্ত খাবার"
+    },
+    {
+      "id": 25,
+      "jp": "はかりではかる",
+      "kanji": "はかりではかる",
+      "romaji": "hakari de hakaru",
+      "english": "Weigh on a scale",
+      "bangla": "পরিমাপক দিয়ে পরিমাপ করা"
+    },
+    {
+      "id": 26,
+      "jp": "しおをしょうしょういれる",
+      "kanji": "塩を少々入れる",
+      "romaji": "shio o shoushou ireru",
+      "english": "Salt slightly",
+      "bangla": "অল্প পরিমাণে লবণ দেয়া"
+    },
+    {
+      "id": 27,
+      "jp": "てんぷらあぶら",
+      "kanji": "天ぷら油",
+      "romaji": "tenpura abura",
+      "english": "Tempura oil",
+      "bangla": "টেম্পুরার তেল"
+    },
+    {
+      "id": 28,
+      "jp": "す",
+      "kanji": "酢",
+      "romaji": "su",
+      "english": "Vinegar",
+      "bangla": "ভিনেগার"
+    },
+    {
+      "id": 29,
+      "jp": "ざいりょうをきざむ",
+      "kanji": "材料を刻む",
+      "romaji": "zairyou o kizamura",
+      "english": "Chop the ingredients",
+      "bangla": "উপকরণগুলো কাটা"
+    },
+    {
+      "id": 30,
+      "jp": "かわをむく",
+      "kanji": "皮をむく",
+      "romaji": "kawa o muku",
+      "english": "Peel",
+      "bangla": "খোসা ছাড়ানো"
+    },
+    {
+      "id": 31,
+      "jp": "おおきめにきる",
+      "kanji": "大きめに切る",
+      "romaji": "ookime ni kiru",
+      "english": "Cut in big pieces",
+      "bangla": "বড় টুকরো করে কাটা"
+    },
+    {
+      "id": 32,
+      "jp": "3センチはばにきる",
+      "kanji": "3センチ幅に切る",
+      "romaji": "3 senchi haba ni kiru",
+      "english": "Cut into 3 centimeter pieces",
+      "bangla": "৩ সে.মি. চওড়া করে কাটা"
+    },
+    {
+      "id": 33,
+      "jp": "みそしるがぬるくなる",
+      "kanji": "みそ汁がぬるくなる",
+      "romaji": "misoshiru ga nuruku naru",
+      "english": "The miso soup is lukewarm",
+      "bangla": "মিসো সুপ ঠান্ডা হওয়া"
+    },
+    {
+      "id": 34,
+      "jp": "ラップをかふせる／かける",
+      "kanji": "ラップをかぶせる／かける",
+      "romaji": "rappu o kabuseru / kakeru",
+      "english": "Cover with the plastic warp",
+      "bangla": "প্লাস্টিকের মোড়ক দিয়ে ঢাকা"
+    },
+    {
+      "id": 35,
+      "jp": "ラップでくるむ",
+      "kanji": "ラップでくるむ",
+      "romaji": "rappu de kurumu",
+      "english": "Warp with the plastic warp",
+      "bangla": "প্লাস্টিকের মোড়ক দিয়ে মোড়ানো"
+    },
+    {
+      "id": 36,
+      "jp": "アルミホイル",
+      "kanji": "アルミホイル",
+      "romaji": "arumi hoiru",
+      "english": "Aluminium foil",
+      "bangla": "অ্যালুমিনিয়াম ফয়েল"
+    }
+  ]
+}

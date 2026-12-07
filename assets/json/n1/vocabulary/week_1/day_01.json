@@ -1,0 +1,327 @@
+{
+  "id": 1,
+  "lesson": 1,
+  "title": "Day 1 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "キッチン",
+      "kanji": "キッチン",
+      "romaji": "kicchin",
+      "english": "Kitchen",
+      "bangla": "রান্না ঘর"
+    },
+    {
+      "id": 2,
+      "jp": "でんしレンジ",
+      "kanji": "電子レンジ",
+      "romaji": "denshi renji",
+      "english": "Microwave",
+      "bangla": "মাইক্রোওভেন"
+    },
+    {
+      "id": 3,
+      "jp": "(お)ちゃわん",
+      "kanji": "(お)茶わん",
+      "romaji": "(o)chawan",
+      "english": "Bowl of rice",
+      "bangla": "ভাতের পাত্র / ভাতের বাটি"
+    },
+    {
+      "id": 4,
+      "jp": "ワイングラス",
+      "kanji": "ワイングラス",
+      "romaji": "waingurasu",
+      "english": "Wine glass",
+      "bangla": "ওয়াইনের গ্লাস"
+    },
+    {
+      "id": 5,
+      "jp": "コーヒーカップ",
+      "kanji": "コーヒーカップ",
+      "romaji": "koohiikappu",
+      "english": "Coffee cup",
+      "bangla": "কফির কাপ"
+    },
+    {
+      "id": 6,
+      "jp": "ゆのみ(ちゃわん)",
+      "kanji": "湯のみ(茶わん)",
+      "romaji": "yunomi (chawan)",
+      "english": "Tea cup",
+      "bangla": "চায়ের কাপ"
+    },
+    {
+      "id": 7,
+      "jp": "ガスレンジ／ガスコンロ",
+      "kanji": "ガスレンジ／ガスコンロ",
+      "romaji": "gasu renji / gasu konro",
+      "english": "Gas stove",
+      "bangla": "গ্যাসের চুলা"
+    },
+    {
+      "id": 8,
+      "jp": "ガラスのコップ",
+      "kanji": "ガラスのコップ",
+      "romaji": "garasu no koppu",
+      "english": "Glass",
+      "bangla": "কাচের গ্লাস"
+    },
+    {
+      "id": 9,
+      "jp": "レバ",
+      "kanji": "レバー",
+      "romaji": "reba",
+      "english": "Lever",
+      "bangla": "লিভার / পানি ছাড়ার কলের চাবি"
+    },
+    {
+      "id": 10,
+      "jp": "ながし",
+      "kanji": "流し",
+      "romaji": "nagashi",
+      "english": "Sink",
+      "bangla": "রান্না ঘরের বেসিন"
+    },
+    {
+      "id": 11,
+      "jp": "れいぞうこ",
+      "kanji": "冷蔵庫",
+      "romaji": "reizouko",
+      "english": "Freeze",
+      "bangla": "ডিপ ফ্রিজ"
+    },
+    {
+      "id": 12,
+      "jp": "リビング",
+      "kanji": "リビング",
+      "romaji": "ribingu",
+      "english": "Living room",
+      "bangla": "বসার ঘর"
+    },
+    {
+      "id": 13,
+      "jp": "まどガラス",
+      "kanji": "窓ガラス",
+      "romaji": "mado garasu",
+      "english": "Window glass",
+      "bangla": "জানালার কাচ"
+    },
+    {
+      "id": 14,
+      "jp": "あまど",
+      "kanji": "雨戸",
+      "romaji": "amado",
+      "english": "Shutter",
+      "bangla": "সাটার দরজা"
+    },
+    {
+      "id": 15,
+      "jp": "あみど",
+      "kanji": "網戸",
+      "romaji": "amido",
+      "english": "Screen",
+      "bangla": "নেটযুক্ত দরজা (মশার জন্য)"
+    },
+    {
+      "id": 16,
+      "jp": "てんじょう",
+      "kanji": "天井",
+      "romaji": "tenjou",
+      "english": "Ceiling",
+      "bangla": "ঘরের সিলিং"
+    },
+    {
+      "id": 17,
+      "jp": "ゆか",
+      "kanji": "床",
+      "romaji": "yuka",
+      "english": "Floor",
+      "bangla": "মেঝে"
+    },
+    {
+      "id": 18,
+      "jp": "コンセント",
+      "kanji": "コンセント",
+      "romaji": "konsento",
+      "english": "Electrical outlet",
+      "bangla": "বৈদ্যুতিক সংযোগ স্থান"
+    },
+    {
+      "id": 19,
+      "jp": "コード",
+      "kanji": "コード",
+      "romaji": "koodo",
+      "english": "Cord",
+      "bangla": "তার (বৈদ্যুতিক তার)"
+    },
+    {
+      "id": 20,
+      "jp": "エアコン",
+      "kanji": "エアコン",
+      "romaji": "eakon",
+      "english": "Air conditioner",
+      "bangla": "এসি"
+    },
+    {
+      "id": 21,
+      "jp": "ヒーター",
+      "kanji": "ヒーター",
+      "romaji": "hiitaa",
+      "english": "Heater",
+      "bangla": "ঘর গরম করার যন্ত্র"
+    },
+    {
+      "id": 22,
+      "jp": "じゅうたん／カーペット",
+      "kanji": "じゅうたん／カーペット",
+      "romaji": "juutan / kaapetto",
+      "english": "Carpet",
+      "bangla": "কার্পেট"
+    },
+    {
+      "id": 23,
+      "jp": "すいとうのじゃぐちをひねる",
+      "kanji": "水道の蛇口をひねる",
+      "romaji": "suitou no jaguchi o hineru",
+      "english": "Turn on a tap",
+      "bangla": "পানির কল চালু করা"
+    },
+    {
+      "id": 24,
+      "jp": "みずがこおる",
+      "kanji": "水が凍る",
+      "romaji": "mizu ga kooru",
+      "english": "Water freezes",
+      "bangla": "পানি ঠান্ডা হওয়া"
+    },
+    {
+      "id": 25,
+      "jp": "みずをこおりになる",
+      "kanji": "水を氷になる",
+      "romaji": "mizu o koori ni naru",
+      "english": "Turn into ice",
+      "bangla": "পানি বরফ হওয়া"
+    },
+    {
+      "id": 26,
+      "jp": "れいとうしてほぞんする",
+      "kanji": "冷凍して保存する",
+      "romaji": "reitou shite hozon suru",
+      "english": "Freeze to store",
+      "bangla": "ফ্রিজে সংরক্ষণ করা"
+    },
+    {
+      "id": 27,
+      "jp": "のこりものをあたたねる",
+      "kanji": "残りの物を温める",
+      "romaji": "nokorimono o atatameru",
+      "english": "Warm up leftover food in a microwave",
+      "bangla": "অবশিষ্ট খাবার গরম করা"
+    },
+    {
+      "id": 28,
+      "jp": "ビールをひやす",
+      "kanji": "ビールを冷やす",
+      "romaji": "biiru o hiyasu",
+      "english": "Chill the beer",
+      "bangla": "বিয়ার ঠান্ডা করা"
+    },
+    {
+      "id": 29,
+      "jp": "ビールがひえている",
+      "kanji": "ビールが冷えている",
+      "romaji": "biiru ga hiete iru",
+      "english": "The beer is chilled",
+      "bangla": "বিয়ার ঠান্ডা (করা আছে)"
+    },
+    {
+      "id": 30,
+      "jp": "エアコンのリモコン",
+      "kanji": "エアコンのリモコン",
+      "romaji": "eakon no rimokon",
+      "english": "Remote control for air condition",
+      "bangla": "এয়ার কন্ডিশনারের রিমোট"
+    },
+    {
+      "id": 31,
+      "jp": "スイッチ",
+      "kanji": "スイッチ",
+      "romaji": "suitchi",
+      "english": "Switch",
+      "bangla": "সুইচ"
+    },
+    {
+      "id": 32,
+      "jp": "でんげんをいれる",
+      "kanji": "電源を入れる",
+      "romaji": "dengen o ireru",
+      "english": "Plug in",
+      "bangla": "বিদ্যুৎ সংযোগ চালু করা"
+    },
+    {
+      "id": 33,
+      "jp": "でんげんをきる",
+      "kanji": "電源を切る",
+      "romaji": "dengen o kiru",
+      "english": "Unplug",
+      "bangla": "বিদ্যুৎ সংযোগ বন্ধ করা"
+    },
+    {
+      "id": 34,
+      "jp": "じゅうたんをしく",
+      "kanji": "じゅうたんを敷く",
+      "romaji": "juutan o shiku",
+      "english": "Carpet in the floor",
+      "bangla": "কার্পেট বিছানো"
+    },
+    {
+      "id": 35,
+      "jp": "へやをあたたぬる",
+      "kanji": "部屋を温める",
+      "romaji": "heya o atatameru",
+      "english": "Heat up the room",
+      "bangla": "রুম গরম করা"
+    },
+    {
+      "id": 36,
+      "jp": "だんぼうをいける",
+      "kanji": "暖房を入れる",
+      "romaji": "danbou o ireru",
+      "english": "Turn the heater on",
+      "bangla": "গরম করার যন্ত্র চালু করা"
+    },
+    {
+      "id": 37,
+      "jp": "クーラがきいている",
+      "kanji": "クーラーが利いている",
+      "romaji": "kuuraa ga kiite iru",
+      "english": "Be well air-conditioned",
+      "bangla": "কুলার কাজ করছে"
+    },
+    {
+      "id": 38,
+      "jp": "れいぼうがきいている",
+      "kanji": "冷房が利いている",
+      "romaji": "reibou ga kiite iru",
+      "english": "Be well air-conditioned",
+      "bangla": "এসির বাতাস লাগছে ঠিকমতো"
+    },
+    {
+      "id": 39,
+      "jp": "ひあたりのいい",
+      "kanji": "日当たりがいい",
+      "romaji": "hiatari ga ii",
+      "english": "Have good exposure to the sun",
+      "bangla": "সূর্যের আলো ভালোভাবে পাওয়া"
+    },
+    {
+      "id": 40,
+      "jp": "ひあたりのわるい",
+      "kanji": "日当たりが悪い",
+      "romaji": "hiatari ga warui",
+      "english": "Have poor exposure to the sun",
+      "bangla": "সূর্যের আলো না পাওয়া"
+    }
+  ]
+}

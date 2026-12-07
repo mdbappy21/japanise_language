@@ -1,0 +1,263 @@
+{
+  "id": 4,
+  "lesson": 3,
+  "title": "Day 4 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "かぞくそろって／かぞくぜんいんで",
+      "kanji": "家族そろって／家族全員で",
+      "romaji": "kazoku sorotte / kazoku zen'in de",
+      "english": "Go and eat at a restaurant as a family",
+      "bangla": "পরিবারের সবাই মিলে"
+    },
+    {
+      "id": 2,
+      "jp": "こどもをつれる",
+      "kanji": "子どもを連れる",
+      "romaji": "kodomo o tsureru",
+      "english": "Take your child with you",
+      "bangla": "বাচ্চা সাথে নিয়ে যাওয়া"
+    },
+    {
+      "id": 3,
+      "jp": "こどもつれ",
+      "kanji": "子ども連れ",
+      "romaji": "kodomotsure",
+      "english": "(customer) with kids",
+      "bangla": "বাচ্চা সহ (ক্রেতা)"
+    },
+    {
+      "id": 4,
+      "jp": "はら／おなかがへる",
+      "kanji": "腹／お腹が減る",
+      "romaji": "hara / onaka ga heru",
+      "english": "Be hungry",
+      "bangla": "ক্ষুধার্থ"
+    },
+    {
+      "id": 5,
+      "jp": "がいしょくをする",
+      "kanji": "外食をする",
+      "romaji": "gaishoku o suru",
+      "english": "Eat out",
+      "bangla": "বাহিরে খেতে যাওয়া"
+    },
+    {
+      "id": 6,
+      "jp": "おひるをたべる／ちゅうしょくをとる",
+      "kanji": "お昼を食べる／昼食をとる",
+      "romaji": "ohiru o taberu / chūshoku o toru",
+      "english": "Have lunch",
+      "bangla": "দুপুরের খাবার খাওয়া"
+    },
+    {
+      "id": 7,
+      "jp": "ランチ",
+      "kanji": "ランチ",
+      "romaji": "ranchi",
+      "english": "Lunch",
+      "bangla": "দুপুরের খাবার"
+    },
+    {
+      "id": 8,
+      "jp": "ふんいきのいいみせ",
+      "kanji": "雰囲気のいい店",
+      "romaji": "fun'iki no ii mise",
+      "english": "a restaurant with a nice atmosphere",
+      "bangla": "ভালো পরিবেশের দোকান"
+    },
+    {
+      "id": 9,
+      "jp": "まんせき",
+      "kanji": "満席",
+      "romaji": "manseki",
+      "english": "No seats",
+      "bangla": "সিট খালি নাই"
+    },
+    {
+      "id": 10,
+      "jp": "すいているせき",
+      "kanji": "空いている席",
+      "romaji": "suite iru seki",
+      "english": "Seats are available",
+      "bangla": "সিট খালি আছে"
+    },
+    {
+      "id": 11,
+      "jp": "れつにならぶ",
+      "kanji": "列に並ぶ",
+      "romaji": "retsu ni narabu",
+      "english": "Stand in line",
+      "bangla": "লাইনে দাঁড়ানো"
+    },
+    {
+      "id": 12,
+      "jp": "ぎょうれつができる",
+      "kanji": "行列ができる",
+      "romaji": "gyōretsu ga dekiru",
+      "english": "People lining up",
+      "bangla": "সারিবদ্ধভাবে দাঁড় করানো"
+    },
+    {
+      "id": 13,
+      "jp": "きんえんせき",
+      "kanji": "禁煙席",
+      "romaji": "kin'enseki",
+      "english": "Non-smoking seat",
+      "bangla": "ধুমপান মুক্ত আসন"
+    },
+    {
+      "id": 14,
+      "jp": "きつえんせき",
+      "kanji": "喫煙席",
+      "romaji": "kitsuenseki",
+      "english": "Smoking seat",
+      "bangla": "ধুমপান করা যায় এমন আসন"
+    },
+    {
+      "id": 15,
+      "jp": "ウエートレスにおすすめをきく",
+      "kanji": "ウエートレスにおすすめを聞く",
+      "romaji": "uētoresu ni osusume o kiku",
+      "english": "Ask for the waitress's recommendation",
+      "bangla": "ওয়েটরের মতামত জানতে চাওয়া"
+    },
+    {
+      "id": 16,
+      "jp": "りょうがおおい",
+      "kanji": "量が多い",
+      "romaji": "ryō ga ōi",
+      "english": "A big portion",
+      "bangla": "পরিমাণ বেশি"
+    },
+    {
+      "id": 17,
+      "jp": "りょうがすくない",
+      "kanji": "量が少ない",
+      "romaji": "ryō ga sukunai",
+      "english": "A small portion",
+      "bangla": "পরিমাণ কম"
+    },
+    {
+      "id": 18,
+      "jp": "ちゅうもんがきまる",
+      "kanji": "注文が決まる",
+      "romaji": "chūmon ga kimaru",
+      "english": "Place an order",
+      "bangla": "অর্ডার নির্ধারণ করা"
+    },
+    {
+      "id": 19,
+      "jp": "ちゅうもんをする",
+      "kanji": "注文をする",
+      "romaji": "chūmon o suru",
+      "english": "Take an order",
+      "bangla": "অর্ডার করা"
+    },
+    {
+      "id": 20,
+      "jp": "ちゅうもんをとる／うける",
+      "kanji": "注文をとる／受ける",
+      "romaji": "chūmon o toru / ukeru",
+      "english": "Take an order",
+      "bangla": "অর্ডার নেওয়া"
+    },
+    {
+      "id": 21,
+      "jp": "デザートをついかする",
+      "kanji": "デザートを追加する",
+      "romaji": "dezāto o tsuika suru",
+      "english": "Place an additional order of desserts",
+      "bangla": "মিষ্টি খাবার অর্ডার করা"
+    },
+    {
+      "id": 22,
+      "jp": "コーヒーのおかわり",
+      "kanji": "コーヒーのおかわり",
+      "romaji": "kōhī no okawari",
+      "english": "Another serving of coffee",
+      "bangla": "পুনরায় কফি নেওয়া"
+    },
+    {
+      "id": 23,
+      "jp": "むりょう／ただ",
+      "kanji": "無料／タダ",
+      "romaji": "muryō / tada",
+      "english": "free",
+      "bangla": "বিনামূল্যে"
+    },
+    {
+      "id": 24,
+      "jp": "しょっきをさげる",
+      "kanji": "食器を下げる",
+      "romaji": "shokki o sageru",
+      "english": "Take the plates away",
+      "bangla": "খালি প্লেট তুলে নেওয়া"
+    },
+    {
+      "id": 25,
+      "jp": "りょうりをのこす",
+      "kanji": "料理を残す",
+      "romaji": "ryōri o nokosu",
+      "english": "Leave food on one's plate",
+      "bangla": "খাবার না খেয়ে রেখে দেওয়া"
+    },
+    {
+      "id": 26,
+      "jp": "もったいない",
+      "kanji": "もったいない",
+      "romaji": "mottainai",
+      "english": "(What) a waste",
+      "bangla": "অপচয়"
+    },
+    {
+      "id": 27,
+      "jp": "なんめいさまですか",
+      "kanji": "何名様ですか",
+      "romaji": "nanmei sama desu ka",
+      "english": "“How many of you are there?”",
+      "bangla": "আপনারা কয়জন"
+    },
+    {
+      "id": 28,
+      "jp": "ふたりです",
+      "kanji": "二人です",
+      "romaji": "futari desu",
+      "english": "“There are two of us”",
+      "bangla": "দুজিন"
+    },
+    {
+      "id": 29,
+      "jp": "もうしわけありません",
+      "kanji": "申し訳ありません",
+      "romaji": "mōshiwake arimasen",
+      "english": "I am very sorry for the delay.",
+      "bangla": "আমি অনেক অনেক দুঃখিত"
+    },
+    {
+      "id": 30,
+      "jp": "もうしょうしょうおまちください",
+      "kanji": "もう少々お待ちください",
+      "romaji": "mō shōshō omachi kudasai",
+      "english": "Would you mind waiting a little longer?",
+      "bangla": "দয়া করে আর একটু অপেক্ষা করুন"
+    },
+    {
+      "id": 31,
+      "jp": "おまたせいたしました",
+      "kanji": "お待たせいたしました",
+      "romaji": "omatase itashimashita",
+      "english": "I'm sorry for the wait.",
+      "bangla": "অপেক্ষা করানোর জন্য দুঃখিত"
+    },
+    {
+      "id": 32,
+      "jp": "おまちどおさま",
+      "kanji": "お待たせどおさま",
+      "romaji": "omachidōsama",
+      "english": "Thanks for waiting.",
+      "bangla": "অপেক্ষা করানোর জন্য ধন্যবাদ"
+    }
+  ]
+}

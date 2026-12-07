@@ -1,0 +1,351 @@
+{
+  "id": 7,
+  "lesson": 8,
+  "title": "Day 1 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "かもく",
+      "kanji": "科目",
+      "romaji": "kamoku",
+      "english": "Subject",
+      "bangla": "বিষয়"
+    },
+    {
+      "id": 2,
+      "jp": "きょうか",
+      "kanji": "教科",
+      "romaji": "kyōka",
+      "english": "Course",
+      "bangla": "কোর্স"
+    },
+    {
+      "id": 3,
+      "jp": "とくいな",
+      "kanji": "得意な",
+      "romaji": "tokui na",
+      "english": "Strong",
+      "bangla": "পছন্দ/ ভাল/ দক্ষ"
+    },
+    {
+      "id": 4,
+      "jp": "にがてな",
+      "kanji": "苦手な",
+      "romaji": "nigate na",
+      "english": "Weak",
+      "bangla": "অদক্ষ/ অপছন্দ"
+    },
+    {
+      "id": 5,
+      "jp": "こくご",
+      "kanji": "国語",
+      "romaji": "kokugo",
+      "english": "Japanese language arts",
+      "bangla": "জাতীয় ভাষা"
+    },
+    {
+      "id": 6,
+      "jp": "さんすう",
+      "kanji": "算数",
+      "romaji": "sansū",
+      "english": "Basic math",
+      "bangla": "সাধারণ গণিত"
+    },
+    {
+      "id": 7,
+      "jp": "りか",
+      "kanji": "理科",
+      "romaji": "rika",
+      "english": "Science",
+      "bangla": "বিজ্ঞান"
+    },
+    {
+      "id": 8,
+      "jp": "しゃかい",
+      "kanji": "社会",
+      "romaji": "shakai",
+      "english": "Social studies",
+      "bangla": "সামাজিক বিজ্ঞান"
+    },
+    {
+      "id": 9,
+      "jp": "たいいく",
+      "kanji": "体育",
+      "romaji": "taiiku",
+      "english": "Physical education",
+      "bangla": "শারীরিক শিক্ষা"
+    },
+    {
+      "id": 10,
+      "jp": "にゅうがくする",
+      "kanji": "入学する",
+      "romaji": "nyūgaku suru",
+      "english": "Enter / get admit in school",
+      "bangla": "স্কুলে ভর্তি হওয়া"
+    },
+    {
+      "id": 11,
+      "jp": "しりつこうこう",
+      "kanji": "私立高校",
+      "romaji": "shiritsu kōkō",
+      "english": "A private school",
+      "bangla": "বেসরকারি স্কুল"
+    },
+    {
+      "id": 12,
+      "jp": "こうりつこうこう",
+      "kanji": "公立高校",
+      "romaji": "kōritsu kōkō",
+      "english": "A public school",
+      "bangla": "সরকারি স্কুল"
+    },
+    {
+      "id": 13,
+      "jp": "こくりつだいがく",
+      "kanji": "国立大学",
+      "romaji": "kokuritsu daigaku",
+      "english": "A national university",
+      "bangla": "জাতীয় বিশ্ববিদ্যালয়"
+    },
+    {
+      "id": 14,
+      "jp": "ひるやすみ",
+      "kanji": "昼休み",
+      "romaji": "hiruyasumi",
+      "english": "Lunch break",
+      "bangla": "দুপুরের খাবারের বিরতি"
+    },
+    {
+      "id": 15,
+      "jp": "おべんとう",
+      "kanji": "お弁当",
+      "romaji": "obentō",
+      "english": "A box lunch",
+      "bangla": "দুপুরের খাবার"
+    },
+    {
+      "id": 16,
+      "jp": "きゅうしょく",
+      "kanji": "給食",
+      "romaji": "kyūshoku",
+      "english": "A hot school lunch",
+      "bangla": "স্কুল থেকে দেওয়া খাবার"
+    },
+    {
+      "id": 17,
+      "jp": "じかんわり",
+      "kanji": "時間割",
+      "romaji": "jikanwari",
+      "english": "School timetable",
+      "bangla": "স্কুল সময় সূচি"
+    },
+    {
+      "id": 18,
+      "jp": "にゅうがくしき",
+      "kanji": "入学式",
+      "romaji": "nyūgakushiki",
+      "english": "Entrance ceremony",
+      "bangla": "নবীন বরণ অনুষ্ঠান"
+    },
+    {
+      "id": 19,
+      "jp": "そつぎょうしき",
+      "kanji": "卒業式",
+      "romaji": "sotsugyōshiki",
+      "english": "Graduation ceremony",
+      "bangla": "সমাবর্তন অনুষ্ঠান"
+    },
+    {
+      "id": 20,
+      "jp": "しゅっせきする",
+      "kanji": "出席する",
+      "romaji": "shusseki suru",
+      "english": "Attend",
+      "bangla": "উপস্থিত থাকা"
+    },
+    {
+      "id": 21,
+      "jp": "けっせきする",
+      "kanji": "欠席する",
+      "romaji": "kesseki suru",
+      "english": "Not to attend",
+      "bangla": "অনুপস্থিত থাকা"
+    },
+    {
+      "id": 22,
+      "jp": "バスでつうがくする",
+      "kanji": "バスで通学する",
+      "romaji": "basu de tsūgaku suru",
+      "english": "Commute to school by bus",
+      "bangla": "বাস দিয়ে স্কুলে যাতায়াত করা"
+    },
+    {
+      "id": 23,
+      "jp": "つうきんする",
+      "kanji": "通勤する",
+      "romaji": "tsūkin suru",
+      "english": "Commute",
+      "bangla": "যাতায়াত করা"
+    },
+    {
+      "id": 24,
+      "jp": "がっき",
+      "kanji": "学期",
+      "romaji": "gakki",
+      "english": "Semester",
+      "bangla": "সেমিস্টার"
+    },
+    {
+      "id": 25,
+      "jp": "こんがっき",
+      "kanji": "今学期",
+      "romaji": "kongakki",
+      "english": "This semester",
+      "bangla": "এই সেমিস্টার"
+    },
+    {
+      "id": 26,
+      "jp": "ぜんき",
+      "kanji": "前期",
+      "romaji": "zenki",
+      "english": "The first semester",
+      "bangla": "প্রথম সেমিস্টার"
+    },
+    {
+      "id": 27,
+      "jp": "こうき",
+      "kanji": "後期",
+      "romaji": "kōki",
+      "english": "The second semester",
+      "bangla": "২য় সেমিস্টার"
+    },
+    {
+      "id": 28,
+      "jp": "おなじがくねん",
+      "kanji": "同じ学年",
+      "romaji": "onaji gakunen",
+      "english": "In the same grade",
+      "bangla": "একই ক্লাস"
+    },
+    {
+      "id": 29,
+      "jp": "じしゅうする",
+      "kanji": "自習する",
+      "romaji": "jishū suru",
+      "english": "Study on your own",
+      "bangla": "নিজে নিজে পড়াশোনা করা"
+    },
+    {
+      "id": 30,
+      "jp": "えんぴつをけずる",
+      "kanji": "鉛筆を削る",
+      "romaji": "enpitsu o kezuru",
+      "english": "Sharpen a pencil",
+      "bangla": "পেন্সিল ধারালো করা"
+    },
+    {
+      "id": 31,
+      "jp": "ものさし／じょうぎではかる",
+      "kanji": "物差し／定規で測る",
+      "romaji": "monosashi/jōgi de hakaru",
+      "english": "Measure something with a ruler",
+      "bangla": "স্কেল দিয়ে পরিমাপ করা"
+    },
+    {
+      "id": 32,
+      "jp": "こうけいをだす",
+      "kanji": "合計を出す",
+      "romaji": "gōkei o dasu",
+      "english": "Sum up",
+      "bangla": "যোগফল বের করা"
+    },
+    {
+      "id": 33,
+      "jp": "けいさん",
+      "kanji": "計算",
+      "romaji": "keisan",
+      "english": "Counting",
+      "bangla": "গননা"
+    },
+    {
+      "id": 34,
+      "jp": "たしざん",
+      "kanji": "足し算",
+      "romaji": "tashizan",
+      "english": "Add",
+      "bangla": "যোগ করা"
+    },
+    {
+      "id": 35,
+      "jp": "ひきざん",
+      "kanji": "引き算",
+      "romaji": "hikizan",
+      "english": "Subtract",
+      "bangla": "বিয়োগ করা"
+    },
+    {
+      "id": 36,
+      "jp": "かけざん",
+      "kanji": "掛け算",
+      "romaji": "kakezan",
+      "english": "Multiply",
+      "bangla": "গুন করা"
+    },
+    {
+      "id": 37,
+      "jp": "わりざん",
+      "kanji": "割り算",
+      "romaji": "warizan",
+      "english": "Divided / to share",
+      "bangla": "ভাগ করা"
+    },
+    {
+      "id": 38,
+      "jp": "プラス",
+      "kanji": "プラス",
+      "romaji": "purasu",
+      "english": "Addition",
+      "bangla": "যোগ"
+    },
+    {
+      "id": 39,
+      "jp": "マイナス",
+      "kanji": "マイナス",
+      "romaji": "mainasu",
+      "english": "Subtraction",
+      "bangla": "বিয়োগ"
+    },
+    {
+      "id": 40,
+      "jp": "かける",
+      "kanji": "掛ける",
+      "romaji": "kakeru",
+      "english": "Multiply",
+      "bangla": "গুন করা"
+    },
+    {
+      "id": 41,
+      "jp": "わる",
+      "kanji": "割る",
+      "romaji": "waru",
+      "english": "Divided / to share",
+      "bangla": "ভাগ করা"
+    },
+    {
+      "id": 42,
+      "jp": "たす",
+      "kanji": "足す",
+      "romaji": "tasu",
+      "english": "Add",
+      "bangla": "যোগ করা"
+    },
+    {
+      "id": 43,
+      "jp": "ひく",
+      "kanji": "引く",
+      "romaji": "hiku",
+      "english": "Subtract",
+      "bangla": "বিয়োগ করা"
+    }
+  ]
+}

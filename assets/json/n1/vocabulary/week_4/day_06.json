@@ -1,0 +1,271 @@
+{
+  "id": 12,
+  "lesson": 12,
+  "title": "Day 6 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "じゅしんトレイ",
+      "kanji": "受信トレイ",
+      "romaji": "jushin torei",
+      "english": "Inbox",
+      "bangla": "ইনবক্স"
+    },
+    {
+      "id": 2,
+      "jp": "そうしんトレイ",
+      "kanji": "送信トレイ",
+      "romaji": "sōshin torei",
+      "english": "Outbox",
+      "bangla": "আউটবক্স"
+    },
+    {
+      "id": 3,
+      "jp": "そうしんずみアイテム",
+      "kanji": "送信済みアイテム",
+      "romaji": "sōshinzumi aitemu",
+      "english": "Mail sent",
+      "bangla": "প্রেরিত মেইল"
+    },
+    {
+      "id": 4,
+      "jp": "したがき",
+      "kanji": "下書き",
+      "romaji": "shitagaki",
+      "english": "Draft",
+      "bangla": "খসড়া/ ড্রাফট"
+    },
+    {
+      "id": 5,
+      "jp": "さくじょずみアイテム",
+      "kanji": "削除済みアイテム",
+      "romaji": "sakujozumi aitemu",
+      "english": "Deleted mail",
+      "bangla": "মুছে ফেলা মেইল"
+    },
+    {
+      "id": 6,
+      "jp": "しんきさくせいする",
+      "kanji": "新規作成する",
+      "romaji": "shinki sakusei suru",
+      "english": "Write new mail",
+      "bangla": "নতুন মেইল লেখা"
+    },
+    {
+      "id": 7,
+      "jp": "へんしんする",
+      "kanji": "返信する",
+      "romaji": "henshin suru",
+      "english": "Answered",
+      "bangla": "উত্তর দেওয়া"
+    },
+    {
+      "id": 8,
+      "jp": "じゅしんする",
+      "kanji": "受信する",
+      "romaji": "jushin suru",
+      "english": "Receive",
+      "bangla": "গ্রহণ করা"
+    },
+    {
+      "id": 9,
+      "jp": "ぜんいんへへんしんする",
+      "kanji": "全員へ返信する",
+      "romaji": "zen'in e henshin suru",
+      "english": "Reply to all",
+      "bangla": "সবাইকে উত্তর দেওয়া"
+    },
+    {
+      "id": 10,
+      "jp": "てんそうする",
+      "kanji": "転送する",
+      "romaji": "tensō suru",
+      "english": "Forward",
+      "bangla": "ফরওয়ার্ড করা"
+    },
+    {
+      "id": 11,
+      "jp": "そうじゅしんする",
+      "kanji": "送受信する",
+      "romaji": "sōjushin suru",
+      "english": "Send",
+      "bangla": "প্রেরণ এবং গ্রহণ করা"
+    },
+    {
+      "id": 12,
+      "jp": "けんさく",
+      "kanji": "検索",
+      "romaji": "kensaku",
+      "english": "Search / Investigation",
+      "bangla": "অনুসন্ধান"
+    },
+    {
+      "id": 13,
+      "jp": "さくじょ",
+      "kanji": "削除",
+      "romaji": "sakujo",
+      "english": "Delete",
+      "bangla": "ডিলেট করা"
+    },
+    {
+      "id": 14,
+      "jp": "アドレスちょう",
+      "kanji": "アドレス帳",
+      "romaji": "adoresu chō",
+      "english": "Address book",
+      "bangla": "ঠিকানা বই"
+    },
+    {
+      "id": 15,
+      "jp": "じゅしんにちじ",
+      "kanji": "受信日時",
+      "romaji": "jushin nichiji",
+      "english": "Date and time received",
+      "bangla": "তারিখ ও সময় প্রাপ্ত"
+    },
+    {
+      "id": 16,
+      "jp": "そうしんする",
+      "kanji": "送信する",
+      "romaji": "sōshin suru",
+      "english": "Send mail",
+      "bangla": "মেইল পাঠানো"
+    },
+    {
+      "id": 17,
+      "jp": "まとめておくくる",
+      "kanji": "まとめておくくる",
+      "romaji": "matomete okuru",
+      "english": "Send them in a batch",
+      "bangla": "একসাথে গুছিয়ে পাঠানো"
+    },
+    {
+      "id": 18,
+      "jp": "せいりする",
+      "kanji": "整理する",
+      "romaji": "seiri suru",
+      "english": "Tidy up",
+      "bangla": "সাজানো-গোছানো"
+    },
+    {
+      "id": 19,
+      "jp": "チェックする",
+      "kanji": "チェックする",
+      "romaji": "chekku suru",
+      "english": "To check",
+      "bangla": "চেক করা"
+    },
+    {
+      "id": 20,
+      "jp": "にゅうりょくする",
+      "kanji": "入力する",
+      "romaji": "nyūryoku suru",
+      "english": "Input",
+      "bangla": "অক্ষর লেখা"
+    },
+    {
+      "id": 21,
+      "jp": "ローマじでにゅうりょくする",
+      "kanji": "ローマ字で入力する",
+      "romaji": "rōmaji de nyūryoku suru",
+      "english": "Write in Roman letters",
+      "bangla": "রোমান অক্ষর লেখা"
+    },
+    {
+      "id": 22,
+      "jp": "かんにじにへんかんする",
+      "kanji": "漢字に変換する",
+      "romaji": "kanji ni henkan suru",
+      "english": "Convert to kanji",
+      "bangla": "কানজিতে পরিবর্তন করা"
+    },
+    {
+      "id": 23,
+      "jp": "そうにゅうする",
+      "kanji": "挿入する",
+      "romaji": "sōnyū suru",
+      "english": "Insert letters",
+      "bangla": "অক্ষর লেখা"
+    },
+    {
+      "id": 24,
+      "jp": "さくじょする",
+      "kanji": "削除する",
+      "romaji": "sakujo suru",
+      "english": "Delete",
+      "bangla": "ডিলেট করা/ মুছে ফেলা"
+    },
+    {
+      "id": 25,
+      "jp": "あてさき",
+      "kanji": "宛先",
+      "romaji": "atesaki",
+      "english": "Address",
+      "bangla": "প্রাপকের ঠিকানা"
+    },
+    {
+      "id": 26,
+      "jp": "さしだしにん",
+      "kanji": "差出人",
+      "romaji": "sashidashinin",
+      "english": "Sender",
+      "bangla": "প্রেরক"
+    },
+    {
+      "id": 27,
+      "jp": "けんめい",
+      "kanji": "件名",
+      "romaji": "kenmei",
+      "english": "Subject",
+      "bangla": "বিষয় বস্তু"
+    },
+    {
+      "id": 28,
+      "jp": "てんぷファイル",
+      "kanji": "添付ファイル",
+      "romaji": "tempu fairu",
+      "english": "Attach file",
+      "bangla": "যুক্ত ফাইল"
+    },
+    {
+      "id": 29,
+      "jp": "メールのやりとりをする",
+      "kanji": "メールのやり取りをする",
+      "romaji": "mēru no yaritori o suru",
+      "english": "Exchange emails",
+      "bangla": "ইমেইল বিনিময় করা"
+    },
+    {
+      "id": 30,
+      "jp": "しゃしんをてんぷする",
+      "kanji": "写真を添付する",
+      "romaji": "shashin o tempu suru",
+      "english": "Attach a photo",
+      "bangla": "ছবি যুক্ত করা"
+    },
+    {
+      "id": 31,
+      "jp": "かいぎょうする",
+      "kanji": "改行する",
+      "romaji": "kaigyō suru",
+      "english": "Start a new paragraph",
+      "bangla": "নতুন অনুচ্ছেদ শুরু করা"
+    },
+    {
+      "id": 32,
+      "jp": "そうしんしゃの（メール）アドレスをとうろくする",
+      "kanji": "送信者の（メール）アドレスを登録する",
+      "romaji": "sōshinsha no (mēru) adoresu o tōroku suru",
+      "english": "Save the email address of the sender in the address book",
+      "bangla": "প্রেরকের ইমেল এ্যাড্রেস সংরক্ষণ করা"
+    },
+    {
+      "id": 33,
+      "jp": "そうしんがかんりょうする",
+      "kanji": "送信が完了する",
+      "romaji": "sōshin ga kanryō suru",
+      "english": "Messages been sent",
+      "bangla": "বার্তা পাঠানো হয়েছে"
+    }
+  ]
+}

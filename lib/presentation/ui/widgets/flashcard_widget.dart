@@ -31,7 +31,7 @@ class _FlashCardWidgetState extends State<FlashCardWidget> {
 
   @override
   Widget build(BuildContext context) {
-    final word = widget.words[currentIndex];
+    final word = flashWords[currentIndex];
 
     return Column(
       children: [
@@ -39,7 +39,7 @@ class _FlashCardWidgetState extends State<FlashCardWidget> {
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
             IconButton(
-              icon: const Icon(Icons.shuffle),
+              icon: const Icon(Icons.restore),
               onPressed: () {
                 setState(() {
                   flashWords.shuffle();
@@ -72,10 +72,12 @@ class _FlashCardWidgetState extends State<FlashCardWidget> {
         SizedBox(
           height: 300,
           child: FlipCard(
+            key: ValueKey(frontType),
             front: Card(
               child: Center(
                 child: Text(
-                  word.jp,
+                  getFrontText(word),
+                  textAlign: TextAlign.center,
                   style: const TextStyle(
                     fontSize: 42,
                     fontWeight: FontWeight.bold,
@@ -86,16 +88,7 @@ class _FlashCardWidgetState extends State<FlashCardWidget> {
 
             back: Card(
               child: Center(
-                child: Column(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    Text(word.bangla, style: const TextStyle(fontSize: 28)),
-
-                    const SizedBox(height: 10),
-
-                    Text(word.english, style: const TextStyle(fontSize: 22)),
-                  ],
-                ),
+                child: getBackContent(word),
               ),
             ),
           ),
@@ -161,5 +154,76 @@ class _FlashCardWidgetState extends State<FlashCardWidget> {
         ),
       ],
     );
+  }
+
+  String getFrontText(VocabularyWordModel word) {
+    switch (frontType) {
+      case FlashFrontType.japanese:
+        return word.jp;
+
+      case FlashFrontType.english:
+        return word.english;
+
+      case FlashFrontType.bangla:
+        return word.bangla;
+    }
+  }
+
+  Widget getBackContent(VocabularyWordModel word) {
+    switch (frontType) {
+      case FlashFrontType.japanese:
+        return Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Text(
+              word.bangla,
+              style: const TextStyle(fontSize: 28),
+            ),
+            const SizedBox(height: 10),
+            Text(
+              word.english,
+              style: const TextStyle(fontSize: 22),
+            ),
+          ],
+        );
+
+      case FlashFrontType.bangla:
+        return Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Text(
+              word.jp,
+              style: const TextStyle(
+                fontSize: 38,
+                fontWeight: FontWeight.bold,
+              ),
+            ),
+            const SizedBox(height: 10),
+            Text(
+              word.english,
+              style: const TextStyle(fontSize: 22),
+            ),
+          ],
+        );
+
+      case FlashFrontType.english:
+        return Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Text(
+              word.jp,
+              style: const TextStyle(
+                fontSize: 38,
+                fontWeight: FontWeight.bold,
+              ),
+            ),
+            const SizedBox(height: 10),
+            Text(
+              word.bangla,
+              style: const TextStyle(fontSize: 28),
+            ),
+          ],
+        );
+    }
   }
 }

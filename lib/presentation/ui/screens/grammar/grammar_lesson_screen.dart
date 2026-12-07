@@ -46,8 +46,8 @@ class GrammarLessonsScreen extends GetView<GrammarController> {
 
             Expanded(
               child: GridView.builder(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 16,
+                padding: const EdgeInsets.only(
+                  left: 12,right: 12,top: 8,bottom: 32
                 ),
                 itemCount: controller.lessons.length,
                 gridDelegate:
@@ -55,7 +55,7 @@ class GrammarLessonsScreen extends GetView<GrammarController> {
                   crossAxisCount: 2,
                   crossAxisSpacing: 14,
                   mainAxisSpacing: 14,
-                  childAspectRatio: 1.15,
+                  childAspectRatio: 1,
                 ),
                 itemBuilder: (context, index) {
                   final lesson = controller.lessons[index];

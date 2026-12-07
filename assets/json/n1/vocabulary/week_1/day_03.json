@@ -1,0 +1,327 @@
+{
+  "id": 3,
+  "lesson": 1,
+  "title": "Day 3 Vocabulary",
+  "words": [
+    {
+      "id": 1,
+      "jp": "なべにサラダゆをいれてねっし、ぎゅうにくときたまねぎをいれていためる",
+      "kanji": "なべにサラダ油を入れて熱し、牛肉と玉ネギを入れて炒める。",
+      "romaji": "nabe ni sarada yu o irete nesshi, gyuuniku to tamanegi o irete itameru.",
+      "english": "Put the vegetable oil in a pan and heat it, then add the beat and onions and fry.",
+      "bangla": "পাচিলে রান্নার তেল গরম করে, গরুর মাংস ও পেয়াজ দিয়ে ভাজব"
+    },
+    {
+      "id": 2,
+      "jp": "ぎゅうにくのいろがかわったら、ジやガイモをくわえていためる。",
+      "kanji": "牛肉の色が変わったら、ジャガイモを加えて炒める。",
+      "romaji": "gyuuniku no iro ga kawattara, jagaimo o kuwaete itameru.",
+      "english": "When the color of the beef changrs, add the potatoes to it.",
+      "bangla": "মাংসের রং পরিবর্তন হলে আলু দিয়ে ভাজব"
+    },
+    {
+      "id": 3,
+      "jp": "2のなべにみずとちょうみりょうをぜんぶいれ、ジやガイモがやわらかくなるまでにる。",
+      "kanji": "2のなべに水と調味料を全部入れ、ジャガイモが柔らかくなるまで煮る。",
+      "romaji": "2 no nabe ni mizu to chuumiryou o zenbu ire, jagaimo ga yawarakaku naru made niru.",
+      "english": "Put all the water and seasonings in a pan and simmer until the potatoes are tender.",
+      "bangla": "পানি এবং মসলা ঢেলে আলু নরম হওয়া পর্যন্ত রান্না করব"
+    },
+    {
+      "id": 4,
+      "jp": "ふた",
+      "kanji": "ふた",
+      "romaji": "futa",
+      "english": "Lid",
+      "bangla": "ঢাকনা"
+    },
+    {
+      "id": 5,
+      "jp": "おたま",
+      "kanji": "おたま",
+      "romaji": "otama",
+      "english": "Ladle",
+      "bangla": "তরকারির চামচ"
+    },
+    {
+      "id": 6,
+      "jp": "なべ",
+      "kanji": "なべ",
+      "romaji": "nabe",
+      "english": "Pan / pot",
+      "bangla": "পাতিল / প্যান"
+    },
+    {
+      "id": 7,
+      "jp": "フライがえし",
+      "kanji": "フライ返し",
+      "romaji": "furai gaeshi",
+      "english": "Spatula",
+      "bangla": "চেপ্টা চামচ"
+    },
+    {
+      "id": 8,
+      "jp": "フライパン",
+      "kanji": "フライパン",
+      "romaji": "furaipan",
+      "english": "Frying pan",
+      "bangla": "ফ্রাই প্যান / কড়াই"
+    },
+    {
+      "id": 9,
+      "jp": "しゃもじ",
+      "kanji": "しゃもじ",
+      "romaji": "shamoji",
+      "english": "Rice paddle",
+      "bangla": "ভাতের চামচ"
+    },
+    {
+      "id": 10,
+      "jp": "すいはんき",
+      "kanji": "炊飯器",
+      "romaji": "suihanki",
+      "english": "Rice cooker",
+      "bangla": "রাইস কুকার"
+    },
+    {
+      "id": 11,
+      "jp": "おゆをわかす",
+      "kanji": "お湯を沸かす",
+      "romaji": "oyu o wakasu",
+      "english": "Boil the water",
+      "bangla": "পানি ফুটানো"
+    },
+    {
+      "id": 12,
+      "jp": "おゆがわく",
+      "kanji": "お湯が沸く",
+      "romaji": "oyu ga waku",
+      "english": "Boil hot water",
+      "bangla": "ফুন্ত পানি"
+    },
+    {
+      "id": 13,
+      "jp": "おゆをさます",
+      "kanji": "お湯を冷ます",
+      "romaji": "oyu o samasu",
+      "english": "Let hot water cool",
+      "bangla": "পানি ঠান্ডা করা"
+    },
+    {
+      "id": 14,
+      "jp": "おゆがさめる",
+      "kanji": "お湯が冷める",
+      "romaji": "oyu ga sameru",
+      "english": "Let hot water cool",
+      "bangla": "গরম পানি ঠান্ডা করা আছে"
+    },
+    {
+      "id": 15,
+      "jp": "たべをひにかける",
+      "kanji": "鍋を火にかける",
+      "romaji": "nabe o hi ni kakeru",
+      "english": "Put a pan on the stove",
+      "bangla": "পাতিল চুলায় বসানো"
+    },
+    {
+      "id": 16,
+      "jp": "ごはんをたく",
+      "kanji": "ご飯を炊く",
+      "romaji": "gohan o taku",
+      "english": "Cook rice",
+      "bangla": "ভাত রান্না করা"
+    },
+    {
+      "id": 17,
+      "jp": "あぶらをねつする",
+      "kanji": "油を熱する",
+      "romaji": "abura o nessuru",
+      "english": "Heat the oil in the pan",
+      "bangla": "তেল গরম করা"
+    },
+    {
+      "id": 18,
+      "jp": "あぶらであげる",
+      "kanji": "油で揚げる",
+      "romaji": "abura de ageru",
+      "english": "Deep fry",
+      "bangla": "ডুবা তেলে ভাজা"
+    },
+    {
+      "id": 19,
+      "jp": "にる",
+      "kanji": "煮る",
+      "romaji": "niru",
+      "english": "Cook it in the sauce",
+      "bangla": "মসলার মধ্যে রান্না করা"
+    },
+    {
+      "id": 20,
+      "jp": "ゆでる",
+      "kanji": "ゆでる",
+      "romaji": "yuderu",
+      "english": "Boil",
+      "bangla": "সিদ্ধ করা"
+    },
+    {
+      "id": 21,
+      "jp": "いためる",
+      "kanji": "炒める",
+      "romaji": "itameru",
+      "english": "Stir fry",
+      "bangla": "ভাজি করা"
+    },
+    {
+      "id": 22,
+      "jp": "むす",
+      "kanji": "蒸す",
+      "romaji": "musu",
+      "english": "Steam",
+      "bangla": "বাষ্প হওয়া"
+    },
+    {
+      "id": 23,
+      "jp": "みずをきる",
+      "kanji": "水をきる",
+      "romaji": "mizu o kiru",
+      "english": "Dry off",
+      "bangla": "পানি ঝরানো"
+    },
+    {
+      "id": 24,
+      "jp": "まぜる",
+      "kanji": "混ぜる",
+      "romaji": "mazeru",
+      "english": "Mix",
+      "bangla": "মেশানো"
+    },
+    {
+      "id": 25,
+      "jp": "こげる",
+      "kanji": "焦げる",
+      "romaji": "kogeru",
+      "english": "Burn",
+      "bangla": "পোড়া"
+    },
+    {
+      "id": 26,
+      "jp": "ひっくりかえす",
+      "kanji": "ひっくり返す",
+      "romaji": "hikkurikaesu",
+      "english": "Turn over",
+      "bangla": "উল্টানো"
+    },
+    {
+      "id": 27,
+      "jp": "うらがえす",
+      "kanji": "裏返す",
+      "romaji": "uragaesu",
+      "english": "Turn over",
+      "bangla": "উল্টানো"
+    },
+    {
+      "id": 28,
+      "jp": "あじをつける",
+      "kanji": "味をつける",
+      "romaji": "aji o tsukeru",
+      "english": "Season",
+      "bangla": "স্বাদ বাড়ানো"
+    },
+    {
+      "id": 29,
+      "jp": "しおをくわえる",
+      "kanji": "塩を加える",
+      "romaji": "shio o kuwaeru",
+      "english": "Add salt",
+      "bangla": "লবণ দেয়া"
+    },
+    {
+      "id": 30,
+      "jp": "こしょうをふる",
+      "kanji": "こしょうをふる",
+      "romaji": "koshou o furu",
+      "english": "Sprinkle pepper",
+      "bangla": "গোল মরিচের গুড়া ছিটিয়ে দেয়া"
+    },
+    {
+      "id": 31,
+      "jp": "あじみをする",
+      "kanji": "味見をする",
+      "romaji": "ajimi o suru",
+      "english": "Taste",
+      "bangla": "স্বাদ পরীক্ষা করা"
+    },
+    {
+      "id": 32,
+      "jp": "あじをみる",
+      "kanji": "味を見る",
+      "romaji": "aji o miru",
+      "english": "Taste",
+      "bangla": "স্বাদ দেখা"
+    },
+    {
+      "id": 33,
+      "jp": "あじがこい",
+      "kanji": "味が濃い",
+      "romaji": "aji ga koi",
+      "english": "It has a stronger flavor",
+      "bangla": "কড়া স্বাদ"
+    },
+    {
+      "id": 34,
+      "jp": "あじがうすい",
+      "kanji": "味が薄い",
+      "romaji": "aji ga usui",
+      "english": "It has a weak flavor",
+      "bangla": "হালকা স্বাদ"
+    },
+    {
+      "id": 35,
+      "jp": "からい",
+      "kanji": "辛い",
+      "romaji": "karai",
+      "english": "Spicy, hot, salty",
+      "bangla": "ঝাল"
+    },
+    {
+      "id": 36,
+      "jp": "しおからい",
+      "kanji": "塩辛い",
+      "romaji": "shiokarai",
+      "english": "Salty",
+      "bangla": "লবণাক্ত"
+    },
+    {
+      "id": 37,
+      "jp": "しょっぱい",
+      "kanji": "しょっぱい",
+      "romaji": "shoppai",
+      "english": "Salty",
+      "bangla": "লবণাক্ত"
+    },
+    {
+      "id": 38,
+      "jp": "すっぱい",
+      "kanji": "すっぱい",
+      "romaji": "suppai",
+      "english": "Sour",
+      "bangla": "টক"
+    },
+    {
+      "id": 39,
+      "jp": "できあかる",
+      "kanji": "出来上がる",
+      "romaji": "dekiagaru",
+      "english": "Be completed",
+      "bangla": "শেষ হওয়া"
+    },
+    {
+      "id": 40,
+      "jp": "できあがり",
+      "kanji": "出来上がり",
+      "romaji": "dekiagari",
+      "english": "Just completed",
+      "bangla": "মাত্র শেষ হওয়া"
+    }
+  ]
+}

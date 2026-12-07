@@ -67,7 +67,8 @@ class VocabularyDetailScreen extends GetView<VocabularyController> {
                   ),
                   backgroundColor: const Color(0xFF0F4C45),
                   collapsedBackgroundColor: const Color(0xFF0F4C45),
-
+                  iconColor: Colors.white,
+                  collapsedIconColor: Colors.white,
                   children: [
                     VocabularyTable(
                       words: lesson.words,
